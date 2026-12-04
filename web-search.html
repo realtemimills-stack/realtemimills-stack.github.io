@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Search · Olificec Music</title>
+<meta name="description" content="Search the web, YouTube, music and more from Olificec Music / Temi Mills.">
+<style>
+  :root{--bg:#0d0d0f;--card:#17171c;--txt:#f5f5f7;--mut:#9a9aa5;--acc:#e7b008;}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--txt);font-family:-apple-system,Segoe UI,Roboto,Helvetica,Arial,sans-serif;min-height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:28px}
+  h1{font-size:1.5rem;margin:0 0 4px;letter-spacing:.5px}
+  .sub{color:var(--mut);margin:0 0 24px;font-size:.9rem}
+  form{width:100%;max-width:560px}
+  .box{display:flex;gap:8px;background:var(--card);border:1px solid #27272e;border-radius:14px;padding:8px}
+  input{flex:1;background:transparent;border:0;color:var(--txt);font-size:1.05rem;padding:12px;outline:none}
+  button{background:var(--acc);color:#1a1a1a;border:0;border-radius:10px;padding:0 18px;font-weight:700;cursor:pointer;font-size:1rem}
+  .engines{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;justify-content:center}
+  .engines label{background:var(--card);border:1px solid #27272e;border-radius:999px;padding:7px 14px;font-size:.85rem;color:var(--mut);cursor:pointer}
+  .engines input{display:none}
+  .engines input:checked+span{color:var(--acc);font-weight:700}
+  .links{margin-top:30px;display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+  .links a{color:var(--mut);text-decoration:none;font-size:.85rem;border-bottom:1px solid transparent}
+  .links a:hover{color:var(--acc);border-color:var(--acc)}
+  footer{margin-top:34px;color:#55555f;font-size:.75rem;text-align:center}
+</style>
+</head>
+<body>
+  <h1>Olificec Search</h1>
+  <p class="sub">Afrobeats news & the web, in one place.</p>
+  <form onsubmit="return go(event)">
+    <div class="box">
+      <input id="q" type="text" placeholder="Search the web, music, videos..." autofocus>
+      <button type="submit">Search</button>
+    </div>
+    <div class="engines">
+      <label><input type="radio" name="e" value="google" checked><span>Google</span></label>
+      <label><input type="radio" name="e" value="bing"><span>Bing</span></label>
+      <label><input type="radio" name="e" value="ddg"><span>DuckDuckGo</span></label>
+      <label><input type="radio" name="e" value="yt"><span>YouTube</span></label>
+      <label><input type="radio" name="e" value="am"><span>Audiomack</span></label>
+      <label><input type="radio" name="e" value="wiki"><span>Wikipedia</span></label>
+    </div>
+  </form>
+  <div class="links">
+    <a href="/">Home</a>
+    <a href="/links.html">Links</a>
+    <a href="https://olificecmusic.blogspot.com">Blog</a>
+    <a href="https://www.youtube.com/@temimillsmusic">YouTube</a>
+    <a href="https://temimillsmusic.bandcamp.com/">Bandcamp</a>
+  </div>
+  <footer>© Olificec Music Entertainment · Temi Mills</footer>
+<script>
+function go(ev){
+  ev.preventDefault();
+  var q=encodeURIComponent(document.getElementById('q').value.trim());
+  if(!q)return false;
+  var e=document.querySelector('input[name=e]:checked').value;
+  var u={
+    google:'https://www.google.com/search?q=',
+    bing:'https://www.bing.com/search?q=',
+    ddg:'https://duckduckgo.com/?q=',
+    yt:'https://www.youtube.com/results?search_query=',
+    am:'https://audiomack.com/search?q=',
+    wiki:'https://en.wikipedia.org/w/index.php?search='
+  }[e];
+  window.open(u+q,'_blank');
+  return false;
+}
+</script>
+</body>
+</html>
