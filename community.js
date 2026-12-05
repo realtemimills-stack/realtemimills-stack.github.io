@@ -22,16 +22,15 @@ export const avatar = u => (u && u.photo) ? u.photo : DEFAULT_AV;
 export const when = ts => { try { const d = ts?.toDate ? ts.toDate() : new Date(ts); return d.toLocaleString(); } catch { return ""; } };
 
 export function chrome(active) {
-  const links = [["/", "Home"], ["/community.html", "Community"], ["/profile.html", "My Profile"], ["/friends.html", "Friends"], ["/chat.html", "Chat"], ["/links.html", "Listen"], ["/privacy-community.html", "Privacy"]];
+  const links = [["/", "Home"], ["/music-hub.html", "Music Hub"], ["/community.html", "Community"], ["/profile.html", "My Profile"], ["/friends.html", "Friends"], ["/chat.html", "Chat"], ["/links.html", "Listen"], ["/privacy-community.html", "Privacy"]];
   const top = document.createElement("div");
-  top.innerHTML = `<div class="top"><span>${new Date().toDateString()}</span><span id="who"></span></div>
-  <header class="h"><a class="logo" href="/">OLIFICEC<span>MUSIC</span></a><span class="mut">Fan Community</span></header>
-  <nav><ul>${links.map(([h, t]) => `<li><a href="${h}"${t === active ? ' class="on"' : ""}>${t}</a></li>`).join("")}</ul></nav>`;
+  top.innerHTML = `<header class="h"><a class="logo" href="/" aria-label="Olificec Music home"><span class="mark" aria-hidden="true">O</span><span class="nm">Olificec<i>.</i></span></a><span class="mut">Fan Community</span><span id="who"></span></header>
+  <nav class="cn" aria-label="Community"><ul>${links.map(([h, t]) => `<li><a href="${h}"${t === active ? ' class="on"' : ""}>${t}</a></li>`).join("")}</ul></nav>`;
   document.body.prepend(top);
   const f = document.createElement("footer");
   f.innerHTML = `<div><a href="/">Home</a><a href="/community.html">Community</a><a href="/privacy-community.html">Privacy & delete account</a><a href="/links.html">Listen</a><a href="/map.html">Find Us</a><a href="/security.html">Safety Check</a></div><p>© Olificec Music Entertainment. Be kind. Report abuse with the Report button.</p>`;
   document.body.append(f);
-  if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
+  if ("serviceWorker" in navigator) window.addEventListener("load", () => navigator.serviceWorker.register("/sw.js").catch(() => {}));
 }
 
 export async function ensureProfile(user) {

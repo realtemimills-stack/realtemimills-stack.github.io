@@ -253,6 +253,42 @@ content:
           - { name: start, label: "Start date (optional)", type: date, default: "", options: { format: yyyy-MM-dd } }
           - { name: end, label: "End date (optional)", type: date, default: "", options: { format: yyyy-MM-dd } }
 
+  - name: charts
+    label: Olificec Hot 10 (Music Hub chart)
+    icon: chart-up
+    type: file
+    path: data/charts.json
+    fields:
+      - { name: heading, label: Chart title, type: string }
+      - { name: note, label: "Note under the title (keep it clear these are our own picks)", type: string }
+      - name: entries
+        label: "Songs in the chart (max 10 show; only songs we have rights to)"
+        type: object
+        list: true
+        fields:
+          - { name: position, label: Position, type: number }
+          - { name: title, label: Song title, type: string, required: true }
+          - { name: artist, label: Artist, type: string }
+          - { name: cover, label: Cover picture, type: image, options: { media: images } }
+          - { name: link, label: "Link (e.g. /music-hub.html#adunni or a https:// link)", type: string }
+          - { name: show, label: Show in chart, type: boolean }
+
+  - name: videos
+    label: Videos (private list)
+    icon: video
+    type: file
+    path: data/videos.json
+    fields:
+      - name: videos
+        label: "Your videos (shown only on your private dashboard)"
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Video title, type: string, required: true }
+          - { name: url, label: "YouTube link (https://www.youtube.com/...)", type: string, required: true }
+          - { name: date, label: Date, type: date, options: { format: yyyy-MM-dd } }
+          - { name: show, label: Show on dashboard, type: boolean }
+
 settings:
   content:
     merge: true

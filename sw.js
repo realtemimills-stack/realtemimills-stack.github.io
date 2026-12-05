@@ -1,6 +1,6 @@
-/* Olificec service worker v4: network-first with a short timeout, cache only as a fallback.
+/* Olificec service worker v5: network-first with a short timeout, cache only as a fallback.
    Never leaves a page blank: any error falls straight through to the normal network. */
-const VERSION = "v4";
+const VERSION = "v5";
 const SONGS = "olificec-songs-v1";
 const PAGES = "olificec-pages-" + VERSION;
 const PRECACHE = ["/news.html", "/js/news.js", "/news-manifest.json", "/icons/olificec-192.png"];

@@ -3,6 +3,7 @@
 .ou .sky{position:absolute;inset:0;pointer-events:none;z-index:0}
 .ou .sun{position:absolute;left:50%;bottom:22%;width:220px;height:220px;margin-left:-110px;border-radius:50%;
  background:repeating-linear-gradient(180deg,#ffd36b 0 14px,transparent 14px 20px),linear-gradient(#ffe08a,#ff4fa3);
+ -webkit-mask:linear-gradient(#000 55%,transparent);mask:linear-gradient(#000 55%,transparent);opacity:.9}
 .ou .skyline{position:absolute;left:0;right:0;bottom:0;height:42%;background-repeat:repeat-x;background-position:bottom;background-size:auto 100%;
  background-image:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 400 120' preserveAspectRatio='none'><path fill='%230b0018' d='M0 120V80h18V55h14v25h10V40h20v40h8V62h16v18h12V30h6V20h4v10h6v50h10V58h22v22h8V45h18v35h10V70h14V35h8V25h10v10h8v45h12V60h20v20h10V48h16v32h12V66h18v14h10V38h22v42h14V58h16v62z'/><g fill='%2322e6ff' opacity='.8'><rect x='66' y='44' width='3' height='3'/><rect x='72' y='52' width='3' height='3'/><rect x='186' y='50' width='3' height='3'/><rect x='240' y='30' width='3' height='3'/><rect x='244' y='40' width='3' height='3'/><rect x='336' y='46' width='3' height='3'/><rect x='118' y='40' width='3' height='3'/></g><g fill='%23ff2bd6' opacity='.8'><rect x='150' y='64' width='3' height='3'/><rect x='300' y='56' width='3' height='3'/><rect x='30' y='62' width='3' height='3'/><rect x='378' y='64' width='3' height='3'/></g></svg>")}
 .ou .grid{position:absolute;left:-50%;right:-50%;bottom:0;height:18%;background:

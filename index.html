@@ -1,164 +1,87 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://bauval.org https://www.blogger.com https://www.gstatic.com https://apis.google.com https://www.google.com https://www.youtube.com; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; media-src 'self' https:; font-src 'self' https: data:; connect-src 'self' https://*.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://*.firebaseapp.com https://www.blogger.com https://api.rss2json.com; frame-src 'self' https://bauval.org https://*.bauval.org https://www.youtube.com https://www.youtube-nocookie.com https://*.firebaseapp.com https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
-<title>Olificec Music | Naija Music, News, Videos & Entertainment</title>
-<meta name="description" content="Olificec Music: latest Naija songs, Afrobeats news, videos and entertainment from Lagos. Home of Temi Mills.">
+<title>Olificec Music | Naija Music, News, Videos &amp; Fan Community</title>
+<meta name="description" content="Olificec Music: new Afrobeats from Ikorodu, Lagos, Naija music news, videos and a free fan community. Home of Temi Mills.">
 <link rel="canonical" href="https://olificec.dpdns.org/">
+<meta name="theme-color" content="#ffffff">
+<link rel="icon" href="/icons/olificec-192.png">
+<link rel="apple-touch-icon" href="/icons/olificec-192.png">
+<meta property="og:site_name" content="Olificec Music">
+<meta property="og:locale" content="en_NG">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Olificec Music | Naija Music, News, Videos &amp; Fan Community">
+<meta property="og:description" content="Olificec Music: new Afrobeats from Ikorodu, Lagos, Naija music news, videos and a free fan community. Home of Temi Mills.">
+<meta property="og:url" content="https://olificec.dpdns.org/">
+<meta property="og:image" content="https://olificec.dpdns.org/images/og-olificec.jpg">
+<meta property="og:image:secure_url" content="https://olificec.dpdns.org/images/og-olificec.jpg">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Olificec Music: Afrobeats from Ikorodu, Lagos. Adunni by Temi Mills cover art.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Olificec Music | Naija Music, News, Videos &amp; Fan Community">
+<meta name="twitter:description" content="Olificec Music: new Afrobeats from Ikorodu, Lagos, Naija music news, videos and a free fan community. Home of Temi Mills.">
+<meta name="twitter:image" content="https://olificec.dpdns.org/images/og-olificec.jpg">
+<meta name="twitter:image:alt" content="Olificec Music: Afrobeats from Ikorodu, Lagos.">
+<link rel="stylesheet" href="/olf.css?v=5">
+<link rel="preconnect" href="https://img.youtube.com" crossorigin>
+<link rel="preconnect" href="https://i.ytimg.com" crossorigin>
 <link rel="alternate" type="application/rss+xml" title="Olificec Music RSS" href="https://www.blogger.com/feeds/8442382260057193117/posts/default?alt=rss">
-<link rel="alternate" type="application/atom+xml" title="Olificec Music Atom" href="https://www.blogger.com/feeds/8442382260057193117/posts/default">
-<style>
-:root{--red:#d71920;--dark:#111;--grey:#f2f2f2;--txt:#222;--mut:#777}
-*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--txt);background:#fff}
-a{color:inherit;text-decoration:none}a:hover{color:var(--red)}
-.top{background:var(--dark);color:#bbb;font-size:12px;padding:6px 14px;display:flex;justify-content:space-between}
-header{display:flex;align-items:center;justify-content:space-between;padding:14px;max-width:1200px;margin:auto}
-.logo{font-size:30px;font-weight:900;letter-spacing:-1px}.logo span{color:var(--red)}
-.srch{display:flex}.srch input{border:1px solid #ccc;padding:8px;width:180px}.srch button{background:var(--red);color:#fff;border:0;padding:8px 12px}
-nav{background:var(--red);position:sticky;top:0;z-index:9}
-nav ul{list-style:none;margin:0 auto;padding:0;display:flex;overflow-x:auto;max-width:1200px}
-nav li a{display:block;color:#fff;font-weight:700;font-size:14px;padding:12px 14px;white-space:nowrap;text-transform:uppercase}
-nav li a:hover{background:#a90f15;color:#fff}
-.ticker{max-width:1200px;margin:10px auto;display:flex;border:1px solid #eee;font-size:14px}
-.ticker b{background:var(--dark);color:#fff;padding:8px 12px;white-space:nowrap}
-.ticker div{overflow:hidden;white-space:nowrap;flex:1;padding:8px}.ticker marquee a{margin-right:40px}
-.wrap{max-width:1200px;margin:auto;padding:0 14px;display:grid;grid-template-columns:1fr 320px;gap:24px}
-@media(max-width:900px){.wrap{grid-template-columns:1fr}.srch input{width:110px}}
-@media(max-width:600px){header{flex-wrap:wrap;gap:8px}.logo{font-size:24px}.srch{flex:1;min-width:0}.srch input{width:100%;min-width:0}.feat{grid-template-columns:1fr}.feat>.card{min-height:220px}}
-html,body{overflow-x:hidden}
-.feat{display:grid;grid-template-columns:2fr 1fr;gap:6px;margin-bottom:24px}
-.feat .side{display:grid;gap:6px}
-.card{position:relative;overflow:hidden;background:#333;min-height:150px}
-.feat>.card{min-height:320px}
-.card img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;opacity:.85}
-.card .cap{position:absolute;bottom:0;left:0;right:0;padding:12px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.85));font-weight:700}
-.tag{background:var(--red);color:#fff;font-size:11px;padding:2px 6px;text-transform:uppercase;display:inline-block;margin-bottom:6px}
-.board{margin-bottom:28px}
-.board h2{font-size:16px;text-transform:uppercase;border-bottom:3px solid var(--red);margin:0 0 12px;display:flex;justify-content:space-between}
-.board h2 span{background:var(--red);color:#fff;padding:6px 12px}.board h2 a{font-size:12px;color:var(--mut);padding-top:8px}
-.list{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:600px){.list{grid-template-columns:1fr}}
-.item{display:flex;gap:10px}.item img{width:100px;height:72px;object-fit:cover;background:#ddd;flex:none}
-.item h3{font-size:14px;margin:0 0 4px;line-height:1.3}.item small{color:var(--mut);font-size:11px}
-aside .box{background:var(--grey);padding:14px;margin-bottom:20px}
-aside h4{margin:0 0 10px;text-transform:uppercase;font-size:14px;border-left:4px solid var(--red);padding-left:8px}
-aside ol{padding-left:18px;margin:0}aside li{margin-bottom:8px;font-size:14px}
-.artist{text-align:center}.artist img{width:100%;max-height:260px;object-fit:cover}
-.btn{display:inline-block;background:var(--red);color:#fff;padding:8px 14px;font-weight:700;margin:6px 2px;font-size:13px}
-.btn:hover{color:#fff;background:#a90f15}
-.share{display:flex;gap:4px;margin-top:6px;flex-wrap:wrap}
-.share a,.share button{font-size:11px;font-weight:700;color:#fff;border:0;padding:3px 7px;cursor:pointer;font-family:inherit;line-height:1.4}
-.s-wa{background:#25d366}.s-x{background:#000}.s-fb{background:#1877f2}.s-tg{background:#229ed9}.s-cp{background:#666}
-.share a:hover{color:#fff;opacity:.85}
-.fwrap{position:relative}.fwrap .share{position:absolute;top:6px;right:6px;z-index:2;margin:0}
-.item{flex-direction:row}.item .tx{flex:1;min-width:0}
-.naija .item p{font-size:12px;color:#555;margin:2px 0 4px;line-height:1.35}
-.naija .src{background:var(--dark);color:#fff;font-size:10px;padding:1px 5px;text-transform:uppercase;margin-right:4px}
-.naija .item img{background:#ddd}
-.rss{display:inline-block;background:#f26522;color:#fff;font-weight:700;font-size:13px;padding:7px 12px;margin:4px 2px}.rss:hover{color:#fff;opacity:.9}
-.olf-hero{position:relative;overflow:hidden;background:#12002b;color:#fff;margin-bottom:18px;min-height:220px;display:flex;align-items:flex-end}
-.olf-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.6}
-.olf-hero .in{position:relative;padding:22px;background:linear-gradient(transparent,rgba(0,0,0,.8));width:100%}
-.olf-hero h1{margin:0 0 6px;font-size:28px;font-weight:900;font-style:italic;text-transform:uppercase;text-shadow:0 0 6px #ff2bd6,0 0 18px #ff2bd6}
-.olf-hero p{margin:0 0 8px;font-size:15px}
-.olf-song{display:flex;gap:10px;align-items:center;background:var(--grey);padding:10px}.olf-song img{width:72px;height:72px;object-fit:cover;flex:none;background:#ddd}
-.olf-song .tx{flex:1;min-width:0}.olf-song h3{font-size:14px;margin:0 0 4px}.olf-song audio{width:100%;height:34px}
-.olf-ev{display:flex;gap:10px;background:var(--grey);padding:10px}.olf-ev .dt{background:var(--red);color:#fff;font-weight:900;text-align:center;padding:6px 8px;min-width:58px;flex:none;line-height:1.1}
-.olf-ev h3{font-size:14px;margin:0 0 4px}.olf-ev p{font-size:12px;color:#555;margin:2px 0}
-.olf-news .item p{font-size:12px;color:#555;margin:2px 0 4px;line-height:1.35}
-.pa-slot{text-align:center}.pa-label{font-size:10px;letter-spacing:2px;text-transform:uppercase;color:#777;margin-bottom:6px}.pa-by{font-size:10px;color:#999;margin-top:4px}
-footer{background:var(--dark);color:#aaa;text-align:center;padding:24px;font-size:13px;margin-top:20px}
-footer a{color:#fff;margin:0 8px}
-</style>
-<script type="application/ld+json">
-{"@context":"https://schema.org","@graph":[
-{"@type":["MusicGroup","Organization"],"@id":"https://olificec.dpdns.org/#org","name":"Olificec Music Entertainment","alternateName":["Olificec Music","Olificec"],
-"url":"https://olificec.dpdns.org/","logo":"https://olificec.dpdns.org/icons/olificec-512.png","genre":["Afrobeats","Afropop"],
-"founder":{"@type":"Person","name":"Temi Mills"},"member":{"@type":"Person","name":"Temi Mills"},
-"address":{"@type":"PostalAddress","addressLocality":"Ikorodu","addressRegion":"Lagos State","addressCountry":"NG"},
-"location":{"@type":"Place","name":"Ikorodu, Lagos, Nigeria","address":{"@type":"PostalAddress","addressLocality":"Ikorodu","addressRegion":"Lagos State","addressCountry":"NG"},"geo":{"@type":"GeoCoordinates","latitude":6.6194,"longitude":3.5105},"hasMap":"https://www.google.com/maps/search/?api=1&query=Ikorodu%2C%20Lagos%2C%20Nigeria"},
-"email":"ogmakeway@gmail.com",
-"sameAs":["https://www.youtube.com/@temimillsmusic","https://www.tiktok.com/@temimillsmusic","https://temimillsmusic.bandcamp.com/","https://soundcloud.com/temi-mills","https://audiomack.com/temimillsofficial","https://bsky.app/profile/temimillsmusic.bsky.social","https://olificecmusic.blogspot.com/"]},
-{"@type":"WebSite","@id":"https://olificec.dpdns.org/#site","url":"https://olificec.dpdns.org/","name":"Olificec Music","publisher":{"@id":"https://olificec.dpdns.org/#org"},
-"potentialAction":{"@type":"SearchAction","target":"https://olificec.dpdns.org/web-search.html?q={search_term_string}","query-input":"required name=search_term_string"}}]}
-</script>
-<link rel="stylesheet" href="/neon.css?v=4">
-<meta name="geo.region" content="NG-LA"><meta name="geo.placename" content="Ikorodu, Lagos, Nigeria"><meta name="geo.position" content="6.6194;3.5105"><meta name="ICBM" content="6.6194, 3.5105">
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":["MusicGroup","Organization"],"@id":"https://olificec.dpdns.org/#org","name":"Olificec Music Entertainment","alternateName":["Olificec Music","Olificec"],"url":"https://olificec.dpdns.org/","logo":"https://olificec.dpdns.org/icons/olificec-512.png","image":"https://olificec.dpdns.org/images/og-olificec.jpg","genre":["Afrobeats","Afropop"],"founder":{"@id":"https://olificec.dpdns.org/#temi"},"member":{"@id":"https://olificec.dpdns.org/#temi"},"email":"ogmakeway@gmail.com","address":{"@type":"PostalAddress","addressLocality":"Ikorodu","addressRegion":"Lagos State","addressCountry":"NG"},"location":{"@type":"Place","name":"Ikorodu, Lagos, Nigeria","geo":{"@type":"GeoCoordinates","latitude":6.6194,"longitude":3.5105}},"sameAs":["https://www.youtube.com/@temimillsmusic","https://www.tiktok.com/@temimillsmusic","https://temimillsmusic.bandcamp.com/","https://soundcloud.com/temi-mills","https://audiomack.com/temimillsofficial","https://bsky.app/profile/temimillsmusic.bsky.social","https://olificecmusic.blogspot.com/"]},{"@type":"Person","@id":"https://olificec.dpdns.org/#temi","name":"Temi Mills","jobTitle":"Singer, songwriter","image":"https://olificec.dpdns.org/images/temi-mills.jpg","worksFor":{"@id":"https://olificec.dpdns.org/#org"},"homeLocation":{"@type":"Place","name":"Ikorodu, Lagos, Nigeria"},"sameAs":["https://www.youtube.com/@temimillsmusic","https://www.tiktok.com/@temimillsmusic","https://temimillsmusic.bandcamp.com/","https://soundcloud.com/temi-mills"]},{"@type":"WebSite","@id":"https://olificec.dpdns.org/#site","url":"https://olificec.dpdns.org/","name":"Olificec Music","inLanguage":"en-NG","publisher":{"@id":"https://olificec.dpdns.org/#org"},"potentialAction":{"@type":"SearchAction","target":{"@type":"EntryPoint","urlTemplate":"https://olificec.dpdns.org/web-search.html?q={search_term_string}"},"query-input":"required name=search_term_string"}}]}</script>
 </head>
 <body>
-<div class="top"><span id="today"></span><span id="olfTop">Afrobeats • Lagos • Worldwide</span></div>
-<header>
-  <a class="logo" href="/">OLIFICEC<span>MUSIC</span></a>
-  <form class="srch" action="/web-search.html"><input name="q" placeholder="Search..."><button>Go</button></form>
-</header>
-<nav><ul>
-  <li><a href="/">Home</a></li>
-  <li><a href="#music">Music</a></li>
-  <li><a href="#news">News</a></li>
-  <li><a href="/news.html">Top News</a></li>
-  <li><a href="#videos">Videos</a></li>
-  <li><a href="#entertainment">Entertainment</a></li>
-  <li><a href="#temi">Temi Mills</a></li>
-  <li><a href="https://olificecmusic.blogspot.com">Blog</a></li>
-  <li><a href="/community.html">Community</a></li>
-  <li><a href="/links.html">Listen</a></li>
-  <li><a href="/advertise.html">Advertise</a></li>
-</ul></nav>
-
-<div class="ticker"><b id="olfTickLabel">TRENDING</b><div><marquee id="tick" scrollamount="5">Loading latest stories...</marquee></div></div>
-
-<div class="wrap">
-<main>
-  <section id="olfHero" hidden></section>
-  <section class="feat" id="feat"></section>
-  <div id="adsterra-slot" hidden></div>
-  <section class="board" id="olfNews" hidden></section>
-  <section class="board" id="music"><h2><span>Music</span><a href="https://olificecmusic.blogspot.com">More »</a></h2><div class="list" data-k="music|song|audio|mp3|download"></div></section>
-  <section class="board" id="news"><h2><span>News</span><a href="https://olificecmusic.blogspot.com">More »</a></h2><div class="list" data-k="news|update|report"></div></section>
-  <section class="board" id="olfYT" hidden></section>
-  <section class="board" id="videos"><h2><span>Videos</span><a href="https://www.youtube.com/@temimillsmusic">More »</a></h2><div class="list" data-k="video|visual|youtube"></div></section>
-  <section class="board" id="entertainment"><h2><span>Entertainment</span><a href="https://olificecmusic.blogspot.com">More »</a></h2><div class="list" data-k="entertainment|gist|celebrity|lifestyle|afrobeats"></div></section>
-  <section class="board" id="olfSongs" hidden></section>
-  <section class="board" id="olfEvents" hidden></section>
-  <section class="board" id="findus"><div class="ou"><div class="sky"><div class="sun"></div><div class="skyline"></div><div class="grid"></div></div><div class="in"><div class="tag2">Olificec Universe · Electric Living</div><h2 style="font-size:22px">Find Us · Olificec on the Map</h2><p>Repping <b>Ikorodu, Lagos, Nigeria</b> to the world.</p><div class="mapbox" data-olificec-map style="height:280px"></div><a class="nb" data-gmaps href="https://www.google.com/maps/search/?api=1&amp;query=Ikorodu%2C%20Lagos%2C%20Nigeria" target="_blank" rel="noopener">Open in Google Maps</a><a class="nb p" data-amaps href="https://maps.apple.com/?q=Ikorodu%2C%20Lagos%2C%20Nigeria&amp;ll=6.6194,3.5105" target="_blank" rel="noopener">Open in Apple Maps</a><a class="nb" href="/map.html">Full map</a></div></div></section>
-  <section class="board naija" id="around"><h2><span>Around Naija Music</span><a href="#around">Headlines from other blogs</a></h2><div class="list" id="naijaList"><p class="mut" style="font-size:13px">Loading headlines…</p></div><p style="font-size:11px;color:#777">Headlines and short excerpts from each site's public RSS feed. Every story opens on the original website; all rights belong to the publishers.</p></section>
+<header class="tb"><div class="tb-in">
+<a class="brand" href="/"><span class="mark" aria-hidden="true">O</span><span>Olificec<b>.</b></span></a>
+<form action="/web-search.html" role="search"><label class="sr" for="q">Search Olificec</label><input id="q" name="q" type="search" placeholder="Search Olificec"></form>
+<nav class="tb-links" aria-label="Main"><a href="/music-hub.html" class="x">Music Hub</a><a href="/news.html" class="hide-s">Top News</a><a href="/community.html" class="hide-s">Community</a></nav>
+</div></header>
+<div class="shell">
+<nav class="left menu" aria-label="Sections"><a href="/" class=on><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg></span>Home</a><a href="/music-hub.html"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg></span>Music Hub</a><a href="/news.html"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg></span>Top News</a><a href="/community.html"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17 14.5c2.4.2 4 1.8 4.5 4.5"/></svg></span>Community</a><a href="/music-hub.html#videos"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="3"/><path d="m10 9 5 3-5 3z"/></svg></span>Videos</a><a href="/#shows"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>Shows</a><a href="/links.html"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg></span>Links</a><hr><a href="/advertise.html"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10v4h3l7 4V6L6 10z"/><path d="M17 9a4 4 0 0 1 0 6"/></svg></span>Advertise</a><a href="/map.html"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>Find us</a><small>Afrobeats · Ikorodu, Lagos · Worldwide</small></nav>
+<main id="main">
+ <section class="card pad intro">
+  <img src="/images/temi-mills.jpg" alt="Temi Mills, Adunni cover art" width="72" height="72" fetchpriority="high">
+  <div><h1>Olificec Music</h1><p class="mut" id="olfTop" style="margin:0 0 6px;font-size:14px">Afrobeats from Ikorodu, Lagos to the world. Home of Temi Mills.</p>
+  <a class="btn" href="/music-hub.html">Music Hub</a><a class="btn g" href="/go/adunni">Play Adunni</a></div>
+ </section>
+ <div class="chips" id="tick" aria-label="Trending"><span class="chip lab" id="olfTickLabel">Trending</span><a class="chip" href="/news.html">Top entertainment news</a><a class="chip" href="/music-hub.html">Olificec Hot 10</a></div>
+ <section class="card" id="olfHero" hidden></section>
+ <div id="feedA" aria-live="polite"><article class="card pad"><div class="skel" style="width:40%"></div><div class="skel"></div><div class="skel" style="width:80%;height:120px"></div></article></div>
+ <div id="adsterra-slot" hidden></div>
+ <div id="feedB"></div>
+ <section class="card pad side naija" id="around"><h2>Around Naija Music <a href="/news.html">See all</a></h2><div id="naijaList"><p class="mut">Loading headlines…</p></div><p class="mut" style="font-size:11px;margin:8px 0 0">Headlines and short excerpts from each site's public feed. Every story opens on the original website; all rights belong to the publishers.</p></section>
+ <section class="card pad side" id="findus"><h2>Find us</h2><p style="margin:0">Repping <b>Ikorodu, Lagos, Nigeria</b> to the world.</p><div class="mapbox" data-olificec-map></div><a class="btn g" data-gmaps href="https://www.google.com/maps/search/?api=1&amp;query=Ikorodu%2C%20Lagos%2C%20Nigeria" target="_blank" rel="noopener">Google Maps</a><a class="btn g" data-amaps href="https://maps.apple.com/?q=Ikorodu%2C%20Lagos%2C%20Nigeria&amp;ll=6.6194,3.5105" target="_blank" rel="noopener">Apple Maps</a><a class="btn g" href="/map.html">Full map</a></section>
 </main>
-<aside>
-  <div class="box artist" id="temi">
-    <h4 id="olfArtH">Featured Artist</h4>
-    <img id="olfArtImg" src="/images/temi-mills.jpg" alt="Temi Mills" width="400" height="400" loading="lazy" decoding="async">
-    <p id="olfArtP"><b>Temi Mills</b> - Afrobeats from Ikorodu, Lagos. <b>ADUNNI</b> out now 🌙</p>
-    <div id="olfArtBtns"><a class="btn" href="/go/adunni">Listen to Adunni</a>
-    <a class="btn" href="/go/youtube">YouTube</a>
-    <a class="btn" href="/go/tiktok">TikTok</a></div>
-  </div>
-  <div class="box pa-slot" id="partner-ad-slot" data-partner-ads hidden></div>
-  <div class="box"><h4 id="olfComH">Join The Community</h4><p id="olfComP" style="font-size:14px">Free fan community: share photos, make friends, chat, and save Temi Mills songs offline.</p><a id="olfComB" class="btn" href="/community.html">Join Free</a></div>
-  <div class="box"><h4>Most Recent</h4><ol id="recent"></ol></div>
-  <div class="box"><h4 id="olfShH">Share Olificec</h4><p id="olfShP" style="font-size:14px">Follow our posts in any RSS reader, or show the latest Olificec headlines on your own blog.</p><a class="rss" href="https://www.blogger.com/feeds/8442382260057193117/posts/default?alt=rss">RSS Feed</a> <a class="btn" href="/embed.html">Embed Widget</a></div>
-  <div class="box"><h4 id="olfAdH">Advertise With Us</h4><p id="olfAdP" style="font-size:14px">Reach Afrobeats fans in Lagos and beyond.</p><a id="olfAdB" class="btn" href="/advertise.html">Get Started</a></div>
+<aside class="right">
+ <section class="card pad side artist" id="temi"><h2 id="olfArtH">Featured Artist</h2>
+  <img id="olfArtImg" src="/images/temi-mills.jpg" alt="Temi Mills" width="400" height="400" loading="lazy" decoding="async">
+  <p id="olfArtP" style="margin:0 0 8px"><b>Temi Mills</b> - Afrobeats from Ikorodu, Lagos. <b>ADUNNI</b> out now</p>
+  <div id="olfArtBtns"><a class="btn" href="/go/adunni">Listen to Adunni</a><a class="btn g" href="/go/youtube">YouTube</a><a class="btn g" href="/go/tiktok">TikTok</a></div></section>
+ <section class="card pad side" id="shows"><h2>Upcoming Shows</h2><div id="olfEvents"><p class="mut" style="margin:0">No shows announced yet. Follow Temi Mills to hear first.</p></div></section>
+ <section class="card pad side" id="olfSongs" hidden></section>
+ <div class="card pad pa-slot" id="partner-ad-slot" data-partner-ads hidden></div>
+ <section class="card pad side"><h2 id="olfComH">Join the Community</h2><p id="olfComP" style="margin:0 0 8px;font-size:14px">Free fan community: share photos, make friends, chat, and save Temi Mills songs offline.</p><a id="olfComB" class="btn" href="/community.html">Join free</a></section>
+ <section class="card pad side"><h2>Most Recent</h2><ol id="recent" style="margin:0;padding-left:18px;font-size:14px"></ol></section>
+ <section class="card pad side"><h2 id="olfShH">Share Olificec</h2><p id="olfShP" style="margin:0 0 8px;font-size:14px">Follow our posts in any RSS reader, or show the latest Olificec headlines on your own blog.</p><a class="btn g" href="https://www.blogger.com/feeds/8442382260057193117/posts/default?alt=rss">RSS feed</a><a class="btn g" href="/embed.html">Embed widget</a></section>
+ <section class="card pad side"><h2 id="olfAdH">Advertise With Us</h2><p id="olfAdP" style="margin:0 0 8px;font-size:14px">Reach Afrobeats fans in Lagos and beyond.</p><a id="olfAdB" class="btn" href="/advertise.html">Get started</a></section>
+ <section class="card pad hark-rec" aria-label="Recommended">
+ <div class="mut" style="font-size:11px;letter-spacing:2px;text-transform:uppercase">Recommended by Temi Mills</div>
+ <h2 style="margin:4px 0 6px;font-size:17px">Hark Pro</h2>
+ <p style="margin:0 0 10px;font-size:14px">The AI that helps run Olificec day to day: research, bookings, sites and more. Try Hark Pro.</p>
+ <a class="btn" href="https://hark.com" target="_blank" rel="noopener">Try Hark Pro</a>
+</section>
 </aside>
 </div>
-
-<div style="padding:0 14px"><section class="hark-rec" style="max-width:1200px;margin:18px auto;padding:16px 18px;background:#fff;border:1px solid #e5e5e5;border-left:4px solid #d71920;font-family:Arial,Helvetica,sans-serif;color:#222;box-sizing:border-box">
- <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#777">Recommended by Temi Mills</div>
- <h3 style="margin:4px 0 6px;font-size:18px">Hark Pro</h3>
- <p style="margin:0 0 10px;font-size:14px;line-height:1.45">The AI that helps run Olificec day to day: research, bookings, sites and more. Try Hark Pro.</p>
- <a href="https://hark.com" target="_blank" rel="noopener" style="display:inline-block;background:#d71920;color:#fff;font-weight:700;padding:8px 14px;font-size:13px;text-decoration:none">Try Hark Pro</a>
-</section>
-</div>
-<footer>
-  <div><a href="/">Home</a><a href="/links.html">Listen</a><a href="/advertise.html">Advertise</a><a href="/web-search.html">Search</a><a href="/community.html">Community</a><a href="https://www.blogger.com/feeds/8442382260057193117/posts/default?alt=rss">RSS</a><a href="/embed.html">Embed</a><a href="/map.html">Find Us</a><a href="/security.html">Safety Check</a><a href="https://olificecmusic.blogspot.com">Blog</a></div>
-  <div id="olfFootExtra"></div>
-  <p id="olfFoot">© Olificec Music Entertainment. All rights reserved.</p>
-</footer>
-
-<script src="/js/home.js?v=4" defer></script>
-<script src="/js/partner-ads.js" defer></script>
-<script src="/js/adsterra.js?v=4" defer></script>
-<script src="/olificec-map.js?v=4" defer></script>
-
+<footer class="foot"><a href="/">Home</a><a href="/music-hub.html">Music Hub</a><a href="/news.html">Top News</a><a href="/community.html">Community</a><a href="/links.html">Links</a><a href="/advertise.html">Advertise</a><a href="/web-search.html">Search</a><a href="/map.html">Find us</a><a href="/security.html">Safety</a><a href="/embed.html">Embed</a><a href="https://www.blogger.com/feeds/8442382260057193117/posts/default?alt=rss">RSS</a>
+<div id="olfFootExtra"></div><p id="olfFoot">© Olificec Music Entertainment. All rights reserved.</p></footer>
+<nav class="tabs" aria-label="Quick links"><a href="/" class=on><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h5v-6h4v6h5V10"/></svg><span>Home</span></a><a href="/music-hub.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span>Music</span></a><a href="/news.html"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 8h10M7 12h10M7 16h6"/></svg><span>News</span></a><a href="/community.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M2.5 20c.8-3.6 3.4-5.5 6.5-5.5s5.7 1.9 6.5 5.5"/><circle cx="17.5" cy="9" r="2.5"/><path d="M17 14.5c2.4.2 4 1.8 4.5 4.5"/></svg><span>Fans</span></a><a href="/links.html"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1"/></svg><span>Links</span></a></nav>
+<script src="/js/home.js?v=5" defer></script>
+<script src="/js/partner-ads.js?v=5" defer></script>
+<script src="/js/adsterra.js?v=5" defer></script>
+<script src="/olificec-map.js?v=5" defer></script>
 </body>
 </html>
