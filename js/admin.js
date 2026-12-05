@@ -32,3 +32,13 @@ J('/data/site.json').then(function(d){var G=d.goals||[],B=document.getElementByI
 J('/data/blog.json').then(function(d){var n=(d.posts||[]).length;document.getElementById('postCount').textContent=n+' post'+(n==1?'':'s')+' so far'+(n>=20?' ✅ ready':'')}).catch(function(){document.getElementById('postCount').textContent='check blog'});
 })();
 
+
+(function(){var B=document.getElementById('vidBox');if(!B)return;
+function e(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+fetch('/data/videos.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+ var V=(d.videos||[]).filter(function(v){return v&&v.title});
+ if(!V.length){B.innerHTML='<p style="margin:0">No videos yet. Tap Add or edit videos.</p>';return}
+ V.sort(function(a,b){return String(b.date||'').localeCompare(String(a.date||''))});
+ B.innerHTML='<table class="etab"><tr><th>Video</th><th>Date</th><th>Status</th></tr>'+V.map(function(v){var u=/^https:\/\/(www\.|m\.)?(youtube\.com|youtu\.be)\//.test(v.url||'')?v.url:'';
+  return '<tr><td>'+(u?'<a href="'+e(u)+'" target="_blank" rel="noopener" style="color:#fff;text-decoration:underline">'+e(v.title)+'</a>':e(v.title))+'</td><td>'+e(v.date||'')+'</td><td>'+(v.show===false?'Hidden':'Showing')+'</td></tr>'}).join('')+'</table>';
+}).catch(function(){B.innerHTML='<p style="margin:0">Video list not found yet.</p>'});})();

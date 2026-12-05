@@ -12,7 +12,7 @@ function olfAds() {
     f.style.cssText = "border:0;display:block;margin:0 auto;max-width:100%;overflow:hidden";
     frames.push(f); return f;
   }
-  function label() { var d = document.createElement("div"); d.textContent = "Advertisement"; d.style.cssText = "font:10px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#888;text-align:center;margin:0 0 4px"; return d; }
+  function label() { var d = document.createElement("div"); d.textContent = "Advertisement"; d.style.cssText = "font:10px Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;color:#606368;text-align:center;margin:0 0 4px"; return d; }
   var slot = document.getElementById("adsterra-slot");
   if (slot) {
     var wide = window.matchMedia("(min-width: 768px)").matches;
