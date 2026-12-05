@@ -31,7 +31,7 @@ export function chrome(active) {
   <nav><ul>${links.map(([h, t]) => `<li><a href="${h}"${t === active ? ' class="on"' : ""}>${t}</a></li>`).join("")}</ul></nav>`;
   document.body.prepend(top);
   const f = document.createElement("footer");
-  f.innerHTML = `<div><a href="/">Home</a><a href="/community.html">Community</a><a href="/privacy-community.html">Privacy & delete account</a><a href="/links.html">Listen</a></div><p>© Olificec Music Entertainment. Be kind. Report abuse with the Report button.</p>`;
+  f.innerHTML = `<div><a href="/">Home</a><a href="/community.html">Community</a><a href="/privacy-community.html">Privacy & delete account</a><a href="/links.html">Listen</a><a href="/map.html">Find Us</a><a href="/security.html">Safety Check</a></div><p>© Olificec Music Entertainment. Be kind. Report abuse with the Report button.</p>`;
   document.body.append(f);
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
 }

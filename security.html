@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Olificec Safety Check | See what your browser shows, privately</title>
+<meta name="description" content="A transparent safety check: see your own browser, device and connection info, computed only on your device. Nothing is stored or sent. Plus free phone and computer safety tips.">
+<link rel="canonical" href="https://olificec.dpdns.org/security.html">
+<link rel="stylesheet" href="/community.css"><link rel="stylesheet" href="/neon.css">
+</head>
+<body>
+<main class="c" style="max-width:900px">
+<section class="ou"><div class="sky"><div class="sun"></div><div class="skyline"></div><div class="grid"></div></div>
+ <div class="in">
+  <div class="tag2">Olificec Universe · Electric Living</div>
+  <h1>Olificec Safety Check</h1>
+  <div class="panel"><b>100% private.</b> Everything below is worked out inside <b>your own browser</b> when you tap the button. Nothing is stored, sent to us, or logged anywhere. No cookies, no tracking. This is not a virus scan, and we will never ask you to download a "cleaner".</div>
+  <button class="nb p" id="run">Show my info</button>
+  <div class="panel" id="out" style="display:none"><table id="tbl"></table></div>
+
+  <h2 style="margin-top:18px">Where am I? (optional)</h2>
+  <p>Only if you tap this <i>and</i> say yes to your browser's location prompt, we show your approximate spot (rounded to about 1 km) on the map. It's never saved or sent to us. Note: to draw the map, your browser downloads map pictures of that area from OpenStreetMap, like any map site.</p>
+  <button class="nb" id="loc">Show my approximate location</button> <span id="locMsg"></span>
+  <div class="mapbox" id="myMap" style="display:none"></div>
+
+  <h2 style="margin-top:18px">Quick safety tips</h2>
+  <div class="panel"><ul>
+   <li>Keep your phone and computer updated. Updates fix security holes.</li>
+   <li>Install apps only from the official store (Google Play, Apple App Store, Microsoft Store).</li>
+   <li>Pages that say "virus found, download now" are scams. Close them.</li>
+   <li>Use a screen lock, and turn on two-step verification for email, WhatsApp, Instagram and bank apps.</li>
+   <li>Never share OTP codes or passwords, even with someone saying they're from your bank or network.</li>
+   <li>Use different passwords for important accounts; a password manager helps.</li>
+   <li>Back up your photos and music so a lost phone doesn't mean lost memories.</li>
+  </ul></div>
+  <h2>Free, real security tools</h2>
+  <a class="nb" href="https://support.google.com/googleplay/answer/2812853" target="_blank" rel="noopener">Google Play Protect (Android)</a>
+  <a class="nb p" href="https://support.apple.com/en-us/100100" target="_blank" rel="noopener">Apple security updates (iPhone/Mac)</a>
+  <a class="nb" href="https://support.microsoft.com/en-us/windows/stay-protected-with-windows-security-2ae0363d-0ada-c064-8b56-6a39afb6a963" target="_blank" rel="noopener">Microsoft Defender / Windows Security</a>
+  <a class="nb p" href="https://myaccount.google.com/security-checkup" target="_blank" rel="noopener">Google Security Checkup</a>
+  <p style="font-size:12px;opacity:.8;margin-top:14px">Olificec Music Entertainment · Ikorodu, Lagos. Original artwork; not affiliated with any game or tool maker.</p>
+ </div>
+</section>
+</main>
+<script>
+(function(){
+ function esc(s){return String(s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+ function browser(ua){var m;if(/Edg\//.test(ua))return'Microsoft Edge';if(/OPR\/|Opera/.test(ua))return'Opera';if(/SamsungBrowser/.test(ua))return'Samsung Internet';if(/CriOS|Chrome\//.test(ua))return'Chrome';if(/FxiOS|Firefox\//.test(ua))return'Firefox';if(/Safari\//.test(ua))return'Safari';return'Unknown'}
+ function os(ua){if(/Android/.test(ua))return'Android';if(/iPhone|iPad|iPod/.test(ua)||(/Macintosh/.test(ua)&&navigator.maxTouchPoints>1))return'iOS / iPadOS';if(/Windows/.test(ua))return'Windows';if(/Mac OS X|Macintosh/.test(ua))return'macOS';if(/CrOS/.test(ua))return'ChromeOS';if(/Linux/.test(ua))return'Linux';return'Unknown'}
+ function dev(ua){if(/iPad|Tablet/.test(ua)||(/Android/.test(ua)&&!/Mobile/.test(ua)))return'Tablet';if(/Mobi|iPhone|Android/.test(ua))return'Phone';return'Computer'}
+ document.getElementById('run').onclick=function(){
+  var ua=navigator.userAgent,https=location.protocol==='https:';
+  var rows=[['Browser',browser(ua)],['Operating system',os(ua)],['Device type',dev(ua)],['Screen',screen.width+' × '+screen.height+' px'],
+   ['Connection to this site',https?'<span class="ok">Secure (HTTPS) ✓</span>':'<span class="warn">Not secure (HTTP)</span>'],
+   ['Cookies enabled',navigator.cookieEnabled?'Yes':'No'],['Language',navigator.language||'Unknown'],
+   ['Online',navigator.onLine?'Yes':'No']];
+  document.getElementById('tbl').innerHTML=rows.map(function(r){return'<tr><td>'+r[0]+'</td><td>'+(r[0]==='Connection to this site'?r[1]:esc(r[1]))+'</td></tr>'}).join('');
+  document.getElementById('out').style.display='block';
+ };
+ document.getElementById('loc').onclick=function(){
+  var msg=document.getElementById('locMsg');
+  if(!navigator.geolocation){msg.textContent='Your browser does not support location.';return}
+  msg.textContent='Waiting for your browser prompt…';
+  navigator.geolocation.getCurrentPosition(function(p){
+   var lat=Math.round(p.coords.latitude*100)/100,lng=Math.round(p.coords.longitude*100)/100;
+   msg.textContent='About '+lat+', '+lng+' (rounded). Not saved or sent to us.';
+   var box=document.getElementById('myMap');box.style.display='block';
+   function draw(){var m=L.map(box).setView([lat,lng],12);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png',{maxZoom:19,attribution:'&copy; OpenStreetMap contributors'}).addTo(m);
+    L.circle([lat,lng],{radius:1000,color:'#22e6ff',fillColor:'#ff2bd6',fillOpacity:.3}).addTo(m).bindPopup('You are around here').openPopup();}
+   if(window.L)draw();else{var l=document.createElement('link');l.rel='stylesheet';l.href='https://unpkg.com/leaflet@1.9.4/dist/leaflet.css';document.head.appendChild(l);
+    var s=document.createElement('script');s.src='https://unpkg.com/leaflet@1.9.4/dist/leaflet.js';s.onload=draw;document.head.appendChild(s);}
+  },function(e){msg.textContent=e.code===1?'You said no. That\'s fine, nothing was shared.':'Could not get location.'},{enableHighAccuracy:false,timeout:15000,maximumAge:600000});
+ };
+})();
+</script>
+<script type="module">import { chrome } from "/community.js"; chrome("");</script>
+</body>
+</html>

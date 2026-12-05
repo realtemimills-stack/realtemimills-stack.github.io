@@ -57,6 +57,20 @@ aside ol{padding-left:18px;margin:0}aside li{margin-bottom:8px;font-size:14px}
 footer{background:var(--dark);color:#aaa;text-align:center;padding:24px;font-size:13px;margin-top:20px}
 footer a{color:#fff;margin:0 8px}
 </style>
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[
+{"@type":["MusicGroup","Organization"],"@id":"https://olificec.dpdns.org/#org","name":"Olificec Music Entertainment","alternateName":["Olificec Music","Olificec"],
+"url":"https://olificec.dpdns.org/","logo":"https://olificec.dpdns.org/icons/olificec-512.png","genre":["Afrobeats","Afropop"],
+"founder":{"@type":"Person","name":"Temi Mills"},"member":{"@type":"Person","name":"Temi Mills"},
+"address":{"@type":"PostalAddress","addressLocality":"Ikorodu","addressRegion":"Lagos State","addressCountry":"NG"},
+"location":{"@type":"Place","name":"Ikorodu, Lagos, Nigeria","address":{"@type":"PostalAddress","addressLocality":"Ikorodu","addressRegion":"Lagos State","addressCountry":"NG"},"geo":{"@type":"GeoCoordinates","latitude":6.6194,"longitude":3.5105},"hasMap":"https://www.google.com/maps/search/?api=1&query=Ikorodu%2C%20Lagos%2C%20Nigeria"},
+"email":"ogmakeway@gmail.com",
+"sameAs":["https://www.youtube.com/@temimillsmusic","https://www.tiktok.com/@temimillsmusic","https://temimillsmusic.bandcamp.com/","https://soundcloud.com/temi-mills","https://audiomack.com/temimillsofficial","https://bsky.app/profile/temimillsmusic.bsky.social","https://olificecmusic.blogspot.com/"]},
+{"@type":"WebSite","@id":"https://olificec.dpdns.org/#site","url":"https://olificec.dpdns.org/","name":"Olificec Music","publisher":{"@id":"https://olificec.dpdns.org/#org"},
+"potentialAction":{"@type":"SearchAction","target":"https://olificec.dpdns.org/web-search.html?q={search_term_string}","query-input":"required name=search_term_string"}}]}
+</script>
+<link rel="stylesheet" href="/neon.css">
+<meta name="geo.region" content="NG-LA"><meta name="geo.placename" content="Ikorodu, Lagos, Nigeria"><meta name="geo.position" content="6.6194;3.5105"><meta name="ICBM" content="6.6194, 3.5105">
 </head>
 <body>
 <div class="top"><span id="today"></span><span>Afrobeats • Lagos • Worldwide</span></div>
@@ -86,6 +100,7 @@ footer a{color:#fff;margin:0 8px}
   <section class="board" id="news"><h2><span>News</span><a href="https://olificecmusic.blogspot.com">More »</a></h2><div class="list" data-k="news|update|report"></div></section>
   <section class="board" id="videos"><h2><span>Videos</span><a href="https://www.youtube.com/@temimillsmusic">More »</a></h2><div class="list" data-k="video|visual|youtube"></div></section>
   <section class="board" id="entertainment"><h2><span>Entertainment</span><a href="https://olificecmusic.blogspot.com">More »</a></h2><div class="list" data-k="entertainment|gist|celebrity|lifestyle|afrobeats"></div></section>
+  <section class="board" id="findus"><div class="ou"><div class="sky"><div class="sun"></div><div class="skyline"></div><div class="grid"></div></div><div class="in"><div class="tag2">Olificec Universe · Electric Living</div><h2 style="font-size:22px">Find Us · Olificec on the Map</h2><p>Repping <b>Ikorodu, Lagos, Nigeria</b> to the world.</p><div class="mapbox" data-olificec-map style="height:280px"></div><a class="nb" data-gmaps href="https://www.google.com/maps/search/?api=1&amp;query=Ikorodu%2C%20Lagos%2C%20Nigeria" target="_blank" rel="noopener">Open in Google Maps</a><a class="nb p" data-amaps href="https://maps.apple.com/?q=Ikorodu%2C%20Lagos%2C%20Nigeria&amp;ll=6.6194,3.5105" target="_blank" rel="noopener">Open in Apple Maps</a><a class="nb" href="/map.html">Full map</a></div></div></section>
   <section class="board naija" id="around"><h2><span>Around Naija Music</span><a href="#around">Headlines from other blogs</a></h2><div class="list" id="naijaList"><p class="mut" style="font-size:13px">Loading headlines…</p></div><p style="font-size:11px;color:#777">Headlines and short excerpts from each site's public RSS feed. Every story opens on the original website; all rights belong to the publishers.</p></section>
 </main>
 <aside>
@@ -105,7 +120,7 @@ footer a{color:#fff;margin:0 8px}
 </div>
 
 <footer>
-  <div><a href="/">Home</a><a href="/links.html">Listen</a><a href="/advertise.html">Advertise</a><a href="/web-search.html">Search</a><a href="/community.html">Community</a><a href="https://www.blogger.com/feeds/8442382260057193117/posts/default?alt=rss">RSS</a><a href="/embed.html">Embed</a><a href="https://olificecmusic.blogspot.com">Blog</a></div>
+  <div><a href="/">Home</a><a href="/links.html">Listen</a><a href="/advertise.html">Advertise</a><a href="/web-search.html">Search</a><a href="/community.html">Community</a><a href="https://www.blogger.com/feeds/8442382260057193117/posts/default?alt=rss">RSS</a><a href="/embed.html">Embed</a><a href="/map.html">Find Us</a><a href="/security.html">Safety Check</a><a href="https://olificecmusic.blogspot.com">Blog</a></div>
   <p>© Olificec Music Entertainment. All rights reserved.</p>
 </footer>
 
@@ -138,6 +153,7 @@ function render(d){
   });
 }
 </script>
+<script src="/olificec-map.js" defer></script>
 <script src="https://www.blogger.com/feeds/8442382260057193117/posts/default?alt=json-in-script&max-results=40&callback=render"></script>
 
 <script>
