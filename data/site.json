@@ -164,5 +164,25 @@
     "text": "",
     "link": ""
   },
-  "top_bar_text": "Afrobeats • Lagos • Worldwide"
+  "top_bar_text": "Afrobeats • Lagos • Worldwide",
+  "goals": [
+    {
+      "title": "YouTube Partner Program (fan funding tier)",
+      "target": "500 subscribers + 3 public uploads in 90 days + either 3,000 public watch hours in 12 months OR 3M public Shorts views in 90 days",
+      "status": "Growing. Check progress in YouTube Studio > Earn.",
+      "link": "https://studio.youtube.com"
+    },
+    {
+      "title": "Google AdSense on the blog",
+      "target": "Apply after 20+ quality blog posts",
+      "status": "Keep posting. Your blog post count shows on the AdSense card above.",
+      "link": "https://adsense.google.com"
+    },
+    {
+      "title": "RouteNote royalties",
+      "target": "Adunni live on streaming stores",
+      "status": "Submitted Dec 4, 2026; check review status on RouteNote.",
+      "link": "https://routenote.com"
+    }
+  ]
 }
