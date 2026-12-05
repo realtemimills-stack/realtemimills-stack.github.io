@@ -1,5 +1,4 @@
 {
-  "top_bar_text": "Afrobeats • Lagos • Worldwide",
   "hero": {
     "show": false,
     "headline": "Olificec Music Entertainment",
@@ -8,28 +7,44 @@
     "button_text": "Listen to Adunni",
     "button_link": "/go/adunni"
   },
-  "announcement": {
-    "label": "TRENDING",
-    "text": "",
-    "link": ""
-  },
   "featured_artist": {
     "heading": "Featured Artist",
     "name": "Temi Mills",
     "image": "/images/temi.jpg",
     "text": "Afrobeats from Ikorodu, Lagos. **ADUNNI** out now 🌙",
     "buttons": [
-      { "label": "Listen to Adunni", "link": "/go/adunni" },
-      { "label": "YouTube", "link": "/go/youtube" },
-      { "label": "TikTok", "link": "/go/tiktok" }
+      {
+        "label": "Listen to Adunni",
+        "link": "/go/adunni"
+      },
+      {
+        "label": "YouTube",
+        "link": "/go/youtube"
+      },
+      {
+        "label": "TikTok",
+        "link": "/go/tiktok"
+      }
     ]
   },
   "featured_songs": {
     "show": false,
     "heading": "Featured Songs",
     "songs": [
-      { "title": "Adunni", "artist": "Temi Mills", "cover": "", "audio": "/music/temi-mills-adunni.mp3", "link": "/go/adunni" },
-      { "title": "Sexy Mama (ft. Sheyboy)", "artist": "Temi Mills", "cover": "", "audio": "/music/temi-mills-sexy-mama-ft-sheyboy.mp3", "link": "/go/bandcamp" }
+      {
+        "title": "Adunni",
+        "artist": "Temi Mills",
+        "cover": "",
+        "audio": "/music/temi-mills-adunni.mp3",
+        "link": "/go/adunni"
+      },
+      {
+        "title": "Sexy Mama (ft. Sheyboy)",
+        "artist": "Temi Mills",
+        "cover": "",
+        "audio": "/music/temi-mills-sexy-mama-ft-sheyboy.mp3",
+        "link": "/go/bandcamp"
+      }
     ]
   },
   "events": {
@@ -43,34 +58,98 @@
     "items": []
   },
   "sidebar": {
-    "community": { "title": "Join The Community", "text": "Free fan community: share photos, make friends, chat, and save Temi Mills songs offline.", "button_text": "Join Free", "button_link": "/community.html" },
-    "share": { "title": "Share Olificec", "text": "Follow our posts in any RSS reader, or show the latest Olificec headlines on your own blog." },
-    "advertise": { "title": "Advertise With Us", "text": "Reach Afrobeats fans in Lagos and beyond.", "button_text": "Get Started", "button_link": "/advertise.html" }
+    "community": {
+      "title": "Join The Community",
+      "text": "Free fan community: share photos, make friends, chat, and save Temi Mills songs offline.",
+      "button_text": "Join Free",
+      "button_link": "/community.html"
+    },
+    "share": {
+      "title": "Share Olificec",
+      "text": "Follow our posts in any RSS reader, or show the latest Olificec headlines on your own blog."
+    },
+    "advertise": {
+      "title": "Advertise With Us",
+      "text": "Reach Afrobeats fans in Lagos and beyond.",
+      "button_text": "Get Started",
+      "button_link": "/advertise.html"
+    }
   },
   "links_page": {
     "title": "Temi Mills · Olificec",
     "intro": "All our links in one place.",
     "links": [
-      { "label": "Adunni by Temi Mills", "url": "go/adunni.html" },
-      { "label": "Temi Mills on Bandcamp", "url": "go/bandcamp.html" },
-      { "label": "Temi Mills on YouTube", "url": "go/youtube.html" },
-      { "label": "Temi Mills on TikTok", "url": "go/tiktok.html" },
-      { "label": "Temi Mills on Bluesky", "url": "go/bluesky.html" },
-      { "label": "Temi Mills on SoundCloud", "url": "go/soundcloud.html" },
-      { "label": "Temi Mills on Audiomack", "url": "go/audiomack.html" },
-      { "label": "Olificec Music News", "url": "go/blog.html" },
-      { "label": "Temi Mills Official", "url": "go/official.html" },
-      { "label": "Advertise with Olificec", "url": "go/advertise.html" }
+      {
+        "label": "Adunni by Temi Mills",
+        "url": "go/adunni.html"
+      },
+      {
+        "label": "Temi Mills on Bandcamp",
+        "url": "go/bandcamp.html"
+      },
+      {
+        "label": "Temi Mills on YouTube",
+        "url": "go/youtube.html"
+      },
+      {
+        "label": "Temi Mills on TikTok",
+        "url": "go/tiktok.html"
+      },
+      {
+        "label": "Temi Mills on Bluesky",
+        "url": "go/bluesky.html"
+      },
+      {
+        "label": "Temi Mills on SoundCloud",
+        "url": "go/soundcloud.html"
+      },
+      {
+        "label": "Temi Mills on Audiomack",
+        "url": "go/audiomack.html"
+      },
+      {
+        "label": "Olificec Music News",
+        "url": "go/blog.html"
+      },
+      {
+        "label": "Temi Mills Official",
+        "url": "go/official.html"
+      },
+      {
+        "label": "Advertise with Olificec",
+        "url": "go/advertise.html"
+      }
     ]
   },
   "social_links": [
-    { "name": "YouTube", "url": "https://www.youtube.com/@temimillsmusic" },
-    { "name": "TikTok", "url": "https://www.tiktok.com/@temimillsmusic" },
-    { "name": "Bandcamp", "url": "https://temimillsmusic.bandcamp.com/" },
-    { "name": "SoundCloud", "url": "https://soundcloud.com/temi-mills" },
-    { "name": "Audiomack", "url": "https://audiomack.com/temimillsofficial" },
-    { "name": "Bluesky", "url": "https://bsky.app/profile/temimillsmusic.bsky.social" },
-    { "name": "Blog", "url": "https://olificecmusic.blogspot.com/" }
+    {
+      "name": "YouTube",
+      "url": "https://www.youtube.com/@temimillsmusic"
+    },
+    {
+      "name": "TikTok",
+      "url": "https://www.tiktok.com/@temimillsmusic"
+    },
+    {
+      "name": "Bandcamp",
+      "url": "https://temimillsmusic.bandcamp.com/"
+    },
+    {
+      "name": "SoundCloud",
+      "url": "https://soundcloud.com/temi-mills"
+    },
+    {
+      "name": "Audiomack",
+      "url": "https://audiomack.com/temimillsofficial"
+    },
+    {
+      "name": "Bluesky",
+      "url": "https://bsky.app/profile/temimillsmusic.bsky.social"
+    },
+    {
+      "name": "Blog",
+      "url": "https://olificecmusic.blogspot.com/"
+    }
   ],
   "show_social_in_footer": false,
   "contact": {
@@ -79,5 +158,11 @@
     "phone": "",
     "location": "Ikorodu, Lagos, Nigeria"
   },
-  "footer_text": "© Olificec Music Entertainment. All rights reserved."
+  "footer_text": "© Olificec Music Entertainment. All rights reserved.",
+  "announcement": {
+    "label": "TRENDING",
+    "text": "Olificec Dashboard test",
+    "link": ""
+  },
+  "top_bar_text": "Afrobeats • Lagos • Worldwide"
 }
