@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://www.blogger.com https://www.gstatic.com https://apis.google.com https://www.google.com https://www.youtube.com; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; media-src 'self' https:; font-src 'self' https: data:; connect-src 'self' https://*.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://*.firebaseapp.com https://www.blogger.com https://api.rss2json.com; frame-src 'self' https://www.youtube.com https://www.youtube-nocookie.com https://*.firebaseapp.com https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' https://bauval.org https://www.blogger.com https://www.gstatic.com https://apis.google.com https://www.google.com https://www.youtube.com; style-src 'self' 'unsafe-inline'; img-src 'self' https: data: blob:; media-src 'self' https:; font-src 'self' https: data:; connect-src 'self' https://*.googleapis.com https://*.firebaseio.com wss://*.firebaseio.com https://*.firebaseapp.com https://www.blogger.com https://api.rss2json.com; frame-src 'self' https://bauval.org https://*.bauval.org https://www.youtube.com https://www.youtube-nocookie.com https://*.firebaseapp.com https://www.google.com; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <title>Olificec Music | Naija Music, News, Videos & Entertainment</title>
 <meta name="description" content="Olificec Music: latest Naija songs, Afrobeats news, videos and entertainment from Lagos. Home of Temi Mills.">
@@ -95,6 +95,7 @@ footer a{color:#fff;margin:0 8px}
   <li><a href="/">Home</a></li>
   <li><a href="#music">Music</a></li>
   <li><a href="#news">News</a></li>
+  <li><a href="/news.html">Top News</a></li>
   <li><a href="#videos">Videos</a></li>
   <li><a href="#entertainment">Entertainment</a></li>
   <li><a href="#temi">Temi Mills</a></li>
@@ -110,6 +111,7 @@ footer a{color:#fff;margin:0 8px}
 <main>
   <section id="olfHero" hidden></section>
   <section class="feat" id="feat"></section>
+  <div id="adsterra-slot" hidden></div>
   <section class="board" id="olfNews" hidden></section>
   <section class="board" id="music"><h2><span>Music</span><a href="https://olificecmusic.blogspot.com">More »</a></h2><div class="list" data-k="music|song|audio|mp3|download"></div></section>
   <section class="board" id="news"><h2><span>News</span><a href="https://olificecmusic.blogspot.com">More »</a></h2><div class="list" data-k="news|update|report"></div></section>
@@ -131,7 +133,6 @@ footer a{color:#fff;margin:0 8px}
     <a class="btn" href="/go/tiktok">TikTok</a></div>
   </div>
   <div class="box pa-slot" id="partner-ad-slot" data-partner-ads hidden></div>
-  <div id="adsterra-slot" hidden></div>
   <div class="box"><h4 id="olfComH">Join The Community</h4><p id="olfComP" style="font-size:14px">Free fan community: share photos, make friends, chat, and save Temi Mills songs offline.</p><a id="olfComB" class="btn" href="/community.html">Join Free</a></div>
   <div class="box"><h4>Most Recent</h4><ol id="recent"></ol></div>
   <div class="box"><h4 id="olfShH">Share Olificec</h4><p id="olfShP" style="font-size:14px">Follow our posts in any RSS reader, or show the latest Olificec headlines on your own blog.</p><a class="rss" href="https://www.blogger.com/feeds/8442382260057193117/posts/default?alt=rss">RSS Feed</a> <a class="btn" href="/embed.html">Embed Widget</a></div>
@@ -139,6 +140,13 @@ footer a{color:#fff;margin:0 8px}
 </aside>
 </div>
 
+<div style="padding:0 14px"><section class="hark-rec" style="max-width:1200px;margin:18px auto;padding:16px 18px;background:#fff;border:1px solid #e5e5e5;border-left:4px solid #d71920;font-family:Arial,Helvetica,sans-serif;color:#222;box-sizing:border-box">
+ <div style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#777">Recommended by Temi Mills</div>
+ <h3 style="margin:4px 0 6px;font-size:18px">Hark Pro</h3>
+ <p style="margin:0 0 10px;font-size:14px;line-height:1.45">The AI that helps run Olificec day to day: research, bookings, sites and more. Try Hark Pro.</p>
+ <a href="https://hark.com" target="_blank" rel="noopener" style="display:inline-block;background:#d71920;color:#fff;font-weight:700;padding:8px 14px;font-size:13px;text-decoration:none">Try Hark Pro</a>
+</section>
+</div>
 <footer>
   <div><a href="/">Home</a><a href="/links.html">Listen</a><a href="/advertise.html">Advertise</a><a href="/web-search.html">Search</a><a href="/community.html">Community</a><a href="https://www.blogger.com/feeds/8442382260057193117/posts/default?alt=rss">RSS</a><a href="/embed.html">Embed</a><a href="/map.html">Find Us</a><a href="/security.html">Safety Check</a><a href="https://olificecmusic.blogspot.com">Blog</a></div>
   <div id="olfFootExtra"></div>
@@ -147,6 +155,7 @@ footer a{color:#fff;margin:0 8px}
 
 <script src="/js/home.js"></script>
 <script src="/js/partner-ads.js" defer></script>
+<script src="/js/adsterra.js" defer></script>
 <script src="/olificec-map.js" defer></script>
 <script src="https://www.blogger.com/feeds/8442382260057193117/posts/default?alt=json-in-script&max-results=40&callback=render"></script>
 

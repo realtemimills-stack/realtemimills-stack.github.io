@@ -208,7 +208,7 @@ content:
             label: Source
             type: select
             options:
-              values: [YouTube, RouteNote royalties, Bandcamp, Josplay, Monica challenge, Shows, Sponsorship, AdSense, Other]
+              values: [YouTube, RouteNote royalties, Bandcamp, Josplay, Monica challenge, Shows, Sponsorship, AdSense, Adsterra, Other]
           - { name: amount, label: Amount, type: number }
           - name: currency
             label: Currency
