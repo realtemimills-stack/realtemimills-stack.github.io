@@ -110,6 +110,7 @@ footer a{color:#fff;margin:0 8px}
   <section class="board" id="olfNews" hidden></section>
   <section class="board" id="music"><h2><span>Music</span><a href="https://olificecmusic.blogspot.com">More »</a></h2><div class="list" data-k="music|song|audio|mp3|download"></div></section>
   <section class="board" id="news"><h2><span>News</span><a href="https://olificecmusic.blogspot.com">More »</a></h2><div class="list" data-k="news|update|report"></div></section>
+  <section class="board" id="olfYT" hidden></section>
   <section class="board" id="videos"><h2><span>Videos</span><a href="https://www.youtube.com/@temimillsmusic">More »</a></h2><div class="list" data-k="video|visual|youtube"></div></section>
   <section class="board" id="entertainment"><h2><span>Entertainment</span><a href="https://olificecmusic.blogspot.com">More »</a></h2><div class="list" data-k="entertainment|gist|celebrity|lifestyle|afrobeats"></div></section>
   <section class="board" id="olfSongs" hidden></section>
@@ -185,7 +186,9 @@ function draw(items){
   return '<div class="item"><a href="'+u+'" target="_blank" rel="noopener nofollow">'+(p.i?'<img src="'+esc(p.i)+'" alt="" loading="lazy" referrerpolicy="no-referrer" onerror="this.removeAttribute(\'src\')">':'<img alt="">')+'</a><div class="tx"><a href="'+u+'" target="_blank" rel="noopener nofollow"><h3>'+t+'</h3></a><p>'+esc(p.x)+'</p><small><span class="src">'+esc(p.s)+'</span>'+esc(p.d)+' · <a href="'+u+'" target="_blank" rel="noopener nofollow" style="color:#d71920">Read on '+esc(p.s)+' »</a></small></div></div>'}).join('');
 }
 try{var c=JSON.parse(localStorage.getItem(KEY)||'null');if(c&&Date.now()-c.at<18e5&&c.items.length){draw(c.items);return}}catch(e){}
-Promise.all(FEEDS.map(function(f){return fetch('https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent(f[1])).then(function(r){return r.json()}).then(function(j){
+/* First choice: /data/naija-news.json refreshed every 6h by the Olificec Auto-Pilot (GitHub Actions). Fallback: rss2json live. */
+fetch('/data/naija-news.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){if(!j.items||!j.items.length)throw 0;var t=Date.parse(j.generated_at||'')||0;if(Date.now()-t>3*864e5)throw 0;draw(j.items)}).catch(live);
+function live(){Promise.all(FEEDS.map(function(f){return fetch('https://api.rss2json.com/v1/api.json?rss_url='+encodeURIComponent(f[1])).then(function(r){return r.json()}).then(function(j){
   if(j.status!=='ok')return[];return (j.items||[]).slice(0,4).map(function(it){var x=txt(it.description);x=x.replace(/The post .*appeared first on.*$/i,'');
    return{s:f[0],t:txt(it.title),u:it.link,i:thumb(it),x:x.length>140?x.slice(0,137).replace(/\s\S*$/,'')+'…':x,ts:Date.parse((it.pubDate||'').replace(' ','T')+'Z')||0,d:it.pubDate?new Date((it.pubDate||'').replace(' ','T')+'Z').toDateString():''}})}).catch(function(){return[]})}))
 .then(function(all){var items=[],seen={};
@@ -193,7 +196,7 @@ Promise.all(FEEDS.map(function(f){return fetch('https://api.rss2json.com/v1/api.
  all.forEach(function(a){a.sort(function(x,y){return y.ts-x.ts})});
  for(var i=0;i<4;i++)all.forEach(function(a){if(a[i]&&!seen[a[i].u]&&/^https?:/.test(a[i].u)){seen[a[i].u]=1;items.push(a[i])}});
  try{localStorage.setItem(KEY,JSON.stringify({at:Date.now(),items:items}))}catch(e){}
- draw(items)});
+ draw(items)});}
 })();
 </script>
 <script>
@@ -241,6 +244,13 @@ fetch('/data/site.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;re
  txt('olfFoot',d.footer_text);
 }).catch(function(){});
 })();
+</script>
+<script>
+/* Latest YouTube videos from /data/youtube.json (Auto-Pilot). */
+fetch('/data/youtube.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){var V=(j.videos||[]).slice(0,4),S=document.getElementById('olfYT');if(!V.length||!S)return;
+function e(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+S.innerHTML='<h2><span>Latest on YouTube</span><a href="'+e(j.channel||'https://www.youtube.com/@temimillsmusic')+'" target="_blank" rel="noopener">Subscribe »</a></h2><div class="list">'+V.map(function(v){var u=/^https:\/\/(www\.)?youtube\.com\//.test(v.url)?v.url:'https://www.youtube.com/watch?v='+encodeURIComponent(v.id);var d=new Date(v.published);
+ return '<div class="item"><a href="'+e(u)+'" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/'+encodeURIComponent(v.id)+'/hqdefault.jpg" alt="" loading="lazy"></a><div class="tx"><a href="'+e(u)+'" target="_blank" rel="noopener"><h3>▶ '+e(v.title)+'</h3></a><small>'+(isNaN(d)?'':d.toDateString())+'</small>'+(window.share?share({u:u,t:v.title}):'')+'</div></div>'}).join('')+'</div>';S.hidden=false}).catch(function(){});
 </script>
 </body>
 </html>

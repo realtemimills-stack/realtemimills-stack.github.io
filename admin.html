@@ -61,6 +61,16 @@ h2.sec{font-size:18px;margin:28px 0 10px}
     <span class="ic">💬</span><b>Fan community</b><small>Open the community app</small></a>
   </div>
 
+  <h2 class="sec">Auto-Pilot</h2>
+  <div class="panel" id="ap">
+   <p style="margin:0 0 6px">Your site refreshes itself every 6 hours: latest YouTube videos, blog posts, Naija music headlines and the Google sitemap.</p>
+   <p style="margin:0 0 4px">Last update: <b id="apLast">checking…</b></p>
+   <p style="margin:0 0 10px;font-size:13px" id="apMore"></p>
+   <a class="nb p" href="https://github.com/realtemimills-stack/realtemimills-stack.github.io/actions/workflows/auto-update.yml" target="_blank" rel="noopener">⚡ Run update now</a>
+   <a class="nb" href="https://hark.com" target="_blank" rel="noopener">🤖 Ask Hark</a>
+   <p style="margin:10px 0 0;font-size:12px;color:#cdbbe8">Run update now: tap <b>Run workflow</b> → green <b>Run workflow</b> (GitHub sign-in needed). Done in about 1 minute.</p>
+  </div>
+
   <h2 class="sec">How to update your website</h2>
   <div class="panel">
    <ol>
@@ -86,5 +96,13 @@ h2.sec{font-size:18px;margin:28px 0 10px}
   <p class="note">This page is private (hidden from Google and not in the site menu). Bookmark it or add it to your home screen: olificec.dpdns.org/admin.html</p>
  </div>
 </div>
+<script>
+fetch('/data/status.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+ function ago(t){var m=Math.round((Date.now()-Date.parse(t))/6e4);if(isNaN(m))return'';return m<60?m+' min ago':m<2880?Math.round(m/60)+' hours ago':Math.round(m/1440)+' days ago'}
+ var t=d.last_update||d.last_check;document.getElementById('apLast').textContent=t?new Date(t).toLocaleString()+' ('+ago(t)+')':'not yet';
+ var m=[];if(d.last_check)m.push('Last check: '+ago(d.last_check));if(d.changed&&d.changed.length)m.push('Updated: '+d.changed.join(', '));if(d.errors&&d.errors.length)m.push('⚠ '+d.errors.length+' source(s) had a problem; it retries next run.');
+ document.getElementById('apMore').textContent=m.join(' · ');
+}).catch(function(){document.getElementById('apLast').textContent='first run pending'});
+</script>
 </body>
 </html>
