@@ -12,7 +12,19 @@
     document.querySelectorAll("[data-gmaps]").forEach(function (a) { a.href = "https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(ADDR); });
     document.querySelectorAll("[data-amaps]").forEach(function (a) { a.href = "https://maps.apple.com/?q=" + encodeURIComponent(ADDR) + "&ll=" + LAT + "," + LNG; });
   }
-  if (window.L) return init();
-  css("/assets/leaflet/leaflet.css");
-  var s = document.createElement("script"); s.src = "/assets/leaflet/leaflet.js"; s.onload = init; document.head.appendChild(s);
+  var started = false;
+  function load() {
+    if (started) return; started = true;
+    if (window.L) return init();
+    css("/assets/leaflet/leaflet.css");
+    var s = document.createElement("script"); s.src = "/assets/leaflet/leaflet.js"; s.onload = init; document.head.appendChild(s);
+  }
+  var boxes = document.querySelectorAll("[data-olificec-map]");
+  if (!boxes.length) return;
+  function watch() {
+    if (!("IntersectionObserver" in window)) return setTimeout(load, 3000);
+    var io = new IntersectionObserver(function (es) { if (es.some(function (e) { return e.isIntersecting; })) { io.disconnect(); load(); } }, { rootMargin: "200px" });
+    boxes.forEach(function (b) { io.observe(b); });
+  }
+  if (document.readyState === "complete") watch(); else window.addEventListener("load", watch);
 })();

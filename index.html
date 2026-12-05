@@ -27,6 +27,8 @@ nav li a:hover{background:#a90f15;color:#fff}
 .ticker div{overflow:hidden;white-space:nowrap;flex:1;padding:8px}.ticker marquee a{margin-right:40px}
 .wrap{max-width:1200px;margin:auto;padding:0 14px;display:grid;grid-template-columns:1fr 320px;gap:24px}
 @media(max-width:900px){.wrap{grid-template-columns:1fr}.srch input{width:110px}}
+@media(max-width:600px){header{flex-wrap:wrap;gap:8px}.logo{font-size:24px}.srch{flex:1;min-width:0}.srch input{width:100%;min-width:0}.feat{grid-template-columns:1fr}.feat>.card{min-height:220px}}
+html,body{overflow-x:hidden}
 .feat{display:grid;grid-template-columns:2fr 1fr;gap:6px;margin-bottom:24px}
 .feat .side{display:grid;gap:6px}
 .card{position:relative;overflow:hidden;background:#333;min-height:150px}
@@ -82,7 +84,7 @@ footer a{color:#fff;margin:0 8px}
 {"@type":"WebSite","@id":"https://olificec.dpdns.org/#site","url":"https://olificec.dpdns.org/","name":"Olificec Music","publisher":{"@id":"https://olificec.dpdns.org/#org"},
 "potentialAction":{"@type":"SearchAction","target":"https://olificec.dpdns.org/web-search.html?q={search_term_string}","query-input":"required name=search_term_string"}}]}
 </script>
-<link rel="stylesheet" href="/neon.css">
+<link rel="stylesheet" href="/neon.css?v=4">
 <meta name="geo.region" content="NG-LA"><meta name="geo.placename" content="Ikorodu, Lagos, Nigeria"><meta name="geo.position" content="6.6194;3.5105"><meta name="ICBM" content="6.6194, 3.5105">
 </head>
 <body>
@@ -126,7 +128,7 @@ footer a{color:#fff;margin:0 8px}
 <aside>
   <div class="box artist" id="temi">
     <h4 id="olfArtH">Featured Artist</h4>
-    <img id="olfArtImg" src="/images/temi.jpg" alt="Temi Mills">
+    <img id="olfArtImg" src="/images/temi-mills.jpg" alt="Temi Mills" width="400" height="400" loading="lazy" decoding="async">
     <p id="olfArtP"><b>Temi Mills</b> - Afrobeats from Ikorodu, Lagos. <b>ADUNNI</b> out now 🌙</p>
     <div id="olfArtBtns"><a class="btn" href="/go/adunni">Listen to Adunni</a>
     <a class="btn" href="/go/youtube">YouTube</a>
@@ -153,11 +155,10 @@ footer a{color:#fff;margin:0 8px}
   <p id="olfFoot">© Olificec Music Entertainment. All rights reserved.</p>
 </footer>
 
-<script src="/js/home.js"></script>
+<script src="/js/home.js?v=4" defer></script>
 <script src="/js/partner-ads.js" defer></script>
-<script src="/js/adsterra.js" defer></script>
-<script src="/olificec-map.js" defer></script>
-<script src="https://www.blogger.com/feeds/8442382260057193117/posts/default?alt=json-in-script&max-results=40&callback=render"></script>
+<script src="/js/adsterra.js?v=4" defer></script>
+<script src="/olificec-map.js?v=4" defer></script>
 
 </body>
 </html>
