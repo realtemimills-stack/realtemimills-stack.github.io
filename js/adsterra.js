@@ -1,4 +1,5 @@
 (function () {
+function olfAds() {
   var p = location.pathname.replace(/\/index\.html$/, "/");
   if (/^\/(admin|chat|profile|privacy-community)\.html$/.test(p)) return;
   var frames = [];
@@ -35,4 +36,7 @@
     if (!e.data || typeof e.data.olfAdHeight !== "number") return;
     frames.forEach(function (f) { if (f.contentWindow === e.source && f.src.indexOf("native") > -1) f.height = Math.min(Math.max(e.data.olfAdHeight, 50), 900); });
   });
+}
+function go() { (window.requestIdleCallback || function (f) { setTimeout(f, 2000); })(olfAds, { timeout: 4000 }); }
+if (document.readyState === "complete") go(); else window.addEventListener("load", go);
 })();

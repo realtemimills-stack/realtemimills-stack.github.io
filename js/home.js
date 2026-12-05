@@ -101,4 +101,13 @@ S.innerHTML='<h2><span>Latest on YouTube</span><a href="'+e(j.channel||'https://
 
 (function(){var im=document.getElementById('olfArtImg');if(!im)return;function h(){if(!im.getAttribute('src')||(im.complete&&!im.naturalWidth))im.style.display='none'}im.addEventListener('error',function(){im.style.display='none'});im.addEventListener('load',function(){im.style.display=''});h()})();
 
-if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(function () {});
+function olfIso(v){var m=/(\d{4})-(\d\d)-(\d\d)(?:[ T](\d{1,2}):(\d\d)(?:\s*(AM|PM))?)?/i.exec(String(v||''));if(!m)return String(v||'');var h=+(m[4]||0);if(m[6]){h=h%12+(/pm/i.test(m[6])?12:0)}return m[1]+'-'+m[2]+'-'+m[3]+'T'+(h<10?'0':'')+h+':'+(m[5]||'00')+':00-05:00'}
+/* Blog posts: same-origin JSON first (fast), Blogger feed only as a late fallback */
+(function(){
+ function blogger(){var s=document.createElement('script');s.async=true;s.src='https://www.blogger.com/feeds/8442382260057193117/posts/default?alt=json-in-script&max-results=15&callback=render';document.body.appendChild(s)}
+ function later(){(window.requestIdleCallback||function(f){setTimeout(f,1500)})(blogger)}
+ fetch('/data/blog.json').then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(j){var P=j.posts||[];if(!P.length)throw 0;
+  render({feed:{entry:P.map(function(p){return{title:{$t:p.title},link:[{rel:'alternate',href:p.url}],media$thumbnail:p.image?{url:p.image}:null,published:{$t:olfIso(p.published)},category:(p.labels||[]).map(function(t){return{term:t}})}})}});
+ }).catch(function(){if(document.readyState==='complete')later();else window.addEventListener('load',later)});
+})();
+if ("serviceWorker" in navigator) window.addEventListener("load", function () { navigator.serviceWorker.register("/sw.js").catch(function () {}); });
