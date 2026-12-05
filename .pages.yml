@@ -192,6 +192,47 @@ content:
           - { name: location, label: Location, type: string }
       - { name: footer_text, label: Footer copyright text, type: string }
 
+  - name: earnings
+    label: Earnings log
+    icon: money-bag-02
+    type: file
+    path: data/earnings.json
+    fields:
+      - name: entries
+        label: Money received (add one line each time you get paid)
+        type: object
+        list: true
+        fields:
+          - { name: date, label: Date received, type: date, options: { format: yyyy-MM-dd } }
+          - name: source
+            label: Source
+            type: select
+            options:
+              values: [YouTube, RouteNote royalties, Bandcamp, Josplay, Monica challenge, Shows, Sponsorship, AdSense, Other]
+          - { name: amount, label: Amount, type: number }
+          - name: currency
+            label: Currency
+            type: select
+            options:
+              values: [NGN, USD]
+          - { name: note, label: "Note (optional, no bank details)", type: string }
+
+  - name: goals
+    label: Money goals
+    icon: target-02
+    type: file
+    path: data/site.json
+    fields:
+      - name: goals
+        label: Goals shown on your private dashboard
+        type: object
+        list: true
+        fields:
+          - { name: title, label: Goal, type: string }
+          - { name: target, label: Target, type: text }
+          - { name: status, label: Status (update anytime), type: text }
+          - { name: link, label: Dashboard link, type: string }
+
 settings:
   content:
     merge: true
