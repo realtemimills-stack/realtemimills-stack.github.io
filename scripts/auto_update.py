@@ -14,7 +14,7 @@ FEEDS = [["NotjustOk", "https://notjustok.com/category/news/feed/"], ["BellaNaij
 US_FEEDS = [["Billboard", "https://www.billboard.com/feed/"], ["Variety", "https://variety.com/v/music/feed/"],
             ["Rolling Stone", "https://www.rollingstone.com/music/music-news/feed/"]]
 MAX_ITEMS = 30
-STATIC = [("/", "1.0"), ("/news.html", "0.9"), ("/links.html", "0.9"), ("/search.html", "0.8"), ("/advertise.html", "0.8"),
+STATIC = [("/", "1.0"), ("/music-hub.html", "0.9"), ("/news.html", "0.9"), ("/links.html", "0.9"), ("/search.html", "0.8"), ("/advertise.html", "0.8"),
           ("/community.html", "0.7"), ("/map.html", "0.6"), ("/embed.html", "0.5")]
 UA = {"User-Agent": "Mozilla/5.0 (compatible; OlificecBot/1.0; +https://olificec.dpdns.org)"}
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
@@ -147,7 +147,7 @@ def sitemap(posts):
     def body(day):
         rows = [f"<url><loc>{SITE}{p}</loc><lastmod>{day}</lastmod><priority>{pr}</priority></url>" for p, pr in STATIC]
         for p in posts:
-            if p.get("url"):
+            if p.get("url") and p["url"].startswith(SITE + "/"):  # sitemap may only list this host; the blog has its own sitemap
                 rows.append(f"<url><loc>{html.escape(p['url'])}</loc><lastmod>{p['updated'][:10]}</lastmod><priority>0.6</priority></url>")
         return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(rows) + "\n</urlset>\n"
     # Only bump the homepage date when the list of URLs/post dates actually changed.
