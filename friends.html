@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Friends | Olificec Fan Community</title>
+<link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#d71920">
+<link rel="stylesheet" href="/community.css">
+</head>
+<body>
+<main class="c">
+  <section class="box"><h2>Find fans</h2>
+    <div class="row"><input id="q" class="grow" placeholder="Search by display name"><button class="btn" id="go">Search</button></div>
+    <div id="res"></div></section>
+  <section class="box"><h2>Friend requests for you</h2><div id="inc" class="mut">…</div></section>
+  <section class="box"><h2>Requests you sent</h2><div id="out" class="mut">…</div></section>
+  <section class="box"><h2>My friends</h2><div id="fr" class="mut">…</div></section>
+  <section class="box"><h2>Blocked</h2><div id="bl" class="mut">…</div></section>
+</main>
+<script type="module">
+import { auth, db, $, esc, chrome, onUser, avatar, pairId, blockUser, unblockUser, myBlocks, friendDoc, myFriendships } from "/community.js";
+import { collection, query, where, getDocs, doc, getDoc, setDoc, deleteDoc, orderBy, startAt, endAt, limit, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+chrome("Friends");
+let me, prof, blocks = new Set();
+const cache = {};
+async function user(uid) { if (cache[uid] !== undefined) return cache[uid]; try { const s = await getDoc(doc(db, "users", uid)); cache[uid] = s.exists() ? s.data() : null; } catch { cache[uid] = null; } return cache[uid]; }
+function row(uid, u, buttons) {
+  const d = document.createElement("div"); d.className = "row"; d.style.padding = "6px 0";
+  d.innerHTML = `<img class="av" src="${esc(avatar(u))}" alt=""><a class="grow" href="/profile.html?u=${esc(uid)}"><b>${esc(u?.displayName || "Former member")}</b></a>`;
+  buttons.forEach(([t, cls, fn]) => { const b = document.createElement("button"); b.className = "btn small " + cls; b.textContent = t; b.onclick = async () => { b.disabled = true; try { await fn(); } catch (e) { alert(e.message); } refresh(); }; d.append(b); });
+  return d;
+}
+async function fill(el, items) { el.innerHTML = ""; el.classList.remove("mut"); if (!items.length) { el.innerHTML = `<span class="mut">None yet.</span>`; return; } for (const it of items) el.append(await it()); }
+async function refresh() {
+  blocks = await myBlocks();
+  const inc = await getDocs(query(collection(db, "friendRequests"), where("to", "==", me.uid)));
+  await fill($("#inc"), inc.docs.filter(d => !blocks.has(d.data().from)).map(d => async () => { const f = d.data().from; return row(f, await user(f), [
+    ["Accept", "", async () => { await setDoc(doc(db, "friendships", pairId(me.uid, f)), friendDoc(me.uid, f)); await deleteDoc(d.ref); }],
+    ["Decline", "ghost", () => deleteDoc(d.ref)]]); }));
+  const out = await getDocs(query(collection(db, "friendRequests"), where("from", "==", me.uid)));
+  await fill($("#out"), out.docs.map(d => async () => { const t = d.data().to; return row(t, await user(t), [["Cancel", "ghost", () => deleteDoc(d.ref)]]); }));
+  const fr = await myFriendships();
+  await fill($("#fr"), fr.map(d => async () => { const o = d.data().users.find(x => x !== me.uid); return row(o, await user(o), [
+    ["Chat", "", async () => { location.href = "/chat.html?with=" + o; }],
+    ["Unfriend", "ghost", async () => { if (confirm("Remove this friend?")) await deleteDoc(d.ref); }]]); }));
+  await fill($("#bl"), [...blocks].map(b => async () => row(b, await user(b), [["Unblock", "ghost", () => unblockUser(b)]])));
+}
+async function search() {
+  const t = $("#q").value.trim().toLowerCase(); if (!t) return;
+  const s = await getDocs(query(collection(db, "users"), orderBy("displayNameLower"), startAt(t), endAt(t + "\uf8ff"), limit(20)));
+  const res = $("#res"); res.innerHTML = "";
+  const list = s.docs.filter(d => d.id !== me.uid && !blocks.has(d.id));
+  if (!list.length) { res.innerHTML = `<p class="mut">No fans found with that name.</p>`; return; }
+  for (const d of list) {
+    const [f, o, i] = await Promise.all([getDoc(doc(db, "friendships", pairId(me.uid, d.id))).catch(() => null), getDoc(doc(db, "friendRequests", me.uid + "_" + d.id)).catch(() => null), getDoc(doc(db, "friendRequests", d.id + "_" + me.uid)).catch(() => null)]);
+    const btn = f?.exists() ? [["Friends ✓ · Chat", "ghost", async () => location.href = "/chat.html?with=" + d.id]] : o?.exists() ? [["Request sent", "ghost", async () => {}]] : i?.exists() ? [["Accept request", "", async () => { await setDoc(doc(db, "friendships", pairId(me.uid, d.id)), friendDoc(me.uid, d.id)); await deleteDoc(i.ref); }]] :
+      [["Add friend", "", () => setDoc(doc(db, "friendRequests", me.uid + "_" + d.id), { from: me.uid, to: d.id, fromName: prof?.displayName || "Fan", toName: d.data().displayName, createdAt: serverTimestamp() })]];
+    btn.push(["Block", "ghost", async () => { if (confirm("Block " + d.data().displayName + "?")) await blockUser(d.id); }]);
+    res.append(row(d.id, d.data(), btn));
+  }
+}
+$("#go").onclick = () => search().catch(e => $("#res").textContent = e.message);
+$("#q").onkeydown = e => { if (e.key === "Enter") $("#go").click(); };
+onUser((u, p) => { me = u; prof = p; refresh().catch(e => console.error(e)); }, true);
+</script>
+</body>
+</html>

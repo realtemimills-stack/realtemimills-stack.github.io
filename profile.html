@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Profile | Olificec Fan Community</title>
+<link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#d71920">
+<link rel="stylesheet" href="/community.css">
+</head>
+<body>
+<main class="c">
+  <section class="box" id="view">
+    <div class="row"><img class="av big" id="vAv" alt=""><div class="grow"><h1 id="vName" style="border:0;margin:0">…</h1><p id="vBio" style="white-space:pre-wrap"></p><div id="vAct" class="row wrap"></div></div></div>
+  </section>
+
+  <section class="box hide" id="edit">
+    <h2>Edit my profile</h2>
+    <label class="mut">Display name</label><input id="eName" maxlength="60">
+    <label class="mut">Bio</label><textarea id="eBio" maxlength="500" placeholder="Tell fans about you…"></textarea>
+    <label class="mut">Profile photo</label><input type="file" id="eFile" accept="image/*">
+    <button class="btn" id="eSave">Save profile</button> <button class="btn ghost" id="eRemovePic">Remove photo</button> <span class="mut" id="eMsg"></span>
+  </section>
+
+  <section id="posts"><h2 style="background:#fff;padding:10px">Posts</h2><div id="plist" class="mut">…</div></section>
+
+  <section class="box hide" id="danger">
+    <h2>Delete my account</h2>
+    <p class="mut">This permanently deletes your profile, photos, posts, comments, likes, friend list, friend requests and the messages you sent. It can't be undone.</p>
+    <button class="btn dark" id="delAcc">Delete my account</button>
+    <p class="mut" id="delLog"></p>
+  </section>
+</main>
+<script type="module">
+import { auth, db, $, esc, chrome, onUser, compressImage, avatar, when, report, blockUser, unblockUser, myBlocks, pairId, deleteMyAccount, friendDoc } from "/community.js";
+import { doc, getDoc, setDoc, updateDoc, deleteDoc, collection, query, where, getDocs, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+import { updateProfile } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+
+chrome("My Profile");
+const want = new URLSearchParams(location.search).get("u");
+
+onUser(async (u, mine) => {
+  const uid = want || u.uid, own = uid === u.uid;
+  let p;
+  try { const s = await getDoc(doc(db, "users", uid)); if (!s.exists()) { $("#vName").textContent = "This member doesn't exist (or deleted their account)."; $("#posts").classList.add("hide"); return; } p = s.data(); }
+  catch (e) { $("#vName").textContent = "Couldn't load profile."; return; }
+  document.title = p.displayName + " | Olificec Fan Community";
+  $("#vAv").src = avatar(p); $("#vName").textContent = p.displayName; $("#vBio").textContent = p.bio || (own ? "Add a bio below." : "");
+  if (own) {
+    $("#edit").classList.remove("hide"); $("#danger").classList.remove("hide");
+    $("#eName").value = p.displayName; $("#eBio").value = p.bio || "";
+    let photo = p.photo || "";
+    $("#eFile").onchange = async () => { $("#eMsg").textContent = "Compressing…"; try { photo = await compressImage($("#eFile").files[0], 320, 40 * 1024); $("#vAv").src = photo; $("#eMsg").textContent = "Photo ready, press Save."; } catch (e) { $("#eMsg").textContent = e.message; } };
+    $("#eRemovePic").onclick = () => { photo = ""; $("#vAv").src = avatar(null); $("#eMsg").textContent = "Press Save to remove."; };
+    $("#eSave").onclick = async () => {
+      const name = $("#eName").value.trim().slice(0, 60); if (!name) return $("#eMsg").textContent = "Name can't be empty.";
+      try {
+        await setDoc(doc(db, "users", uid), { displayName: name, displayNameLower: name.toLowerCase(), bio: $("#eBio").value.trim().slice(0, 500), photo }, { merge: true });
+        await updateProfile(u, { displayName: name }).catch(() => {});
+        $("#vName").textContent = name; $("#vBio").textContent = $("#eBio").value; $("#eMsg").textContent = "Saved ✓";
+      } catch (e) { $("#eMsg").textContent = "Couldn't save: " + e.message; }
+    };
+    $("#delAcc").onclick = async () => {
+      if (!confirm("Delete your Olificec Community account and everything you posted? This can't be undone.")) return;
+      $("#delAcc").disabled = true;
+      try { await deleteMyAccount(m => $("#delLog").textContent = m); setTimeout(() => location.href = "/community.html", 1500); }
+      catch (e) { $("#delLog").textContent = "Stopped: " + e.message; $("#delAcc").disabled = false; }
+    };
+  } else {
+    const act = $("#vAct"), pid = pairId(u.uid, uid);
+    const blocks = await myBlocks();
+    const draw = async () => {
+      act.innerHTML = "";
+      const add = (t, cls, fn) => { const b = document.createElement("button"); b.className = "btn small " + cls; b.textContent = t; b.onclick = fn; act.append(b); };
+      if (blocks.has(uid)) { add("Unblock", "", async () => { await unblockUser(uid); blocks.delete(uid); draw(); }); return; }
+      const [fr, out, inc] = await Promise.all([
+        getDoc(doc(db, "friendships", pid)).catch(() => null),
+        getDoc(doc(db, "friendRequests", u.uid + "_" + uid)).catch(() => null),
+        getDoc(doc(db, "friendRequests", uid + "_" + u.uid)).catch(() => null)]);
+      if (fr?.exists()) { add("Message", "", () => location.href = "/chat.html?with=" + uid); add("Unfriend", "ghost", async () => { if (confirm("Remove friend?")) { await deleteDoc(doc(db, "friendships", pid)); draw(); } }); }
+      else if (inc?.exists()) { add("Accept friend request", "", async () => { await setDoc(doc(db, "friendships", pid), friendDoc(u.uid, uid)); await deleteDoc(doc(db, "friendRequests", uid + "_" + u.uid)); draw(); }); add("Decline", "ghost", async () => { await deleteDoc(doc(db, "friendRequests", uid + "_" + u.uid)); draw(); }); }
+      else if (out?.exists()) { add("Request sent · cancel", "ghost", async () => { await deleteDoc(doc(db, "friendRequests", u.uid + "_" + uid)); draw(); }); }
+      else add("Add friend", "", async () => { try { await setDoc(doc(db, "friendRequests", u.uid + "_" + uid), { from: u.uid, to: uid, fromName: mine?.displayName || "Fan", toName: p.displayName, createdAt: serverTimestamp() }); } catch (e) { alert("Couldn't send request."); } draw(); });
+      add("Report", "ghost", () => report("user", uid));
+      add("Block", "ghost", async () => { if (confirm("Block " + p.displayName + "?")) { await blockUser(uid); blocks.add(uid); draw(); } });
+    };
+    draw();
+  }
+  // posts by this member
+  try {
+    const s = await getDocs(query(collection(db, "posts"), where("uid", "==", uid)));
+    const rows = s.docs.map(d => ({ id: d.id, ...d.data() })).sort((a, b) => (b.createdAt?.seconds || 0) - (a.createdAt?.seconds || 0));
+    $("#plist").classList.remove("mut");
+    $("#plist").innerHTML = rows.map(r => `<article class="post">${r.image ? `<img class="pic" src="${esc(r.image)}" alt="" loading="lazy">` : ""}${r.caption ? `<div class="cap">${esc(r.caption)}</div>` : ""}<div class="act mut">${esc(when(r.createdAt))} · <a href="/community.html#post-${esc(r.id)}">open in feed</a></div></article>`).join("") || `<div class="box mut">No posts yet.</div>`;
+  } catch (e) { $("#plist").textContent = "Couldn't load posts."; }
+}, true);
+</script>
+</body>
+</html>

@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Olificec Fan Community | Temi Mills & Naija Music Fans</title>
+<meta name="description" content="Join the free Olificec Music fan community: share photos, make friends, chat, and save Temi Mills songs for offline listening.">
+<link rel="canonical" href="https://olificec.dpdns.org/community.html">
+<link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#d71920">
+<link rel="stylesheet" href="/community.css">
+</head>
+<body>
+<main class="c">
+  <!-- Signed out: join / login -->
+  <section class="box hide" id="authBox">
+    <h1>Join the Olificec Fan Community</h1>
+    <p class="mut">Free. Share photos, make friends, chat with fans, and save Temi Mills songs offline.</p>
+    <button class="btn dark" id="gBtn" style="width:100%">Continue with Google</button>
+    <p class="mut" style="text-align:center">or use email</p>
+    <div class="tabs"><button class="btn" id="tLogin">Log in</button><button class="btn ghost" id="tSign">Sign up</button></div>
+    <form id="authForm">
+      <input id="aName" class="hide" placeholder="Display name" maxlength="60">
+      <input id="aEmail" type="email" placeholder="Email" required autocomplete="email">
+      <input id="aPass" type="password" placeholder="Password (6+ characters)" required minlength="6" autocomplete="current-password">
+      <label class="mut hide" id="aAgreeL"><input type="checkbox" id="aAgree" style="width:auto"> I agree to the <a href="/privacy-community.html" style="color:#d71920">privacy & community rules</a></label>
+      <button class="btn" id="aGo" style="width:100%">Log in</button>
+      <p class="err" id="aErr"></p>
+      <a href="#" id="forgot" class="mut">Forgot password?</a>
+    </form>
+  </section>
+
+  <!-- Signed in: composer -->
+  <section class="box hide" id="composer">
+    <h2>Share a photo</h2>
+    <input type="file" id="pFile" accept="image/*">
+    <img id="pPrev" class="hide" style="max-width:100%;max-height:300px;display:block;margin-bottom:8px">
+    <textarea id="pCap" maxlength="1000" placeholder="Say something… (be kind, no copyrighted music files)"></textarea>
+    <button class="btn" id="pGo">Post</button> <span class="mut" id="pMsg"></span>
+  </section>
+
+  <!-- Temi Mills songs offline -->
+  <section class="box" id="songs">
+    <h2>Temi Mills songs · save for offline</h2>
+    <p class="mut">Only Temi Mills' own songs can be saved here. They stay on this device so you can play them without data.</p>
+    <div id="songList"></div>
+  </section>
+
+  <section>
+    <h1 style="background:#fff;padding:10px">Community Feed</h1>
+    <div id="feed"><p class="mut">Loading…</p></div>
+    <button class="btn ghost" id="more" style="width:100%">Load more</button>
+  </section>
+</main>
+
+<script type="module">
+import { auth, db, $, esc, chrome, onUser, compressImage, avatar, when, report, blockUser, myBlocks } from "/community.js";
+import { GoogleAuthProvider, signInWithPopup, signInWithRedirect, createUserWithEmailAndPassword, signInWithEmailAndPassword, updateProfile, sendPasswordResetEmail, sendEmailVerification } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
+import { collection, addDoc, query, orderBy, limit, startAfter, getDocs, doc, getDoc, setDoc, deleteDoc, where, serverTimestamp, getCountFromServer, writeBatch } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+
+chrome("Community");
+let me = null, prof = null, blocks = new Set(), last = null, signup = false;
+const next = new URLSearchParams(location.search).get("next");
+
+// ---------- auth ----------
+function mode(s) {
+  signup = s;
+  $("#tLogin").className = "btn" + (s ? " ghost" : ""); $("#tSign").className = "btn" + (s ? "" : " ghost");
+  $("#aName").classList.toggle("hide", !s); $("#aAgreeL").classList.toggle("hide", !s);
+  $("#aGo").textContent = s ? "Create my account" : "Log in";
+  $("#aPass").autocomplete = s ? "new-password" : "current-password";
+}
+$("#tLogin").onclick = () => mode(false); $("#tSign").onclick = () => mode(true);
+const nice = e => ({ "auth/invalid-credential": "Wrong email or password.", "auth/email-already-in-use": "That email already has an account. Log in instead.", "auth/weak-password": "Password must be at least 6 characters.", "auth/invalid-email": "That email doesn't look right.", "auth/popup-closed-by-user": "Google sign-in was closed.", "auth/too-many-requests": "Too many tries. Wait a minute and try again." }[e.code] || e.message);
+$("#gBtn").onclick = async () => {
+  const p = new GoogleAuthProvider();
+  try { await signInWithPopup(auth, p); } catch (e) {
+    if (e.code === "auth/popup-blocked" || e.code === "auth/operation-not-supported-in-this-environment") return signInWithRedirect(auth, p);
+    $("#aErr").textContent = nice(e);
+  }
+};
+$("#authForm").onsubmit = async ev => {
+  ev.preventDefault(); $("#aErr").textContent = ""; $("#aGo").disabled = true;
+  const email = $("#aEmail").value.trim(), pass = $("#aPass").value;
+  try {
+    if (signup) {
+      if (!$("#aAgree").checked) throw new Error("Please tick the box to agree to the community rules.");
+      const name = $("#aName").value.trim() || email.split("@")[0];
+      const c = await createUserWithEmailAndPassword(auth, email, pass);
+      await updateProfile(c.user, { displayName: name.slice(0, 60) });
+      await setDoc(doc(db, "users", c.user.uid), { displayName: name.slice(0, 60), displayNameLower: name.slice(0, 60).toLowerCase(), bio: "", photo: "", createdAt: serverTimestamp() });
+      sendEmailVerification(c.user).catch(() => {});
+    } else await signInWithEmailAndPassword(auth, email, pass);
+  } catch (e) { $("#aErr").textContent = nice(e); }
+  $("#aGo").disabled = false;
+};
+$("#forgot").onclick = async e => {
+  e.preventDefault(); const em = $("#aEmail").value.trim();
+  if (!em) return $("#aErr").textContent = "Type your email above first.";
+  try { await sendPasswordResetEmail(auth, em); $("#aErr").textContent = "Password reset email sent."; } catch (er) { $("#aErr").textContent = nice(er); }
+};
+
+onUser(async (u, p) => {
+  me = u; prof = p;
+  $("#authBox").classList.toggle("hide", !!u); $("#composer").classList.toggle("hide", !u);
+  if (u && next && next.startsWith("/")) { location.href = next; return; }
+  blocks = u ? await myBlocks().catch(() => new Set()) : new Set();
+  last = null; $("#feed").innerHTML = ""; loadFeed();
+});
+
+// ---------- composer ----------
+let pic = "";
+$("#pFile").onchange = async () => {
+  $("#pMsg").textContent = "Compressing…";
+  try { pic = await compressImage($("#pFile").files[0]); $("#pPrev").src = pic; $("#pPrev").classList.remove("hide"); $("#pMsg").textContent = Math.round(pic.length * 0.75 / 1024) + " KB ready"; }
+  catch (e) { pic = ""; $("#pMsg").textContent = e.message; }
+};
+$("#pGo").onclick = async () => {
+  if (!me) return; const cap = $("#pCap").value.trim();
+  if (!pic && !cap) return $("#pMsg").textContent = "Add a photo or some text.";
+  $("#pGo").disabled = true; $("#pMsg").textContent = "Posting…";
+  try {
+    const ref = await addDoc(collection(db, "posts"), { uid: me.uid, authorName: prof?.displayName || "Fan", authorPhoto: (prof?.photo && prof.photo.length < 60000) ? prof.photo : "", caption: cap, image: pic, createdAt: serverTimestamp() });
+    $("#pCap").value = ""; $("#pFile").value = ""; pic = ""; $("#pPrev").classList.add("hide"); $("#pMsg").textContent = "Posted!";
+    const s = await getDoc(ref); $("#feed").prepend(await postEl(s));
+  } catch (e) { $("#pMsg").textContent = "Couldn't post: " + e.message; }
+  $("#pGo").disabled = false;
+};
+
+// ---------- feed ----------
+async function loadFeed() {
+  let q = query(collection(db, "posts"), orderBy("createdAt", "desc"), limit(15));
+  if (last) q = query(collection(db, "posts"), orderBy("createdAt", "desc"), startAfter(last), limit(15));
+  let s;
+  try { s = await getDocs(q); } catch (e) { $("#feed").innerHTML = `<p class="err">Feed failed to load: ${esc(e.message)}</p>`; return; }
+  if (!last && s.empty) $("#feed").innerHTML = `<div class="box mut">No posts yet. ${me ? "Be the first to share a photo!" : "Join and be the first to post!"}</div>`;
+  if (s.docs.length) last = s.docs[s.docs.length - 1];
+  $("#more").classList.toggle("hide", s.docs.length < 15);
+  for (const d of s.docs) { if (blocks.has(d.data().uid)) continue; $("#feed").append(await postEl(d)); }
+}
+$("#more").onclick = loadFeed;
+
+async function postEl(d) {
+  const p = d.data(), id = d.id, el = document.createElement("article");
+  el.className = "post";
+  el.innerHTML = `<div class="hd row"><img class="av" src="${esc(p.authorPhoto || avatar(null))}" alt=""><div class="grow"><a href="/profile.html?u=${esc(p.uid)}"><b>${esc(p.authorName)}</b></a><br><span class="mut">${esc(when(p.createdAt))}</span></div></div>
+    ${p.image ? `<img class="pic" src="${esc(p.image)}" alt="Photo by ${esc(p.authorName)}" loading="lazy">` : ""}
+    ${p.caption ? `<div class="cap">${esc(p.caption)}</div>` : ""}
+    <div class="act"><button class="btn small" data-a="like">♥ <span>0</span></button><button class="btn small ghost" data-a="cm">💬 <span>0</span></button><button class="btn small ghost" data-a="share">Share</button>
+    ${me && me.uid === p.uid ? `<button class="btn small ghost" data-a="del">Delete</button>` : `<button class="btn small ghost" data-a="rep">Report</button>${me ? `<button class="btn small ghost" data-a="block">Block</button>` : ""}`}</div>
+    <div class="cm"><div class="list"></div>${me ? `<div class="row"><input class="grow" maxlength="1000" placeholder="Write a comment…"><button class="btn small" data-a="send">Send</button></div>` : `<p class="mut"><a href="/community.html" style="color:#d71920">Sign in</a> to comment.</p>`}</div>`;
+  const likeB = el.querySelector('[data-a=like]'), cmB = el.querySelector('[data-a=cm]'), cm = el.querySelector(".cm");
+  const likeRef = me ? doc(db, "likes", id + "_" + me.uid) : null;
+  const refreshCounts = async () => {
+    try {
+      likeB.querySelector("span").textContent = (await getCountFromServer(query(collection(db, "likes"), where("postId", "==", id)))).data().count;
+      cmB.querySelector("span").textContent = (await getCountFromServer(query(collection(db, "comments"), where("postId", "==", id)))).data().count;
+    } catch (e) {}
+  };
+  refreshCounts();
+  if (likeRef) getDoc(likeRef).then(s => likeB.classList.toggle("liked", s.exists())).catch(() => {});
+  likeB.onclick = async () => {
+    if (!me) return location.href = "#authBox";
+    const on = likeB.classList.contains("liked");
+    likeB.classList.toggle("liked", !on);
+    try { on ? await deleteDoc(likeRef) : await setDoc(likeRef, { postId: id, uid: me.uid, createdAt: serverTimestamp() }); } catch (e) { likeB.classList.toggle("liked", on); }
+    refreshCounts();
+  };
+  const loadComments = async () => {
+    const s = await getDocs(query(collection(db, "comments"), where("postId", "==", id), limit(100)));
+    const rows = s.docs.map(c => ({ id: c.id, ...c.data() })).filter(c => !blocks.has(c.uid)).sort((a, b) => (a.createdAt?.seconds || 0) - (b.createdAt?.seconds || 0));
+    cm.querySelector(".list").innerHTML = rows.map(c => `<div class="cmt"><a href="/profile.html?u=${esc(c.uid)}"><b>${esc(c.authorName)}</b></a>${esc(c.text)} ${me && (me.uid === c.uid || me.uid === p.uid) ? `<a href="#" class="mut" data-del="${esc(c.id)}">delete</a>` : me ? `<a href="#" class="mut" data-rep="${esc(c.id)}">report</a>` : ""}</div>`).join("") || `<p class="mut">No comments yet.</p>`;
+    cm.querySelectorAll("[data-del]").forEach(a => a.onclick = async e => { e.preventDefault(); await deleteDoc(doc(db, "comments", a.dataset.del)); loadComments(); refreshCounts(); });
+    cm.querySelectorAll("[data-rep]").forEach(a => a.onclick = e => { e.preventDefault(); report("comment", a.dataset.rep, id); });
+  };
+  cmB.onclick = () => { const open = cm.style.display === "block"; cm.style.display = open ? "none" : "block"; if (!open) loadComments(); };
+  const send = el.querySelector('[data-a=send]');
+  if (send) send.onclick = async () => {
+    const inp = cm.querySelector("input"), t = inp.value.trim(); if (!t) return;
+    send.disabled = true;
+    try { await addDoc(collection(db, "comments"), { postId: id, uid: me.uid, authorName: prof?.displayName || "Fan", text: t, createdAt: serverTimestamp() }); inp.value = ""; await loadComments(); refreshCounts(); } catch (e) { alert("Couldn't comment: " + e.message); }
+    send.disabled = false;
+  };
+  el.querySelector('[data-a=share]').onclick = async () => {
+    const url = "https://olificec.dpdns.org/community.html#post-" + id, text = (p.caption || "Photo on Olificec Fan Community").slice(0, 100);
+    if (navigator.share) { try { await navigator.share({ title: "Olificec Community", text, url }); } catch (e) {} }
+    else { await navigator.clipboard.writeText(url).catch(() => {}); alert("Link copied!"); }
+  };
+  el.id = "post-" + id;
+  const del = el.querySelector('[data-a=del]');
+  if (del) del.onclick = async () => {
+    if (!confirm("Delete this post?")) return;
+    try {
+      for (const col of ["comments", "likes"]) { const s = await getDocs(query(collection(db, col), where("postId", "==", id))); const b = writeBatch(db); s.docs.forEach(x => b.delete(x.ref)); await b.commit(); }
+      await deleteDoc(doc(db, "posts", id)); el.remove();
+    } catch (e) { alert("Couldn't delete: " + e.message); }
+  };
+  const rep = el.querySelector('[data-a=rep]'); if (rep) rep.onclick = () => report("post", id, p.uid);
+  const blk = el.querySelector('[data-a=block]');
+  if (blk) blk.onclick = async () => { if (!confirm(`Block ${p.authorName}? You won't see their posts and they can't message you.`)) return; await blockUser(p.uid); blocks.add(p.uid); document.querySelectorAll(".post").forEach(x => { if (x.querySelector(`a[href="/profile.html?u=${p.uid}"]`)) x.remove(); }); };
+  return el;
+}
+
+// ---------- Temi Mills songs, offline ----------
+const SONGS = [
+  { t: "Adunni", u: "/music/temi-mills-adunni.mp3" },
+  { t: "Sexy Mama (feat. Sheyboy)", u: "/music/temi-mills-sexy-mama-ft-sheyboy.mp3" }
+];
+const CACHE = "olificec-songs-v1";
+async function drawSongs() {
+  const has = "caches" in window ? await caches.open(CACHE) : null;
+  $("#songList").innerHTML = "";
+  for (const s of SONGS) {
+    const saved = has ? !!(await has.match(s.u)) : false;
+    const r = document.createElement("div"); r.className = "song";
+    r.innerHTML = `<b class="grow">Temi Mills – ${esc(s.t)}</b><audio controls preload="none" src="${s.u}"></audio>
+      ${has ? `<button class="btn small ${saved ? "ghost" : ""}">${saved ? "✓ Saved · remove" : "⬇ Save for offline"}</button>` : `<span class="mut">Offline saving not supported in this browser</span>`}`;
+    const b = r.querySelector("button");
+    if (b) b.onclick = async () => {
+      b.disabled = true;
+      if (saved) { await has.delete(s.u); }
+      else { b.textContent = "Saving…"; try { const res = await fetch(s.u); if (!res.ok) throw 0; await has.put(s.u, res); } catch (e) { alert("Couldn't save right now. Check your connection."); } }
+      drawSongs();
+    };
+    $("#songList").append(r);
+  }
+}
+drawSongs();
+</script>
+</body>
+</html>

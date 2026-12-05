@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Chat | Olificec Fan Community</title>
+<link rel="manifest" href="/manifest.json"><meta name="theme-color" content="#d71920">
+<link rel="stylesheet" href="/community.css">
+</head>
+<body>
+<main class="c">
+  <section class="box" id="pick"><h2>Chat with a friend</h2><div id="flist" class="mut">Loading friends…</div>
+    <p class="mut">You can only chat with friends. Find fans on the <a href="/friends.html" style="color:#d71920">Friends</a> page.</p></section>
+  <section class="box hide" id="room">
+    <div class="row" style="margin-bottom:10px"><img class="av" id="cAv" alt=""><b class="grow" id="cName"></b>
+      <button class="btn small ghost" id="cRep">Report</button><button class="btn small ghost" id="cBlock">Block</button><a class="btn small ghost" href="/chat.html">All chats</a></div>
+    <div class="chatlog" id="log"></div>
+    <form class="row" id="sendF" style="margin-top:8px"><input id="txt" class="grow" maxlength="2000" placeholder="Type a message…" autocomplete="off"><button class="btn">Send</button></form>
+    <p class="err" id="cErr"></p>
+  </section>
+</main>
+<script type="module">
+import { auth, db, $, esc, chrome, onUser, avatar, pairId, report, blockUser, myFriendships, myBlocks } from "/community.js";
+import { collection, query, orderBy, limitToLast, onSnapshot, addDoc, serverTimestamp, doc, getDoc } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
+chrome("Chat");
+const other = new URLSearchParams(location.search).get("with");
+onUser(async (me) => {
+  const fr = await myFriendships().catch(() => []);
+  const blocks = await myBlocks().catch(() => new Set());
+  const fl = $("#flist"); fl.innerHTML = ""; fl.classList.remove("mut");
+  if (!fr.length) fl.innerHTML = `<span class="mut">No friends yet.</span>`;
+  for (const f of fr) {
+    const o = f.data().users.find(x => x !== me.uid); if (blocks.has(o)) continue;
+    const s = await getDoc(doc(db, "users", o)).catch(() => null); const u = s?.exists() ? s.data() : null;
+    const a = document.createElement("a"); a.className = "row"; a.style.padding = "6px 0"; a.href = "/chat.html?with=" + o;
+    a.innerHTML = `<img class="av" src="${esc(avatar(u))}" alt=""><b>${esc(u?.displayName || "Former member")}</b>`; fl.append(a);
+  }
+  if (!other) return;
+  const pid = pairId(me.uid, other);
+  if (!fr.some(f => f.id === pid)) { $("#cErr").textContent = "You can only chat with friends."; $("#room").classList.remove("hide"); $("#sendF").classList.add("hide"); return; }
+  $("#pick").classList.add("hide"); $("#room").classList.remove("hide");
+  const us = await getDoc(doc(db, "users", other)).catch(() => null); const u = us?.exists() ? us.data() : null;
+  $("#cAv").src = avatar(u); $("#cName").innerHTML = `<a href="/profile.html?u=${esc(other)}">${esc(u?.displayName || "Friend")}</a>`;
+  $("#cRep").onclick = () => report("chat", pid, other);
+  $("#cBlock").onclick = async () => { if (confirm("Block this person? You'll stop being friends and they can't message you.")) { await blockUser(other); location.href = "/chat.html"; } };
+  const log = $("#log");
+  onSnapshot(query(collection(db, "chats", pid, "messages"), orderBy("createdAt"), limitToLast(200)), snap => {
+    log.innerHTML = snap.docs.map(d => { const m = d.data(), t = m.createdAt?.toDate ? m.createdAt.toDate().toLocaleString() : "sending…";
+      return `<div class="msg ${m.from === me.uid ? "me" : ""}">${esc(m.text)}<small>${esc(t)}</small></div>`; }).join("") || `<p class="mut">Say hi 👋</p>`;
+    log.scrollTop = log.scrollHeight;
+  }, e => $("#cErr").textContent = "Chat unavailable: " + e.message);
+  $("#sendF").onsubmit = async ev => {
+    ev.preventDefault(); const t = $("#txt").value.trim(); if (!t) return; $("#txt").value = "";
+    try { await addDoc(collection(db, "chats", pid, "messages"), { from: me.uid, text: t, createdAt: serverTimestamp() }); $("#cErr").textContent = ""; }
+    catch (e) { $("#cErr").textContent = "Message not sent (you may be blocked or no longer friends)."; $("#txt").value = t; }
+  };
+}, true);
+</script>
+</body>
+</html>
