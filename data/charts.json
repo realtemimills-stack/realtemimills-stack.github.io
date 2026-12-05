@@ -1,0 +1,9 @@
+{
+  "heading": "Olificec Hot 10",
+  "note": "Our own picks from the Olificec catalogue, not an official sales chart.",
+  "entries": [
+    { "position": 1, "title": "Adunni", "artist": "Temi Mills", "cover": "/images/adunni-cover.jpg", "link": "/music-hub.html#adunni", "show": true },
+    { "position": 2, "title": "Sexy Mama (feat. Sheyboy)", "artist": "Temi Mills", "cover": "/icons/olificec-192.png", "link": "/music-hub.html#sexy-mama", "show": true },
+    { "position": 3, "title": "Alert Don Land", "artist": "Temi Mills", "cover": "/images/alert-don-land.jpg", "link": "/music-hub.html#alert-don-land", "show": true }
+  ]
+}
