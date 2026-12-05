@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Olificec Music | Naija Music, News, Videos & Entertainment</title>
+<meta name="description" content="Olificec Music: latest Naija songs, Afrobeats news, videos and entertainment from Lagos. Home of Temi Mills.">
+<link rel="canonical" href="https://olificec.dpdns.org/">
+<style>
+:root{--red:#d71920;--dark:#111;--grey:#f2f2f2;--txt:#222;--mut:#777}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,Helvetica,sans-serif;color:var(--txt);background:#fff}
+a{color:inherit;text-decoration:none}a:hover{color:var(--red)}
+.top{background:var(--dark);color:#bbb;font-size:12px;padding:6px 14px;display:flex;justify-content:space-between}
+header{display:flex;align-items:center;justify-content:space-between;padding:14px;max-width:1200px;margin:auto}
+.logo{font-size:30px;font-weight:900;letter-spacing:-1px}.logo span{color:var(--red)}
+.srch{display:flex}.srch input{border:1px solid #ccc;padding:8px;width:180px}.srch button{background:var(--red);color:#fff;border:0;padding:8px 12px}
+nav{background:var(--red);position:sticky;top:0;z-index:9}
+nav ul{list-style:none;margin:0 auto;padding:0;display:flex;overflow-x:auto;max-width:1200px}
+nav li a{display:block;color:#fff;font-weight:700;font-size:14px;padding:12px 14px;white-space:nowrap;text-transform:uppercase}
+nav li a:hover{background:#a90f15;color:#fff}
+.ticker{max-width:1200px;margin:10px auto;display:flex;border:1px solid #eee;font-size:14px}
+.ticker b{background:var(--dark);color:#fff;padding:8px 12px;white-space:nowrap}
+.ticker div{overflow:hidden;white-space:nowrap;flex:1;padding:8px}.ticker marquee a{margin-right:40px}
+.wrap{max-width:1200px;margin:auto;padding:0 14px;display:grid;grid-template-columns:1fr 320px;gap:24px}
+@media(max-width:900px){.wrap{grid-template-columns:1fr}.srch input{width:110px}}
+.feat{display:grid;grid-template-columns:2fr 1fr;gap:6px;margin-bottom:24px}
+.feat .side{display:grid;gap:6px}
+.card{position:relative;overflow:hidden;background:#333;min-height:150px}
+.feat>.card{min-height:320px}
+.card img{width:100%;height:100%;object-fit:cover;position:absolute;inset:0;opacity:.85}
+.card .cap{position:absolute;bottom:0;left:0;right:0;padding:12px;color:#fff;background:linear-gradient(transparent,rgba(0,0,0,.85));font-weight:700}
+.tag{background:var(--red);color:#fff;font-size:11px;padding:2px 6px;text-transform:uppercase;display:inline-block;margin-bottom:6px}
+.board{margin-bottom:28px}
+.board h2{font-size:16px;text-transform:uppercase;border-bottom:3px solid var(--red);margin:0 0 12px;display:flex;justify-content:space-between}
+.board h2 span{background:var(--red);color:#fff;padding:6px 12px}.board h2 a{font-size:12px;color:var(--mut);padding-top:8px}
+.list{display:grid;grid-template-columns:1fr 1fr;gap:14px}@media(max-width:600px){.list{grid-template-columns:1fr}}
+.item{display:flex;gap:10px}.item img{width:100px;height:72px;object-fit:cover;background:#ddd;flex:none}
+.item h3{font-size:14px;margin:0 0 4px;line-height:1.3}.item small{color:var(--mut);font-size:11px}
+aside .box{background:var(--grey);padding:14px;margin-bottom:20px}
+aside h4{margin:0 0 10px;text-transform:uppercase;font-size:14px;border-left:4px solid var(--red);padding-left:8px}
+aside ol{padding-left:18px;margin:0}aside li{margin-bottom:8px;font-size:14px}
+.artist{text-align:center}.artist img{width:100%;max-height:260px;object-fit:cover}
+.btn{display:inline-block;background:var(--red);color:#fff;padding:8px 14px;font-weight:700;margin:6px 2px;font-size:13px}
+.btn:hover{color:#fff;background:#a90f15}
+footer{background:var(--dark);color:#aaa;text-align:center;padding:24px;font-size:13px;margin-top:20px}
+footer a{color:#fff;margin:0 8px}
+</style>
+</head>
+<body>
+<div class="top"><span id="today"></span><span>Afrobeats • Lagos • Worldwide</span></div>
+<header>
+  <a class="logo" href="/">OLIFICEC<span>MUSIC</span></a>
+  <form class="srch" action="/web-search.html"><input name="q" placeholder="Search..."><button>Go</button></form>
+</header>
+<nav><ul>
+  <li><a href="/">Home</a></li>
+  <li><a href="#music">Music</a></li>
+  <li><a href="#news">News</a></li>
+  <li><a href="#videos">Videos</a></li>
+  <li><a href="#entertainment">Entertainment</a></li>
+  <li><a href="#temi">Temi Mills</a></li>
+  <li><a href="https://olificecmusic.blogspot.com">Blog</a></li>
+  <li><a href="/links.html">Listen</a></li>
+  <li><a href="/advertise.html">Advertise</a></li>
+</ul></nav>
+
+<div class="ticker"><b>TRENDING</b><div><marquee id="tick" scrollamount="5">Loading latest stories...</marquee></div></div>
+
+<div class="wrap">
+<main>
+  <section class="feat" id="feat"></section>
+  <section class="board" id="music"><h2><span>Music</span><a href="https://olificecmusic.blogspot.com">More »</a></h2><div class="list" data-k="music|song|audio|mp3|download"></div></section>
+  <section class="board" id="news"><h2><span>News</span><a href="https://olificecmusic.blogspot.com">More »</a></h2><div class="list" data-k="news|update|report"></div></section>
+  <section class="board" id="videos"><h2><span>Videos</span><a href="https://www.youtube.com/@temimillsmusic">More »</a></h2><div class="list" data-k="video|visual|youtube"></div></section>
+  <section class="board" id="entertainment"><h2><span>Entertainment</span><a href="https://olificecmusic.blogspot.com">More »</a></h2><div class="list" data-k="entertainment|gist|celebrity|lifestyle|afrobeats"></div></section>
+</main>
+<aside>
+  <div class="box artist" id="temi">
+    <h4>Featured Artist</h4>
+    <img src="/images/temi.jpg" alt="Temi Mills" onerror="this.style.display='none'">
+    <p><b>Temi Mills</b> - Afrobeats from Ikorodu, Lagos. <b>ADUNNI</b> out now 🌙</p>
+    <a class="btn" href="/go/adunni">Listen to Adunni</a>
+    <a class="btn" href="/go/youtube">YouTube</a>
+    <a class="btn" href="/go/tiktok">TikTok</a>
+  </div>
+  <div class="box"><h4>Most Recent</h4><ol id="recent"></ol></div>
+  <div class="box"><h4>Advertise With Us</h4><p style="font-size:14px">Reach Afrobeats fans in Lagos and beyond.</p><a class="btn" href="/advertise.html">Get Started</a></div>
+</aside>
+</div>
+
+<footer>
+  <div><a href="/">Home</a><a href="/links.html">Listen</a><a href="/advertise.html">Advertise</a><a href="/web-search.html">Search</a><a href="https://olificecmusic.blogspot.com">Blog</a></div>
+  <p>© Olificec Music Entertainment. All rights reserved.</p>
+</footer>
+
+<script>
+document.getElementById('today').textContent=new Date().toDateString();
+function img(e){var m=e.media$thumbnail?e.media$thumbnail.url.replace(/\/s72(-c)?\//,'/w600/'):'';if(!m){var c=(e.content||e.summary||{}).$t||'';var r=c.match(/<img[^>]+src="([^"]+)"/);m=r?r[1]:''}return m}
+function link(e){for(var i=0;i<e.link.length;i++)if(e.link[i].rel=='alternate')return e.link[i].href;return '#'}
+function labs(e){return (e.category||[]).map(function(c){return c.term.toLowerCase()}).join(' ')}
+function render(d){
+  var E=(d.feed.entry||[]).map(function(e){return{t:e.title.$t,u:link(e),i:img(e),l:labs(e)+' '+e.title.$t.toLowerCase(),d:new Date(e.published.$t).toDateString(),c:(e.category&&e.category[0])?e.category[0].term:'Music'}});
+  if(!E.length)return;
+  document.getElementById('tick').innerHTML=E.slice(0,8).map(function(p){return '<a href="'+p.u+'">🔥 '+p.t+'</a>'}).join('');
+  function card(p){return '<a class="card" href="'+p.u+'">'+(p.i?'<img src="'+p.i+'" alt="">':'')+'<div class="cap"><span class="tag">'+p.c+'</span><br>'+p.t+'</div></a>'}
+  document.getElementById('feat').innerHTML=card(E[0])+'<div class="side">'+E.slice(1,3).map(card).join('')+'</div>';
+  document.getElementById('recent').innerHTML=E.slice(0,10).map(function(p){return '<li><a href="'+p.u+'">'+p.t+'</a></li>'}).join('');
+  var used={},off=3;
+  document.querySelectorAll('.list').forEach(function(L){
+    var re=new RegExp(L.dataset.k),pick=E.filter(function(p){return re.test(p.l)}).slice(0,6);
+    if(pick.length<4){var rest=E.slice(off,off+6);off+=6;if(!rest.length)rest=E.slice(0,6);pick=pick.concat(rest).slice(0,6)}
+    L.innerHTML=pick.map(function(p){return '<a class="item" href="'+p.u+'">'+(p.i?'<img src="'+p.i+'" alt="">':'<img alt="">')+'<div><h3>'+p.t+'</h3><small>'+p.d+'</small></div></a>'}).join('');
+  });
+}
+</script>
+<script src="https://olificecmusic.blogspot.com/feeds/posts/default?alt=json-in-script&max-results=40&callback=render"></script>
+</body>
+</html>
