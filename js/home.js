@@ -100,3 +100,5 @@ S.innerHTML='<h2><span>Latest on YouTube</span><a href="'+e(j.channel||'https://
  return '<div class="item"><a href="'+e(u)+'" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/'+encodeURIComponent(v.id)+'/hqdefault.jpg" alt="" loading="lazy"></a><div class="tx"><a href="'+e(u)+'" target="_blank" rel="noopener"><h3>▶ '+e(v.title)+'</h3></a><small>'+(isNaN(d)?'':d.toDateString())+'</small>'+(window.share?share({u:u,t:v.title}):'')+'</div></div>'}).join('')+'</div>';S.hidden=false}).catch(function(){});
 
 (function(){var im=document.getElementById('olfArtImg');if(!im)return;function h(){if(!im.getAttribute('src')||(im.complete&&!im.naturalWidth))im.style.display='none'}im.addEventListener('error',function(){im.style.display='none'});im.addEventListener('load',function(){im.style.display=''});h()})();
+
+if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(function () {});
