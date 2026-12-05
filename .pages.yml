@@ -1,0 +1,197 @@
+# Olificec Dashboard - Pages CMS configuration (https://pagescms.org/docs/)
+# Every section below edits the same file: data/site.json. The homepage reads it.
+media:
+  - name: images
+    label: Pictures
+    input: images/uploads
+    output: /images/uploads
+  - name: music
+    label: Songs (MP3)
+    input: music
+    output: /music
+
+content:
+  - name: news
+    label: Olificec News
+    icon: news
+    type: file
+    path: data/site.json
+    fields:
+      - name: news
+        label: Olificec News
+        type: object
+        fields:
+          - { name: show, label: Show on homepage, type: boolean }
+          - { name: heading, label: Section title, type: string }
+          - name: items
+            label: News stories (newest first)
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Title, type: string, required: true }
+              - { name: date, label: Date, type: date, options: { format: yyyy-MM-dd } }
+              - { name: image, label: Picture, type: image, options: { media: images } }
+              - { name: text, label: Short text, type: text }
+              - { name: link, label: "Link (optional, e.g. blog post URL)", type: string }
+
+  - name: ticker
+    label: Announcement / Ticker
+    icon: megaphone-01
+    type: file
+    path: data/site.json
+    fields:
+      - name: announcement
+        label: Announcement in the scrolling bar
+        type: object
+        fields:
+          - { name: label, label: "Bar label (e.g. TRENDING)", type: string }
+          - { name: text, label: "Announcement text (leave empty for none)", type: string }
+          - { name: link, label: "Link (optional)", type: string }
+      - { name: top_bar_text, label: Small text at the very top, type: string }
+
+  - name: shows
+    label: Upcoming Shows
+    icon: calendar-03
+    type: file
+    path: data/site.json
+    fields:
+      - name: events
+        label: Upcoming shows and events
+        type: object
+        fields:
+          - { name: show, label: Show on homepage, type: boolean }
+          - { name: heading, label: Section title, type: string }
+          - name: items
+            label: Shows (past dates hide automatically)
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Show name, type: string, required: true }
+              - { name: date, label: Date, type: date, options: { format: yyyy-MM-dd } }
+              - { name: time, label: Time, type: string }
+              - { name: venue, label: Venue / place, type: string }
+              - { name: details, label: Details, type: text }
+              - { name: link, label: "Ticket or info link (optional)", type: string }
+              - { name: link_text, label: "Button text (e.g. Get tickets)", type: string }
+
+  - name: songs
+    label: Featured Songs
+    icon: music-note-03
+    type: file
+    path: data/site.json
+    fields:
+      - name: featured_songs
+        label: Featured songs with play buttons
+        type: object
+        fields:
+          - { name: show, label: Show on homepage, type: boolean }
+          - { name: heading, label: Section title, type: string }
+          - name: songs
+            label: Songs
+            type: object
+            list: true
+            fields:
+              - { name: title, label: Song title, type: string, required: true }
+              - { name: artist, label: Artist, type: string }
+              - { name: cover, label: Cover art, type: image, options: { media: images } }
+              - { name: audio, label: MP3 file, type: file, options: { media: music } }
+              - { name: link, label: "Listen / buy link", type: string }
+
+  - name: homepage
+    label: Homepage (banner, artist, side boxes)
+    icon: home-01
+    type: file
+    path: data/site.json
+    fields:
+      - name: hero
+        label: Big banner at top of homepage
+        type: object
+        fields:
+          - { name: show, label: Show banner, type: boolean }
+          - { name: headline, label: Headline, type: string }
+          - { name: subtitle, label: Subtitle, type: text }
+          - { name: image, label: Background picture, type: image, options: { media: images } }
+          - { name: button_text, label: Button text, type: string }
+          - { name: button_link, label: Button link, type: string }
+      - name: featured_artist
+        label: Featured Artist box
+        type: object
+        fields:
+          - { name: heading, label: Box title, type: string }
+          - { name: name, label: Artist name, type: string }
+          - { name: image, label: Photo, type: image, options: { media: images } }
+          - { name: text, label: "Text (wrap words in **stars** for bold)", type: text }
+          - name: buttons
+            label: Buttons
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Button text, type: string }
+              - { name: link, label: Link, type: string }
+      - name: sidebar
+        label: Side boxes
+        type: object
+        fields:
+          - name: community
+            label: Community box
+            type: object
+            fields:
+              - { name: title, label: Title, type: string }
+              - { name: text, label: Text, type: text }
+              - { name: button_text, label: Button text, type: string }
+              - { name: button_link, label: Button link, type: string }
+          - name: share
+            label: Share box
+            type: object
+            fields:
+              - { name: title, label: Title, type: string }
+              - { name: text, label: Text, type: text }
+          - name: advertise
+            label: Advertise box
+            type: object
+            fields:
+              - { name: title, label: Title, type: string }
+              - { name: text, label: Text, type: text }
+              - { name: button_text, label: Button text, type: string }
+              - { name: button_link, label: Button link, type: string }
+
+  - name: links
+    label: Links, Socials & Contact
+    icon: link-01
+    type: file
+    path: data/site.json
+    fields:
+      - name: links_page
+        label: Listen / Links page
+        type: object
+        fields:
+          - { name: title, label: Page title, type: string }
+          - { name: intro, label: Intro text, type: string }
+          - name: links
+            label: Link buttons
+            type: object
+            list: true
+            fields:
+              - { name: label, label: Button text, type: string }
+              - { name: url, label: Link, type: string }
+      - name: social_links
+        label: Social media links
+        type: object
+        list: true
+        fields:
+          - { name: name, label: Name, type: string }
+          - { name: url, label: Link, type: string }
+      - { name: show_social_in_footer, label: Show social links in footer, type: boolean }
+      - name: contact
+        label: Contact info
+        type: object
+        fields:
+          - { name: show_in_footer, label: Show contact in footer, type: boolean }
+          - { name: email, label: Email, type: string }
+          - { name: phone, label: Phone, type: string }
+          - { name: location, label: Location, type: string }
+      - { name: footer_text, label: Footer copyright text, type: string }
+
+settings:
+  content:
+    merge: true

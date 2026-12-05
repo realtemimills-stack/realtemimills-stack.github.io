@@ -54,6 +54,16 @@ aside ol{padding-left:18px;margin:0}aside li{margin-bottom:8px;font-size:14px}
 .naija .src{background:var(--dark);color:#fff;font-size:10px;padding:1px 5px;text-transform:uppercase;margin-right:4px}
 .naija .item img{background:#ddd}
 .rss{display:inline-block;background:#f26522;color:#fff;font-weight:700;font-size:13px;padding:7px 12px;margin:4px 2px}.rss:hover{color:#fff;opacity:.9}
+.olf-hero{position:relative;overflow:hidden;background:#12002b;color:#fff;margin-bottom:18px;min-height:220px;display:flex;align-items:flex-end}
+.olf-hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.6}
+.olf-hero .in{position:relative;padding:22px;background:linear-gradient(transparent,rgba(0,0,0,.8));width:100%}
+.olf-hero h1{margin:0 0 6px;font-size:28px;font-weight:900;font-style:italic;text-transform:uppercase;text-shadow:0 0 6px #ff2bd6,0 0 18px #ff2bd6}
+.olf-hero p{margin:0 0 8px;font-size:15px}
+.olf-song{display:flex;gap:10px;align-items:center;background:var(--grey);padding:10px}.olf-song img{width:72px;height:72px;object-fit:cover;flex:none;background:#ddd}
+.olf-song .tx{flex:1;min-width:0}.olf-song h3{font-size:14px;margin:0 0 4px}.olf-song audio{width:100%;height:34px}
+.olf-ev{display:flex;gap:10px;background:var(--grey);padding:10px}.olf-ev .dt{background:var(--red);color:#fff;font-weight:900;text-align:center;padding:6px 8px;min-width:58px;flex:none;line-height:1.1}
+.olf-ev h3{font-size:14px;margin:0 0 4px}.olf-ev p{font-size:12px;color:#555;margin:2px 0}
+.olf-news .item p{font-size:12px;color:#555;margin:2px 0 4px;line-height:1.35}
 footer{background:var(--dark);color:#aaa;text-align:center;padding:24px;font-size:13px;margin-top:20px}
 footer a{color:#fff;margin:0 8px}
 </style>
@@ -73,7 +83,7 @@ footer a{color:#fff;margin:0 8px}
 <meta name="geo.region" content="NG-LA"><meta name="geo.placename" content="Ikorodu, Lagos, Nigeria"><meta name="geo.position" content="6.6194;3.5105"><meta name="ICBM" content="6.6194, 3.5105">
 </head>
 <body>
-<div class="top"><span id="today"></span><span>Afrobeats • Lagos • Worldwide</span></div>
+<div class="top"><span id="today"></span><span id="olfTop">Afrobeats • Lagos • Worldwide</span></div>
 <header>
   <a class="logo" href="/">OLIFICEC<span>MUSIC</span></a>
   <form class="srch" action="/web-search.html"><input name="q" placeholder="Search..."><button>Go</button></form>
@@ -91,37 +101,42 @@ footer a{color:#fff;margin:0 8px}
   <li><a href="/advertise.html">Advertise</a></li>
 </ul></nav>
 
-<div class="ticker"><b>TRENDING</b><div><marquee id="tick" scrollamount="5">Loading latest stories...</marquee></div></div>
+<div class="ticker"><b id="olfTickLabel">TRENDING</b><div><marquee id="tick" scrollamount="5">Loading latest stories...</marquee></div></div>
 
 <div class="wrap">
 <main>
+  <section id="olfHero" hidden></section>
   <section class="feat" id="feat"></section>
+  <section class="board" id="olfNews" hidden></section>
   <section class="board" id="music"><h2><span>Music</span><a href="https://olificecmusic.blogspot.com">More »</a></h2><div class="list" data-k="music|song|audio|mp3|download"></div></section>
   <section class="board" id="news"><h2><span>News</span><a href="https://olificecmusic.blogspot.com">More »</a></h2><div class="list" data-k="news|update|report"></div></section>
   <section class="board" id="videos"><h2><span>Videos</span><a href="https://www.youtube.com/@temimillsmusic">More »</a></h2><div class="list" data-k="video|visual|youtube"></div></section>
   <section class="board" id="entertainment"><h2><span>Entertainment</span><a href="https://olificecmusic.blogspot.com">More »</a></h2><div class="list" data-k="entertainment|gist|celebrity|lifestyle|afrobeats"></div></section>
+  <section class="board" id="olfSongs" hidden></section>
+  <section class="board" id="olfEvents" hidden></section>
   <section class="board" id="findus"><div class="ou"><div class="sky"><div class="sun"></div><div class="skyline"></div><div class="grid"></div></div><div class="in"><div class="tag2">Olificec Universe · Electric Living</div><h2 style="font-size:22px">Find Us · Olificec on the Map</h2><p>Repping <b>Ikorodu, Lagos, Nigeria</b> to the world.</p><div class="mapbox" data-olificec-map style="height:280px"></div><a class="nb" data-gmaps href="https://www.google.com/maps/search/?api=1&amp;query=Ikorodu%2C%20Lagos%2C%20Nigeria" target="_blank" rel="noopener">Open in Google Maps</a><a class="nb p" data-amaps href="https://maps.apple.com/?q=Ikorodu%2C%20Lagos%2C%20Nigeria&amp;ll=6.6194,3.5105" target="_blank" rel="noopener">Open in Apple Maps</a><a class="nb" href="/map.html">Full map</a></div></div></section>
   <section class="board naija" id="around"><h2><span>Around Naija Music</span><a href="#around">Headlines from other blogs</a></h2><div class="list" id="naijaList"><p class="mut" style="font-size:13px">Loading headlines…</p></div><p style="font-size:11px;color:#777">Headlines and short excerpts from each site's public RSS feed. Every story opens on the original website; all rights belong to the publishers.</p></section>
 </main>
 <aside>
   <div class="box artist" id="temi">
-    <h4>Featured Artist</h4>
-    <img src="/images/temi.jpg" alt="Temi Mills" onerror="this.style.display='none'">
-    <p><b>Temi Mills</b> - Afrobeats from Ikorodu, Lagos. <b>ADUNNI</b> out now 🌙</p>
-    <a class="btn" href="/go/adunni">Listen to Adunni</a>
+    <h4 id="olfArtH">Featured Artist</h4>
+    <img id="olfArtImg" src="/images/temi.jpg" alt="Temi Mills" onerror="this.style.display='none'">
+    <p id="olfArtP"><b>Temi Mills</b> - Afrobeats from Ikorodu, Lagos. <b>ADUNNI</b> out now 🌙</p>
+    <div id="olfArtBtns"><a class="btn" href="/go/adunni">Listen to Adunni</a>
     <a class="btn" href="/go/youtube">YouTube</a>
-    <a class="btn" href="/go/tiktok">TikTok</a>
+    <a class="btn" href="/go/tiktok">TikTok</a></div>
   </div>
-  <div class="box"><h4>Join The Community</h4><p style="font-size:14px">Free fan community: share photos, make friends, chat, and save Temi Mills songs offline.</p><a class="btn" href="/community.html">Join Free</a></div>
+  <div class="box"><h4 id="olfComH">Join The Community</h4><p id="olfComP" style="font-size:14px">Free fan community: share photos, make friends, chat, and save Temi Mills songs offline.</p><a id="olfComB" class="btn" href="/community.html">Join Free</a></div>
   <div class="box"><h4>Most Recent</h4><ol id="recent"></ol></div>
-  <div class="box"><h4>Share Olificec</h4><p style="font-size:14px">Follow our posts in any RSS reader, or show the latest Olificec headlines on your own blog.</p><a class="rss" href="https://www.blogger.com/feeds/8442382260057193117/posts/default?alt=rss">RSS Feed</a> <a class="btn" href="/embed.html">Embed Widget</a></div>
-  <div class="box"><h4>Advertise With Us</h4><p style="font-size:14px">Reach Afrobeats fans in Lagos and beyond.</p><a class="btn" href="/advertise.html">Get Started</a></div>
+  <div class="box"><h4 id="olfShH">Share Olificec</h4><p id="olfShP" style="font-size:14px">Follow our posts in any RSS reader, or show the latest Olificec headlines on your own blog.</p><a class="rss" href="https://www.blogger.com/feeds/8442382260057193117/posts/default?alt=rss">RSS Feed</a> <a class="btn" href="/embed.html">Embed Widget</a></div>
+  <div class="box"><h4 id="olfAdH">Advertise With Us</h4><p id="olfAdP" style="font-size:14px">Reach Afrobeats fans in Lagos and beyond.</p><a id="olfAdB" class="btn" href="/advertise.html">Get Started</a></div>
 </aside>
 </div>
 
 <footer>
   <div><a href="/">Home</a><a href="/links.html">Listen</a><a href="/advertise.html">Advertise</a><a href="/web-search.html">Search</a><a href="/community.html">Community</a><a href="https://www.blogger.com/feeds/8442382260057193117/posts/default?alt=rss">RSS</a><a href="/embed.html">Embed</a><a href="/map.html">Find Us</a><a href="/security.html">Safety Check</a><a href="https://olificecmusic.blogspot.com">Blog</a></div>
-  <p>© Olificec Music Entertainment. All rights reserved.</p>
+  <div id="olfFootExtra"></div>
+  <p id="olfFoot">© Olificec Music Entertainment. All rights reserved.</p>
 </footer>
 
 <script>
@@ -141,7 +156,7 @@ document.addEventListener('click',function(e){var b=e.target.closest&&e.target.c
 function render(d){
   var E=(d.feed.entry||[]).map(function(e){return{t:e.title.$t,u:link(e),i:img(e),l:labs(e)+' '+e.title.$t.toLowerCase(),d:new Date(e.published.$t).toDateString(),c:(e.category&&e.category[0])?e.category[0].term:'Music'}});
   if(!E.length)return;
-  document.getElementById('tick').innerHTML=E.slice(0,8).map(function(p){return '<a href="'+p.u+'">🔥 '+p.t+'</a>'}).join('');
+  window.olfTickB=E.slice(0,8).map(function(p){return '<a href="'+p.u+'">🔥 '+p.t+'</a>'}).join('');if(window.olfPaintTick)olfPaintTick();else document.getElementById('tick').innerHTML=olfTickB;
   function card(p){return '<div class="card fwrap"><a href="'+p.u+'">'+(p.i?'<img src="'+p.i+'" alt="">':'')+'<div class="cap"><span class="tag">'+p.c+'</span><br>'+p.t+'</div></a>'+share(p)+'</div>'}
   document.getElementById('feat').innerHTML=card(E[0])+'<div class="side">'+E.slice(1,3).map(card).join('')+'</div>';
   document.getElementById('recent').innerHTML=E.slice(0,10).map(function(p){return '<li><a href="'+p.u+'">'+p.t+'</a></li>'}).join('');
@@ -179,6 +194,52 @@ Promise.all(FEEDS.map(function(f){return fetch('https://api.rss2json.com/v1/api.
  for(var i=0;i<4;i++)all.forEach(function(a){if(a[i]&&!seen[a[i].u]&&/^https?:/.test(a[i].u)){seen[a[i].u]=1;items.push(a[i])}});
  try{localStorage.setItem(KEY,JSON.stringify({at:Date.now(),items:items}))}catch(e){}
  draw(items)});
+})();
+</script>
+<script>
+/* Olificec editable content: reads /data/site.json (edited in the Olificec Dashboard / Pages CMS). The HTML above is the fallback. */
+(function(){
+function $(i){return document.getElementById(i)}
+function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return{'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
+function md(s){return esc(s).replace(/\*\*(.+?)\*\*/g,'<b>$1</b>').replace(/\n/g,'<br>')}
+function url(u){u=String(u||'').trim();return /^(https?:|mailto:|tel:|\/|#|[\w.\-]+(\/|\.html|$))/i.test(u)&&!/^javascript:/i.test(u)?u:''}
+function txt(i,v){var e=$(i);if(e&&v!=null&&v!=='')e.textContent=v}
+function a(l,u,cls){u=url(u);return u?'<a class="'+(cls||'btn')+'" href="'+esc(u)+'"'+(/^https?:/i.test(u)?' target="_blank" rel="noopener"':'')+'>'+esc(l)+'</a>':''}
+function pd(d){var m=/^(\d{4})-(\d\d)-(\d\d)$/.exec(String(d||''));return m?new Date(+m[1],m[2]-1,+m[3]):new Date(d)}
+function day(d){var t=pd(d);return isNaN(t)?esc(d):t.toDateString()}
+window.olfPaintTick=function(){var e=$('tick');if(!e)return;var A=window.olfTickA||'';var B=window.olfTickB;if(B==null&&!A)return;e.innerHTML=A+(B||'')};
+fetch('/data/site.json',{cache:'no-store'}).then(function(r){if(!r.ok)throw 0;return r.json()}).then(function(d){
+ txt('olfTop',d.top_bar_text);
+ var an=d.announcement||{};txt('olfTickLabel',an.label);
+ if(an.text){var u=url(an.link);window.olfTickA=u?'<a href="'+esc(u)+'">📣 '+esc(an.text)+'</a>':'<a>📣 '+esc(an.text)+'</a>';olfPaintTick()}
+ var h=d.hero||{},H=$('olfHero');
+ if(H&&h.show&&h.headline){H.className='olf-hero';H.innerHTML=(url(h.image)?'<img src="'+esc(h.image)+'" alt="">':'')+'<div class="in"><h1>'+esc(h.headline)+'</h1>'+(h.subtitle?'<p>'+md(h.subtitle)+'</p>':'')+(h.button_text?a(h.button_text,h.button_link):'')+'</div>';H.hidden=false}
+ var f=d.featured_artist||{};
+ if(f.heading)txt('olfArtH',f.heading);
+ if(f.image!=null){var im=$('olfArtImg');if(im){if(f.image){im.style.display='';im.src=f.image;im.alt=f.name||''}else im.style.display='none'}}
+ if(f.name||f.text)$('olfArtP').innerHTML=(f.name?'<b>'+esc(f.name)+'</b>'+(f.text?' - ':''):'')+md(f.text||'');
+ if(f.buttons&&f.buttons.length)$('olfArtBtns').innerHTML=f.buttons.map(function(b){return a(b.label,b.link)}).join('\n');
+ var sb=d.sidebar||{},c=sb.community||{},sh=sb.share||{},ad=sb.advertise||{};
+ txt('olfComH',c.title);txt('olfComP',c.text);if(c.button_text){var b=$('olfComB');b.textContent=c.button_text;if(url(c.button_link))b.href=c.button_link}
+ txt('olfShH',sh.title);txt('olfShP',sh.text);
+ txt('olfAdH',ad.title);txt('olfAdP',ad.text);if(ad.button_text){var b2=$('olfAdB');b2.textContent=ad.button_text;if(url(ad.button_link))b2.href=ad.button_link}
+ var n=d.news||{},N=$('olfNews');
+ if(N&&n.show&&n.items&&n.items.length){N.className='board olf-news';N.innerHTML='<h2><span>'+esc(n.heading||'Olificec News')+'</span></h2><div class="list">'+n.items.map(function(p){var u=url(p.link)||'#';
+  return '<div class="item"><a href="'+esc(u)+'">'+(url(p.image)?'<img src="'+esc(p.image)+'" alt="" loading="lazy">':'<img alt="">')+'</a><div class="tx"><a href="'+esc(u)+'"><h3>'+esc(p.title)+'</h3></a>'+(p.text?'<p>'+md(p.text)+'</p>':'')+'<small>'+(p.date?day(p.date):'')+'</small></div></div>'}).join('')+'</div>';N.hidden=false}
+ var s=d.featured_songs||{},S=$('olfSongs');
+ if(S&&s.show&&s.songs&&s.songs.length){S.innerHTML='<h2><span>'+esc(s.heading||'Featured Songs')+'</span></h2><div class="list">'+s.songs.map(function(x){
+  return '<div class="olf-song">'+(url(x.cover)?'<img src="'+esc(x.cover)+'" alt="" loading="lazy">':'')+'<div class="tx"><h3>'+esc(x.title)+(x.artist?' <small style="color:#777">· '+esc(x.artist)+'</small>':'')+'</h3>'+(url(x.audio)?'<audio controls preload="none" src="'+esc(x.audio)+'"></audio>':'')+(x.link?a('Listen / Buy',x.link):'')+'</div></div>'}).join('')+'</div>';S.hidden=false}
+ var ev=d.events||{},V=$('olfEvents'),t0=new Date();t0.setHours(0,0,0,0);
+ if(ev.items)ev.items=ev.items.filter(function(x){var t=pd(x.date);return !x.date||isNaN(t)||t>=t0});
+ if(V&&ev.show&&ev.items&&ev.items.length){V.innerHTML='<h2><span>'+esc(ev.heading||'Upcoming Shows')+'</span></h2><div class="list">'+ev.items.map(function(x){var t=pd(x.date);
+  var dt=isNaN(t)?esc(x.date||''):t.toLocaleDateString('en-GB',{day:'numeric'})+'<br><small>'+t.toLocaleDateString('en-GB',{month:'short'}).toUpperCase()+'</small>';
+  return '<div class="olf-ev"><div class="dt">'+dt+'</div><div><h3>'+esc(x.title)+'</h3>'+(x.venue?'<p>📍 '+esc(x.venue)+'</p>':'')+(x.time?'<p>🕒 '+esc(x.time)+'</p>':'')+(x.details?'<p>'+md(x.details)+'</p>':'')+(x.link?a(x.link_text||'Details',x.link):'')+'</div></div>'}).join('')+'</div>';V.hidden=false}
+ var fx='',ct=d.contact||{};
+ if(d.show_social_in_footer&&d.social_links)fx+='<div style="margin-bottom:8px">'+d.social_links.map(function(x){var u=url(x.url);return u?'<a href="'+esc(u)+'" target="_blank" rel="noopener">'+esc(x.name)+'</a>':''}).join('')+'</div>';
+ if(ct.show_in_footer)fx+='<p>'+[ct.location?esc(ct.location):'',ct.email?'<a href="mailto:'+esc(ct.email)+'">'+esc(ct.email)+'</a>':'',ct.phone?'<a href="tel:'+esc(ct.phone.replace(/\s/g,''))+'">'+esc(ct.phone)+'</a>':''].filter(Boolean).join(' · ')+'</p>';
+ if(fx)$('olfFootExtra').innerHTML=fx;
+ txt('olfFoot',d.footer_text);
+}).catch(function(){});
 })();
 </script>
 </body>

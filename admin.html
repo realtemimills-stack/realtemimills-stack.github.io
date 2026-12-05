@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="theme-color" content="#12002b">
+<title>Olificec Dashboard</title>
+<link rel="icon" href="/icons/olificec-192.png">
+<link rel="apple-touch-icon" href="/icons/olificec-192.png">
+<link rel="stylesheet" href="/neon.css">
+<style>
+*{box-sizing:border-box}
+body{margin:0;background:#0b0018;font-family:Arial,Helvetica,sans-serif;color:#f4ecff}
+.ou{min-height:100vh;border-radius:0}
+.wrap{max-width:640px;margin:auto;padding:22px 16px 60px;position:relative;z-index:1}
+.ou h1{font-size:30px;line-height:1.1}
+.sub{margin:4px 0 20px;color:#efe3ff;font-size:15px}
+.tiles{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+@media(max-width:420px){.tiles{grid-template-columns:1fr}}
+a.tile{display:flex;flex-direction:column;justify-content:center;min-height:104px;padding:16px;text-decoration:none;color:#fff;
+ background:rgba(18,0,43,.72);border:2px solid var(--cyan);box-shadow:0 0 10px var(--cyan),inset 0 0 10px rgba(34,230,255,.35)}
+a.tile.p{border-color:var(--pink);box-shadow:0 0 10px var(--pink),inset 0 0 10px rgba(255,43,214,.35)}
+a.tile.big{grid-column:1/-1;min-height:120px}
+a.tile:active,a.tile:hover{background:rgba(255,43,214,.25)}
+a.tile .ic{font-size:28px;line-height:1}
+a.tile b{font-size:18px;margin-top:6px;font-style:italic;text-transform:uppercase;letter-spacing:.5px}
+a.tile small{color:#d9c8ff;margin-top:4px;font-size:12px}
+h2.sec{font-size:18px;margin:28px 0 10px}
+.panel ol{margin:0;padding-left:20px}.panel li{margin:8px 0;font-size:15px;line-height:1.4}
+.panel b{color:var(--cyan)}
+.note{font-size:12px;color:#cdbbe8;margin-top:24px}
+</style>
+</head>
+<body>
+<div class="ou">
+ <div class="sky"><div class="sun"></div><div class="skyline"></div><div class="grid"></div></div>
+ <div class="wrap">
+  <div class="tag2">Olificec Universe · Owner only</div>
+  <h1>Olificec Dashboard</h1>
+  <p class="sub">Run your website, blog and socials from your phone. No code.</p>
+
+  <div class="tiles">
+   <a class="tile big p" href="https://app.pagescms.org/realtemimills-stack/realtemimills-stack.github.io/main" target="_blank" rel="noopener" id="cmsLink">
+    <span class="ic">✏️</span><b>Edit website</b><small>News, shows, songs, ticker, homepage boxes, links</small></a>
+   <a class="tile" href="https://www.blogger.com/blog/post/create/8442382260057193117" target="_blank" rel="noopener">
+    <span class="ic">📝</span><b>Write blog post</b><small>New post on Olificec Music blog</small></a>
+   <a class="tile" href="https://www.blogger.com/blog/posts/8442382260057193117" target="_blank" rel="noopener">
+    <span class="ic">🗂️</span><b>Manage posts</b><small>Edit or delete blog posts</small></a>
+   <a class="tile p" href="https://console.firebase.google.com/project/olificec-community/firestore" target="_blank" rel="noopener">
+    <span class="ic">🚩</span><b>Community reports</b><small>Firebase · sign in with ogmakeway@gmail.com</small></a>
+   <a class="tile p" href="https://console.firebase.google.com/project/olificec-community/authentication/users" target="_blank" rel="noopener">
+    <span class="ic">👥</span><b>Community users</b><small>See and manage members</small></a>
+   <a class="tile" href="https://studio.youtube.com/" target="_blank" rel="noopener">
+    <span class="ic">▶️</span><b>YouTube Studio</b><small>Temi Mills channel</small></a>
+   <a class="tile" href="https://www.tiktok.com/@temimillsmusic" target="_blank" rel="noopener">
+    <span class="ic">🎵</span><b>TikTok</b><small>@temimillsmusic</small></a>
+   <a class="tile" href="/" target="_blank" rel="noopener">
+    <span class="ic">🌐</span><b>View website</b><small>olificec.dpdns.org</small></a>
+   <a class="tile" href="/community.html" target="_blank" rel="noopener">
+    <span class="ic">💬</span><b>Fan community</b><small>Open the community app</small></a>
+  </div>
+
+  <h2 class="sec">How to update your website</h2>
+  <div class="panel">
+   <ol>
+    <li>Tap <b>Edit website</b>.</li>
+    <li>First time only: tap <b>Sign in with GitHub</b> and use the <b>realtemimills-stack</b> account (it signs in with Google, realtemimills@gmail.com). After that you stay signed in.</li>
+    <li>Pick a section on the left menu (tap ☰ on phone): <b>Olificec News</b>, <b>Upcoming Shows</b>, <b>Featured Songs</b>, <b>Announcement / Ticker</b>, <b>Homepage</b>, or <b>Links, Socials &amp; Contact</b>.</li>
+    <li>Change the words, tap <b>+ Add</b> for a new story/show/song, or tap a picture box to upload a photo from your phone.</li>
+    <li>For a section to appear, keep <b>Show on homepage</b> switched on.</li>
+    <li>Tap <b>Save</b>. Your website updates by itself in about 1–2 minutes. Refresh the site to see it.</li>
+   </ol>
+  </div>
+
+  <h2 class="sec">Quick tips</h2>
+  <div class="panel">
+   <ol>
+    <li>Make a word <b>bold</b> by writing it like <b>**ADUNNI**</b>.</li>
+    <li>Shows with a past date hide themselves automatically.</li>
+    <li>Blog posts (Write blog post) show up on the homepage Music / News / Videos boards automatically.</li>
+    <li>Made a mistake? Open the same section, fix it, Save again.</li>
+   </ol>
+  </div>
+
+  <p class="note">This page is private (hidden from Google and not in the site menu). Bookmark it or add it to your home screen: olificec.dpdns.org/admin.html</p>
+ </div>
+</div>
+</body>
+</html>
