@@ -8,10 +8,13 @@ DATA = os.path.join(ROOT, "data")
 SITE = "https://olificec.dpdns.org"
 YT = "https://www.youtube.com/feeds/videos.xml?channel_id=UCpMwQR4cqXyrIAELvBnPLRw"
 BLOG = "https://www.blogger.com/feeds/8442382260057193117/posts/default?alt=json&max-results=150"
-FEEDS = [["NotjustOk", "https://notjustok.com/feed/"], ["Tooxclusive", "https://tooxclusive.com/feed/"],
-         ["BellaNaija", "https://www.bellanaija.com/feed/"], ["JustNaija", "https://justnaija.com/feed/"],
+FEEDS = [["NotjustOk", "https://notjustok.com/category/news/feed/"], ["BellaNaija", "https://www.bellanaija.com/category/scoop/feed/"],
+         ["Tooxclusive", "https://tooxclusive.com/feed/"], ["JustNaija", "https://justnaija.com/feed/"],
          ["NaijaVibes", "https://www.naijavibes.com/feed"], ["TheNET.ng", "https://www.thenet.ng/feed/"]]
-STATIC = [("/", "1.0"), ("/links.html", "0.9"), ("/search.html", "0.8"), ("/advertise.html", "0.8"),
+US_FEEDS = [["Billboard", "https://www.billboard.com/feed/"], ["Variety", "https://variety.com/v/music/feed/"],
+            ["Rolling Stone", "https://www.rollingstone.com/music/music-news/feed/"]]
+MAX_ITEMS = 30
+STATIC = [("/", "1.0"), ("/news.html", "0.9"), ("/links.html", "0.9"), ("/search.html", "0.8"), ("/advertise.html", "0.8"),
           ("/community.html", "0.7"), ("/map.html", "0.6"), ("/embed.html", "0.5")]
 UA = {"User-Agent": "Mozilla/5.0 (compatible; OlificecBot/1.0; +https://olificec.dpdns.org)"}
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
@@ -107,24 +110,32 @@ def rss_items(src, url):
         if title and re.match(r"https?://", link):
             out.append({"s": src, "t": title, "u": link, "i": img, "x": short(x), "ts": ts,
                         "d": datetime.fromtimestamp(ts, timezone.utc).strftime("%a %b %d %Y") if ts else ""})
-        if len(out) >= 4:
+        if len(out) >= 12:
             break
     out.sort(key=lambda p: -p["ts"])
     return out
 
-def naija():
+def collect(feeds):
     lists = []
-    for src, url in FEEDS:
+    for src, url in feeds:
         try:
             lists.append(rss_items(src, url)); report[src] = "ok"
         except Exception as ex:
             lists.append([]); report[src] = f"failed: {type(ex).__name__}"
     items, seen = [], set()
-    for i in range(4):  # round-robin so every source gets a slot
+    for i in range(12):  # round-robin so every source gets a slot, newest first within each
         for a in lists:
-            if i < len(a) and a[i]["u"] not in seen:
-                seen.add(a[i]["u"]); items.append(a[i])
-    return {"items": items}
+            if i < len(a):
+                key = re.sub(r"\W+", "", a[i]["t"].lower())[:60]
+                if a[i]["u"] not in seen and key not in seen:
+                    seen.add(a[i]["u"]); seen.add(key); items.append(a[i])
+    return {"items": items[:MAX_ITEMS]}
+
+def naija():
+    return collect(FEEDS)
+
+def us():
+    return collect(US_FEEDS)
 
 def sitemap(posts):
     today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
@@ -143,7 +154,7 @@ def sitemap(posts):
     strip = lambda s: re.sub(r"<lastmod>[^<]*</lastmod><priority>(1\.0|0\.[5-9])</priority></url>", "", s)
     m = re.search(r"<lastmod>([^<]+)</lastmod>", old)
     keep = m.group(1) if m else today
-    if old and strip(body(keep)) == strip(old) and "dpdns.org/community.html" in old:
+    if old and strip(body(keep)) == strip(old) and "dpdns.org/news.html" in old:
         return False
     with open(path, "w", encoding="utf-8") as f:
         f.write(body(today))
@@ -151,14 +162,14 @@ def sitemap(posts):
 
 def main():
     changed, errors = [], []
-    jobs = [("youtube.json", youtube), ("blog.json", blog), ("naija-news.json", naija)]
+    jobs = [("youtube.json", youtube), ("blog.json", blog), ("naija-news.json", naija), ("us-news.json", us)]
     posts = None
     for name, fn in jobs:
         try:
             obj = fn()
             if name == "blog.json":
                 posts = obj["posts"]
-            if name == "naija-news.json" and not obj["items"]:
+            if name.endswith("news.json") and not obj["items"]:
                 raise RuntimeError("no items from any feed")
             if write_json(name, obj):
                 changed.append(name)
