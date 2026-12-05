@@ -1,6 +1,5 @@
 #!/usr/bin/env python3
-"""Olificec Auto-Pilot: refreshes data/*.json and sitemap.xml from free public feeds.
-No API keys. Run by .github/workflows/auto-update.yml. Writes files only when content changed."""
+"""Refreshes data/*.json and sitemap.xml from public feeds. Writes files only when content changed."""
 import json, os, re, sys, html, urllib.request, xml.etree.ElementTree as ET
 from datetime import datetime, timezone
 
@@ -14,7 +13,7 @@ FEEDS = [["NotjustOk", "https://notjustok.com/feed/"], ["Tooxclusive", "https://
          ["NaijaVibes", "https://www.naijavibes.com/feed"], ["TheNET.ng", "https://www.thenet.ng/feed/"]]
 STATIC = [("/", "1.0"), ("/links.html", "0.9"), ("/search.html", "0.8"), ("/advertise.html", "0.8"),
           ("/community.html", "0.7"), ("/map.html", "0.6"), ("/embed.html", "0.5")]
-UA = {"User-Agent": "Mozilla/5.0 (compatible; OlificecAutoPilot/1.0; +https://olificec.dpdns.org)"}
+UA = {"User-Agent": "Mozilla/5.0 (compatible; OlificecBot/1.0; +https://olificec.dpdns.org)"}
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
       "media": "http://search.yahoo.com/mrss/", "content": "http://purl.org/rss/1.0/modules/content/"}
 report = {}
@@ -181,7 +180,7 @@ def main():
         pass
     status["last_update"] = status["last_check"] if changed else prev.get("last_update", "")
     # Nothing new: leave status.json alone (no commit) unless the last heartbeat is over 7 days old.
-    # The weekly heartbeat commit keeps GitHub from pausing the schedule after 60 quiet days.
+    # Weekly heartbeat keeps the schedule active.
     try:
         age = (datetime.now(timezone.utc) - datetime.strptime(prev.get("last_check", ""), "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)).days
     except Exception:
