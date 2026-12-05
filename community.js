@@ -1,4 +1,3 @@
-// Olificec Community shared module (Firebase Spark plan, no Storage: photos are compressed base64 in Firestore)
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
 import { getAuth, onAuthStateChanged, signOut } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
 import { getFirestore, doc, getDoc, setDoc, serverTimestamp, addDoc, collection } from "https://www.gstatic.com/firebasejs/10.14.1/firebase-firestore.js";
@@ -22,7 +21,6 @@ export const DEFAULT_AV = "data:image/svg+xml;utf8," + encodeURIComponent('<svg 
 export const avatar = u => (u && u.photo) ? u.photo : DEFAULT_AV;
 export const when = ts => { try { const d = ts?.toDate ? ts.toDate() : new Date(ts); return d.toLocaleString(); } catch { return ""; } };
 
-// Renders the shared header + red nav, marks the current page.
 export function chrome(active) {
   const links = [["/", "Home"], ["/community.html", "Community"], ["/profile.html", "My Profile"], ["/friends.html", "Friends"], ["/chat.html", "Chat"], ["/links.html", "Listen"], ["/privacy-community.html", "Privacy"]];
   const top = document.createElement("div");
@@ -36,7 +34,6 @@ export function chrome(active) {
   if ("serviceWorker" in navigator) navigator.serviceWorker.register("/sw.js").catch(() => {});
 }
 
-// Makes sure the signed-in user has a profile doc; returns it.
 export async function ensureProfile(user) {
   const ref = doc(db, "users", user.uid);
   const snap = await getDoc(ref);
@@ -47,7 +44,6 @@ export async function ensureProfile(user) {
   return { id: user.uid, ...data };
 }
 
-// Calls cb(user, profile) when auth state is known. If requireLogin, sends signed-out users to community.html.
 export function onUser(cb, requireLogin = false) {
   onAuthStateChanged(auth, async user => {
     const who = $("#who");
@@ -63,7 +59,6 @@ export function onUser(cb, requireLogin = false) {
   });
 }
 
-// Compress an image File to a JPEG data URL under maxBytes (default ~200 KB).
 export function compressImage(file, maxSide = 1080, maxBytes = 200 * 1024) {
   return new Promise((resolve, reject) => {
     if (!file || !/^image\//.test(file.type)) return reject(new Error("Please choose an image file."));
@@ -99,7 +94,6 @@ import { deleteUser, reauthenticateWithPopup, reauthenticateWithCredential, Emai
 
 const quiet = p => p.catch(() => {});
 
-// Block: hides them, stops requests and chats both ways, removes friendship.
 export async function blockUser(other) {
   const me = auth.currentUser?.uid; if (!me || other === me) return;
   await setDoc(doc(db, "users", me, "blocks", other), { at: serverTimestamp() });
@@ -129,11 +123,9 @@ async function deleteQuery(q) {
   return s.size;
 }
 
-// Deletes everything this member created, then the login itself.
 export async function deleteMyAccount(log = () => {}) {
   const u = auth.currentUser; if (!u) throw new Error("Not signed in");
   const me = u.uid;
-  // Re-check identity first so the final step can't fail halfway.
   try {
     if (u.providerData.some(p => p.providerId === "password")) {
       const pw = prompt("To delete your account, enter your password:");
@@ -169,12 +161,10 @@ export async function deleteMyAccount(log = () => {}) {
   log("Done. Your account and data are deleted.");
 }
 
-// Friendship doc body; u1/u2 let rules secure the "my friends" queries.
 export function friendDoc(a, b) {
   const [u1, u2] = [a, b].sort();
   return { users: [u1, u2], u1, u2, createdAt: serverTimestamp() };
 }
-// All friendship docs for the signed-in member.
 export async function myFriendships() {
   const me = auth.currentUser?.uid; if (!me) return [];
   const [a, b] = await Promise.all([

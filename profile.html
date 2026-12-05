@@ -84,7 +84,6 @@ onUser(async (u, mine) => {
     };
     draw();
   }
-  // posts by this member
   try {
     const s = await getDocs(query(collection(db, "posts"), where("uid", "==", uid)));
     const rows = s.docs.map(d => ({ id: d.id, ...d.data() })).sort((a, b) => (b.createdAt?.seconds || 0) - (a.createdAt?.seconds || 0));

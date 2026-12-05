@@ -1,5 +1,3 @@
-// Olificec service worker: serves Temi Mills' own songs (saved by the fan on community.html) from the device cache.
-// It only ever touches /music/ files hosted on this site. Nothing else is cached or downloaded.
 const SONGS = "olificec-songs-v1";
 self.addEventListener("install", () => self.skipWaiting());
 self.addEventListener("activate", e => e.waitUntil(self.clients.claim()));
@@ -12,7 +10,6 @@ self.addEventListener("fetch", event => {
     if (!hit) return fetch(event.request);
     const range = event.request.headers.get("range");
     if (!range) return hit;
-    // Audio players ask for byte ranges; slice the cached file.
     const buf = await hit.arrayBuffer();
     const m = /bytes=(\d*)-(\d*)/.exec(range) || [];
     let start = m[1] ? parseInt(m[1], 10) : 0;

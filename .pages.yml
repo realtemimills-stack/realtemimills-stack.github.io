@@ -233,6 +233,26 @@ content:
           - { name: status, label: Status (update anytime), type: text }
           - { name: link, label: Dashboard link, type: string }
 
+  - name: partner_ads
+    label: Partner Ads
+    icon: advertisement
+    type: file
+    path: data/partner-ads.json
+    fields:
+      - name: ads
+        label: "Sponsored banners (one shows at a time; switch Active off to pause)"
+        type: object
+        list: true
+        fields:
+          - { name: partner, label: Partner name, type: string, required: true }
+          - { name: image_url, label: "Banner image URL (must start with https://)", type: string }
+          - { name: image, label: "…or upload the banner picture", type: image, options: { media: images } }
+          - { name: link, label: "Partner link (must start with https://)", type: string, required: true }
+          - { name: alt, label: "Short description of the banner", type: string }
+          - { name: active, label: Active, type: boolean }
+          - { name: start, label: "Start date (optional)", type: date, default: "", options: { format: yyyy-MM-dd } }
+          - { name: end, label: "End date (optional)", type: date, default: "", options: { format: yyyy-MM-dd } }
+
 settings:
   content:
     merge: true

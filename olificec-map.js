@@ -1,4 +1,3 @@
-/* Shared Leaflet map pinned at Ikorodu, Lagos, Nigeria. OpenStreetMap tiles, no API key. No visitor location is read here. */
 (function () {
   var LAT = 6.6194, LNG = 3.5105, ADDR = "Ikorodu, Lagos, Nigeria";
   function css(h) { var l = document.createElement("link"); l.rel = "stylesheet"; l.href = h; document.head.appendChild(l); }
@@ -14,6 +13,6 @@
     document.querySelectorAll("[data-amaps]").forEach(function (a) { a.href = "https://maps.apple.com/?q=" + encodeURIComponent(ADDR) + "&ll=" + LAT + "," + LNG; });
   }
   if (window.L) return init();
-  css("https://unpkg.com/leaflet@1.9.4/dist/leaflet.css");
-  var s = document.createElement("script"); s.src = "https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"; s.onload = init; document.head.appendChild(s);
+  css("/assets/leaflet/leaflet.css");
+  var s = document.createElement("script"); s.src = "/assets/leaflet/leaflet.js"; s.onload = init; document.head.appendChild(s);
 })();

@@ -10,8 +10,7 @@
 </head>
 <body>
 <main class="c">
-  <!-- Signed out: join / login -->
-  <section class="box hide" id="authBox">
+    <section class="box hide" id="authBox">
     <h1>Join the Olificec Fan Community</h1>
     <p class="mut">Free. Share photos, make friends, chat with fans, and save Temi Mills songs offline.</p>
     <button class="btn dark" id="gBtn" style="width:100%">Continue with Google</button>
@@ -28,8 +27,7 @@
     </form>
   </section>
 
-  <!-- Signed in: composer -->
-  <section class="box hide" id="composer">
+    <section class="box hide" id="composer">
     <h2>Share a photo</h2>
     <input type="file" id="pFile" accept="image/*">
     <img id="pPrev" class="hide" style="max-width:100%;max-height:300px;display:block;margin-bottom:8px">
@@ -37,8 +35,7 @@
     <button class="btn" id="pGo">Post</button> <span class="mut" id="pMsg"></span>
   </section>
 
-  <!-- Temi Mills songs offline -->
-  <section class="box" id="songs">
+    <section class="box" id="songs">
     <h2>Temi Mills songs · save for offline</h2>
     <p class="mut">Only Temi Mills' own songs can be saved here. They stay on this device so you can play them without data.</p>
     <div id="songList"></div>
@@ -60,7 +57,6 @@ chrome("Community");
 let me = null, prof = null, blocks = new Set(), last = null, signup = false;
 const next = new URLSearchParams(location.search).get("next");
 
-// ---------- auth ----------
 function mode(s) {
   signup = s;
   $("#tLogin").className = "btn" + (s ? " ghost" : ""); $("#tSign").className = "btn" + (s ? "" : " ghost");
@@ -106,7 +102,6 @@ onUser(async (u, p) => {
   last = null; $("#feed").innerHTML = ""; loadFeed();
 });
 
-// ---------- composer ----------
 let pic = "";
 $("#pFile").onchange = async () => {
   $("#pMsg").textContent = "Compressing…";
@@ -125,7 +120,6 @@ $("#pGo").onclick = async () => {
   $("#pGo").disabled = false;
 };
 
-// ---------- feed ----------
 async function loadFeed() {
   let q = query(collection(db, "posts"), orderBy("createdAt", "desc"), limit(15));
   if (last) q = query(collection(db, "posts"), orderBy("createdAt", "desc"), startAfter(last), limit(15));
@@ -199,7 +193,6 @@ async function postEl(d) {
   return el;
 }
 
-// ---------- Temi Mills songs, offline ----------
 const SONGS = [
   { t: "Adunni", u: "/music/temi-mills-adunni.mp3" },
   { t: "Sexy Mama (feat. Sheyboy)", u: "/music/temi-mills-sexy-mama-ft-sheyboy.mp3" }

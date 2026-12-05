@@ -1,6 +1,3 @@
-/* Olificec Music headlines widget. Usage:
-   <div id="olificec-widget" data-count="6"></div>
-   <script src="https://olificec.dpdns.org/widget.js" async></script> */
 (function () {
   var el = document.getElementById("olificec-widget");
   if (!el) { el = document.createElement("div"); el.id = "olificec-widget"; (document.currentScript || document.body).insertAdjacentElement("beforebegin", el); }
