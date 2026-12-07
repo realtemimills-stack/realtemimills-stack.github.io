@@ -15,7 +15,7 @@ US_FEEDS = [["Billboard", "https://www.billboard.com/feed/"], ["Variety", "https
             ["Rolling Stone", "https://www.rollingstone.com/music/music-news/feed/"]]
 MAX_ITEMS = 30
 STATIC = [("/", "1.0"), ("/music-hub.html", "0.9"), ("/news.html", "0.9"), ("/links.html", "0.9"), ("/search.html", "0.8"), ("/advertise.html", "0.8"),
-          ("/community.html", "0.7"), ("/map.html", "0.6"), ("/embed.html", "0.5")]
+          ("/community.html", "0.7"), ("/map.html", "0.6"), ("/embed.html", "0.5"), ("/artists.html", "0.9"), ("/upload.html", "0.7"), ("/dmca.html", "0.5")]
 UA = {"User-Agent": "Mozilla/5.0 (compatible; OlificecBot/1.0; +https://olificec.dpdns.org)"}
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
       "media": "http://search.yahoo.com/mrss/", "content": "http://purl.org/rss/1.0/modules/content/"}
@@ -146,6 +146,11 @@ def sitemap(posts):
         old = ""
     def body(day):
         rows = [f"<url><loc>{SITE}{p}</loc><lastmod>{day}</lastmod><priority>{pr}</priority></url>" for p, pr in STATIC]
+        try:  # one page per song in the catalogue (built by scripts/build_catalog.py)
+            for sg in json.load(open(os.path.join(DATA, "songs.json"), encoding="utf-8")).get("songs", []):
+                rows.append(f"<url><loc>{SITE}/song/{sg['slug']}.html</loc><lastmod>{sg.get('updated', day)[:10]}</lastmod><priority>0.7</priority></url>")
+        except Exception:
+            pass
         for p in posts:
             if p.get("url") and p["url"].startswith(SITE + "/"):  # sitemap may only list this host; the blog has its own sitemap
                 rows.append(f"<url><loc>{html.escape(p['url'])}</loc><lastmod>{p['updated'][:10]}</lastmod><priority>0.6</priority></url>")
