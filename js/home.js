@@ -1,5 +1,17 @@
+/* olf-compat: tiny shims so old Android browsers (Chrome 37+, UC, KaiOS) run this file */
+(function(){if(window.NodeList&&!NodeList.prototype.forEach)NodeList.prototype.forEach=Array.prototype.forEach;
+var E=window.Element&&Element.prototype;if(E&&!E.matches)E.matches=E.msMatchesSelector||E.webkitMatchesSelector;
+if(E&&!E.closest)E.closest=function(s){var n=this;while(n&&n.nodeType===1){if(n.matches(s))return n;n=n.parentNode}return null};
+if(E&&!E.remove)E.remove=function(){if(this.parentNode)this.parentNode.removeChild(this)};
+if(!window.fetch&&window.Promise&&window.XMLHttpRequest)window.fetch=function(u){return new Promise(function(ok,no){var x=new XMLHttpRequest();x.open("GET",u,true);
+x.onload=function(){var t=x.responseText;ok({ok:x.status>=200&&x.status<300,status:x.status,json:function(){return Promise.resolve(JSON.parse(t))},text:function(){return Promise.resolve(t)}})};
+x.onerror=function(){no(new TypeError("network"))};x.send()})};})();
 /* Olificec homepage feed. Everything is same-origin JSON; the Blogger feed is only a late fallback. */
 (function () {
+if (!window.Promise || !window.fetch || !document.querySelector) { // very old browser: show the plain list instead of the live feed
+  var bb = document.getElementById("olfBasic"), fa = document.getElementById("feedA");
+  if (bb) bb.hidden = false; if (fa) { fa.style.display = "none"; } return;
+}
 var BLOG_HTTPS = false; // switches on by itself once https://www.olificec.dpdns.org has a working certificate
 function $(i) { return document.getElementById(i); }
 function esc(s) { return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) { return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]; }); }
@@ -77,7 +89,7 @@ document.addEventListener("click", function (e) {
 /* Blog posts */
 function blogItems(P) {
   return P.map(function (p) { var u = blogUrl(p.url);
-    return { t: p.title, u: u, img: p.image || "", x: p.excerpt || "", ts: iso(p.published), by: "Olificec Music", kind: "Blog", tag: (p.labels || [])[0] || "", c: u + "#comments" }; });
+    return { t: p.title, u: u, img: String(p.image || "").replace(/^https:\/\/(img\.youtube\.com|i\d?\.ytimg\.com)\/vi\/([\w-]+)\/(hq|sd|maxres)default\.jpg$/, "https://i.ytimg.com/vi/$2/mqdefault.jpg"), x: p.excerpt || "", ts: iso(p.published), by: "Olificec Music", kind: "Blog", tag: (p.labels || [])[0] || "", c: u + "#comments" }; });
 }
 function paintBlog(items) {
   FEED.blog = items; drawFeed();
@@ -99,7 +111,7 @@ get("/data/blog.json").then(function (j) { if (!j.posts || !j.posts.length) thro
 get("/data/youtube.json").then(function (j) {
   FEED.yt = (j.videos || []).slice(0, 6).map(function (v) {
     var u = /^https:\/\/(www\.)?youtube\.com\//.test(v.url) ? v.url : "https://www.youtube.com/watch?v=" + encodeURIComponent(v.id);
-    return { t: v.title, u: u, img: "https://i.ytimg.com/vi/" + encodeURIComponent(v.id) + "/hqdefault.jpg", x: "", ts: iso(v.published), by: "Temi Mills", av: "/images/temi-mills.jpg", kind: "Video", tag: "Video", c: u };
+    return { t: v.title, u: u, img: "https://i.ytimg.com/vi/" + encodeURIComponent(v.id) + "/mqdefault.jpg", x: "", ts: iso(v.published), by: "Temi Mills", av: "/images/temi-mills-144.jpg", kind: "Video", tag: "Video", c: u };
   });
   drawFeed();
 }).catch(function () {});
@@ -118,7 +130,9 @@ get("/data/site.json").then(function (d) {
   if (H && h.show && h.headline) { H.innerHTML = (okUrl(h.image) ? '<div class="post-img"><img src="' + esc(h.image) + '" alt="' + esc(h.headline) + '" width="640" height="360"></div>' : "") + '<div class="pad"><h2>' + esc(h.headline) + "</h2>" + (h.subtitle ? '<p style="margin:0 0 8px">' + md(h.subtitle) + "</p>" : "") + (h.button_text ? a(h.button_text, h.button_link) : "") + "</div>"; H.hidden = false; }
   var f = d.featured_artist || {};
   txt("olfArtH", f.heading);
-  if (f.image != null) { var im = $("olfArtImg"); if (im) { if (f.image) { im.src = f.image; im.alt = f.name || "Featured artist"; } else im.style.display = "none"; } }
+  if (f.image != null) { var im = $("olfArtImg"); if (im) {
+    if (!f.image) im.style.display = "none";
+    else if (!/\/images\/temi-mills(-400)?\.jpg$/.test(f.image)) { var srcEl = im.parentNode && im.parentNode.querySelector("source"); if (srcEl) srcEl.parentNode.removeChild(srcEl); im.src = f.image; im.alt = f.name || "Featured artist"; } } }
   if (f.name || f.text) $("olfArtP").innerHTML = (f.name ? "<b>" + esc(f.name) + "</b>" + (f.text ? " - " : "") : "") + md(f.text || "");
   if (f.buttons && f.buttons.length) $("olfArtBtns").innerHTML = f.buttons.map(function (b, i) { return a(b.label, b.link, i ? "btn g" : "btn"); }).join("");
   var sb = d.sidebar || {}, c = sb.community || {}, sh = sb.share || {}, ad = sb.advertise || {};
@@ -163,6 +177,19 @@ get("/data/site.json").then(function (d) {
   }).catch(function () { $("around").style.display = "none"; });
 })();
 
+/* Install the Olificec app (PWA) */
+(function () {
+  var btn = $("olfInstall"), tip = $("olfIos"), deferred = null; if (!btn) return;
+  var standalone = (window.matchMedia && window.matchMedia("(display-mode: standalone)").matches) || navigator.standalone;
+  if (standalone) return;
+  window.addEventListener("beforeinstallprompt", function (e) { e.preventDefault(); deferred = e; btn.hidden = false; });
+  if (/iphone|ipad|ipod/i.test(navigator.userAgent)) btn.hidden = false;
+  btn.addEventListener("click", function () {
+    if (deferred) { deferred.prompt(); var c = deferred.userChoice; deferred = null; if (c && c.then) c.then(function () { btn.hidden = true; }); return; }
+    if (tip) tip.hidden = !tip.hidden;
+  });
+  window.addEventListener("appinstalled", function () { btn.hidden = true; if (tip) tip.hidden = true; });
+})();
 /* Blog host HTTPS probe: when the blog's certificate works, every post link upgrades to https */
 (function () { var im = new Image(); im.onload = function () { if (BLOG_HTTPS) return; BLOG_HTTPS = true;
   document.querySelectorAll('a[href^="http://www.olificec.dpdns.org/"]').forEach(function (a) { a.href = a.getAttribute("href").replace(/^http:/, "https:"); });
