@@ -1,0 +1,426 @@
+{
+ "_note": "Hand-picked catalogue. YouTube entries use the rights holder's official video. Artist uploads and curator picks from admin.html are merged in from Firestore by scripts/build_catalog.py.",
+ "songs": [
+  {
+   "artist": "Temi Mills",
+   "title": "Adunni",
+   "genre": "Afrobeats",
+   "region": "Naija",
+   "kind": "audio",
+   "src": "/music/temi-mills-adunni.mp3",
+   "cover": "/images/adunni-cover.jpg",
+   "desc": "Temi Mills' love song from Ikorodu, Lagos. Stream it free or download the MP3, straight from Olificec Music Entertainment.",
+   "download": "/music/temi-mills-adunni.mp3",
+   "origin": "olificec",
+   "featured": true,
+   "promote": true,
+   "rank": 1,
+   "links": {
+    "Audiomack": "https://audiomack.com/temimillsofficial/song/adunni",
+    "SoundCloud": "https://soundcloud.com/temi-mills",
+    "YouTube": "https://www.youtube.com/@temimillsmusic",
+    "Bandcamp": "https://temimillsmusic.bandcamp.com/"
+   }
+  },
+  {
+   "artist": "Temi Mills",
+   "title": "Sexy Mama (feat. Sheyboy)",
+   "genre": "Afrobeats",
+   "region": "Naija",
+   "kind": "audio",
+   "src": "/music/temi-mills-sexy-mama-ft-sheyboy.mp3",
+   "cover": "/images/temi-mills-400.jpg",
+   "desc": "Temi Mills links up with Sheyboy on this Afrobeats jam. Stream it free or download the MP3 from Olificec.",
+   "download": "/music/temi-mills-sexy-mama-ft-sheyboy.mp3",
+   "origin": "olificec",
+   "featured": true,
+   "promote": true,
+   "rank": 2,
+   "links": {
+    "Bandcamp": "https://temimillsmusic.bandcamp.com/",
+    "SoundCloud": "https://soundcloud.com/temi-mills",
+    "YouTube": "https://www.youtube.com/@temimillsmusic"
+   }
+  },
+  {
+   "artist": "Wizkid",
+   "title": "Kese (Dance)",
+   "genre": "Afrobeats",
+   "region": "Naija",
+   "kind": "youtube",
+   "src": "HLnf2Hz7uNQ",
+   "channel": "WizkidVEVO",
+   "cover": "https://i.ytimg.com/vi/HLnf2Hz7uNQ/hqdefault.jpg",
+   "desc": "A smooth, dance-floor Afrobeats groove from Starboy himself.",
+   "download": "",
+   "origin": "curated",
+   "featured": false,
+   "promote": true,
+   "rank": 3,
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=HLnf2Hz7uNQ"
+   }
+  },
+  {
+   "artist": "Davido",
+   "title": "With You (feat. Omah Lay)",
+   "genre": "Afrobeats",
+   "region": "Naija",
+   "kind": "youtube",
+   "src": "XCjU9qbfv1U",
+   "channel": "DavidoVEVO",
+   "cover": "https://i.ytimg.com/vi/XCjU9qbfv1U/hqdefault.jpg",
+   "desc": "Davido and Omah Lay trade soft, sweet verses on this love song.",
+   "download": "",
+   "origin": "curated",
+   "featured": false,
+   "promote": true,
+   "rank": 4,
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=XCjU9qbfv1U"
+   }
+  },
+  {
+   "artist": "Asake & Travis Scott",
+   "title": "Active",
+   "genre": "Afrobeats",
+   "region": "Naija",
+   "kind": "youtube",
+   "src": "JRF_sdTXpGw",
+   "channel": "AsakeVEVO",
+   "cover": "https://i.ytimg.com/vi/JRF_sdTXpGw/hqdefault.jpg",
+   "desc": "Asake's Lagos street energy meets Travis Scott on one track.",
+   "download": "",
+   "origin": "curated",
+   "featured": false,
+   "promote": true,
+   "rank": 5,
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=JRF_sdTXpGw"
+   }
+  },
+  {
+   "artist": "Burna Boy",
+   "title": "Higher",
+   "genre": "Afrobeats",
+   "region": "Naija",
+   "kind": "youtube",
+   "src": "eKzmRnetw-c",
+   "channel": "Burna Boy",
+   "cover": "https://i.ytimg.com/vi/eKzmRnetw-c/hqdefault.jpg",
+   "desc": "An uplifting, reflective record from the African Giant.",
+   "download": "",
+   "origin": "curated",
+   "featured": false,
+   "promote": true,
+   "rank": 6,
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=eKzmRnetw-c"
+   }
+  },
+  {
+   "artist": "Tems",
+   "title": "Love Me JeJe",
+   "genre": "R&B",
+   "region": "Naija",
+   "kind": "youtube",
+   "src": "Y_NTooezadU",
+   "channel": "TemsVEVO",
+   "cover": "https://i.ytimg.com/vi/Y_NTooezadU/hqdefault.jpg",
+   "desc": "Tems turns a classic Naija love tune into a gentle modern ballad.",
+   "download": "",
+   "origin": "curated",
+   "featured": false,
+   "promote": true,
+   "rank": 7,
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=Y_NTooezadU"
+   }
+  },
+  {
+   "artist": "Rema",
+   "title": "Baby (Is It a Crime)",
+   "genre": "Afrobeats",
+   "region": "Naija",
+   "kind": "youtube",
+   "src": "MsZhYgo9MoA",
+   "channel": "Rema",
+   "cover": "https://i.ytimg.com/vi/MsZhYgo9MoA/hqdefault.jpg",
+   "desc": "Rema's moody, melodic Afrorave take on a timeless question.",
+   "download": "",
+   "origin": "curated",
+   "featured": false,
+   "promote": true,
+   "rank": 8,
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=MsZhYgo9MoA"
+   }
+  },
+  {
+   "artist": "Shallipopi",
+   "title": "Laho",
+   "genre": "Street-hop",
+   "region": "Naija",
+   "kind": "youtube",
+   "src": "qARrn7G067w",
+   "channel": "ShallipopiVEVO",
+   "cover": "https://i.ytimg.com/vi/qARrn7G067w/hqdefault.jpg",
+   "desc": "Benin City street-hop with the catchy Shallipopi flow.",
+   "download": "",
+   "origin": "curated",
+   "featured": false,
+   "promote": true,
+   "rank": 9,
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=qARrn7G067w"
+   }
+  },
+  {
+   "artist": "Fido",
+   "title": "Joy Is Coming",
+   "genre": "Afropop",
+   "region": "Naija",
+   "kind": "youtube",
+   "src": "GZD53_7aFCs",
+   "channel": "FidoMusicVEVO",
+   "cover": "https://i.ytimg.com/vi/GZD53_7aFCs/hqdefault.jpg",
+   "desc": "A feel-good, hopeful anthem that took over Naija streets and TikTok.",
+   "download": "",
+   "origin": "curated",
+   "featured": false,
+   "promote": true,
+   "rank": 10,
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=GZD53_7aFCs"
+   }
+  },
+  {
+   "artist": "Ayra Starr",
+   "title": "Commas",
+   "genre": "Afropop",
+   "region": "Naija",
+   "kind": "youtube",
+   "src": "EhyzYPSHRQU",
+   "channel": "Ayra Starr",
+   "cover": "https://i.ytimg.com/vi/EhyzYPSHRQU/hqdefault.jpg",
+   "desc": "Ayra Starr's bright, confident hit about counting blessings. Official lyric video.",
+   "download": "",
+   "origin": "curated",
+   "featured": false,
+   "promote": false,
+   "rank": 11,
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=EhyzYPSHRQU"
+   }
+  },
+  {
+   "artist": "Omah Lay",
+   "title": "Moving",
+   "genre": "Afrobeats",
+   "region": "Naija",
+   "kind": "youtube",
+   "src": "dulzKNE0Yww",
+   "channel": "Omah Lay",
+   "cover": "https://i.ytimg.com/vi/dulzKNE0Yww/hqdefault.jpg",
+   "desc": "Omah Lay's soulful, easy-going sound on a song about moving forward.",
+   "download": "",
+   "origin": "curated",
+   "featured": false,
+   "promote": false,
+   "rank": 12,
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=dulzKNE0Yww"
+   }
+  },
+  {
+   "artist": "Tyla",
+   "title": "PUSH 2 START",
+   "genre": "Amapiano",
+   "region": "Africa",
+   "kind": "youtube",
+   "src": "uLK2r3sG4lE",
+   "channel": "TylaVEVO",
+   "cover": "https://i.ytimg.com/vi/uLK2r3sG4lE/hqdefault.jpg",
+   "desc": "South Africa's Tyla blends amapiano and pop on this smooth hit.",
+   "download": "",
+   "origin": "curated",
+   "featured": false,
+   "promote": false,
+   "rank": 13,
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=uLK2r3sG4lE"
+   }
+  },
+  {
+   "artist": "Kendrick Lamar",
+   "title": "Not Like Us",
+   "genre": "Hip-Hop",
+   "region": "USA",
+   "kind": "youtube",
+   "src": "H58vbez_m4E",
+   "channel": "KendrickLamarVEVO",
+   "cover": "https://i.ytimg.com/vi/H58vbez_m4E/hqdefault.jpg",
+   "desc": "The West Coast anthem that ruled charts and stadiums.",
+   "download": "",
+   "origin": "curated",
+   "featured": false,
+   "promote": true,
+   "rank": 14,
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=H58vbez_m4E"
+   }
+  },
+  {
+   "artist": "Kendrick Lamar & SZA",
+   "title": "luther",
+   "genre": "R&B",
+   "region": "USA",
+   "kind": "youtube",
+   "src": "sNY_2TEmzho",
+   "channel": "KendrickLamarVEVO",
+   "cover": "https://i.ytimg.com/vi/sNY_2TEmzho/hqdefault.jpg",
+   "desc": "A warm, dreamy duet from Kendrick Lamar and SZA.",
+   "download": "",
+   "origin": "curated",
+   "featured": false,
+   "promote": false,
+   "rank": 15,
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=sNY_2TEmzho"
+   }
+  },
+  {
+   "artist": "Lady Gaga & Bruno Mars",
+   "title": "Die With A Smile",
+   "genre": "Pop",
+   "region": "USA",
+   "kind": "youtube",
+   "src": "kPa7bsKwL-c",
+   "channel": "LadyGagaVEVO",
+   "cover": "https://i.ytimg.com/vi/kPa7bsKwL-c/hqdefault.jpg",
+   "desc": "Two superstars, one big love ballad.",
+   "download": "",
+   "origin": "curated",
+   "featured": false,
+   "promote": true,
+   "rank": 16,
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=kPa7bsKwL-c"
+   }
+  },
+  {
+   "artist": "Billie Eilish",
+   "title": "BIRDS OF A FEATHER",
+   "genre": "Pop",
+   "region": "USA",
+   "kind": "youtube",
+   "src": "V9PVRfjEBTI",
+   "channel": "BillieEilishVEVO",
+   "cover": "https://i.ytimg.com/vi/V9PVRfjEBTI/hqdefault.jpg",
+   "desc": "Billie Eilish's sweet, soaring love song.",
+   "download": "",
+   "origin": "curated",
+   "featured": false,
+   "promote": true,
+   "rank": 17,
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=V9PVRfjEBTI"
+   }
+  },
+  {
+   "artist": "Sabrina Carpenter",
+   "title": "Manchild",
+   "genre": "Pop",
+   "region": "USA",
+   "kind": "youtube",
+   "src": "aSugSGCC12I",
+   "channel": "SabrinaCarpenterVEVO",
+   "cover": "https://i.ytimg.com/vi/aSugSGCC12I/hqdefault.jpg",
+   "desc": "Sabrina Carpenter's cheeky, country-tinged pop hit.",
+   "download": "",
+   "origin": "curated",
+   "featured": false,
+   "promote": false,
+   "rank": 18,
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=aSugSGCC12I"
+   }
+  },
+  {
+   "artist": "Taylor Swift",
+   "title": "The Fate of Ophelia",
+   "genre": "Pop",
+   "region": "USA",
+   "kind": "youtube",
+   "src": "ko70cExuzZM",
+   "channel": "Taylor Swift",
+   "cover": "https://i.ytimg.com/vi/ko70cExuzZM/hqdefault.jpg",
+   "desc": "Taylor Swift's dramatic, storytelling pop single.",
+   "download": "",
+   "origin": "curated",
+   "featured": false,
+   "promote": false,
+   "rank": 19,
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=ko70cExuzZM"
+   }
+  },
+  {
+   "artist": "Alex Warren",
+   "title": "Ordinary",
+   "genre": "Pop",
+   "region": "USA",
+   "kind": "youtube",
+   "src": "u2ah9tWTkmk",
+   "channel": "Alex Warren",
+   "cover": "https://i.ytimg.com/vi/u2ah9tWTkmk/hqdefault.jpg",
+   "desc": "A big, heartfelt pop-gospel love song.",
+   "download": "",
+   "origin": "curated",
+   "featured": false,
+   "promote": false,
+   "rank": 20,
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=u2ah9tWTkmk"
+   }
+  },
+  {
+   "artist": "Doechii",
+   "title": "Anxiety",
+   "genre": "Hip-Hop",
+   "region": "USA",
+   "kind": "youtube",
+   "src": "riCP9x31Kuk",
+   "channel": "IamdoechiiVEVO",
+   "cover": "https://i.ytimg.com/vi/riCP9x31Kuk/hqdefault.jpg",
+   "desc": "Doechii's viral rap hit built on a famous sample.",
+   "download": "",
+   "origin": "curated",
+   "featured": false,
+   "promote": false,
+   "rank": 21,
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=riCP9x31Kuk"
+   }
+  },
+  {
+   "artist": "Chappell Roan",
+   "title": "Pink Pony Club",
+   "genre": "Pop",
+   "region": "USA",
+   "kind": "youtube",
+   "src": "GR3Liudev18",
+   "channel": "ChappellRoanVEVO",
+   "cover": "https://i.ytimg.com/vi/GR3Liudev18/hqdefault.jpg",
+   "desc": "Chappell Roan's glittering pop anthem about chasing your dream.",
+   "download": "",
+   "origin": "curated",
+   "featured": false,
+   "promote": false,
+   "rank": 22,
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=GR3Liudev18"
+   }
+  }
+ ]
+}

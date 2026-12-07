@@ -1,0 +1,26 @@
+{
+ "_note": "One setting for paid ads: price in naira and how many days the ad runs. Temi's own ads from admin.html are free.",
+ "currency": "NGN",
+ "symbol": "₦",
+ "price": 13000,
+ "days": 60,
+ "duration_label": "2 months",
+ "placements": [
+  {
+   "id": "home",
+   "label": "Homepage"
+  },
+  {
+   "id": "artists",
+   "label": "Artists page"
+  },
+  {
+   "id": "songs",
+   "label": "Song pages"
+  },
+  {
+   "id": "site",
+   "label": "Whole site (all of the above)"
+  }
+ ]
+}
