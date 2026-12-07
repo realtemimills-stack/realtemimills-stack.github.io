@@ -2,6 +2,60 @@
  "items": [
   {
    "s": "Billboard",
+   "t": "Fans Choose Lana Del Rey’s ‘Calico Christmas’ as This Week’s Favorite New Music",
+   "u": "https://www.billboard.com/music/music-news/lana-del-rey-calico-christmas-best-new-music-poll-results-1236396649/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/P108F0HG.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "Her cozy holiday single brought in 80% of the vote.",
+   "ts": 1796614173,
+   "d": "Mon Dec 07 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Variety Scores 13 First-Place Wins at the 19th Annual National Arts and Entertainment Journalism Awards",
+   "u": "https://variety.com/2026/biz/news/variety-13-wins-national-arts-entertainment-journalism-1236967393/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-8-1.jpg",
+   "x": "Variety landed 13 first-place wins at the 19th annual National Arts and Entertainment Journalism Awards, handed out by the Los Angeles…",
+   "ts": 1796620964,
+   "d": "Mon Dec 07 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "See Al Jardine and the Pet Sounds Band Perform Live for First Time Since Mike Love’s Death",
+   "u": "https://www.rollingstone.com/music/music-news/al-jardine-live-first-time-mike-love-died-1235670603/",
+   "i": "",
+   "x": "\"Nobody’s called me about reforming the Beach Boys,\" Jardine recently told Variety . \"My band membership is superb, and I would like to…",
+   "ts": 1796580810,
+   "d": "Sun Dec 06 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Jeanne Pruett, ‘Satin Sheets’ Singer & Longtime Grand Ole Opry Member, Dies at 91",
+   "u": "https://www.billboard.com/music/country/jeanne-pruett-death-1236396595/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/08/dolly-parton-1974-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "Pruett's country music career launched a No. 1 on Billboard 's country songs chart in 1973.",
+   "ts": 1796610614,
+   "d": "Mon Dec 07 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Los Javis on Inspiring a ‘New Generation’ of Spanish Filmmakers and ‘La Bola Negra’ Star Guitarricadelafuente on His Viral ‘La Nieve’ Performance: ‘Naked With the Arrows — Simple and Chic’",
+   "u": "https://variety.com/2026/film/columns/los-javis-spain-la-bola-negra-guitarricadelafuente-viral-la-nieve-naked-arrows-1236967374/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/GQ-Men-Of-The-Year-Party-2026-Arrivals-SAG-AFTRA-Foundation-Conversations-La-Bola-Negra-1000.jpg",
+   "x": "It’s just three days before the Golden Globes nominations are to be announced on Dec. 7. “La Bola Negra” co-director Javier Calvo…",
+   "ts": 1796615075,
+   "d": "Mon Dec 07 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Hear Bob Dylan Perform ‘I Don’t Believe You’ For First Time Since 2013",
+   "u": "https://www.rollingstone.com/music/music-news/bob-dylan-i-dont-believe-you-2013-1235670581/",
+   "i": "",
+   "x": "Playing his first shows at London's Royal Festival Hall since 1964, Dylan went back to that time period on Saturday by resurrecting an…",
+   "ts": 1796572155,
+   "d": "Sun Dec 06 2026"
+  },
+  {
+   "s": "Billboard",
    "t": "Taylor Swift Reveals the Moment She Knew What ‘I Knew It, I Knew You’ Would Be About",
    "u": "https://www.billboard.com/music/country/taylor-swif-i-knew-it-i-knew-you-song-meaning-toy-story-5-1236396529/",
    "i": "https://www.billboard.com/wp-content/uploads/2026/12/P108Z8FX-e1796242614935.jpg?w=237&#038;h=147&#038;crop=1",
@@ -20,11 +74,11 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "See Al Jardine and the Pet Sounds Band Perform Live for First Time Since Mike Love’s Death",
-   "u": "https://www.rollingstone.com/music/music-news/al-jardine-live-first-time-mike-love-died-1235670603/",
+   "t": "La Monte Young, Avant Garde Pioneer of Minimalism, Dead at 91",
+   "u": "https://www.rollingstone.com/music/music-news/la-monte-young-dead-obituary-1235500155/",
    "i": "",
-   "x": "\"Nobody’s called me about reforming the Beach Boys,\" Jardine recently told Variety . \"My band membership is superb, and I would like to…",
-   "ts": 1796580810,
+   "x": "Musician's droning compositions profoundly shaped the sound of the latter half of the 20th century",
+   "ts": 1796565786,
    "d": "Sun Dec 06 2026"
   },
   {
@@ -47,11 +101,11 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Hear Bob Dylan Perform ‘I Don’t Believe You’ For First Time Since 2013",
-   "u": "https://www.rollingstone.com/music/music-news/bob-dylan-i-dont-believe-you-2013-1235670581/",
+   "t": "‘SNL’: Watch Don Toliver Perform ‘E85,’ Medley from New Album, ‘Nitrous’",
+   "u": "https://www.rollingstone.com/music/music-news/snl-watch-don-toliver-perform-vogue-e85-nitrous-1235670460/",
    "i": "",
-   "x": "Playing his first shows at London's Royal Festival Hall since 1964, Dylan went back to that time period on Saturday by resurrecting an…",
-   "ts": 1796572155,
+   "x": "The rapper debuts on SNL a day after the release of Nitrous",
+   "ts": 1796544227,
    "d": "Sun Dec 06 2026"
   },
   {
@@ -74,12 +128,12 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "La Monte Young, Avant Garde Pioneer of Minimalism, Dead at 91",
-   "u": "https://www.rollingstone.com/music/music-news/la-monte-young-dead-obituary-1235500155/",
+   "t": "Federal Judge Allows for Kennedy Center to Begin Two-Year Renovation",
+   "u": "https://www.rollingstone.com/music/music-news/federal-judge-allows-kennedy-center-two-year-renovation-1235670467/",
    "i": "",
-   "x": "Musician's droning compositions profoundly shaped the sound of the latter half of the 20th century",
-   "ts": 1796565786,
-   "d": "Sun Dec 06 2026"
+   "x": "However, Trump hints that work won't begin on $257 million renovation until he is \"given recognition\" at performing arts center",
+   "ts": 1796488473,
+   "d": "Sat Dec 05 2026"
   },
   {
    "s": "Billboard",
@@ -101,12 +155,12 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "‘SNL’: Watch Don Toliver Perform ‘E85,’ Medley from New Album, ‘Nitrous’",
-   "u": "https://www.rollingstone.com/music/music-news/snl-watch-don-toliver-perform-vogue-e85-nitrous-1235670460/",
+   "t": "Paris Jackson Wins $1 Million in Legal Fees Amid Battle With Estate Lawyers",
+   "u": "https://www.rollingstone.com/music/music-news/paris-jackson-wins-1-million-legal-fees-estate-1235670446/",
    "i": "",
-   "x": "The rapper debuts on SNL a day after the release of Nitrous",
-   "ts": 1796544227,
-   "d": "Sun Dec 06 2026"
+   "x": "Paris previously accused the estate of mismanaging funds",
+   "ts": 1796455050,
+   "d": "Sat Dec 05 2026"
   },
   {
    "s": "Billboard",
@@ -128,11 +182,11 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Federal Judge Allows for Kennedy Center to Begin Two-Year Renovation",
-   "u": "https://www.rollingstone.com/music/music-news/federal-judge-allows-kennedy-center-two-year-renovation-1235670467/",
+   "t": "Trump Pardons Anuel AA for Gun Possession Charge That Landed Rapper in Jail for 30 Months",
+   "u": "https://www.rollingstone.com/music/music-news/trump-pardons-anuel-aa-gun-possession-charge-1235670431/",
    "i": "",
-   "x": "However, Trump hints that work won't begin on $257 million renovation until he is \"given recognition\" at performing arts center",
-   "ts": 1796488473,
+   "x": "The Puerto Rican artist previously appeared at a rally for Trump and supported his run for a second term",
+   "ts": 1796436079,
    "d": "Sat Dec 05 2026"
   },
   {
@@ -155,12 +209,12 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Paris Jackson Wins $1 Million in Legal Fees Amid Battle With Estate Lawyers",
-   "u": "https://www.rollingstone.com/music/music-news/paris-jackson-wins-1-million-legal-fees-estate-1235670446/",
+   "t": "Trump Posthumously Pardons Billie Holiday for Drug Conviction Nearly 70 Years After Singer’s Death",
+   "u": "https://www.rollingstone.com/music/music-news/trump-pardons-billie-holiday-posthumously-1235670412/",
    "i": "",
-   "x": "Paris previously accused the estate of mismanaging funds",
-   "ts": 1796455050,
-   "d": "Sat Dec 05 2026"
+   "x": "Holiday was performing in Philadelphia in 1947 when federal authorities burst through her hotel room in a raid",
+   "ts": 1796427231,
+   "d": "Fri Dec 04 2026"
   },
   {
    "s": "Billboard",
@@ -182,12 +236,12 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Trump Pardons Anuel AA for Gun Possession Charge That Landed Rapper in Jail for 30 Months",
-   "u": "https://www.rollingstone.com/music/music-news/trump-pardons-anuel-aa-gun-possession-charge-1235670431/",
+   "t": "Bad Bunny Wins Again, Judge Upholds Ruling to Gut Lawsuit Targeting Reggaeton Songs",
+   "u": "https://www.rollingstone.com/music/music-news/bad-bunny-drake-daddy-yankee-fish-market-reggaeton-ruling-1235670265/",
    "i": "",
-   "x": "The Puerto Rican artist previously appeared at a rally for Trump and supported his run for a second term",
-   "ts": 1796436079,
-   "d": "Sat Dec 05 2026"
+   "x": "\"We're just very relieved the judge saw it our way,\" Bad Bunny's lawyer Kenneth D. Freundlich told Rolling Stone as he left the hearing…",
+   "ts": 1796422295,
+   "d": "Fri Dec 04 2026"
   },
   {
    "s": "Billboard",
@@ -209,60 +263,6 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Trump Posthumously Pardons Billie Holiday for Drug Conviction Nearly 70 Years After Singer’s Death",
-   "u": "https://www.rollingstone.com/music/music-news/trump-pardons-billie-holiday-posthumously-1235670412/",
-   "i": "",
-   "x": "Holiday was performing in Philadelphia in 1947 when federal authorities burst through her hotel room in a raid",
-   "ts": 1796427231,
-   "d": "Fri Dec 04 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Don Toliver Makes ‘Saturday Night Live’ Debut Following Release of ‘NITROUS’",
-   "u": "https://www.billboard.com/music/rb-hip-hop/don-toliver-snl-debut-performance-nitrous-1236396307/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/amanda-seyfried-snl-monologue-2026-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "The Houston star hit Studio 8H one day after releasing his sixth album.",
-   "ts": 1796540754,
-   "d": "Sun Dec 06 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Justin Bieber Honors Andrew Watt During Surprise Appearance at Variety’s Hitmakers 2026: ‘I Wanted to Do Something From the Heart’",
-   "u": "https://variety.com/2026/music/news/justin-bieber-surprise-variety-hitmakers-2026-andrew-watt-1236965998/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/KF2_1615.jpg",
-   "x": "Justin Bieber made a surprise appearance at Variety’s Hitmakers 2026 brunch in Los Angeles on Saturday afternoon, introducing musician…",
-   "ts": 1796506420,
-   "d": "Sat Dec 05 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Bad Bunny Wins Again, Judge Upholds Ruling to Gut Lawsuit Targeting Reggaeton Songs",
-   "u": "https://www.rollingstone.com/music/music-news/bad-bunny-drake-daddy-yankee-fish-market-reggaeton-ruling-1235670265/",
-   "i": "",
-   "x": "\"We're just very relieved the judge saw it our way,\" Bad Bunny's lawyer Kenneth D. Freundlich told Rolling Stone as he left the hearing…",
-   "ts": 1796422295,
-   "d": "Fri Dec 04 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Amanda Seyfried & Don Toliver on ‘SNL’: Here’s Where to Watch ‘Saturday Night Live’ Online for Free",
-   "u": "https://www.billboard.com/culture/product-recommendations/watch-snl-2026-amanda-seyfried-don-toliver-live-online-free-1236394251/",
-   "i": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&#038;h=512&#038;crop=1",
-   "x": "Livestream the actress hosting and rapper/singer performing on Dec. 5 — watch live online for free.",
-   "ts": 1796518800,
-   "d": "Sun Dec 06 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Taylor Swift, Lady Gaga, Phoebe Bridgers Boost Oscar’s Original Song Category",
-   "u": "https://variety.com/2026/artisans/news/taylor-swift-oscars-original-song-category-1236966263/",
-   "i": "https://variety.com/wp-content/uploads/2026/06/KM_11391_4iCFveQX.jpg",
-   "x": "Veteran observers of the film-music business say this year’s crop of original songs is surprisingly thin. Oscar’s shortlist, to be…",
-   "ts": 1796498400,
-   "d": "Sat Dec 05 2026"
-  },
-  {
-   "s": "Rolling Stone",
    "t": "Johnny Cash Estate Settles Lawsuit With Coca-Cola Over Soundalike Ad",
    "u": "https://www.rollingstone.com/music/music-news/johnny-cash-estate-settles-coca-cola-lawsuit-soundalike-ad-1235670299/",
    "i": "",
@@ -271,5 +271,5 @@
    "d": "Fri Dec 04 2026"
   }
  ],
- "generated_at": "2026-12-07T01:22:09Z"
+ "generated_at": "2026-12-07T07:44:07Z"
 }
