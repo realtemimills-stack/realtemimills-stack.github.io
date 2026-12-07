@@ -252,6 +252,17 @@ content:
           - { name: active, label: Active, type: boolean }
           - { name: start, label: "Start date (optional)", type: date, default: "", options: { format: yyyy-MM-dd } }
           - { name: end, label: "End date (optional)", type: date, default: "", options: { format: yyyy-MM-dd } }
+          - { name: placement, label: "Where it shows: home, artists, songs or site (empty = site)", type: string }
+
+  - name: adprices
+    label: Ad price
+    icon: coins
+    type: file
+    path: data/ad-prices.json
+    fields:
+      - { name: price, label: "Price in naira (₦) for one ad", type: number, required: true }
+      - { name: days, label: "How many days the ad runs after it is marked paid", type: number, required: true }
+      - { name: duration_label, label: "Duration in words (shown to advertisers, e.g. 2 months)", type: string, required: true }
 
   - name: charts
     label: Olificec Hot 10 (Music Hub chart)

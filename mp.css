@@ -1,0 +1,86 @@
+/* Olificec music platform: artists, song pages, upload, play. Mobile-first, system fonts, no downloads. */
+.small{font-size:12px}
+.free{margin:8px 0;padding:10px 12px;border-radius:10px;background:#fde8e9;color:#7a0f13;font-weight:600;font-size:14px}
+.free a{color:#d71920;text-decoration:underline}
+.bc{font-size:13px;color:#65676b;margin:0 0 8px}.bc a{color:#d71920}
+.bdg{display:inline-block;font-size:11px;font-weight:800;letter-spacing:.3px;text-transform:uppercase;padding:2px 7px;border-radius:999px;background:#d71920;color:#fff;margin:2px 4px 0 0}
+.bdg.o{background:#141414}.bdg.d{background:#0a7d32}.bdg.g{background:#f0f2f5;color:#4b4f56}
+/* song cards */
+.sl{display:grid;gap:8px;grid-template-columns:minmax(0,1fr)}
+.sc{display:flex;gap:10px;align-items:center;min-width:0;padding:8px;border:1px solid #e4e6eb;border-radius:12px;background:#fff;min-height:82px}
+.sc:hover{border-color:#d71920}
+.sc .cv{flex:none;width:64px;height:64px;border-radius:10px;overflow:hidden;background:#e4e6eb}
+.sc img,.pc img,.ft img{object-fit:cover;display:block;background:#e4e6eb}
+.sc img{width:64px;height:64px}
+.sc .tx{flex:1;min-width:0}
+.sc b,.pc b{display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;line-height:1.25}
+.sc small,.pc small{display:block;color:#65676b;font-size:13px;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.tp{flex:none;background:#d71920;color:#fff;font-weight:800;font-size:12px;border-radius:999px;padding:7px 10px;white-space:nowrap}
+@media(max-width:400px){.sc{gap:8px;padding:7px}.sc .tp{font-size:11px;padding:6px 8px}}
+.ph{display:flex;align-items:center;justify-content:center;text-align:center;background:linear-gradient(135deg,#fff 0,#f0f2f5 100%);border:2px solid #d71920;border-radius:10px;color:#141414;font-weight:800;font-size:11px;line-height:1.15;padding:4px;overflow:hidden;box-sizing:border-box;max-width:100%}
+.ph i{font-style:normal;display:-webkit-box;-webkit-line-clamp:3;-webkit-box-orient:vertical;overflow:hidden}
+/* trending */
+.tr{list-style:none;margin:0;padding:0;display:grid;gap:8px;grid-template-columns:minmax(0,1fr)}
+.tr li{display:flex;align-items:center;gap:6px;min-width:0}.tr .n{width:24px;flex:none;text-align:center;font-weight:900;color:#d71920;font-size:18px}.tr .sc{flex:1;min-width:0}
+/* featured Temi */
+.ft{display:flex;gap:12px;align-items:flex-start;padding:10px 0;border-top:1px solid #e4e6eb}.ft:first-of-type{border-top:0}
+.ft img{width:72px;height:72px;border-radius:10px;flex:none}.ft .tx{flex:1;min-width:0}.ft small{display:block;color:#65676b}
+.ft audio{width:100%;margin:6px 0;height:40px}
+/* search */
+.srch{display:flex;gap:8px;margin:10px 0 6px}
+.srch input,.srch select{height:42px;border:1px solid #ccd0d5;border-radius:999px;padding:0 14px;font:inherit;background:#fff;min-width:0}
+.srch input{flex:1}.srch select{flex:none;max-width:42%}
+#ar .chip{border:0;cursor:pointer;font:inherit;font-weight:700}#ar .chip.on{background:#d71920;color:#fff}
+.az{display:flex;flex-wrap:wrap;gap:6px}.az a{padding:6px 10px;border-radius:999px;background:#f0f2f5;font-size:13px;font-weight:600}
+/* homepage promoted */
+.promo h2 a{float:right;font-size:13px;color:#d71920}
+.pcs{display:flex;gap:10px;overflow-x:auto;scroll-snap-type:x mandatory;padding-bottom:4px;-webkit-overflow-scrolling:touch}
+.pc{flex:none;width:132px;scroll-snap-align:start}
+.pc .cv{position:relative;display:block;width:132px;height:132px;border-radius:12px;overflow:hidden;background:#e4e6eb}
+.pc img,.pc .ph{width:132px!important;height:132px!important}
+.pc .bdg{position:absolute;left:6px;top:4px}
+.pc b{margin-top:6px;font-size:14px}.pc .tp{display:inline-block;margin-top:6px}
+/* Olificec frame around the official player (the player itself is not changed) */
+.ofr{margin:12px 0;border:2px solid #d71920;border-radius:16px;overflow:hidden;background:#fff}
+.ofr-h{display:flex;align-items:center;justify-content:space-between;gap:8px;padding:8px 10px;border-bottom:1px solid #f3c6c8}
+.ofr-h img{display:block;height:36px;width:120px}
+.ofr-p{font-size:12px;font-weight:800;color:#d71920;text-transform:uppercase;letter-spacing:.4px;display:flex;align-items:center;gap:6px;white-space:nowrap}
+.ofr-p i{width:8px;height:8px;border-radius:50%;background:#d71920}
+.ofr-b{background:#141414;position:relative}
+.ofr-f{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;padding:7px 10px;font-size:12px;color:#65676b;border-top:1px solid #f3c6c8}
+.ofr-f a{color:#d71920;font-weight:800}
+.ofr-b audio{display:block;width:100%;background:#fff}
+.ofr-b .pcov{display:block;width:100%;max-width:300px;height:auto;margin:auto;aspect-ratio:1}
+.fac{display:block;position:relative;width:100%;border:0;padding:0;margin:0;background:#141414;cursor:pointer;color:#fff;font:inherit;min-height:160px}
+.fac img,.fac .ph{display:block;width:100%;height:auto;max-height:360px;object-fit:cover;opacity:.92}
+.fac:not(.v) img,.fac:not(.v) .ph{max-width:300px;margin:auto;aspect-ratio:1;height:auto!important;width:100%!important}
+.fac.v img{aspect-ratio:16/9;object-fit:cover}
+.fac .pl{position:absolute;left:50%;top:50%;width:68px;height:68px;margin:-46px 0 0 -34px;border-radius:50%;background:#d71920;box-shadow:0 4px 18px rgba(0,0,0,.4)}
+.fac .pl:after{content:"";position:absolute;left:27px;top:20px;border-style:solid;border-width:14px 0 14px 22px;border-color:transparent transparent transparent #fff}
+.fac .fl{position:absolute;left:0;right:0;bottom:0;padding:10px;background:linear-gradient(transparent,rgba(0,0,0,.8));font-weight:800;font-size:15px;text-align:center}
+.ofr-b iframe{display:block;width:100%;border:0;background:#141414}
+.ofr-b.ld:before{content:"";position:absolute;left:50%;top:50%;width:36px;height:36px;margin:-18px;border:4px solid rgba(255,255,255,.25);border-top-color:#d71920;border-radius:50%;animation:olfspin .8s linear infinite;z-index:1}
+.ofr-b.ld:after{content:"Loading player…";position:absolute;left:0;right:0;top:calc(50% + 26px);text-align:center;color:#fff;font-size:13px;z-index:1}
+@keyframes olfspin{to{transform:rotate(360deg)}}
+@media(prefers-reduced-motion:reduce){.ofr-b.ld:before{animation:none}}
+/* song page */
+.song-pg h1{font-size:22px;line-height:1.2;margin:0 0 4px}
+.meta{margin:0}.desc{margin:10px 0}
+.acts2 .btn{margin:0 6px 6px 0}
+.shr{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}
+.shr a,.shr button{border:0;border-radius:999px;padding:8px 12px;background:#f0f2f5;font:inherit;font-size:13px;font-weight:700;cursor:pointer;color:#1c1e21}
+.shr .s-wa{background:#25d366;color:#fff}
+.cta .btn{margin-top:4px}
+/* skeleton */
+.sk{border-radius:12px;height:82px;background:linear-gradient(90deg,#eef0f3 25%,#f7f8fa 50%,#eef0f3 75%);background-size:200% 100%;animation:olfsk 1.2s infinite}
+@keyframes olfsk{to{background-position:-200% 0}}
+/* forms */
+.frm label{display:block;font-weight:700;font-size:14px;margin:12px 0 4px}
+.frm input[type=text],.frm input[type=url],.frm input[type=email],.frm input:not([type]),.frm textarea,.frm select{width:100%;border:1px solid #ccd0d5;border-radius:10px;padding:11px;font:inherit;background:#fff}
+.frm .ck{display:flex;gap:8px;align-items:flex-start;font-weight:500}.frm .ck input{width:20px;height:20px;margin-top:2px;flex:none}
+.frm .hint{font-size:12px;color:#65676b;margin:4px 0 0}
+.frm .hp{position:absolute;left:-9999px}
+.prev{display:flex;gap:10px;align-items:center;margin-top:8px}.prev img{width:96px;height:96px;object-fit:cover;border-radius:10px;background:#e4e6eb}
+.msg{padding:10px;border-radius:10px;margin-top:10px;font-weight:600}.msg.ok{background:#e7f6ec;color:#0a5d26}.msg.err{background:#fde8e9;color:#a8121a}
+.terms{font-size:13px;color:#4b4f56;background:#f7f8fa;border-radius:10px;padding:10px 12px;margin-top:12px}
+.terms li{margin:4px 0}

@@ -1,11 +1,11 @@
-/* Olificec service worker v5: network-first with a short timeout, cache only as a fallback.
-   Never leaves a page blank: any error falls straight through to the normal network. */
-const VERSION = "v5";
+/* Olificec service worker v6: NETWORK-FIRST. Pages and data always come from the network;
+   the saved copy is used only when the phone is offline. Replaces and cleans up the old
+   stale-while-revalidate worker (its caches are deleted on activate). */
+const VERSION = "v6";
 const SONGS = "olificec-songs-v1";
 const PAGES = "olificec-pages-" + VERSION;
-const PRECACHE = ["/news.html", "/js/news.js", "/news-manifest.json", "/icons/olificec-192.png"];
+const PRECACHE = ["/icons/olificec-192.png"];
 const keep = [SONGS, PAGES];
-const TIMEOUT = 3000;
 
 self.addEventListener("install", e => {
   self.skipWaiting();
@@ -31,27 +31,18 @@ function cachePath(p) {
 
 function networkFirst(event, key) {
   event.respondWith((async () => {
-    let cache = null;
-    try { cache = await caches.open(PAGES); } catch (e) {}
-    const net = fetch(event.request).then(res => {
-      if (res && res.ok && res.type === "basic" && cache) {
+    try {
+      const res = await fetch(event.request);
+      if (res && res.ok && res.type === "basic") {
         const copy = res.clone();
-        event.waitUntil(cache.put(key, copy).catch(() => {}));
+        event.waitUntil(caches.open(PAGES).then(c => c.put(key, copy)).catch(() => {}));
       }
       return res;
-    });
-    const timer = new Promise(r => setTimeout(r, TIMEOUT, "timeout"));
-    try {
-      const first = await Promise.race([net, timer]);
-      if (first !== "timeout") return first;
-      const hit = cache && await cache.match(key);
-      if (hit) { event.waitUntil(net.catch(() => {})); return hit; }
-      return await net;
     } catch (err) {
-      const hit = cache && await cache.match(key).catch(() => null);
+      const hit = await caches.match(key).catch(() => null);
       if (hit) return hit;
       if (key.endsWith(".json")) return new Response('{"items":[],"offline":true}', { status: 503, headers: { "Content-Type": "application/json" } });
-      return fetch(event.request);
+      return new Response("<!doctype html><meta name=viewport content='width=device-width'><title>Offline</title><body style='font:16px system-ui,sans-serif;padding:24px'><h1>You are offline</h1><p>Olificec will load again when your data is back. <a href='/'>Try again</a></p>", { status: 503, headers: { "Content-Type": "text/html; charset=utf-8" } });
     }
   })());
 }
