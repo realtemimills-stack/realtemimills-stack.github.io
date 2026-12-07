@@ -1,0 +1,44 @@
+name: Olificec Catalog
+
+# Builds song pages, the Artists page, Promoted picks, share images and the sitemap
+# from data/catalog.json + songs approved in admin.html (Firestore). Free on GitHub Actions.
+on:
+  schedule:
+    - cron: "7,37 * * * *"   # every 30 minutes
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["data/catalog.json", "data/ad-prices.json", "scripts/build_catalog.py"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-update
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Install image and tag tools
+        run: pip install --quiet pillow mutagen
+      - name: Build catalogue
+        run: python scripts/build_catalog.py
+      - name: Commit only if something changed
+        run: |
+          git config user.name "Olificec Auto-Pilot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A song artists.html upload.html advertise.html dmca.html play.html index.html sitemap.xml data images/og images/covers images/ads music
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "Catalog: refresh songs"
+            git pull --rebase origin main
+            git push
+          fi
