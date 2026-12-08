@@ -2,11 +2,92 @@
  "items": [
   {
    "s": "Billboard",
-   "t": "Mike Love’s Cause of Death Revealed",
-   "u": "https://www.billboard.com/music/pop/mike-love-beach-boys-cause-of-death-1236398536/",
+   "t": "Movement 2027 Reveals Phase-One Lineup Featuring Genre Titans & Festival First-Timers",
+   "u": "https://www.billboard.com/music/music-news/movement-festival-2027-phase-one-lineup-1236398905/",
+   "i": "https://www.billboard.com/wp-content/uploads/2023/05/Movement-2022-Credit-Stephen-Bondido-billboard-1548.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "The event returns to Detroit's Hart Plaza in May.",
+   "ts": 1796755887,
+   "d": "Tue Dec 08 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Vevo Shutting Down: Music Video Hosting Service to End Operations After 17 Years",
+   "u": "https://variety.com/2026/music/news/vevo-shutting-down-music-video-platform-closing-1236968966/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/Vevo-Shutting-Down.jpg",
+   "x": "Vevo, a company that provided music videos to YouTube, announced that it is ceasing operations in 2027. The announcement came from a…",
+   "ts": 1796753312,
+   "d": "Tue Dec 08 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Beck’s ‘Ride Lonesome’ Tour Will Ramble On in 2027",
+   "u": "https://www.rollingstone.com/music/music-news/beck-2027-tour-dates-ride-lonesome-1235672220/",
    "i": "",
-   "x": "The late Beach Boys singer died on Nov. 28 at age 85.",
-   "ts": 1796734075,
+   "x": "The singer-songwriter has announced a fresh slate of North American dates for April and May",
+   "ts": 1796756530,
+   "d": "Tue Dec 08 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "As Ticket Prices Reach New Highs, SiriusXM Is Putting Fans in Small Rooms With Big Stars for Free: ‘Everything About It Was the Best’",
+   "u": "https://www.billboard.com/pro/siriusxm-small-rooms-big-stars-free-high-ticket-prices/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/10/2298969741-e1793286550551.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "Recent events include U2 performing and taking fan questions at the cozy SiriusXM studios in Los Angeles and arena headliner Ella…",
+   "ts": 1796755547,
+   "d": "Tue Dec 08 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "The Best Albums of 2026",
+   "u": "https://variety.com/lists/best-albums-2026/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/Best-Albums-of-2026.jpg",
+   "x": "We seem pretty happy for a nation so in turmoil. It must be music that’s having that effect, right? It’s what makes the people come…",
+   "ts": 1796746722,
+   "d": "Tue Dec 08 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Phoebe Bridgers Says Geese’s Cameron Winter Is Like ‘Jesus Christ’ to ‘Save Us All From Bad Art’",
+   "u": "https://www.rollingstone.com/music/music-news/phoebe-bridgers-cameron-winter-bo-burnham-interview-1235672001/",
+   "i": "",
+   "x": "The singer-songwriter also spoke about collaborating with partner Bo Burnham and her love of Digger in a new interview with her…",
+   "ts": 1796749887,
+   "d": "Tue Dec 08 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Watch Jung Kook Open Up About BTS Tour Activities & Reveal His Dream Superpower",
+   "u": "https://www.billboard.com/music/music-news/bts-jung-kook-arirang-tour-power-to-heal-other-people-1236398921/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/11/jung-kook-bts-calvin-klein-Alasdair-McLellan-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "\"Laughing and having a good time with the members, that's what I enjoy the most right now,\" he said.",
+   "ts": 1796755535,
+   "d": "Tue Dec 08 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Miley Cyrus Receives First-Ever Emmy Nod as the 5th Annual Children’s & Family Emmys Announce Nominations",
+   "u": "https://variety.com/2026/tv/news/childrens-family-emmys-nominations-miley-cyrus-first-nod-1236968423/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/181589_FM2_6903.jpg",
+   "x": "Miley Cyrus is finally an Emmy nominee — it just took 20 years for it to happen. Cyrus has been nominated for a Children’s & Family Emmy…",
+   "ts": 1796745600,
+   "d": "Tue Dec 08 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Bad Bunny Calls White House a ‘F-cking Comedy Show’ for Using His Music on Social Media",
+   "u": "https://www.rollingstone.com/music/music-news/bad-bunny-trump-white-house-music-social-media-video-1235671752/",
+   "i": "",
+   "x": "The Puerto Rican star said he was unaware the administration put \"La Mudanza\" in a deportation video until after the song was removed",
+   "ts": 1796749731,
+   "d": "Tue Dec 08 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Bad Bunny Is TIME’s 2026 Icon of the Year: ‘Being Honest & Being Yourself Is the Best Feeling’",
+   "u": "https://www.billboard.com/music/latin/bad-bunny-time-icon-of-the-year-2026-1236398804/",
+   "i": "https://www.billboard.com/wp-content/uploads/2025/12/bad-bunny-pr-cr-eric-rojas-dtmf-02-2025-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "The artist reflects on his historic Super Bowl Halftime Show and Puerto Rico's struggles in his interview.",
+   "ts": 1796753081,
    "d": "Tue Dec 08 2026"
   },
   {
@@ -20,20 +101,20 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Ron Wood Announces First North American Solo Tour in 34 Years",
-   "u": "https://www.rollingstone.com/music/music-news/ron-wood-north-american-solo-tour-1235671270/",
+   "t": "Pink Files for Divorce From Carey Hart After Nearly 21 Years of Marriage",
+   "u": "https://www.rollingstone.com/music/music-news/pink-carey-hart-divorce-filing-1235671979/",
    "i": "",
-   "x": "The Rolling Stones guitarist and his Ammo Band are coming to Detroit, Toronto, Syracuse, New York, and Medford, Massachusetts",
-   "ts": 1796735097,
+   "x": "Singer denied the couple was separating in February",
+   "ts": 1796748285,
    "d": "Tue Dec 08 2026"
   },
   {
    "s": "Billboard",
-   "t": "Jackie Hyde MBE to Depart Sony Music After 47 Years: ‘An Exceptional Executive’",
-   "u": "https://www.billboard.com/pro/jackie-hyde-mbe-sony-group-departure/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/Federica-Tremolada-Billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "Hyde worked with artists such as Michael Jackson, Bruce Springsteen and Harry Styles during her lengthy run with the company.",
-   "ts": 1796732330,
+   "t": "‘Alan Jackson: The Last Show’ Is Coming to TV Screens & Streaming Online: Watch It Here",
+   "u": "https://www.billboard.com/music/country/alan-jackson-the-last-show-airdate-streaming-1236369714/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/05/2214145713-e1779493488891.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "The airdate and streamer have been revealed for the upcoming special.",
+   "ts": 1796752915,
    "d": "Tue Dec 08 2026"
   },
   {
@@ -46,12 +127,21 @@
    "d": "Tue Dec 08 2026"
   },
   {
-   "s": "Billboard",
-   "t": "Jennifer Lopez Joins The O2 Arena’s 20th Anniversary Celebrations: See Full Lineup",
-   "u": "https://www.billboard.com/lists/o2-20th-anniversary-celebration-lineup-concerts/",
+   "s": "Rolling Stone",
+   "t": "James Taylor’s Berkshires Home Burns Down in ‘Catastrophic’ Fire",
+   "u": "https://www.rollingstone.com/music/music-news/james-taylor-home-fire-1235671616/",
    "i": "",
-   "x": "Maisie Peters will kick off the celebrations in May 2027.",
-   "ts": 1796723909,
+   "x": "A rep told Rolling Stone that the musician, his family, and their pugs are safe",
+   "ts": 1796743101,
+   "d": "Tue Dec 08 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Michael Jackson’s Iconic Red ‘Thriller’ Jacket Sells for Record-Breaking Amount at Auction",
+   "u": "https://www.billboard.com/music/music-news/michael-jackson-thriller-jacket-sold-record-breaking-price-1236398737/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/2307945487-e1796415880320.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "It went to an unidentified bidder who paid $13.3 million for the historic piece.",
+   "ts": 1796752279,
    "d": "Tue Dec 08 2026"
   },
   {
@@ -65,20 +155,20 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Mariah Carey, John Legend, and Lainey Wilson to Perform at Super Bowl LXI Pregame Show",
-   "u": "https://www.rollingstone.com/music/music-news/mariah-carey-john-legend-lainey-wilson-super-bowl-pregame-show-1235671491/",
+   "t": "Stewart Copeland Plots ‘Deranged’ Police Orchestral Tour",
+   "u": "https://www.rollingstone.com/music/music-news/stewart-copeland-police-orchestra-deranged-tour-1235671706/",
    "i": "",
-   "x": "The three artists will take the stage at SoFi Stadium in Los Angeles ahead of Jay-Z's headlining halftime gig",
-   "ts": 1796698829,
+   "x": "The drummer will partner with symphonic ensembles around the world for special performances of Police songs next year",
+   "ts": 1796742094,
    "d": "Tue Dec 08 2026"
   },
   {
    "s": "Billboard",
-   "t": "Finn Wolfhard Announces Debut Australian Tour for 2027",
-   "u": "https://www.billboard.com/music/concerts/finn-wolfhard-australian-tour-2027-dates-1236398488/",
+   "t": "James Taylor’s Massachusetts Home Destroyed By Massive Fire",
+   "u": "https://www.billboard.com/music/pop/james-taylor-massachusetts-home-destroyed-fire-1236398884/",
    "i": "",
-   "x": "The Stranger Things star will bring his sophomore solo album, Fire From the Hip, to three Australian cities in February.",
-   "ts": 1796716969,
+   "x": "The conflagration was so intense that firefighters were still hosing down hot spots on Tuesday morning (Dec. 8).",
+   "ts": 1796751721,
    "d": "Tue Dec 08 2026"
   },
   {
@@ -92,20 +182,20 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "See the Billy Joel Band Play Their First Concert Without Billy Joel",
-   "u": "https://www.rollingstone.com/music/music-news/billy-joel-band-without-billy-joel-1235671207/",
+   "t": "Sombr, Adéla, Myke Towers to Play Rolling Stone’s Future of Music Showcase",
+   "u": "https://www.rollingstone.com/music/music-news/sombr-adela-myke-towers-future-of-music-sxsw-2027-1235670910/",
    "i": "",
-   "x": "It’s been nearly two years since they backed the Piano Man himself, but Joel’s longtime band is staying busy by booking gigs with…",
-   "ts": 1796678436,
-   "d": "Mon Dec 07 2026"
+   "x": "Billboard ’s the Stage at SXSW will feature performances by American DJ Subtronics and Mexican singer-songwriter Tito Double P",
+   "ts": 1796742000,
+   "d": "Tue Dec 08 2026"
   },
   {
    "s": "Billboard",
-   "t": "Mariah Carey Set to Sing National Anthem at 2027 Super Bowl",
-   "u": "https://www.billboard.com/music/music-news/mariah-carey-super-bowl-2027-national-anthem-lainey-wilson-john-legend-1236398467/",
-   "i": "",
-   "x": "The performance will mark Carey’s return to the Super Bowl national anthem stage 25 years after she first sang it in 2002.",
-   "ts": 1796702539,
+   "t": "Elton John’s ‘Step Into Christmas’ Hits Hot 100 for First Time Thanks to CMAT Duet: ‘It’s Incredibly Special’",
+   "u": "https://www.billboard.com/music/chart-beat/elton-john-step-into-christmas-hot-100-cmat-duet-1236398793/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/11/Elton-John-CMAT-Ben-Gibson-Billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "John adds his 72nd Hot 100 hit via the new Amazon Music Original version of the 1973 classic.",
+   "ts": 1796751633,
    "d": "Tue Dec 08 2026"
   },
   {
@@ -119,20 +209,20 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Michael Jackson’s ‘Thriller’ Jacket Sells for $13.3 Million at Auction",
-   "u": "https://www.rollingstone.com/music/music-news/michael-jackson-thriller-sells-auction-record-price-1235671204/",
+   "t": "Mariah Carey Scores Nearly $600K in Legal Fees After ‘All I Want for Christmas Is You’ Copyright Win",
+   "u": "https://www.rollingstone.com/music/music-news/mariah-carey-600k-legal-fees-win-1235671013/",
    "i": "",
-   "x": "Designed by Deborah Nadoolman Landis, the jacket is one of two the pop icon wore in the celebrated music video for his hit single",
-   "ts": 1796677504,
-   "d": "Mon Dec 07 2026"
+   "x": "Andy Stone unsuccessfully sued Carey for $20 million, claiming her holiday hit copied his 1980s song of the same name",
+   "ts": 1796739390,
+   "d": "Tue Dec 08 2026"
   },
   {
    "s": "Billboard",
-   "t": "Zhang Hanrui, Finding His Own Horizon: Billboard China Global No. 1s",
-   "u": "https://www.billboard.com/photos/zhang-hanrui-billboard-china-global-no-1s-1236397685/",
+   "t": "Michael McDonald on His Epic ‘Grand Theft Auto VI’ Opening Credits Song: ‘I Was Blown Away’",
+   "u": "https://www.billboard.com/music/rock/michael-mcdonald-grand-theft-auto-vi-song-1236398768/",
    "i": "",
-   "x": "Released on Oct. 18, Zhang’s birthday, “Baby's Horizon” wasted little time making its mark.",
-   "ts": 1796702439,
+   "x": "The Doobie Brothers legend and his son co-wrote \"Starting From Zero\" with the French DJ duo — and were surprised by its \"powerful\"…",
+   "ts": 1796751046,
    "d": "Tue Dec 08 2026"
   },
   {
@@ -146,20 +236,20 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Ruby Rose Alleged Sexual Assault Investigation Against Katy Perry Closed: Police",
-   "u": "https://www.rollingstone.com/music/music-news/ruby-rose-sexual-assault-katy-perry-investigation-closed-1235671001/",
+   "t": "Ron Wood Announces First North American Solo Tour in 34 Years",
+   "u": "https://www.rollingstone.com/music/music-news/ron-wood-north-american-solo-tour-1235671270/",
    "i": "",
-   "x": "Actor denies it’s closed, saying, “I spoke to Vic police. They say nothing has changed. It’s not closed or filed away as completed”",
-   "ts": 1796666821,
-   "d": "Mon Dec 07 2026"
+   "x": "The Rolling Stones guitarist and his Ammo Band are coming to Detroit, Toronto, Syracuse, New York, and Medford, Massachusetts",
+   "ts": 1796735097,
+   "d": "Tue Dec 08 2026"
   },
   {
    "s": "Billboard",
-   "t": "New Study Finds That More Than Half of Music Fans Have Met a Partner or Best Friend on the Dance Floor",
-   "u": "https://www.billboard.com/music/music-news/alphatheta-social-connection-study-best-friend-partner-1236398324/",
-   "i": "",
-   "x": "A study commissioned by AlphaTheta, the company behind Pioneer DJ, found that 52% of people aged 18-45 in the UK & Europe have met their…",
-   "ts": 1796698136,
+   "t": "Music Video Company VEVO to Shut Down",
+   "u": "https://www.billboard.com/pro/music-video-company-vevo-shutting-down/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/Musical-notes-with-psychedelic-lights-streaming-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "Vevo's board said artists' videos it distributed will remain viewable as it transitions sales and video operations through March 30.",
+   "ts": 1796750786,
    "d": "Tue Dec 08 2026"
   },
   {
@@ -173,94 +263,13 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Kanye West Settles Pair of Lawsuits From Donda Academy Staffers Involving Antisemitic Tirades",
-   "u": "https://www.rollingstone.com/music/music-news/kanye-west-donda-academy-lawsuit-settlement-antisemitic-1235670908/",
+   "t": "Mike Love’s Cause of Death Revealed",
+   "u": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-cause-death-revealed-1235666299/",
    "i": "",
-   "x": "The artist, now known as Ye, was set to begin trials in the cases early next year",
-   "ts": 1796666533,
-   "d": "Mon Dec 07 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Pink Floyd’s ‘The Dark Side of the Moon’ Hits Historic 1,000 Weeks on Billboard 200 Chart",
-   "u": "https://www.billboard.com/music/chart-beat/pink-floyd-dark-side-of-the-moon-1000-weeks-billboard-200-1236398155/",
-   "i": "",
-   "x": "The 1973 classic is the first album to spend 1,000 weeks on the chart.",
-   "ts": 1796695320,
+   "x": "The Beach Boys’ longtime lead singer, who played his last concert in October, was 85",
+   "ts": 1796702640,
    "d": "Tue Dec 08 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Los Javis on Inspiring a ‘New Generation’ of Spanish Filmmakers and ‘La Bola Negra’ Star Guitarricadelafuente on His Viral ‘La Nieve’ Performance: ‘Naked With the Arrows — Simple and Chic’",
-   "u": "https://variety.com/2026/film/columns/los-javis-spain-la-bola-negra-guitarricadelafuente-viral-la-nieve-naked-arrows-1236967374/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/Netflix-Presents-La-Bola-Negra-Exhibit-Opening-Night-Crafting-the-Music-A-Conversation-with-Los-Javis-and-Guitarricadelafuente-Live-Musical-Performance-1000.jpg",
-   "x": "It’s just three days before the Golden Globes nominations are to be announced on Dec. 7. “La Bola Negra” co-director Javier Calvo…",
-   "ts": 1796615075,
-   "d": "Mon Dec 07 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Limp Bizkit Honors Fan Who Died at 2001 Show, Brings Father Onstage",
-   "u": "https://www.rollingstone.com/music/music-news/limp-bizkit-honors-fan-2001-show-1235670912/",
-   "i": "",
-   "x": "The band brought Jessica Michalik’s father onstage at Good Things Sydney, 25 years after Michalik died during their Big Day Out set",
-   "ts": 1796660806,
-   "d": "Mon Dec 07 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Sauce Walka Sex Trafficking Case Revealed: FBI Says Rapper Beat Victim, Pocketed Nearly $1 Million",
-   "u": "https://www.billboard.com/pro/sauce-walka-sex-trafficking-case-revealed-fbi-document/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/1599789508-e1796341831384.jpg?crop=0px%2C102px%2C1800px%2C1116px&#038;resize=237%2C147",
-   "x": "A newly unsealed warrant details the Houston rapper's federal charges.",
-   "ts": 1796693949,
-   "d": "Tue Dec 08 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Taylor Swift Shares Her Takeaway From ‘Toy Story 5′ in Filmmakers’ Panel: ‘You Can Matter to Someone for Just a Time in Their Life, and That Can Be What It Needed to Be’",
-   "u": "https://variety.com/2026/music/news/taylor-swift-panel-fyc-toy-story-song-1236967294/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/P1054400.jpg",
-   "x": "Taylor Swift was one of seven panelists at a “Toy Story 5” event Sunday morning at the Directors Guild, but more eyes were upon the pop…",
-   "ts": 1796605377,
-   "d": "Mon Dec 07 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Taylor Swift Receives Golden Globe Nomination for ‘Toy Story 5’ Original Song",
-   "u": "https://www.rollingstone.com/music/music-news/taylor-swift-golden-globe-nomination-toy-story-5-song-1235670830/",
-   "i": "",
-   "x": "“I Knew It, I Knew You” will battle it out with original songs from La Bola Negra , Wildwood , The Odyssey , and more",
-   "ts": 1796658487,
-   "d": "Mon Dec 07 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Bruno Mars Shows His Passion for Wrestling in Mexico: ‘In Another Life, I Was a Luchador’",
-   "u": "https://www.billboard.com/music/latin/bruno-mars-shows-his-passion-for-wrestling-in-mexico-1236398235/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/Bruno-Mars-Mexico-The-Romantic-Tour-cr-Daniel-Ramos-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "In addition to Mars, Camila Cabello also enjoyed some Mexican professional wrestling over the weekend.",
-   "ts": 1796688268,
-   "d": "Tue Dec 08 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Kevin Godley, 10cc Founding Drummer Behind Hits Like ‘I’m Not In Love,’ Dies at 81",
-   "u": "https://variety.com/2026/music/people-news/kevin-godley-dead-10cc-drummer-1236967247/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/GettyImages-91484886.jpg",
-   "x": "Kevin Godley, the founding drummer of pop group 10cc, has died. He was 81. Godley’s death was announced by PR entrepreneur Lynne Franks.…",
-   "ts": 1796598403,
-   "d": "Sun Dec 06 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Kevin Godley, 10cc Drummer and Founding Member, Dead at 81",
-   "u": "https://www.rollingstone.com/music/music-news/kevin-godley-10cc-obituary-1235670736/",
-   "i": "",
-   "x": "The English musician also directed music videos for Duran Duran, Elton John, the Police, and Frankie Goes to Hollywood",
-   "ts": 1796631381,
-   "d": "Mon Dec 07 2026"
   }
  ],
- "generated_at": "2026-12-08T13:27:42Z"
+ "generated_at": "2026-12-08T19:08:59Z"
 }
