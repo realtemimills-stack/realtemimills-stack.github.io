@@ -2,20 +2,101 @@
  "items": [
   {
    "s": "Billboard",
-   "t": "Movement 2027 Reveals Phase-One Lineup Featuring Genre Titans & Festival First-Timers",
-   "u": "https://www.billboard.com/music/music-news/movement-festival-2027-phase-one-lineup-1236398905/",
-   "i": "https://www.billboard.com/wp-content/uploads/2023/05/Movement-2022-Credit-Stephen-Bondido-billboard-1548.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "The event returns to Detroit's Hart Plaza in May.",
-   "ts": 1796755887,
+   "t": "A Full List of 2027 K-Pop Concerts (Updating)",
+   "u": "https://www.billboard.com/culture/product-recommendations/current-k-pop-concerts-1236234463/",
+   "i": "",
+   "x": "From BIGBANG to Stray Kids, and even the KPop Demon Hunters GOLDEN World Tour , here's what you can expect from the K-pop concert scene…",
+   "ts": 1796778334,
+   "d": "Wed Dec 09 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Taylor Swift Makes Surprise Appearance at Academy and Chanel Women’s Luncheon in Los Angeles",
+   "u": "https://variety.com/2026/film/columns/taylor-swift-surprise-appearance-academy-chanel-womens-luncheon-1236969465/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/Academy-Womens-Luncheon-Presented-By-CHANEL-At-The-Academy-Museum-Of-Motion-Pictures-1000.jpg",
+   "x": "Taylor Swift made a surprise appearance at the Academy and Chanel Women’s Luncheon on Tuesday. The event, held at the Academy Museum in…",
+   "ts": 1796778043,
+   "d": "Wed Dec 09 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "NewJeans to Return as a Duo With a New Album in 2027",
+   "u": "https://www.rollingstone.com/music/music-news/newjeans-duo-new-album-2027-1235672456/",
+   "i": "",
+   "x": "The K-pop girl group, which began with five members, now comprises Haerin and Hyein",
+   "ts": 1796770995,
    "d": "Tue Dec 08 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Chris Brown Settles With Former Housekeeper After $9.5 Million Dog Attack Judgment",
+   "u": "https://www.billboard.com/pro/chris-brown-settles-housekeeper-lawsuit-dog-attack/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/10/2221118174-e1790892404886.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "Maria Avila spent months fighting to enforce the legal award against Brown. Now, they've reached a deal to lay down their swords.",
+   "ts": 1796777071,
+   "d": "Wed Dec 09 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Bad Bunny Blasts Donald Trump’s White House as a ‘F–ing Comedy Show’ for Using His Music to Promote ICE Deportations",
+   "u": "https://variety.com/2026/music/news/bad-bunny-donald-trump-white-house-comedy-show-1236969166/",
+   "i": "https://variety.com/wp-content/uploads/2026/02/Bad-Bunny-Grammy-Win.jpg",
+   "x": "Bad Bunny slammed Donald Trump’s White House during an interview with Time magazine, which named the music superstar its icon of 2026.…",
+   "ts": 1796765823,
+   "d": "Tue Dec 08 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Watch Jim James Get Intimate at Tiny New York Show",
+   "u": "https://www.rollingstone.com/music/music-news/jim-james-dave-eggers-soho-sessions-1235671144/",
+   "i": "",
+   "x": "My Morning Jacket singer talks with Dave Eggers and enchants at latest Soho Sessions",
+   "ts": 1796766752,
+   "d": "Tue Dec 08 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Is This ‘Grand Theft Auto VI’ Mission Parodying Diddy?",
+   "u": "https://www.billboard.com/music/rb-hip-hop/grand-theft-auto-vi-diddy-mission-dante-fresh-1236399301/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/11/cover-gta-vi-grand-theft-auto-billboard-rockstar-games-1-jason-lucia-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "The popular video game franchise has been known to parody real-life pop culture moments over the years.",
+   "ts": 1796775746,
+   "d": "Wed Dec 09 2026"
   },
   {
    "s": "Variety",
    "t": "Vevo Shutting Down: Music Video Hosting Service to End Operations After 17 Years",
    "u": "https://variety.com/2026/music/news/vevo-shutting-down-music-video-platform-closing-1236968966/",
    "i": "https://variety.com/wp-content/uploads/2026/12/Vevo-Shutting-Down.jpg",
-   "x": "Vevo, a company that provided music videos to YouTube, announced that it is ceasing operations in 2027. The announcement came from a…",
+   "x": "Vevo, a company that provided music videos and live performances to YouTube, announced that it is ceasing operations in 2027. The…",
    "ts": 1796753312,
+   "d": "Tue Dec 08 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Vevo Is Ending Operations, but the Music Videos Will Remain",
+   "u": "https://www.rollingstone.com/music/music-news/vevo-ending-operations-music-videos-1235672327/",
+   "i": "",
+   "x": "That's right, on YouTube",
+   "ts": 1796764582,
+   "d": "Tue Dec 08 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Can You Feel It in the Air Tonight? 11 Best Moments From 2026 Rock & Roll Hall of Fame Induction Ceremony",
+   "u": "https://www.billboard.com/lists/2026-rock-roll-hall-fame-ceremony-recap-best-moments/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/11/2305171688-e1794721493908.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "From Cynthia Erivo & Travis Barker doing *the* drum break justice to the Red Hot Chili Peppers donning Rick Rubin wigs, these were our…",
+   "ts": 1796774700,
+   "d": "Wed Dec 09 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "The Best Albums of 2026",
+   "u": "https://variety.com/lists/best-albums-2026/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/Best-Albums-of-2026-2.jpg",
+   "x": "We seem pretty happy for a nation so in turmoil. It must be music that’s having that effect, right? It’s what makes the people come…",
+   "ts": 1796746722,
    "d": "Tue Dec 08 2026"
   },
   {
@@ -29,20 +110,20 @@
   },
   {
    "s": "Billboard",
-   "t": "As Ticket Prices Reach New Highs, SiriusXM Is Putting Fans in Small Rooms With Big Stars for Free: ‘Everything About It Was the Best’",
-   "u": "https://www.billboard.com/pro/siriusxm-small-rooms-big-stars-free-high-ticket-prices/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/10/2298969741-e1793286550551.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "Recent events include U2 performing and taking fan questions at the cozy SiriusXM studios in Los Angeles and arena headliner Ella…",
-   "ts": 1796755547,
-   "d": "Tue Dec 08 2026"
+   "t": "Carín León Breaks Down 5 Songs From His ‘Aquellos Vatos’ EP: ‘It’s Pure Soul, Pure Feeling’",
+   "u": "https://www.billboard.com/lists/carin-leon-aquellos-vatos-ep-interview-track-breakdown/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/07/carin-leon-cr-manuel-zuniga-press-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "With this production, the star of Mexican music begins a new chapter that will culminate in a full album in 2027.",
+   "ts": 1796774400,
+   "d": "Wed Dec 09 2026"
   },
   {
    "s": "Variety",
-   "t": "The Best Albums of 2026",
-   "u": "https://variety.com/lists/best-albums-2026/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/Best-Albums-of-2026.jpg",
-   "x": "We seem pretty happy for a nation so in turmoil. It must be music that’s having that effect, right? It’s what makes the people come…",
-   "ts": 1796746722,
+   "t": "Miley Cyrus Receives First-Ever Emmy Nod as the 5th Annual Children’s & Family Emmys Announce Nominations",
+   "u": "https://variety.com/2026/tv/news/childrens-family-emmys-nominations-miley-cyrus-first-nod-1236968423/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/181589_FM2_6903.jpg",
+   "x": "Miley Cyrus is finally an Emmy nominee — it just took 20 years for it to happen. Cyrus has been nominated for a Children’s & Family Emmy…",
+   "ts": 1796745600,
    "d": "Tue Dec 08 2026"
   },
   {
@@ -56,38 +137,11 @@
   },
   {
    "s": "Billboard",
-   "t": "Watch Jung Kook Open Up About BTS Tour Activities & Reveal His Dream Superpower",
-   "u": "https://www.billboard.com/music/music-news/bts-jung-kook-arirang-tour-power-to-heal-other-people-1236398921/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/11/jung-kook-bts-calvin-klein-Alasdair-McLellan-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "\"Laughing and having a good time with the members, that's what I enjoy the most right now,\" he said.",
-   "ts": 1796755535,
-   "d": "Tue Dec 08 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Miley Cyrus Receives First-Ever Emmy Nod as the 5th Annual Children’s & Family Emmys Announce Nominations",
-   "u": "https://variety.com/2026/tv/news/childrens-family-emmys-nominations-miley-cyrus-first-nod-1236968423/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/181589_FM2_6903.jpg",
-   "x": "Miley Cyrus is finally an Emmy nominee — it just took 20 years for it to happen. Cyrus has been nominated for a Children’s & Family Emmy…",
-   "ts": 1796745600,
-   "d": "Tue Dec 08 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Bad Bunny Calls White House a ‘F-cking Comedy Show’ for Using His Music on Social Media",
-   "u": "https://www.rollingstone.com/music/music-news/bad-bunny-trump-white-house-music-social-media-video-1235671752/",
+   "t": "Ryo Asai’s ‘In the Megachurch’ Sweeps 3 Categories at Inaugural Year-End Billboard Japan Book Charts Awards: Event Recap",
+   "u": "https://www.billboard.com/music/chart-beat/ryo-asai-in-the-megachurch-2026-japan-book-charts-awards-1236399538/",
    "i": "",
-   "x": "The Puerto Rican star said he was unaware the administration put \"La Mudanza\" in a deportation video until after the song was removed",
-   "ts": 1796749731,
-   "d": "Tue Dec 08 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Bad Bunny Is TIME’s 2026 Icon of the Year: ‘Being Honest & Being Yourself Is the Best Feeling’",
-   "u": "https://www.billboard.com/music/latin/bad-bunny-time-icon-of-the-year-2026-1236398804/",
-   "i": "https://www.billboard.com/wp-content/uploads/2025/12/bad-bunny-pr-cr-eric-rojas-dtmf-02-2025-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "The artist reflects on his historic Super Bowl Halftime Show and Puerto Rico's struggles in his interview.",
-   "ts": 1796753081,
+   "x": "The other winners included Asako Yuzuki's BUTTER and Yukito Ayatsuji's Jukkakukan no Satsujin .",
+   "ts": 1796773774,
    "d": "Tue Dec 08 2026"
   },
   {
@@ -101,20 +155,20 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Pink Files for Divorce From Carey Hart After Nearly 21 Years of Marriage",
-   "u": "https://www.rollingstone.com/music/music-news/pink-carey-hart-divorce-filing-1235671979/",
+   "t": "Bad Bunny Calls White House a ‘F-cking Comedy Show’ for Using His Music on Social Media",
+   "u": "https://www.rollingstone.com/music/music-news/bad-bunny-trump-white-house-music-social-media-video-1235671752/",
    "i": "",
-   "x": "Singer denied the couple was separating in February",
-   "ts": 1796748285,
+   "x": "The Puerto Rican star said he was unaware the administration put “La Mudanza” in a deportation video until after the song was removed",
+   "ts": 1796749731,
    "d": "Tue Dec 08 2026"
   },
   {
    "s": "Billboard",
-   "t": "‘Alan Jackson: The Last Show’ Is Coming to TV Screens & Streaming Online: Watch It Here",
-   "u": "https://www.billboard.com/music/country/alan-jackson-the-last-show-airdate-streaming-1236369714/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/05/2214145713-e1779493488891.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "The airdate and streamer have been revealed for the upcoming special.",
-   "ts": 1796752915,
+   "t": "Anuel AA Ends 5-Year Wait for Top Latin Albums No. 1 With ‘Real Hasta La Muerte II’",
+   "u": "https://www.billboard.com/music/chart-beat/anuel-aa-top-latin-albums-number-1-real-hasta-la-muerte-ii-1236399516/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/P108RATZ-e1796245709906.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "Eighteen tracks from the set flood the Hot Latin Songs chart.",
+   "ts": 1796773382,
    "d": "Tue Dec 08 2026"
   },
   {
@@ -128,20 +182,20 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "James Taylor’s Berkshires Home Burns Down in ‘Catastrophic’ Fire",
-   "u": "https://www.rollingstone.com/music/music-news/james-taylor-home-fire-1235671616/",
+   "t": "Pink Files for Divorce From Carey Hart After Nearly 21 Years of Marriage",
+   "u": "https://www.rollingstone.com/music/music-news/pink-carey-hart-divorce-filing-1235671979/",
    "i": "",
-   "x": "A rep told Rolling Stone that the musician, his family, and their pugs are safe",
-   "ts": 1796743101,
+   "x": "Singer denied the couple was separating in February",
+   "ts": 1796748285,
    "d": "Tue Dec 08 2026"
   },
   {
    "s": "Billboard",
-   "t": "Michael Jackson’s Iconic Red ‘Thriller’ Jacket Sells for Record-Breaking Amount at Auction",
-   "u": "https://www.billboard.com/music/music-news/michael-jackson-thriller-jacket-sold-record-breaking-price-1236398737/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/2307945487-e1796415880320.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "It went to an unidentified bidder who paid $13.3 million for the historic piece.",
-   "ts": 1796752279,
+   "t": "EJAE on What Makes ‘Christmas in New York’ So Special, Her Debut Album Plans & What She Knows About ‘KPop Demon Hunters’ Sequel",
+   "u": "https://www.billboard.com/media/podcasts/ejae-christmas-in-new-york-demon-hunters-pop-shop-podcast-1236399167/",
+   "i": "https://www.billboard.com/wp-content/uploads/2024/12/kelly-clarkson-underneath-the-tree-screenshot-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "The singer/songwriter joins the Billboard Pop Shop Podcast for a special holiday episode, sharing her favorite Christmas music,…",
+   "ts": 1796771551,
    "d": "Tue Dec 08 2026"
   },
   {
@@ -155,20 +209,20 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Stewart Copeland Plots ‘Deranged’ Police Orchestral Tour",
-   "u": "https://www.rollingstone.com/music/music-news/stewart-copeland-police-orchestra-deranged-tour-1235671706/",
+   "t": "James Taylor’s Berkshires Home Burns Down in ‘Catastrophic’ Fire",
+   "u": "https://www.rollingstone.com/music/music-news/james-taylor-home-fire-1235671616/",
    "i": "",
-   "x": "The drummer will partner with symphonic ensembles around the world for special performances of Police songs next year",
-   "ts": 1796742094,
+   "x": "A rep told Rolling Stone that the musician, his family, and their pugs are safe",
+   "ts": 1796743101,
    "d": "Tue Dec 08 2026"
   },
   {
    "s": "Billboard",
-   "t": "James Taylor’s Massachusetts Home Destroyed By Massive Fire",
-   "u": "https://www.billboard.com/music/pop/james-taylor-massachusetts-home-destroyed-fire-1236398884/",
+   "t": "Billboard’s Holiday Song Picks, Festive Traditions & Aperol Spritzes | Billboard News",
+   "u": "https://www.billboard.com/video/billboard-holiday-song-picks-festive-traditions-aperol/",
    "i": "",
-   "x": "The conflagration was so intense that firefighters were still hosing down hot spots on Tuesday morning (Dec. 8).",
-   "ts": 1796751721,
+   "x": "This is sponsored content. Billboard staff swaps favorite Christmas songs, from Justin Bieber and Ariana Grande to EJAE and Hilary Duff,…",
+   "ts": 1796771355,
    "d": "Tue Dec 08 2026"
   },
   {
@@ -182,20 +236,20 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Sombr, Adéla, Myke Towers to Play Rolling Stone’s Future of Music Showcase",
-   "u": "https://www.rollingstone.com/music/music-news/sombr-adela-myke-towers-future-of-music-sxsw-2027-1235670910/",
+   "t": "Stewart Copeland Plots ‘Deranged’ Police Orchestral Tour",
+   "u": "https://www.rollingstone.com/music/music-news/stewart-copeland-police-orchestra-deranged-tour-1235671706/",
    "i": "",
-   "x": "Billboard ’s the Stage at SXSW will feature performances by American DJ Subtronics and Mexican singer-songwriter Tito Double P",
-   "ts": 1796742000,
+   "x": "The drummer will partner with symphonic ensembles around the world for special performances of Police songs next year",
+   "ts": 1796742094,
    "d": "Tue Dec 08 2026"
   },
   {
    "s": "Billboard",
-   "t": "Elton John’s ‘Step Into Christmas’ Hits Hot 100 for First Time Thanks to CMAT Duet: ‘It’s Incredibly Special’",
-   "u": "https://www.billboard.com/music/chart-beat/elton-john-step-into-christmas-hot-100-cmat-duet-1236398793/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/11/Elton-John-CMAT-Ben-Gibson-Billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "John adds his 72nd Hot 100 hit via the new Amazon Music Original version of the 1973 classic.",
-   "ts": 1796751633,
+   "t": "Bruno Mars Appears as His Alter Ego, The Masked ‘Capitán Fuego,’ At His Third Show in Mexico",
+   "u": "https://www.billboard.com/music/latin/bruno-mars-shows-his-passion-for-wrestling-in-mexico-1236398235/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/Bruno-Mars-Mexico-The-Romantic-Tour-cr-Daniel-Ramos-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "The pop star surprised his fans on Monday night (Dec. 7), hours after declaring: \"In another life I was a luchador.\"",
+   "ts": 1796770800,
    "d": "Tue Dec 08 2026"
   },
   {
@@ -209,67 +263,13 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Mariah Carey Scores Nearly $600K in Legal Fees After ‘All I Want for Christmas Is You’ Copyright Win",
-   "u": "https://www.rollingstone.com/music/music-news/mariah-carey-600k-legal-fees-win-1235671013/",
+   "t": "Sombr, Adéla, Myke Towers to Play Rolling Stone’s Future of Music Showcase",
+   "u": "https://www.rollingstone.com/music/music-news/sombr-adela-myke-towers-future-of-music-sxsw-2027-1235670910/",
    "i": "",
-   "x": "Andy Stone unsuccessfully sued Carey for $20 million, claiming her holiday hit copied his 1980s song of the same name",
-   "ts": 1796739390,
-   "d": "Tue Dec 08 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Michael McDonald on His Epic ‘Grand Theft Auto VI’ Opening Credits Song: ‘I Was Blown Away’",
-   "u": "https://www.billboard.com/music/rock/michael-mcdonald-grand-theft-auto-vi-song-1236398768/",
-   "i": "",
-   "x": "The Doobie Brothers legend and his son co-wrote \"Starting From Zero\" with the French DJ duo — and were surprised by its \"powerful\"…",
-   "ts": 1796751046,
-   "d": "Tue Dec 08 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Taylor Swift Lands Golden Globe Nomination for ‘I Knew It, I Knew You’ From ‘Toy Story 5’",
-   "u": "https://variety.com/2026/film/awards/taylor-swift-golden-globe-nomination-toy-story-5-i-knew-it-i-knew-you-1236966559/",
-   "i": "https://variety.com/wp-content/uploads/2026/11/MAB_1203.jpg",
-   "x": "Taylor Swift has landed a Golden Globe nomination for best original song for “I Knew It, I Knew You” from “Toy Story 5.“ This marks her…",
-   "ts": 1796649555,
-   "d": "Mon Dec 07 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Ron Wood Announces First North American Solo Tour in 34 Years",
-   "u": "https://www.rollingstone.com/music/music-news/ron-wood-north-american-solo-tour-1235671270/",
-   "i": "",
-   "x": "The Rolling Stones guitarist and his Ammo Band are coming to Detroit, Toronto, Syracuse, New York, and Medford, Massachusetts",
-   "ts": 1796735097,
-   "d": "Tue Dec 08 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Music Video Company VEVO to Shut Down",
-   "u": "https://www.billboard.com/pro/music-video-company-vevo-shutting-down/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/Musical-notes-with-psychedelic-lights-streaming-1800.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "Vevo's board said artists' videos it distributed will remain viewable as it transitions sales and video operations through March 30.",
-   "ts": 1796750786,
-   "d": "Tue Dec 08 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Variety Scores 13 First-Place Wins at the 19th Annual National Arts and Entertainment Journalism Awards",
-   "u": "https://variety.com/2026/biz/news/variety-13-wins-national-arts-entertainment-journalism-1236967393/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-8-1.jpg",
-   "x": "Variety landed 13 first-place wins at the 19th annual National Arts and Entertainment Journalism Awards, handed out by the Los Angeles…",
-   "ts": 1796620964,
-   "d": "Mon Dec 07 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Mike Love’s Cause of Death Revealed",
-   "u": "https://www.rollingstone.com/music/music-news/mike-love-beach-boys-cause-death-revealed-1235666299/",
-   "i": "",
-   "x": "The Beach Boys’ longtime lead singer, who played his last concert in October, was 85",
-   "ts": 1796702640,
+   "x": "Billboard ’s the Stage at SXSW will feature performances by American DJ Subtronics and Mexican singer-songwriter Tito Double P",
+   "ts": 1796742000,
    "d": "Tue Dec 08 2026"
   }
  ],
- "generated_at": "2026-12-08T19:08:59Z"
+ "generated_at": "2026-12-09T01:28:02Z"
 }
