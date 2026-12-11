@@ -1,12 +1,14 @@
 {
- "last_check": "2026-12-11T01:47:08Z",
+ "last_check": "2026-12-11T07:55:45Z",
  "changed": [
   "naija-news.json",
   "us-news.json"
  ],
- "errors": [],
+ "errors": [
+  "youtube.json: HTTPError: HTTP Error 503: Service Unavailable"
+ ],
  "sources": {
-  "youtube.json": "ok",
+  "youtube.json": "failed",
   "blog.json": "ok",
   "NotjustOk": "ok",
   "BellaNaija": "ok",
@@ -20,5 +22,5 @@
   "Rolling Stone": "ok",
   "us-news.json": "ok"
  },
- "last_update": "2026-12-11T01:47:08Z"
+ "last_update": "2026-12-11T07:55:45Z"
 }
