@@ -2,11 +2,119 @@
  "items": [
   {
    "s": "Billboard",
-   "t": "Taylor Swift Celebrates 37th Birthday With an Adorable Throwback Pic and Sweet Message to Swifties: ‘I Love You Guys’",
-   "u": "https://www.billboard.com/music/pop/taylor-swift-celebrates-37th-birthday-throwback-pic-message-1236405823/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/deen-castronovo-journey-music-midtown-2013-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "The singer hasn't shared how she celebrated her big day on Sunday (Dec. 13), but she definitely wasn't in Cincinnati watching her…",
-   "ts": 1797255026,
+   "t": "Lady Gaga Opens Up About Pretending to Eat Human Flesh & Possibly Singing for ‘The Witcher 4’",
+   "u": "https://www.billboard.com/music/music-news/lady-gaga-witcher-4-aurelia-eating-human-flesh-singing-1236406222/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/P106DJXH-e1797008518948.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "The pop star plays Aurelia in the upcoming video game.",
+   "ts": 1797276249,
+   "d": "Mon Dec 14 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Lady Gaga Speaks Out on Joining ‘The Witcher 4’ as Bloodthirsty Villain and if She’ll Be Singing in the Game",
+   "u": "https://variety.com/2026/gaming/news/lady-gaga-the-witcher-4-villain-singing-1236973940/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/Lady-Gaga-Aurelia-The-Witcher-4.png",
+   "x": "Move over “Grand Theft Auto VI,” “The Witcher IV” is here to steal your thunder as the video game industry’s next most anticipated…",
+   "ts": 1797267716,
+   "d": "Mon Dec 14 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Phoebe Bridgers Postpones Acoustic U.K. Shows: ‘I’ve Never Been Sicker in My Life’",
+   "u": "https://www.rollingstone.com/music/music-news/phoebe-bridgers-postpones-acoustic-uk-show-infection-1235675667/",
+   "i": "",
+   "x": "The singer-songwriter revealed she had a \"viral infection\" and postponed her set at Circuit Kingston in England",
+   "ts": 1797269200,
+   "d": "Mon Dec 14 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Gigi Perez Talks Opening On Tour For Noah Kahan: ‘I See The Way That the Universe or God Did a 180 In My Life’",
+   "u": "https://www.billboard.com/music/rock/gigi-perez-noah-kahan-the-great-divide-tour-interview-1236401833/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/04/noah-kahan-press2-great-divide-patrick-mccormack-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "Perez joined Kahan across North America for dates over the summer on his The Great Divide trek.",
+   "ts": 1797275601,
+   "d": "Mon Dec 14 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "David Bowie Named United Nations’ Inaugural Global Limelight Award Honoree",
+   "u": "https://variety.com/2026/music/news/david-bowie-united-nations-global-limelight-award-1236973848/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/10d52408-901b-364d-2a5c-7150b607e08a.jpg",
+   "x": "David Bowie, the legendary musician who passed away nearly 11 years ago, has been named the inaugural recipient of the Global Limelight…",
+   "ts": 1797261539,
+   "d": "Mon Dec 14 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Rosalía ‘Lux’ Concert Film to Premiere on Amazon Prime",
+   "u": "https://www.rollingstone.com/music/music-news/rosalia-lux-concert-film-amazon-prime-1235675575/",
+   "i": "",
+   "x": "The concert footage was captured at Rosalía’s sold-out Sept. 16 show at Miami’s Kaseya Center",
+   "ts": 1797264426,
+   "d": "Mon Dec 14 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "All the Clues Jay-Z Dropped About Headlining The Super Bowl",
+   "u": "https://www.billboard.com/music/rb-hip-hop/jay-z-super-bowl-halftime-show-timeline-1236401803/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/09/jay-z-2001-vma-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "Tracking the star's major year that led him to, finally, decide to take center stage during the halftime show.",
+   "ts": 1797275535,
+   "d": "Mon Dec 14 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Breakaway Hires CAA Alum Piper Heitzler as Chief Revenue Officer",
+   "u": "https://variety.com/2026/music/news/piper-heitzler-breakaway-festival-chief-revenue-1236973569/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/Photo-Piper-e1797196784923.jpeg",
+   "x": "Breakaway, the live music and entertainment firm that specializes in experiences for Gen Z audiences, has tapped CAA alum Piper Heitzler…",
+   "ts": 1797258900,
+   "d": "Mon Dec 14 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "David Bowie to Receive U.N.’s Inaugural Global Limelight Award",
+   "u": "https://www.rollingstone.com/music/music-news/david-bowie-receive-un-inaugural-global-limelight-award-1235674760/",
+   "i": "",
+   "x": "“David Bowie’s creativity and fearless individuality inspired people around the world to embrace who they are,” United Nations…",
+   "ts": 1797256800,
+   "d": "Mon Dec 14 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Top 10 Highest Grossing Pop Tours of the Year",
+   "u": "https://www.billboard.com/lists/top-10-pop-tours-2026/",
+   "i": "",
+   "x": "Here is a recap of Billboard Boxscore's top 10 pop tours of 2026, featuring Celine Dion, Ariana Grande, Jonas Brothers and more.",
+   "ts": 1797275359,
+   "d": "Mon Dec 14 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "‘The Voice’ Reveals Celebrity Edition Contestants: Rumer Willis, Terrell Owens, Taye Diggs and More",
+   "u": "https://variety.com/2026/tv/news/the-voice-celebrity-edition-contestants-rumer-willis-1236973650/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/Terrell-Owens-Rumer-Willis-Taye-Diggs.jpg",
+   "x": "NBC has unveiled the cast of “The Voice: Celebrity,” as well as a premiere date: Monday, Feb. 1, at 8 p.m. ET, streaming the next day on…",
+   "ts": 1797255900,
+   "d": "Mon Dec 14 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Deen Castronovo, Longtime Journey Drummer, Dead at 62",
+   "u": "https://www.rollingstone.com/music/music-news/deen-castronovo-journey-drummer-dead-obituary-1235675345/",
+   "i": "",
+   "x": "\"Deen was an extraordinarily gifted drummer and vocalist whose music touched millions of lives,\" family said in a statement",
+   "ts": 1797181566,
+   "d": "Sun Dec 13 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Camilo Opens Up About His Best Christmas Memory, Friend Rauw Alejandro’s ‘Beautiful Heart’ & 2027 Tour",
+   "u": "https://www.billboard.com/music/latin/camilo-rauw-alejandro-2027-tour-cafecito-con-video-1236406013/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/11/greeicy-cafecito-con-cr-chepe-jose-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "The Colombian artist sits down with Billboard for the season finale of Cafecito Con .",
+   "ts": 1797274935,
    "d": "Mon Dec 14 2026"
   },
   {
@@ -20,20 +128,20 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Deen Castronovo, Longtime Journey Drummer, Dead at 62",
-   "u": "https://www.rollingstone.com/music/music-news/deen-castronovo-journey-drummer-dead-obituary-1235675345/",
+   "t": "Gerry Roslie, Frontman for Pioneering Garage Band the Sonics, Dead at 82",
+   "u": "https://www.rollingstone.com/music/music-news/gerry-roslie-frontman-garage-band-the-sonics-dead-obituary-1235675281/",
    "i": "",
-   "x": "\"Deen was an extraordinarily gifted drummer and vocalist whose music touched millions of lives,\" family said in a statement",
-   "ts": 1797181566,
+   "x": "“Gerry Roslie was one of rock and roll’s greatest ever vocalists,” Primal Scream writes of influential singer beloved by Dave Grohl, the…",
+   "ts": 1797172740,
    "d": "Sun Dec 13 2026"
   },
   {
    "s": "Billboard",
-   "t": "2027 Entertainment Law Initiative Event to Honor Attorney Louise C. West: ‘Tireless Advocate for Pay Parity’",
-   "u": "https://www.billboard.com/pro/entertainment-law-initiative-2027-event-honor-louise-c-west/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/08/P10668CW-e1786732083399.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "The Grammy Week event will be held on Friday, Feb. 5, two days before the Grammy Awards.",
-   "ts": 1797253200,
+   "t": "The Longest-Leading Billboard Hot 100 No. 1s: ‘Choosin’ Texas’ & More",
+   "u": "https://www.billboard.com/lists/hot-100-number-1-songs-on-top-longest/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/11/Mariah-Carey-2026-credit-Dennis-Leupold-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "A select few hits have led the chart for at least 10 weeks — and 20-plus.",
+   "ts": 1797273964,
    "d": "Mon Dec 14 2026"
   },
   {
@@ -47,20 +155,20 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Gerry Roslie, Frontman for Pioneering Garage Band the Sonics, Dead at 82",
-   "u": "https://www.rollingstone.com/music/music-news/gerry-roslie-frontman-garage-band-the-sonics-dead-obituary-1235675281/",
+   "t": "‘SNL’: Watch Slayyyter Perform ‘Brand New Chanel$,’ ‘Crank’",
+   "u": "https://www.rollingstone.com/music/music-news/snl-watch-slayyyter-performs-brand-new-chanel-crank-1235675126/",
    "i": "",
-   "x": "“Gerry Roslie was one of rock and roll’s greatest ever vocalists,” Primal Scream writes of influential singer beloved by Dave Grohl, the…",
-   "ts": 1797172740,
+   "x": "The singer-songwriter debuts on SNL with tracks from the two albums she released this year",
+   "ts": 1797151100,
    "d": "Sun Dec 13 2026"
   },
   {
    "s": "Billboard",
-   "t": "Andrew Gold & Ron Miller Posthumously Inducted Into Songwriters Hall of Fame",
-   "u": "https://www.billboard.com/music/awards/andrew-gold-ron-miller-songwriters-hall-of-fame-inducted-1236403827/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/11/SHOF-Posthumous-Induction-Roger-Miller-Credit-Getty-Images-for-BMI-e1795377303187.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "Dave Grohl, Jon Platt & William \"Mickey\" Stevenson were on hand to honor these songwriting greats.",
-   "ts": 1797253200,
+   "t": "Tracy Marander, Photographer and Ex-Girlfriend of Nirvana’s Kurt Cobain Dies at 61",
+   "u": "https://www.billboard.com/music/music-news/tracy-marander-death-photographer-ex-girlfriend-cobain-dies-1236406058/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/lady-gaga-aurelia-press-cd-projekt-red-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "Marander shot the cover of the band's 1989 debut LP, Bleach , and was the inspiration for the band's song \"About a Girl.\"",
+   "ts": 1797273955,
    "d": "Mon Dec 14 2026"
   },
   {
@@ -74,20 +182,20 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "‘SNL’: Watch Slayyyter Perform ‘Brand New Chanel$,’ ‘Crank’",
-   "u": "https://www.rollingstone.com/music/music-news/snl-watch-slayyyter-performs-brand-new-chanel-crank-1235675126/",
+   "t": "Tracy Marander, ‘The Unsung Hero of Nirvana’ Who Photographed ‘Bleach’ Cover, Dead at 61",
+   "u": "https://www.rollingstone.com/music/music-news/tracy-marander-kurt-cobain-girlfriend-bleach-cover-dead-1235662081/",
    "i": "",
-   "x": "The singer-songwriter debuts on SNL with tracks from the two albums she released this year",
-   "ts": 1797151100,
-   "d": "Sun Dec 13 2026"
+   "x": "Early supporter and Kurt Cobain's ex-girlfriend inspired band's pivotal song \"About a Girl\"",
+   "ts": 1797119892,
+   "d": "Sat Dec 12 2026"
   },
   {
    "s": "Billboard",
-   "t": "Rosalía LUX Tour Concert Film Coming to Amazon Music & Prime Video",
-   "u": "https://www.billboard.com/music/latin/rosalia-lux-tour-film-amazon-release-date-1236404563/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/P108VKZF-e1796404232308.jpg?w=237&amp;h=147&amp;crop=1",
-   "x": "The trailer for The LUX Tour - Live From Miami premieres today.",
-   "ts": 1797249600,
+   "t": "Billboard Hot 100 Top 10 Countdown for Dec. 19, 2026 | Billboard News",
+   "u": "https://www.billboard.com/video/billboard-hot-100-top-10-countdown-december-19-2026/",
+   "i": "",
+   "x": "The holidays are in full swing in top 10 of the Billboard Hot 100 with “Feliz Navidad” and Nat King Cole rising, but will Ariana Grande,…",
+   "ts": 1797273911,
    "d": "Mon Dec 14 2026"
   },
   {
@@ -101,20 +209,20 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Tracy Marander, ‘The Unsung Hero of Nirvana’ Who Photographed ‘Bleach’ Cover, Dead at 61",
-   "u": "https://www.rollingstone.com/music/music-news/tracy-marander-kurt-cobain-girlfriend-bleach-cover-dead-1235662081/",
+   "t": "Azealia Banks Concert ‘Postponed’ After Racist Comments About Man Killed in Subway Attack",
+   "u": "https://www.rollingstone.com/music/music-news/azealia-banks-show-postponed-racist-comments-subway-attack-1235675165/",
    "i": "",
-   "x": "Early supporter and Kurt Cobain's ex-girlfriend inspired band's pivotal song \"About a Girl\"",
-   "ts": 1797119892,
+   "x": "New York politicians called for cancelation of rapper’s Sony Hall show on Dec. 14 following Banks’ “dehumanizing comments” about “Jacky”…",
+   "ts": 1797109767,
    "d": "Sat Dec 12 2026"
   },
   {
    "s": "Billboard",
-   "t": "Frankie Valli Hospitalized Months After Canceling Tour to ‘Focus on My Health’",
-   "u": "https://www.billboard.com/music/music-news/frankie-valli-hospitalized-cedars-sinai-doing-better-1236405472/",
-   "i": "",
-   "x": "The 92-year-old Four Seasons frontman was taken to Cedars-Sinai on Thursday as a precaution.",
-   "ts": 1797228013,
+   "t": "Taylor Swift Reunites With Karlie Kloss & More O.G. ‘Squad’ Members for 37th Birthday Dinner in NYC",
+   "u": "https://www.billboard.com/music/music-news/taylor-swift-spends-37th-birthday-karlie-kloss-og-squad-1236406027/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/11/taylor-swift-karlie-kloss-chiefs-game-2026-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "Lena Dunham, Cara Delevigne and Gigi Hadid were also in attendance, as was Sabrina Carpenter.",
+   "ts": 1797273210,
    "d": "Mon Dec 14 2026"
   },
   {
@@ -128,20 +236,20 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Azealia Banks Concert ‘Postponed’ After Racist Comments About Man Killed in Subway Attack",
-   "u": "https://www.rollingstone.com/music/music-news/azealia-banks-show-postponed-racist-comments-subway-attack-1235675165/",
+   "t": "Boston Calling Music Festival Postponed Again, Promises 2028 Return",
+   "u": "https://www.rollingstone.com/music/music-news/boston-calling-music-festival-postponed-again-2028-return-1235675032/",
    "i": "",
-   "x": "New York politicians called for cancelation of rapper’s Sony Hall show on Dec. 14 following Banks’ “dehumanizing comments” about “Jacky”…",
-   "ts": 1797109767,
+   "x": "\"We need a little more time to set the stage for the next Boston Calling,\" organizers say as fest's return is pushed back for second…",
+   "ts": 1797085810,
    "d": "Sat Dec 12 2026"
   },
   {
    "s": "Billboard",
-   "t": "Mick Jagger & Bruce Springsteen Duet on ‘Beast of Burden’ at Star-Studded Smith & Watt Steakhouse Show",
-   "u": "https://www.billboard.com/music/rock/mick-jagger-bruce-springsteen-smith-watt-steakhouse-irving-plaza-1236405366/",
-   "i": "",
-   "x": "Patti Smith, Michael Stipe and Trey Anastasio also joined Chad Smith and Andrew Watt’s house band at New York’s Irving Plaza.",
-   "ts": 1797224284,
+   "t": "Eminem’s Shady Suite at Ford Field Can Be Yours for 1 Game If You Can Afford It: Here’s a Look Inside",
+   "u": "https://www.billboard.com/music/rb-hip-hop/eminem-shady-suite-detroit-lions-ford-field-how-much-rent-1236404270/",
+   "i": "https://www.billboard.com/wp-content/uploads/2023/08/Eminem-rock-hall-22-a-billboard-1548.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "The rapper has been watching the action from his suite — which comfortably fits up to 62 — since 2024.",
+   "ts": 1797272890,
    "d": "Mon Dec 14 2026"
   },
   {
@@ -155,121 +263,13 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Boston Calling Music Festival Postponed Again, Promises 2028 Return",
-   "u": "https://www.rollingstone.com/music/music-news/boston-calling-music-festival-postponed-again-2028-return-1235675032/",
-   "i": "",
-   "x": "\"We need a little more time to set the stage for the next Boston Calling,\" organizers say as fest's return is pushed back for second…",
-   "ts": 1797085810,
-   "d": "Sat Dec 12 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Fans Choose JADE’s ‘Angel of My Dreams 222’ as This Week’s Favorite New Music",
-   "u": "https://www.billboard.com/music/pop/jade-angel-of-my-dreams-222-best-new-music-poll-results-1236405363/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/post-malone-stoney-10th-anniversary-album-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "Her revamped version of the dance-pop banger (featuring KATSEYE’s Lara Raj) earned nearly 87% of the vote.",
-   "ts": 1797223658,
-   "d": "Mon Dec 14 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Gotye Sues Doechii for $10 Million Over ‘Somebody That I Used to Know’ Sample in ‘Anxiety’: I’ve ‘Not Received a Single Dollar’",
-   "u": "https://variety.com/2026/music/news/gotye-sues-doechii-10-million-anxiety-copyright-dispute-1236972839/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/doechii-gotye.jpg",
-   "x": "Singer-songwriter Gotye has filed a $10 million copyright lawsuit against rapper Doechii, claiming he hasn’t received a “single dollar”…",
-   "ts": 1797022860,
-   "d": "Fri Dec 11 2026"
-  },
-  {
-   "s": "Rolling Stone",
    "t": "Britney Spears Isn’t Crying a River Over Justin Timberlake’s Doc",
    "u": "https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-doc-memoir-excerpt-1235675009/",
    "i": "",
    "x": "The star took a cheeky jab at her ex's series with a choice excerpt from her memoir, The Woman in Me",
    "ts": 1797040876,
    "d": "Sat Dec 12 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Travis Barker, Sammy Hagar, Jason Bonham & More Pay Tribute to Journey’s Deen Castronovo After His Death",
-   "u": "https://www.billboard.com/music/music-news/deen-castronovo-journey-death-musicians-pay-tribute-1236405180/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/deen-castronovo-journey-2013-billboard-1800.jpg?crop=0px%2C5px%2C1800px%2C1116px&#038;resize=237%2C147",
-   "x": "\"An incredible drummer and inspiration to so many of us,\" the Blink-182 drummer wrote.",
-   "ts": 1797194089,
-   "d": "Sun Dec 13 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "‘Werwulf’ Artisans on Creating a Bleak and Emotional 13th-Century World and Music Score for Robert Eggers",
-   "u": "https://variety.com/2026/artisans/news/werwulf-score-song-production-design-robert-eggers-1236972427/",
-   "i": "https://variety.com/wp-content/uploads/2026/11/WW_TP01_00997_R.jpg",
-   "x": "Production designer Craig Lathrop has worked with Robert Eggers for over a decade; their first collaboration dates back to 2015’s “The…",
-   "ts": 1797017834,
-   "d": "Fri Dec 11 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Gotye Sues Doechii in $10 Million Lawsuit Over Alleged Unauthorized ‘Anxiety’ Sample",
-   "u": "https://www.rollingstone.com/music/music-news/doechii-anxiety-lawsuit-gotye-sample-1235674684/",
-   "i": "",
-   "x": "The lawsuit claims Doechii and her label haven’t paid for the “extensive” use of “Somebody That I Used to Know” in her 2025 smash hit",
-   "ts": 1797022646,
-   "d": "Fri Dec 11 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Don Toliver Scores Second No. 1 Album on Billboard 200 With ‘NITROUS’",
-   "u": "https://www.billboard.com/music/chart-beat/don-toliver-nitrous-number-one-billboard-200-chart-1236405160/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/10/2283770298-e1791408411210.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "The set follows his first leader, OCTANE , in February.",
-   "ts": 1797192023,
-   "d": "Sun Dec 13 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "‘George Michael: The Faith Tour’ Review: The Fabled Pop Star Is a Force of Nature in a 1988 Concert Made Into a Thrilling New Imax Movie",
-   "u": "https://variety.com/2026/film/reviews/george-michael-the-faith-tour-review-1236971355/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/George-split-image-1000.jpg",
-   "x": "George Michael isn’t just a great entertainer — he’s an ecstatic being. He’s a whirling, twirling go-go macho diva who turns his…",
-   "ts": 1797011046,
-   "d": "Fri Dec 11 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Cher Drops California Conservatorship Bid for Elijah Blue Allman",
-   "u": "https://www.rollingstone.com/music/music-news/cher-drops-conservatorship-bid-for-elijah-blue-allman-1235674495/",
-   "i": "",
-   "x": "Elijah’s half-brothers, Chaz Bono and Devon Allman, previously were nominated to act as his co-guardians in New Hampshire, where Elijah…",
-   "ts": 1797017853,
-   "d": "Fri Dec 11 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Lee Majors, Star of ‘The Six Million Dollar Man’ and ‘The Fall Guy,’ Dies at 87",
-   "u": "https://www.billboard.com/culture/tv-film/lee-majors-death-six-million-dollar-man-star-dies-obituary-1236405168/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/08/dolly-parton-1974-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "The actor also sang “Unknown Stuntman,” the country-pop theme song from The Fall Guy .",
-   "ts": 1797189656,
-   "d": "Sun Dec 13 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "‘Avengers: Doomsday’ Score Drops Online, Including 15-Minute ‘Doctor Doom’ Track and ‘End Credits’ Music",
-   "u": "https://variety.com/2026/film/news/avengers-doomsday-soundtrack-doctor-doom-song-1236972550/",
-   "i": "https://variety.com/wp-content/uploads/2026/11/avengers-doomsday.jpg",
-   "x": "The “Avengers: Doomsday” soundtrack has been released on streaming platforms. The score is composed by Alan Silvestri, who is no…",
-   "ts": 1797010663,
-   "d": "Fri Dec 11 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Dead Man’s Bones Reflect on Aging on New Ballad ‘Blue Light’",
-   "u": "https://www.rollingstone.com/music/music-news/dead-mans-bones-new-song-blue-light-ryan-gosling-1235674499/",
-   "i": "",
-   "x": "Ryan Gosling and Zach Shields share second new song after surprise return following 17-year hiatus",
-   "ts": 1797009701,
-   "d": "Fri Dec 11 2026"
   }
  ],
- "generated_at": "2026-12-14T13:59:15Z"
+ "generated_at": "2026-12-14T19:32:40Z"
 }
