@@ -2,11 +2,92 @@
  "items": [
   {
    "s": "Billboard",
-   "t": "Joan Baez Sympathizes With Musicians Afraid to Protest Under Trump ‘Dictatorship’: ‘It’s a Way Higher Risk Now’",
-   "u": "https://www.billboard.com/music/music-news/joan-baez-donald-trump-dictatorship-protest-higher-risk-1236407968/",
-   "i": "https://www.billboard.com/wp-content/uploads/2025/10/joan-baez-2025-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "But here's why she still thinks artists should speak out no matter what.",
-   "ts": 1797447013,
+   "t": "Billboard’s Music Industry Events Calendar",
+   "u": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
+   "i": "https://www.billboard.com/wp-content/uploads/2021/09/London-Skyline-2020-billboard-1548-1631033399.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "A complete rundown of the most important events across the music business.",
+   "ts": 1797468060,
+   "d": "Thu Dec 17 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "CAA Promotes 29 to Agent and Executive Roles",
+   "u": "https://variety.com/2026/film/news/caa-agent-executive-promotions-1236977332/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/1405689461.jpg",
+   "x": "Creative Artists Agency has promoted 29 Elevate trainees to agent or executive roles. CAA Elevate is the agency’s next-generation…",
+   "ts": 1797465636,
+   "d": "Thu Dec 17 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "50 Cent Sued by Floyd Mayweather Jr. for ‘Maliciously’ Posting Boxer’s Passport on Instagram",
+   "u": "https://www.rollingstone.com/music/music-news/50-cent-floyd-mayweather-jr-passport-irs-trolling-lawsuit-1235677573/",
+   "i": "",
+   "x": "The rapper allegedly shared the unredacted passport and a private letter from the IRS on his account with 38.7 million followers last week",
+   "ts": 1797464313,
+   "d": "Wed Dec 16 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "hrtz.wav Is Billboard’s K-Pop Up & Comer of the Month for December: Exclusive Photos",
+   "u": "https://www.billboard.com/photos/hrtz-wav-k-pop-up-and-comer-december-photos-1236406071/",
+   "i": "",
+   "x": "Billboard Korea caught up with hrtz.wav to hear about the most memorable moments of their debut year & the musical waves they plan to…",
+   "ts": 1797465655,
+   "d": "Thu Dec 17 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "David Byrne, Clairo, Trey Anastasio and More Light Up Jack Antonoff’s Annual Ally Coalition Concert",
+   "u": "https://variety.com/2026/music/news/david-byrne-clairo-jack-antonoff-ally-coalition-concert-1236977234/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/2026TalentShow_DavidByrne_ValerieTerranova-e1797460790650.jpg",
+   "x": "David Byrne, Clairo, Jason Isbell, Trey Anastasio, Rachel Zegler and more were the leading attractions at the Ally Coalition’s 12th…",
+   "ts": 1797460988,
+   "d": "Wed Dec 16 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Cecil Holmes, Co-Founder of Casablanca Records, Dead at 89",
+   "u": "https://www.rollingstone.com/music/music-news/cecil-holmes-casablanca-records-dead-obituary-1235677614/",
+   "i": "",
+   "x": "The label helped define the glitzy, maximalist sound of the Seventies with artists like Kiss, Cher, and Donna Summer",
+   "ts": 1797462084,
+   "d": "Wed Dec 16 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Pretty Lights, 2manyDJs, Romy & Many More Join Ultra 2027 Lineup",
+   "u": "https://www.billboard.com/music/music-news/ultra-2027-phase-two-lineup-pretty-lights-2manydjs-romy-1236408610/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/10/Billboard-CalvinHarrisUltra-2024.jpeg?w=237&#038;h=147&#038;crop=1",
+   "x": "The March fest will mark Romy's first time playing Ultra, with 2manyDJs appearing for the first time since 2012.",
+   "ts": 1797464053,
+   "d": "Wed Dec 16 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Gersh Signs ‘Club Kid’ Breakout Saturn Risin9 (EXCLUSIVE)",
+   "u": "https://variety.com/2026/film/news/gersh-signs-saturn-risin9-club-kid-1236976935/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/MixCollage-16-Dec-2026-10-53-AM-1166.jpg",
+   "x": "Gersh has signed musician and “Club Kid” breakout star Saturn Risin9 for representation in all areas, Variety can exclusively reveal.…",
+   "ts": 1797448170,
+   "d": "Wed Dec 16 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "BTS Bring the ‘Fya’ to MetLife Stadium in New Concert-Video Teaser",
+   "u": "https://www.rollingstone.com/music/music-news/bts-arirang-concert-video-new-jersey-1235677467/",
+   "i": "",
+   "x": "The band is prepping a new release documenting their two-night stand outside of New York City earlier this year",
+   "ts": 1797458030,
+   "d": "Wed Dec 16 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Jeezy & Metro Boomin Announce ‘Abominable’ Mixtape Release Date & Track List",
+   "u": "https://www.billboard.com/music/rb-hip-hop/jeezy-metro-boomin-abominable-mixtape-date-track-list-1236408160/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/09/2252849596-e1790652304250.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "The two are looking to end 2026 with a blizzard.",
+   "ts": 1797463963,
    "d": "Wed Dec 16 2026"
   },
   {
@@ -23,17 +104,17 @@
    "t": "Joan Baez Says Trump Administration Is ‘Way More Ferocious’ Than Anything She’s Seen Before",
    "u": "https://www.rollingstone.com/music/music-news/joan-baez-fighting-trump-activism-lessons-1235677218/",
    "i": "",
-   "x": "The folk singer and activist reflected on how things have changed since the Sixties and Seventies, and the importance of saving \"some…",
+   "x": "The folk singer and activist reflected on how things have changed since the Sixties and Seventies, and the importance of saving “some…",
    "ts": 1797445751,
    "d": "Wed Dec 16 2026"
   },
   {
    "s": "Billboard",
-   "t": "The 57 Best Last-Minute Christmas Gifts to Shop Online in 2026",
-   "u": "https://www.billboard.com/culture/product-recommendations/best-christmas-gifts-2026-buy-shop-online-1236368800/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/10/Billboard-Gift-Guide-Ancestry-BB-Embed.jpeg?w=576&amp;h=329&amp;crop=1",
-   "x": "ShopBillboard has the best gift ideas for the holiday season — starting at just $14.",
-   "ts": 1797446707,
+   "t": "Meek Mill Producer Jahlil Beats Sued for Taking New Roc Nation Advance After Catalog Sale",
+   "u": "https://www.billboard.com/pro/meek-mill-producer-jahlil-beats-lawsuit-roc-nation-advance/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/gotye-doechii-lawsuit-2026-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "The estate of late publishing executive Caroline Bienstock claims the producer breached the terms of a $900,000 royalty deal.",
+   "ts": 1797463723,
    "d": "Wed Dec 16 2026"
   },
   {
@@ -50,17 +131,17 @@
    "t": "Dolly Parton to Receive Posthumous Award Honoring Military and Veteran Support",
    "u": "https://www.rollingstone.com/music/music-news/dolly-parton-posthumous-honor-military-veteran-support-1235676928/",
    "i": "",
-   "x": "Parton's niece, who formerly served as an Air National Guard lieutenant colonel, will accept the honor on her behalf at a Washington,…",
+   "x": "Parton’s niece, who formerly served as an Air National Guard lieutenant colonel, will accept the honor on her behalf at a Washington,…",
    "ts": 1797436494,
    "d": "Wed Dec 16 2026"
   },
   {
    "s": "Billboard",
-   "t": "Don Toliver’s ‘Nitrous’ Dominates Hot R&B/Hip-Hop Songs Chart With 15 Entries",
-   "u": "https://www.billboard.com/music/chart-beat/don-toliver-nitrous-tops-hot-rb-hip-hop-songs-chart-1236408061/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/06/P104RU2P-e1794852198449.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "The haul includes the new No. 1, his “MSG” collaboration with SZA.",
-   "ts": 1797445128,
+   "t": "Olivia Rodrigo Reveals She Wrote Roughly 250 Songs for Her Album That ‘Will Never See the Light of Day’",
+   "u": "https://www.billboard.com/music/music-news/olivia-rodrigo-wrote-250-songs-album-never-release-1236408525/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/olivia-rodrigo-daisy-chain-cr-natalie-hewitt-cloudyytots-2026-bb14-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "\"It's just in my phone, and no one will ever see it,\" the pop star says on 60 Minutes .",
+   "ts": 1797463112,
    "d": "Wed Dec 16 2026"
   },
   {
@@ -74,7 +155,7 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Doechii’s Label TDE Responds to Gotye Lawsuit, Says It Didn’t Know Payments Weren’t Made",
+   "t": "Doechii’s Label TDE Responds in Gotye Suit, Says Capitol Records Was ‘Responsible’ For Payments",
    "u": "https://www.rollingstone.com/music/music-news/doechii-label-tde-gotye-lawsuit-response-1235676918/",
    "i": "",
    "x": "Capitol Records has also issued a statement: “Contrary to some public statements, Capitol is working with the relevant parties to honor…",
@@ -83,11 +164,11 @@
   },
   {
    "s": "Billboard",
-   "t": "BTS Storm the Stage, ARMY Goes Nuts in Electric Preview of ‘BTS World Tour ARIRANG in New Jersey’: Watch",
-   "u": "https://www.billboard.com/music/pop/bts-preview-world-tour-arirang-in-new-jersey-watch-1236407871/",
-   "i": "",
-   "x": "The K-pop superstars lit up MetLife Stadium on Aug. 1 as part of the world tour in support of their fifth full-length studio album.",
-   "ts": 1797444668,
+   "t": "Best Stocking Stuffers Under $50: Shop Gifts That Will Arrive Before Christmas",
+   "u": "https://www.billboard.com/culture/product-recommendations/last-minute-christmas-gifts-under-50-dollars-promo-code-1236407669/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/Best-Stocking-Stuffers-Under-50.jpg?w=942&amp;h=623&amp;crop=1",
+   "x": "We only list the best gifts, and these budget-friendly presents come with promo codes and last-minute shipping options if you…",
+   "ts": 1797462989,
    "d": "Wed Dec 16 2026"
   },
   {
@@ -104,17 +185,17 @@
    "t": "Sex Pistols Cancel Shows After Guitarist Steve Jones Taken to Hospital",
    "u": "https://www.rollingstone.com/music/music-news/sex-pistols-steve-jones-hospital-cancel-shows-1235676930/",
    "i": "",
-   "x": "The band has called off two of their final four shows on what’s set to be their last tour with singer Frank Carter",
+   "x": "The band has called off two of its final four shows on what’s set to be its last tour with singer Frank Carter",
    "ts": 1797431997,
    "d": "Wed Dec 16 2026"
   },
   {
    "s": "Billboard",
-   "t": "50 Cent Teases Eminem’s ‘New Album Is Crazy’: ‘You Are Gonna Bug Out’",
-   "u": "https://www.billboard.com/music/rb-hip-hop/50-cent-teases-eminem-new-album-is-crazy-1236408004/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/04/P1023JIK-e1776772288863.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "Fiddy wants to make sure his mentor is getting his flowers.",
-   "ts": 1797444521,
+   "t": "Olivia Rodrigo Drops ‘Cathartic’ Live Version of ‘Cigarette Smoke’ Capturing the ‘Bitter End’ of Her Relationship",
+   "u": "https://www.billboard.com/music/music-news/olivia-rodrigo-cigarette-smoke-live-version-1236408390/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/olivia-rodrigo-daisy-chain-cr-natalie-hewitt-cloudyytots-2026-bb14-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "The studio version of the track closes out you seem pretty sad for a girl so in love.",
+   "ts": 1797462630,
    "d": "Wed Dec 16 2026"
   },
   {
@@ -137,11 +218,11 @@
   },
   {
    "s": "Billboard",
-   "t": "Grupo Frontera Wraps Up Triste Pero Bien C*brón Tour & Teases 2027 Plans: ‘We Don’t Want to Limit Ourselves’",
-   "u": "https://www.billboard.com/music/latin/grupo-frontera-triste-pero-bien-cbron-tour-mexico-interview-1236408082/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/05/grupo-frontera-cr-abelardo-baez-press-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "The Texas band opens up about its new record label, inaugural music festival and musical ambitions.",
-   "ts": 1797444240,
+   "t": "How Much Is MF Doom’s Catalog Being Helped by ‘Doomsday’ Anticipation?",
+   "u": "https://www.billboard.com/music/chart-beat/mf-doom-streams-all-caps-avengers-doomsday-1236408555/",
+   "i": "",
+   "x": "This week's Trending Up looks at the late rap great's numbers skyrocketing thanks to the new Marvel superhero all-hands, as well as…",
+   "ts": 1797461987,
    "d": "Wed Dec 16 2026"
   },
   {
@@ -164,11 +245,11 @@
   },
   {
    "s": "Billboard",
-   "t": "KEY TO LIT’s ‘KEY TERUYA2’ Debuts at No. 1 on Japan Hot 100 as Christmas Songs Return",
-   "u": "https://www.billboard.com/music/chart-beat/key-to-lit-key-teruya2-number-1-japan-hot-100-christmas-1236408108/",
-   "i": "",
-   "x": "EBiDAN's \"Yes! Tokyo\" holds at No. 2.",
-   "ts": 1797443771,
+   "t": "Big Loud Names Kevin Lipson COO",
+   "u": "https://www.billboard.com/pro/big-loud-kevin-lipson-coo/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/01/P1023JD0-e1770312008806.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "Lipson previously held posts at Def Jam, Universal and REPUBLIC.",
+   "ts": 1797459280,
    "d": "Wed Dec 16 2026"
   },
   {
@@ -188,88 +269,7 @@
    "x": "The couple’s relationship from 20 years ago is back in the spotlight with new ‘Timberlake’ documentary series",
    "ts": 1797369863,
    "d": "Tue Dec 15 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Michael Jackson Estate Rips Paris for $600M Demand: ‘Less Legal Pleading Than Press Release’",
-   "u": "https://www.billboard.com/pro/michael-jackson-estate-rips-paris-jackson-for-trust-demand/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/2307945487-e1796415880320.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "MJ executor John Branca says the huge demand from the late star's daughter is \"full of blatant falsehoods and embarrassing mistakes.\"",
-   "ts": 1797443485,
-   "d": "Wed Dec 16 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "The Best Music Books of 2026: David Bowie, Alice Cooper, John Coltrane and More",
-   "u": "https://variety.com/2026/music/news/best-music-books-2026-david-bowie-alice-cooper-john-coltrane-1236974884/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/IMG_2812-rotated-e1797309129872.jpeg",
-   "x": "As we say every year, there are far too many fine music books published every year for any human — or even three — to read, absorb and…",
-   "ts": 1797353073,
-   "d": "Tue Dec 15 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Sonesta International Hotels and ‘Rolling Stone’ Bring Musicians on Musicians to San Juan with Álvaro Díaz and Melodie",
-   "u": "https://www.rollingstone.com/music/music-news/sonesta-international-hotels-alvaro-diaz-melodie-1235667106/",
-   "i": "",
-   "x": "Sonesta International Hotels and Rolling Stone brought the 2026 Musicians on Musicians satellite series to a memorable close in San…",
-   "ts": 1797368074,
-   "d": "Tue Dec 15 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "15 MF DOOM Songs for Your ‘Avengers: Doomsday’ Playlist",
-   "u": "https://www.billboard.com/lists/mf-doom-songs-avengers-doomsday-playlist/",
-   "i": "",
-   "x": "Listen to these songs to get a sense as to why MF DOOM is so closely associated with one of Marvel's most important supervillains.",
-   "ts": 1797443101,
-   "d": "Wed Dec 16 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Andrea Bocelli Sparks Controversy for Performing at Trump’s Mar-a-Lago for G20 Leaders",
-   "u": "https://variety.com/2026/music/global/andrea-bocelli-backlash-trump-mar-a-lago-performance-1236975011/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/BocelliTrump.jpg",
-   "x": "Andrea Bocelli has come under fire in Italy for performing for Donald Trump and G20 leaders on Monday evening at the U.S. president’s…",
-   "ts": 1797339676,
-   "d": "Tue Dec 15 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Queen Latifah Will Return to Host the 2027 American Music Awards",
-   "u": "https://www.rollingstone.com/music/music-news/queen-latifah-host-2027-american-music-awards-1235676615/",
-   "i": "",
-   "x": "The rapper and actress hosted this year’s show, and first helmed the ceremony in 1995",
-   "ts": 1797366653,
-   "d": "Tue Dec 15 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Billboard’s Music Industry Events Calendar",
-   "u": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
-   "i": "https://www.billboard.com/wp-content/uploads/2021/09/London-Skyline-2020-billboard-1548-1631033399.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "A complete rundown of the most important events across the music business.",
-   "ts": 1797442680,
-   "d": "Wed Dec 16 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Frankie Valli Moved to ICU After Being Hospitalized for Four Days",
-   "u": "https://variety.com/2026/music/news/frankie-valli-moved-to-icu-after-hospitalized-four-days-1236974449/",
-   "i": "https://variety.com/wp-content/uploads/2026/08/GettyImages-2150742273-e1786731070765.jpg",
-   "x": "Frankie Valli has been moved to the ICU after being hospitalized at Cedars-Sinai in Los Angeles four days ago. The 92-year-old singer…",
-   "ts": 1797288733,
-   "d": "Mon Dec 14 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Goose Enter the Dream Machine With New Covers of Metallica and Daft Punk at Goosemas",
-   "u": "https://www.rollingstone.com/music/music-news/goose-cover-metallica-daft-punk-goosemas-2026-1235676355/",
-   "i": "",
-   "x": "The band debuted eight new covers over its two annual holiday shows, including classics by Eurythmics, Blue Öyster Cult, Pixies, and…",
-   "ts": 1797357052,
-   "d": "Tue Dec 15 2026"
   }
  ],
- "generated_at": "2026-12-16T18:51:11Z"
+ "generated_at": "2026-12-17T01:02:14Z"
 }
