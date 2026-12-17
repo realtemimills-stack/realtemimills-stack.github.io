@@ -2,11 +2,119 @@
  "items": [
   {
    "s": "Billboard",
-   "t": "Hilary Duff Apologizes For Missing Nashville Jingle Ball: ‘My Doctor Has Ordered Rest’",
-   "u": "https://www.billboard.com/music/pop/hilary-duff-apologizes-missing-nashville-jingle-ball-sick-1236408986/",
+   "t": "Billboard’s Music Industry Events Calendar",
+   "u": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
+   "i": "https://www.billboard.com/wp-content/uploads/2021/09/London-Skyline-2020-billboard-1548-1631033399.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "A complete rundown of the most important events across the music business.",
+   "ts": 1797533040,
+   "d": "Thu Dec 17 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Resonator Awards to Honor Raye, Brandi Carlile, More",
+   "u": "https://variety.com/2026/music/news/raye-brandi-carlile-2027-resonator-awards-1236978025/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/GF2_0436.jpg",
+   "x": "Variety‘s 2026 Hitmaker of the Year Raye, Brandi Carlile, Muna and more will be honored at the annual Resonator Awards on February 2,…",
+   "ts": 1797527464,
+   "d": "Thu Dec 17 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Watch Phoebe Bridgers Reimagine ‘Lost Weekend’ Tracks in Ethereal ‘Live at Electric Lady’ Set",
+   "u": "https://www.rollingstone.com/music/music-news/phoebe-bridgers-electric-lady-1235678126/",
    "i": "",
-   "x": "The singer and actress will have to sit out tonight's (Dec. 17) show at Bridgestone Arena.",
-   "ts": 1797511925,
+   "x": "Joined by Caroline Shaw, Christian Lee Hutson, and the Brooklyn Youth Chorus, the singer-songwriter stripped back three songs from the…",
+   "ts": 1797529641,
+   "d": "Thu Dec 17 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "2026 Game Awards Sets a Record With More Than 200 Million Global Livestreams",
+   "u": "https://www.billboard.com/music/awards/2026-game-awards-viewership-record-global-livestreams-1236409306/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/SC3_4031-e1796968125345.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "Viewership was up 20% over 2025’s record-setting showcase.",
+   "ts": 1797532699,
+   "d": "Thu Dec 17 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "From AI Startups to Music Catalogs, Near Beer to Healthy Snacks — Meet the Dealmakers Who Drove a Year of Game-Changing Transactions",
+   "u": "https://variety.com/lists/dealmakers-2026/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/Dealmakersquartet.jpg",
+   "x": "What a whirlwind of a year. The saga of Skydance’s pursuit of Warner Bros. Discovery soaked up most of the headlines about Hollywood M&A…",
+   "ts": 1797525900,
+   "d": "Thu Dec 17 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Jimmy Jam and Terry Lewis to Be Honored by Recording Academy During Grammy Week",
+   "u": "https://www.rollingstone.com/music/music-news/jimmy-jam-terry-lewis-recording-academy-grammy-week-1235678131/",
+   "i": "",
+   "x": "The hitmaking duo, up for a Grammy for their work with Busta Rhymes and J Dilla, will be celebrated for more than four decades of…",
+   "ts": 1797526647,
+   "d": "Thu Dec 17 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Watch Phoebe Bridgers Take Over Electric Lady Studios for Cinematic 3-Song ‘Lost Weekend’ Live Set",
+   "u": "https://www.billboard.com/music/music-news/phoebe-bridgers-lost-weekend-electric-lady-live-set-videos-1236409295/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/P108WHDZ-e1797286742647.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "The star was joined by the Brooklyn Youth Chorus.",
+   "ts": 1797532334,
+   "d": "Thu Dec 17 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Surgical Strikes: Hollywood Gets Strategic About Shopping for Assets in Turbulent Times",
+   "u": "https://variety.com/2026/tv/news/cinerama-dome-dealmakers-variety-surgical-strategic-assets-1236977481/",
+   "i": "https://variety.com/wp-content/uploads/2021/06/Cinerama-Dome.jpg",
+   "x": "All of Hollywood’s major studios were involved in transformative transactions in 2026, from Disney’s acquisition of NFL Network to…",
+   "ts": 1797525000,
+   "d": "Thu Dec 17 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Harvey Goldsmith, Famed British Concert Promoter and Live Aid Organizer, Dead at 80",
+   "u": "https://www.rollingstone.com/music/music-news/harvey-goldsmith-live-aid-concert-promoter-dead-obit-1235678044/",
+   "i": "",
+   "x": "“Harvey was one of the cornerstones of the U.K. music scene, working with some of the greatest British rock bands of all time,” rep says…",
+   "ts": 1797524503,
+   "d": "Thu Dec 17 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Jack Black Didn’t Go See Metallica With Celine Dion, But Man Did They Both Rock Out: ‘She’s Headbangin’ So Hard!’",
+   "u": "https://www.billboard.com/music/reviews/jack-black-talks-metallica-sphere-celine-dion-kimmel-watch-1236409212/",
+   "i": "",
+   "x": "The Jumanji: The Next Level star told Jimmy Kimmel that the pair bonded over their sons' love of heavy metal at the Sphere show in November.",
+   "ts": 1797530945,
+   "d": "Thu Dec 17 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Julia Wolf Talks Obsession, Fandom, and Staying Independent: ‘I Was Rejected by Everyone. Now I’ll Never Go Back’",
+   "u": "https://variety.com/2026/music/news/julia-wolf-obsession-independent-1236977628/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/Julia-Wolf-lamb-Press-Photo-1-Adam-Powell-e1797477498172.jpg",
+   "x": "Julia Wolf isn’t your average witch. The Long Island native, who hired an Etsy witch ahead of her tour and admits to “dabbling” in the…",
+   "ts": 1797519600,
+   "d": "Thu Dec 17 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Sex Pistols’ Steve Jones ‘Raring to Go’ After Hospitalization, Band’s Final 2026 Gigs Happening",
+   "u": "https://www.rollingstone.com/music/music-news/sex-pistols-steve-jones-final-2026-shows-happening-1235677992/",
+   "i": "",
+   "x": "After guitarist’s “health issue” forced the cancellation of two of final four shows with Frank Carter, punk band will play tour’s last…",
+   "ts": 1797521656,
+   "d": "Thu Dec 17 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "The Easter Eggs Are Everywhere in This Taylor Swift ‘Where’s Waldo?’-Style Book",
+   "u": "https://www.billboard.com/culture/product-recommendations/taylor-swift-wheres-waldo-book-search-and-find-buy-online-1236408136/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/taylor-swift-wheres-waldo.jpg?w=942&amp;h=623&amp;crop=1",
+   "x": "The unofficial 'Search and Find Biography' encourages fans to spot the singer and her favorite references hidden among the pages.",
+   "ts": 1797529804,
    "d": "Thu Dec 17 2026"
   },
   {
@@ -23,17 +131,17 @@
    "t": "Daddy Yankee Pays Tribute to His Family in ‘Rosa Live’ Music Video",
    "u": "https://www.rollingstone.com/music/music-news/daddy-yankee-rosa-live-music-video-family-la-postal-1235677931/",
    "i": "",
-   "x": "The musician's mother, father, and sister all make appearances in the Marlon Peña-directed clip",
+   "x": "The musician’s mother, father, and sister all make appearances in the Marlon Peña-directed clip",
    "ts": 1797495731,
    "d": "Thu Dec 17 2026"
   },
   {
    "s": "Billboard",
-   "t": "Larissa Lambert Lands Global Publishing Deal With BMG",
-   "u": "https://www.billboard.com/pro/larissa-lambert-global-publishing-deal-bmg/",
-   "i": "",
-   "x": "The Billboard R&B Rookie of the Month honoree caught the attention of SZA, Justin Bieber and many others.",
-   "ts": 1797504020,
+   "t": "Kneecap Brings Macklemore on Stage in Ireland for Surprise Performance: ‘The Message Is the F–kin’ Same’",
+   "u": "https://www.billboard.com/music/music-news/macklemore-surprises-kneecap-crowd-dublin-show-performance-1236409170/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/09/macklemore-jake-magraw-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "\"He’s a man who deserves high praise, and we’re very grateful,\" Mo Chara said of the rapper.",
+   "ts": 1797527865,
    "d": "Thu Dec 17 2026"
   },
   {
@@ -56,11 +164,11 @@
   },
   {
    "s": "Billboard",
-   "t": "Maroon 5’s ‘Animals’ Roars Into YouTube’s Billion Views Club",
-   "u": "https://www.billboard.com/music/music-news/maroon-5s-animals-youtube-billion-views-club-1236408971/",
+   "t": "What Makes ‘George Michael: The Faith Tour’ Such a Powerful Document of the Icon’s Pop Star Apex? (Greatest Pop Stars Podcast)",
+   "u": "https://www.billboard.com/music/pop/george-michael-faith-tour-greatest-pop-stars-podcast-1236409208/",
    "i": "",
-   "x": "Samuel Bayer directed the bloody music video, which was inspired by \"American Psycho.\"",
-   "ts": 1797492954,
+   "x": "This week's Greatest Pop Stars episode looks at the most exciting concert film of the 2026 holiday season, with help from a…",
+   "ts": 1797526940,
    "d": "Thu Dec 17 2026"
   },
   {
@@ -77,17 +185,17 @@
    "t": "Jennie’s New Documentary Takes Fans Behind the Scenes of Her 2026 Festival Run",
    "u": "https://www.rollingstone.com/music/music-news/jennie-new-documentary-2026-festival-run-1235677708/",
    "i": "",
-   "x": "The 17-minute film, titled Summer of Jennie , chronicles the artist's summer performances across the globe",
+   "x": "The 17-minute film, titled Summer of Jennie , chronicles the artist’s summer performances across the globe",
    "ts": 1797480135,
    "d": "Thu Dec 17 2026"
   },
   {
    "s": "Billboard",
-   "t": "Ixaras Signs Global Deal With Wise Music Australia",
-   "u": "https://www.billboard.com/pro/ixaras-signs-global-deal-wise-music-australia/",
+   "t": "BLACKPINK’S JENNIE Takes BLINKs From Wardrobe Fittings to Dance Rehearsals and Biggest Festivals in the World in ‘Summer of Jennie 2026’ Mini Doc",
+   "u": "https://www.billboard.com/music/pop/jennie-blackpink-summer-of-jennie-2026-mini-doc-watch-1236409095/",
    "i": "",
-   "x": "Wise Music will work closely with ixaras to support the development of her songwriting career and create new opportunities for her…",
-   "ts": 1797490590,
+   "x": "The 17-minute film features footage from Lollapalooza, Governors Ball, Mad Cool in Madrid and Japan's Summer Sonic.",
+   "ts": 1797524851,
    "d": "Thu Dec 17 2026"
   },
   {
@@ -110,11 +218,11 @@
   },
   {
    "s": "Billboard",
-   "t": "The Temper Trap Blasts Australia’s Prime Minister For ‘Tone Deaf’ Use of Song",
-   "u": "https://www.billboard.com/music/music-news/the-temper-trap-blasts-australia-leader-tone-deaf-use-song-1236408847/",
+   "t": "Record-Shattering No. 1s & More: 26 Billboard Chart Feats for 2026",
+   "u": "https://www.billboard.com/lists/billboard-chart-records-history-2026/",
    "i": "",
-   "x": "TTT described the optics of the government's video as \"deeply disappointing,\" \"tone deaf,\" and alarming for the creative industries.",
-   "ts": 1797487879,
+   "x": "Ella Langley’s “Choosin’ Texas” and other smashes rewrote chart history this year.",
+   "ts": 1797524753,
    "d": "Thu Dec 17 2026"
   },
   {
@@ -137,11 +245,11 @@
   },
   {
    "s": "Billboard",
-   "t": "Lil Wayne and Bruno Mars’ ‘Mirror’ Cracks 1B Views on YouTube",
-   "u": "https://www.billboard.com/music/rb-hip-hop/lil-wayne-bruno-mars-mirror-1b-views-youtube-1236408837/",
+   "t": "Which Songs Topped the Hot R&B/Hip-Hop Songs Chart in 2026? | Billboard News",
+   "u": "https://www.billboard.com/video/number-1-songs-hot-rb-hip-hop-songs-chart-2026/",
    "i": "",
-   "x": "The Antoine Fuqua-directed visual is Weezy’s third and Mars’ 11th video to pass one billion views on the streaming platform.",
-   "ts": 1797483193,
+   "x": "This is partner content. From Kehlani’s career-defining “Folded” to Bruno Mars’ “I Just Might,” Drake and Don Toliver’s chart-topping…",
+   "ts": 1797524749,
    "d": "Thu Dec 17 2026"
   },
   {
@@ -161,115 +269,7 @@
    "x": "The band is prepping a new release documenting their two-night stand outside of New York City earlier this year",
    "ts": 1797458030,
    "d": "Wed Dec 16 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Prince’s Sisters Again Ask Judge to Remove Estate Managers, Say $1 Million Was ‘Improperly Diverted’",
-   "u": "https://www.billboard.com/pro/prince-estate-lawsuit-sisters-ask-judge-remove-managers/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/04/73338786-e1776773203435.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "Two of Prince's half-siblings are trying to wrest control from L. Londell McMillan and Charles Spicer. McMillan tells Billboard the…",
-   "ts": 1797472509,
-   "d": "Thu Dec 17 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Sex Pistols Cancel Concerts After Guitarist Steve Jones Is Rushed to Hospital",
-   "u": "https://variety.com/2026/music/news/sex-pistols-cancel-concerts-steve-jones-rushed-to-hospital-1236976593/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2174834736-e1797435885772.jpg",
-   "x": "The Sex Pistols suddenly cancelled a concert in Portsmouth, U.K. Tuesday after founding guitarist Steve Jones was rushed to the…",
-   "ts": 1797435972,
-   "d": "Wed Dec 16 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Joan Baez Says Trump Administration Is ‘Way More Ferocious’ Than Anything She’s Seen Before",
-   "u": "https://www.rollingstone.com/music/music-news/joan-baez-fighting-trump-activism-lessons-1235677218/",
-   "i": "",
-   "x": "The folk singer and activist reflected on how things have changed since the Sixties and Seventies, and the importance of saving “some…",
-   "ts": 1797445751,
-   "d": "Wed Dec 16 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Music Sustainability Summit 2027 Initial Program Revealed: Extreme Weather, Cutting Waste & More",
-   "u": "https://www.billboard.com/pro/music-sustainability-summit-2027-initial-program/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/04/Billboard_MSS2026-Lead.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "The event returns to Los Angeles on April 13.",
-   "ts": 1797469919,
-   "d": "Thu Dec 17 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Doechii and TDE Respond to Gotye’s $10 Million Lawsuit Over ‘Somebody That I Used to Know’ Sample Used in ‘Anxiety’",
-   "u": "https://variety.com/2026/music/news/doechii-tde-respond-gotys-10-million-lawsuit-1236976554/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/doechii-gotye.jpg",
-   "x": "Doechii and her label, Top Dawg Entertainment, have responded to singer-songwriter Gotye’s $10 million copyright lawsuit filed last week…",
-   "ts": 1797434051,
-   "d": "Wed Dec 16 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Dolly Parton to Receive Posthumous Award Honoring Military and Veteran Support",
-   "u": "https://www.rollingstone.com/music/music-news/dolly-parton-posthumous-honor-military-veteran-support-1235676928/",
-   "i": "",
-   "x": "Parton’s niece, who formerly served as an Air National Guard lieutenant colonel, will accept the honor on her behalf at a Washington,…",
-   "ts": 1797436494,
-   "d": "Wed Dec 16 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Billboard’s Music Industry Events Calendar",
-   "u": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
-   "i": "https://www.billboard.com/wp-content/uploads/2021/09/London-Skyline-2020-billboard-1548-1631033399.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "A complete rundown of the most important events across the music business.",
-   "ts": 1797468060,
-   "d": "Thu Dec 17 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Celine Dion Follow-Up Documentary to Premiere on Prime Video",
-   "u": "https://variety.com/2026/music/news/celine-dion-documentary-prime-video-1236976346/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/download_d174ec.png",
-   "x": "Prime Video has set a second documentary centered on Celine Dion, titled “Celine Dion: I Will Go On,” following the successful release…",
-   "ts": 1797429600,
-   "d": "Wed Dec 16 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Doechii’s Label TDE Responds in Gotye Suit, Says Capitol Records Was ‘Responsible’ For Payments",
-   "u": "https://www.rollingstone.com/music/music-news/doechii-label-tde-gotye-lawsuit-response-1235676918/",
-   "i": "",
-   "x": "Capitol Records has also issued a statement: “Contrary to some public statements, Capitol is working with the relevant parties to honor…",
-   "ts": 1797432731,
-   "d": "Wed Dec 16 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "hrtz.wav Is Billboard’s K-Pop Up & Comer of the Month for December: Exclusive Photos",
-   "u": "https://www.billboard.com/photos/hrtz-wav-k-pop-up-and-comer-december-photos-1236406071/",
-   "i": "",
-   "x": "Billboard Korea caught up with hrtz.wav to hear about the most memorable moments of their debut year & the musical waves they plan to…",
-   "ts": 1797465655,
-   "d": "Thu Dec 17 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Justin Timberlake Speaks Out for the First Time About Britney Spears’ Abortion: It ‘Was a Decision Between the Both of Us’",
-   "u": "https://variety.com/2026/music/news/justin-timberlake-britney-spears-abortion-mutual-decision-1236975267/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/P115X4RO.jpg",
-   "x": "Justin Timberlake is currently promoting his new docuseries “Timberlake,” and during a stop on the “Baby, This Is Keke Palmer” podcast,…",
-   "ts": 1797358264,
-   "d": "Tue Dec 15 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Sex Pistols Cancel Shows After Guitarist Steve Jones Taken to Hospital",
-   "u": "https://www.rollingstone.com/music/music-news/sex-pistols-steve-jones-hospital-cancel-shows-1235676930/",
-   "i": "",
-   "x": "The band has called off two of its final four shows on what’s set to be its last tour with singer Frank Carter",
-   "ts": 1797431997,
-   "d": "Wed Dec 16 2026"
   }
  ],
- "generated_at": "2026-12-17T12:57:20Z"
+ "generated_at": "2026-12-17T18:51:14Z"
 }
