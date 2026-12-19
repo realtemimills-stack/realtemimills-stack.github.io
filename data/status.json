@@ -1,26 +1,24 @@
 {
- "last_check": "2026-12-19T06:55:13Z",
+ "last_check": "2026-12-19T12:51:47Z",
  "changed": [
   "naija-news.json",
   "us-news.json"
  ],
- "errors": [
-  "youtube.json: HTTPError: HTTP Error 503: Service Unavailable"
- ],
+ "errors": [],
  "sources": {
-  "youtube.json": "failed",
+  "youtube.json": "ok",
   "blog.json": "ok",
   "NotjustOk": "ok",
   "BellaNaija": "ok",
   "Tooxclusive": "failed: HTTPError",
   "JustNaija": "ok",
   "NaijaVibes": "ok",
-  "TheNET.ng": "failed: URLError",
+  "TheNET.ng": "ok",
   "naija-news.json": "ok",
   "Billboard": "ok",
   "Variety": "ok",
   "Rolling Stone": "ok",
   "us-news.json": "ok"
  },
- "last_update": "2026-12-19T06:55:13Z"
+ "last_update": "2026-12-19T12:51:47Z"
 }
