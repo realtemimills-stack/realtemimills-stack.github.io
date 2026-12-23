@@ -2,11 +2,92 @@
  "items": [
   {
    "s": "Billboard",
-   "t": "TINI & Rodrigo De Paul Share Official Photos from Their Wedding With Simple Message: ‘t&r’",
-   "u": "https://www.billboard.com/music/latin/tini-rodrigo-de-paul-wedding-photos-shared-1236412244/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/GettyImages-2249106548-e1797904934683.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "The singer & the soccer player received congratulations from colleagues and friends on social media.",
-   "ts": 1797987501,
+   "t": "Charli XCX Hits Back at Sky Ferreira’s Claims That ‘Wuthering Heights’ Song Lifts From Earlier Demo",
+   "u": "https://www.billboard.com/music/music-news/charli-xcx-sky-ferreira-wuthering-heights-allegations-1236412315/",
+   "i": "",
+   "x": "Ferreira's social posts this week expand on her questions raised back in April.",
+   "ts": 1798003821,
+   "d": "Wed Dec 23 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Charli xcx Denies Sky Ferreira’s Claims Over ‘Chains of Love’ Song Origins: ‘It’s Hurtful and Destructive’",
+   "u": "https://variety.com/2026/music/news/charli-xcx-denies-sky-ferreira-claims-chains-of-love-origin-1236983367/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/charli-sky.jpg",
+   "x": "Charli xcx and Sky Ferreira engaged in a back-and-forth on Tuesday over original credits for the former’s “Wuthering Heights”…",
+   "ts": 1797998279,
+   "d": "Wed Dec 23 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Charli XCX Responds to Sky Ferreira’s ‘Chains’ Missing Credits Claim: ‘It’s Hurtful and Destructive’",
+   "u": "https://www.rollingstone.com/music/music-news/charli-xcx-responds-sky-ferreira-chains-of-love-1235682581/",
+   "i": "",
+   "x": "Fereirra alleged that “Chains of Love” on the Wuthering Heights soundtrack was based largely on her old demos",
+   "ts": 1797993904,
+   "d": "Wed Dec 23 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "These Last-Minute Christmas Gifts for Fitness Fanatics Don’t Require Shipping: Shop Here",
+   "u": "https://www.billboard.com/culture/product-recommendations/digital-gift-cards-fitness-exercise-shop-online-christmas-1236412251/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/Shop-Last-Minute-Christmas-Gifts-for-Fitness-Fanatics-3.jpg?w=616&#038;h=324&#038;crop=1",
+   "x": "Shop digital gift cards, online classes and fitness memberships that deliver to the recipient in seconds.",
+   "ts": 1797996825,
+   "d": "Wed Dec 23 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Inside ‘Timberlake’: How Fisher Stevens Convinced Justin Timberlake to Open Up About Britney Spears, Janet Jackson and His Most Private Experiences",
+   "u": "https://variety.com/2026/music/news/timberlake-director-justin-trust-sexual-abuse-dui-1236983147/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/Timberlake.MAIN_.jpg",
+   "x": "Before he first worked with him, Fisher Stevens admittedly didn’t care for Justin Timberlake. He had seen him in “The Social Network”…",
+   "ts": 1797997500,
+   "d": "Wed Dec 23 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Justin Timberlake Says He ‘Felt Like a Piece of Sh-t’ After DWI Arrest",
+   "u": "https://www.rollingstone.com/music/music-news/justin-timberlake-talks-dwi-arrest-new-documentary-1235676793/",
+   "i": "",
+   "x": "The star discussed his June 2024 stop in Apple TV documentary Timberlake",
+   "ts": 1797991712,
+   "d": "Wed Dec 23 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Gone But Not Forgotten: Musicians We Lost in 2026",
+   "u": "https://www.billboard.com/photos/musicians-who-died-2026-1236163186/",
+   "i": "",
+   "x": "From Dolly Parton and Don McLean to Frankie Valli, Mike Love and beyond, Billboard remembers the artists who left us this year.",
+   "ts": 1797993549,
+   "d": "Wed Dec 23 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming Up’",
+   "u": "https://variety.com/2026/music/news/justin-timberlake-struggles-alcohol-cheating-dui-arrest-1236983290/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/Timberlake-JessicaBiel.1.jpg",
+   "x": "SPOILER ALERT: The following story contains details from the fourth and final episode of “Timberlake,” now streaming on Apple TV. Justin…",
+   "ts": 1797991200,
+   "d": "Wed Dec 23 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Moses ‘Shyne’ Barrow Pardoned by New York Governor Kathy Hochul: ‘I Am Deeply Grateful’",
+   "u": "https://www.rollingstone.com/music/music-news/moses-shyne-barrow-pardoned-governor-kathy-hochul-1235682451/",
+   "i": "",
+   "x": "The former rapper was 23 when he was convicted of firing a gun in a packed New York City nightclub in 1999",
+   "ts": 1797985362,
+   "d": "Wed Dec 23 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Inside Clint Eastwood’s Low-Key, Lifelong Musical Career",
+   "u": "https://www.billboard.com/music/music-news/clint-eastwood-dead-music-history-8528875/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/GettyImages-159838866-e1797991827938.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "Eastwood’s professional musical career began, much like his ascent to stardom, with Rawhide .",
+   "ts": 1797993234,
    "d": "Wed Dec 23 2026"
   },
   {
@@ -20,33 +101,6 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Moses ‘Shyne’ Barrow Pardoned by New York Governor Kathy Hochul: ‘I Am Deeply Grateful’",
-   "u": "https://www.rollingstone.com/music/music-news/moses-shyne-barrow-pardoned-governor-kathy-hochul-1235682451/",
-   "i": "",
-   "x": "The former rapper was 23 when he was convicted of firing a gun in a packed New York City nightclub in 1999",
-   "ts": 1797985362,
-   "d": "Wed Dec 23 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Rick Ross Blesses Social Worker With New Buick at Christmas in the Gardens Community Event: ‘The Love & Dedication Never Go Unnoticed’",
-   "u": "https://www.billboard.com/music/rb-hip-hop/rick-ross-gives-away-buick-christmas-in-the-gardens-event-1236412152/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/06/2278875396-e1781199939766.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "\"It’s bigger than just giving back. It’s about community, unity and making a difference in the lives of those who need it most,\" Rozay said.",
-   "ts": 1797983331,
-   "d": "Tue Dec 22 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Bringing Rosalía’s ‘Lux’ to the World: Inside the Elaborate Campaign That Helped Make a Complex Orchestral Album a Top Grammy Contender",
-   "u": "https://variety.com/2026/music/news/rosalia-lux-inside-the-campaign-1236982819/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2242252132.jpg",
-   "x": "Rosalía’s fourth album, “Lux,” is one of the most ambitious albums to arise in the realm of popular music in decades, if not ever. A…",
-   "ts": 1797958279,
-   "d": "Tue Dec 22 2026"
-  },
-  {
-   "s": "Rolling Stone",
    "t": "Sky Ferreira Claims Charli XCX’s ‘Chains of Love’ Was Based on Her Old Demos",
    "u": "https://www.rollingstone.com/music/music-news/sky-ferreira-charli-xcx-chains-of-love-demo-1235682294/",
    "i": "",
@@ -56,20 +110,20 @@
   },
   {
    "s": "Billboard",
-   "t": "Rauw Alejandro Is a Dad! See Photos With His Son & Girlfriend: ‘This Love is Forever’",
-   "u": "https://www.billboard.com/music/latin/rauw-alejandro-baby-girlfriend-photos-1236412202/",
-   "i": "",
-   "x": "The Puerto Rican artist confirmed he's a first-time dad in a heartfelt Instagram post.",
-   "ts": 1797979023,
-   "d": "Tue Dec 22 2026"
+   "t": "Clint Eastwood, Iconic Movie Star & Oscar-Winning Director, Dies at 96",
+   "u": "https://www.billboard.com/culture/tv-film/clint-eastwood-death-1236412278/",
+   "i": "https://www.billboard.com/wp-content/uploads/2019/09/clint-eastwood-honkytonk-man-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "The Hollywood legend also scored a Hot Country Songs chart-topper and often contributed music to his own movies.",
+   "ts": 1797992454,
+   "d": "Wed Dec 23 2026"
   },
   {
    "s": "Variety",
-   "t": "Lucius Looks Back on Two Decades of Twinned-Out Splendor as ‘A History Worth Repeating’ Tour Hits L.A.’s Largo: Concert Review",
-   "u": "https://variety.com/2026/music/concert-reviews/lucius-concert-review-largo-history-worth-repeating-tour-1236982301/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/IMG_5821_c_Travis-Schneider-e1797919391695.jpg",
-   "x": "If there were a credible list being made for the Seven Wonders of the Musical World, one clear candidate for inclusion ought to be the…",
-   "ts": 1797911640,
+   "t": "Bringing Rosalía’s ‘Lux’ to the World: Inside the Elaborate Campaign That Helped Make a Complex Orchestral Album a Top Grammy Contender",
+   "u": "https://variety.com/2026/music/news/rosalia-lux-inside-the-campaign-1236982819/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2242252132.jpg",
+   "x": "Rosalía’s fourth album, “Lux,” is one of the most ambitious albums to arise in the realm of popular music in decades, if not ever. A…",
+   "ts": 1797958279,
    "d": "Tue Dec 22 2026"
   },
   {
@@ -83,20 +137,20 @@
   },
   {
    "s": "Billboard",
-   "t": "Holiday Deals 2026: Here’s How to Shop T-Mobile’s New Apple iPhone 18 Pro ‘On Us’ Deals",
-   "u": "https://www.billboard.com/culture/product-recommendations/t-mobile-on-us-iphone-18-pro-best-holiday-deals-online-1236407805/",
-   "i": "",
-   "x": "For the holidays, give the gift of upgrading to Apple's latest pro smartphone.",
-   "ts": 1797978685,
-   "d": "Tue Dec 22 2026"
+   "t": "‘This Is My Last World Tour’: 6 Biggest Revelations From Final Episode of ‘Timberlake’",
+   "u": "https://www.billboard.com/lists/justin-timberlake-episode-4-recap-documentary-revelations/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/Timberlake_102_F10144F_f_d8c76d.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "Justin Timberlake addresses his rocky relationship with alcohol and his plans to retire from the road in fourth and final episode.",
+   "ts": 1797991200,
+   "d": "Wed Dec 23 2026"
   },
   {
    "s": "Variety",
-   "t": "Jay-Z Super Bowl Halftime Performance Teased in New Trailer Narrated by Daughter Rumi Carter",
-   "u": "https://variety.com/2026/music/news/jay-z-super-bowl-performance-rumi-carter-1236982223/",
-   "i": "https://variety.com/wp-content/uploads/2026/10/JAY-Z30LosAngeles-Night1-001-e1792830560466.webp",
-   "x": "Jay-Z’s forthcoming Super Bowl Halftime Show has gotten its first trailer, narrated by none other than he and Beyoncé’s 9-year-old…",
-   "ts": 1797910698,
+   "t": "Lucius Looks Back on Two Decades of Twinned-Out Splendor as ‘A History Worth Repeating’ Tour Hits L.A.’s Largo: Concert Review",
+   "u": "https://variety.com/2026/music/concert-reviews/lucius-concert-review-largo-history-worth-repeating-tour-1236982301/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/IMG_5821_c_Travis-Schneider-e1797919391695.jpg",
+   "x": "If there were a credible list being made for the Seven Wonders of the Musical World, one clear candidate for inclusion ought to be the…",
+   "ts": 1797911640,
    "d": "Tue Dec 22 2026"
   },
   {
@@ -110,21 +164,21 @@
   },
   {
    "s": "Billboard",
-   "t": "André 3000 Has BTS Shaking It Like a Polaroid Picture in New ‘Hey Ya!’-Soundtracked TikTok",
-   "u": "https://www.billboard.com/music/pop/andre-3000-bts-hey-ya-tiktok-video-1236412154/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/Jung-Kook-bts-vogue-screenshot-billboard-1000.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "The K-pop stars showed off their dance moves to OutKast's 2003 hit.",
-   "ts": 1797978048,
-   "d": "Tue Dec 22 2026"
+   "t": "Shyne Pardoned by New York Governor 25 Years After Prison Sentence for Nightclub Shooting: ‘I Am Deeply Grateful’",
+   "u": "https://www.billboard.com/music/rb-hip-hop/shyne-pardoned-new-york-governor-nightclub-shooting-1236412257/",
+   "i": "",
+   "x": "The rapper expressed his gratitude to the governor, saying the pardon \"lifts a tremendous burden\" from him.",
+   "ts": 1797990702,
+   "d": "Wed Dec 23 2026"
   },
   {
    "s": "Variety",
-   "t": "Britney Spears Defends Justin Timberlake and Says She Wrote Her Memoir for ‘Business Purposes’: ‘I Wish People Would Leave Justin Alone’",
-   "u": "https://variety.com/2026/music/news/britney-spears-defends-justin-timberlake-memoir-business-1236981933/",
-   "i": "https://variety.com/wp-content/uploads/2023/10/GettyImages-2255584-e1796847889308.jpg",
-   "x": "Britney Spears has come out in defense of Justin Timberlake in the wake of the Apple TV documentary series “Timberlake,” stating that “I…",
-   "ts": 1797896980,
-   "d": "Mon Dec 21 2026"
+   "t": "Jay-Z Super Bowl Halftime Performance Teased in New Trailer Narrated by Daughter Rumi Carter",
+   "u": "https://variety.com/2026/music/news/jay-z-super-bowl-performance-rumi-carter-1236982223/",
+   "i": "https://variety.com/wp-content/uploads/2026/10/JAY-Z30LosAngeles-Night1-001-e1792830560466.webp",
+   "x": "Jay-Z’s forthcoming Super Bowl Halftime Show has gotten its first trailer, narrated by none other than he and Beyoncé’s 9-year-old…",
+   "ts": 1797910698,
+   "d": "Tue Dec 22 2026"
   },
   {
    "s": "Rolling Stone",
@@ -137,20 +191,20 @@
   },
   {
    "s": "Billboard",
-   "t": "RAYE, Little Big Town & Ricky Martin Are Headlining New Year’s Eve in Your Living Room: All the Best NYE TV Entertainment",
-   "u": "https://www.billboard.com/media/podcasts/2026-new-years-eve-performers-raye-pop-shop-podcast-1236412194/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/GettyImages-2309173244-e1797891861696.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "On the new Billboard Pop Shop Podcast , we're running down all the New Year's Eve TV performers, and giving you a playlist to get you…",
-   "ts": 1797977700,
-   "d": "Tue Dec 22 2026"
+   "t": "TINI & Rodrigo De Paul Share Official Photos from Their Wedding With Simple Message: ‘t&r’",
+   "u": "https://www.billboard.com/music/latin/tini-rodrigo-de-paul-wedding-photos-shared-1236412244/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/GettyImages-2249106548-e1797904934683.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "The singer & the soccer player received congratulations from colleagues and friends on social media.",
+   "ts": 1797987501,
+   "d": "Wed Dec 23 2026"
   },
   {
    "s": "Variety",
-   "t": "Frankie Valli’s Cause of Death Revealed",
-   "u": "https://variety.com/2026/music/news/frankie-valli-cause-of-death-1236981648/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/GettyImages-154435795-e1797875594200.jpg",
-   "x": "Singer Frankie Valli died Sunday of pneumonia due to respiratory failure, a representative confirmed to People on Monday. Valli was 92.…",
-   "ts": 1797882196,
+   "t": "Britney Spears Defends Justin Timberlake and Says She Wrote Her Memoir for ‘Business Purposes’: ‘I Wish People Would Leave Justin Alone’",
+   "u": "https://variety.com/2026/music/news/britney-spears-defends-justin-timberlake-memoir-business-1236981933/",
+   "i": "https://variety.com/wp-content/uploads/2023/10/GettyImages-2255584-e1796847889308.jpg",
+   "x": "Britney Spears has come out in defense of Justin Timberlake in the wake of the Apple TV documentary series “Timberlake,” stating that “I…",
+   "ts": 1797896980,
    "d": "Mon Dec 21 2026"
   },
   {
@@ -164,20 +218,20 @@
   },
   {
    "s": "Billboard",
-   "t": "Álvaro De Luna, Prayers, JavyDade, Luisa Almaguer & More Emerging Latin Artists on Our Radar",
-   "u": "https://www.billboard.com/music/latin/on-the-radar-latin-emerging-artists-december-2026-1236411962/",
-   "i": "",
-   "x": "Here are the rising stars we've discovered in December, and who should be on your radar.",
-   "ts": 1797973906,
+   "t": "Rick Ross Blesses Social Worker With New Buick at Christmas in the Gardens Community Event: ‘The Love & Dedication Never Go Unnoticed’",
+   "u": "https://www.billboard.com/music/rb-hip-hop/rick-ross-gives-away-buick-christmas-in-the-gardens-event-1236412152/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/06/2278875396-e1781199939766.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "\"It’s bigger than just giving back. It’s about community, unity and making a difference in the lives of those who need it most,\" Rozay said.",
+   "ts": 1797983331,
    "d": "Tue Dec 22 2026"
   },
   {
    "s": "Variety",
-   "t": "Frankie Valli Reflects on His Life in an Unpublished Interview: From Landing on His Signature Falsetto ‘by Mistake’ to Putting ‘Jersey Boys’ in the American Firmament",
-   "u": "https://variety.com/2026/music/news/frankie-valli-died-lost-interview-1236981386/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/GettyImages-833852154-e1797877181194.jpg",
-   "x": "If big girls don’t cry, and big boys either, maybe there’s no better time than now for a national exemption. Frankie Valli died Sunday…",
-   "ts": 1797877296,
+   "t": "Frankie Valli’s Cause of Death Revealed",
+   "u": "https://variety.com/2026/music/news/frankie-valli-cause-of-death-1236981648/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/GettyImages-154435795-e1797875594200.jpg",
+   "x": "Singer Frankie Valli died Sunday of pneumonia due to respiratory failure, a representative confirmed to People on Monday. Valli was 92.…",
+   "ts": 1797882196,
    "d": "Mon Dec 21 2026"
   },
   {
@@ -191,20 +245,20 @@
   },
   {
    "s": "Billboard",
-   "t": "Forever No. 1: The Four Seasons’ ‘Big Girls Don’t Cry’",
-   "u": "https://www.billboard.com/music/chart-beat/four-seasons-big-girls-dont-cry-forever-number-one-1236412150/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/P101ZBXM-e1797864128877.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "It was the group's second No. 1 in a row, and they were just getting started.",
-   "ts": 1797973320,
+   "t": "Rauw Alejandro Is a Dad! See Photos With His Son & Girlfriend: ‘This Love is Forever’",
+   "u": "https://www.billboard.com/music/latin/rauw-alejandro-baby-girlfriend-photos-1236412202/",
+   "i": "",
+   "x": "The Puerto Rican artist confirmed he's a first-time dad in a heartfelt Instagram post.",
+   "ts": 1797979023,
    "d": "Tue Dec 22 2026"
   },
   {
    "s": "Variety",
-   "t": "Dwayne Johnson Premieres ‘Jumanji: Open World’ in Hollywood, Sombr Performs in Philadelphia and More Celeb Red Carpet Photos: December 2026",
-   "u": "https://variety.com/gallery/best-red-carpet-photos-celeb-december-2026/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/Los-Angeles-Premiere-of-Sony-Pictures-Jumanji-Open-World-1000.jpg",
-   "x": "December started with a rain day in Los Angeles. The world premiere of “Dune: Part Three” was postponed from Dec. 1 to the following day…",
-   "ts": 1797865210,
+   "t": "Frankie Valli Reflects on His Life in an Unpublished Interview: From Landing on His Signature Falsetto ‘by Mistake’ to Putting ‘Jersey Boys’ in the American Firmament",
+   "u": "https://variety.com/2026/music/news/frankie-valli-died-lost-interview-1236981386/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/GettyImages-833852154-e1797877181194.jpg",
+   "x": "If big girls don’t cry, and big boys either, maybe there’s no better time than now for a national exemption. Frankie Valli died Sunday…",
+   "ts": 1797877296,
    "d": "Mon Dec 21 2026"
   },
   {
@@ -215,61 +269,7 @@
    "x": "The clip begins at Marcy Projects, the public-housing complex where Jay-Z grew up",
    "ts": 1797913872,
    "d": "Tue Dec 22 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Nick Cannon Says He Pays Roughly $500,000 a Month to Support His Children With 6 Women",
-   "u": "https://www.billboard.com/music/music-news/nick-cannon-pays-500000-month-support-kids-1236412104/",
-   "i": "https://www.billboard.com/wp-content/uploads/2022/01/Nick-Cannon-2021-billboard-1548.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "\"Per household, it is probably close to a couple hundred thousand dollars a month,” he said.",
-   "ts": 1797972053,
-   "d": "Tue Dec 22 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Frankie Valli, Singer With the Four Seasons Who Had Hits With ‘Sherry,’ ‘Big Girls Don’t Cry,’ Dies at 92",
-   "u": "https://variety.com/2026/music/news/frankie-valli-dead-dies-four-seasons-singer-1236981048/",
-   "i": "https://variety.com/wp-content/uploads/2020/04/GettyImages-1462923099.jpg",
-   "x": "Singer Frankie Valli, whose three-and-a-half-octave range and skyrocketing falsetto animated a lengthy run of hits by the New Jersey…",
-   "ts": 1797826510,
-   "d": "Mon Dec 21 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Britney Spears Urges People to ‘Leave Justin Alone’ Over ‘Timberlake’ Docuseries",
-   "u": "https://www.rollingstone.com/music/music-news/britney-spears-justin-timberlake-docuseries-defense-1235681413/",
-   "i": "",
-   "x": "Spears defended her ex after he addressed her abortion and cheating allegations on camera",
-   "ts": 1797907991,
-   "d": "Tue Dec 22 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Natanael Cano Says Sobriety Has Helped Him Feel ‘More at Ease, Happier, More Self-Aware’",
-   "u": "https://www.billboard.com/music/latin/natanael-cano-sobriety-feeling-happier-more-self-aware-video-1236412062/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/09/DSC1701u3.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "The Mexican star offers a glimpse into his life after postponing his stadium tour to focus on his health.",
-   "ts": 1797970457,
-   "d": "Tue Dec 22 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Olivia Rodrigo’s ‘You Seem Pretty Sad for a Girl So in Love’ Becomes Longest-Running No. 1 Album of 2026",
-   "u": "https://variety.com/2026/music/news/olivia-rodrigo-you-seem-pretty-sad-longest-at-no-1-in-2026-1236980732/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/GF2_0338.jpg",
-   "x": "Olivia Rodrigo returns to No. 1 on the Billboard 200 as “You Seem Pretty Sad for a Girl So in Love” spends a sixth week atop the chart.…",
-   "ts": 1797798993,
-   "d": "Sun Dec 20 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Nancy Sinatra, Barry Gibb, and More Remember Frankie Valli: ‘One of the Greatest Singers of All Time’",
-   "u": "https://www.rollingstone.com/music/music-news/frankie-valli-tributes-nancy-sinatra-barry-gibb-1235681143/",
-   "i": "",
-   "x": "Stevie Van Zandt and the Four Seasons’ Bob Gaudio also paid tribute to the legendary singer",
-   "ts": 1797895030,
-   "d": "Mon Dec 21 2026"
   }
  ],
- "generated_at": "2026-12-23T01:09:02Z"
+ "generated_at": "2026-12-23T07:10:10Z"
 }
