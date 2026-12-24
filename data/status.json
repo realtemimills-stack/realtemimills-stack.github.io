@@ -1,7 +1,6 @@
 {
- "last_check": "2026-12-23T18:56:58Z",
+ "last_check": "2026-12-24T01:06:37Z",
  "changed": [
-  "naija-news.json",
   "us-news.json"
  ],
  "errors": [],
@@ -20,5 +19,5 @@
   "Rolling Stone": "ok",
   "us-news.json": "ok"
  },
- "last_update": "2026-12-23T18:56:58Z"
+ "last_update": "2026-12-24T01:06:37Z"
 }
