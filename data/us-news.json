@@ -2,20 +2,74 @@
  "items": [
   {
    "s": "Billboard",
-   "t": "Deadly Stampede Ahead of Tiakola Concert in Cameroon Kills at Least 21",
-   "u": "https://www.billboard.com/music/music-news/tiakola-concert-cameroon-stampede-deaths-1236413599/",
-   "i": "",
-   "x": "It was the second show on the artist’s African tour to face major issues.",
-   "ts": 1798396796,
+   "t": "Ariana Grande & Ricky Alvarez Cozy Up in Sweet Slideshow of New Photos",
+   "u": "https://www.billboard.com/music/music-news/ariana-grande-ricky-alvarez-photo-slideshow-christmas-2026-1236413656/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/ariana-grande-eternal-sunshine-tour-film-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "\"a hundred slides and words wouldn’t be nearly enough,\" Grande wrote alongside the pics.",
+   "ts": 1798414084,
    "d": "Sun Dec 27 2026"
   },
   {
    "s": "Variety",
-   "t": "Frank Ocean Surprise-Drops His First New Song in Nearly Seven Years",
-   "u": "https://variety.com/2026/music/news/frank-ocean-surprise-drop-new-song-1236981690/",
-   "i": "https://variety.com/wp-content/uploads/2023/04/GettyImages-824119706.jpg",
-   "x": "It wasn’t a full-length album and feature film dropping on Christmas Day, as had been widely (if dubiously) rumored, but Frank Ocean did…",
-   "ts": 1798388301,
+   "t": "Darrell Mansfield, Christian Music Pioneer Who Brought Blues-Rock Sounds Into CCM in the 1970s, Dies at 76",
+   "u": "https://variety.com/2026/music/obituaries-people-news/darrell-mansfield-dead-christian-music-blues-rock-pioneer-1236984829/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/DarrellBrickSM_2f265e-e1798415400996.jpg",
+   "x": "Darrell Mansfield, a figure on the early Christian rock scene of the 1970s and beyond, whose love of blues-rock and harmonica skills…",
+   "ts": 1798415255,
+   "d": "Sun Dec 27 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "At Least 21 Killed in Deadly Stampede Ahead of Rapper Tiakola’s Concert in Cameroon",
+   "u": "https://www.rollingstone.com/music/music-news/rapper-tiakola-cameroon-21-killed-stampede-1235683939/",
+   "i": "",
+   "x": "Rapper canceled the remainder of his African tour following the incident",
+   "ts": 1798417490,
+   "d": "Mon Dec 28 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Here’s Where to Watch 2026 Kennedy Center Honors Online for Free",
+   "u": "https://www.billboard.com/culture/product-recommendations/kennedy-center-honors-2026-watch-cbs-online-free-1236412904/",
+   "i": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&#038;h=512&#038;crop=1",
+   "x": "Stream the 49th annual gala on Dec. 27 — watch online free.",
+   "ts": 1798412400,
+   "d": "Sun Dec 27 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Norbert Putnam, Bassist for Elvis Presley and Producer of Career-Making Jimmy Buffett and Dan Fogelberg Hits, Dies at 84",
+   "u": "https://variety.com/2026/music/obituaries-people-news/norbert-putnam-dead-producer-elvis-presley-jimmy-buffett-1236984552/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/GettyImages-468147814-e1798304900125.jpg",
+   "x": "Norbert Putnam, whose career as a musician ranged from playing bass on more than 120 Elvis Presley tracks to producing the…",
+   "ts": 1798405491,
+   "d": "Sun Dec 27 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Bing Crosby Scores First Number One Album Since 1958 With ‘Ultimate Christmas’",
+   "u": "https://www.rollingstone.com/music/music-news/bing-crosby-first-number-one-album-1958-ultimate-christmas-1235683861/",
+   "i": "",
+   "x": "Sixty-eight years after his last chart-topper, late crooner now holds Billboard record for biggest gap between Number One albums",
+   "ts": 1798406436,
+   "d": "Sun Dec 27 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Ye Unveils Cinematic Video From Wedding Ceremony With Bianca Censori",
+   "u": "https://www.billboard.com/music/music-news/kanye-west-wedding-video-bianca-censori-1236413642/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/11/P108TGFC-e1794603682455.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "\"Our Wedding,\" the rap star captioned the clip.",
+   "ts": 1798406874,
+   "d": "Sun Dec 27 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Denosh Bennett, ‘Making the Band’ Contestant and Backup Dancer, Dies at 50",
+   "u": "https://variety.com/2026/music/people-news/denosh-bennett-dead-making-the-band-contestant-1236984787/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/split-image-1000-8-2.jpg",
+   "x": "Denosh Bennett, a singer and dancer who competed on “Making the Band,” died Friday after a six-year battle with cancer. She was 50.…",
+   "ts": 1798401303,
    "d": "Sun Dec 27 2026"
   },
   {
@@ -29,11 +83,38 @@
   },
   {
    "s": "Billboard",
-   "t": "Frank Ocean Returns With New Christmas Song, Introduced by Taylor Russell",
-   "u": "https://www.billboard.com/music/rb-hip-hop/frank-ocean-christmas-song-taylor-russell-1236413590/",
-   "i": "https://www.billboard.com/wp-content/uploads/2023/04/Frank-Ocean-2019-met-gala-billboard-1548.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "The elusive singer's latest release marks his first new music since 2021.",
-   "ts": 1798394315,
+   "t": "‘A Charlie Brown Christmas’ and More Soundtracks With the Most Weeks at No. 1 on Billboard’s Soundtracks Chart: Full List",
+   "u": "https://www.billboard.com/lists/billboard-top-soundtracks-chart-most-weeks-no-1-full-list/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/bing-crosby-santa-hat-cr-Bing-Crosby-Estate-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "It wouldn’t be Christmas without it.",
+   "ts": 1798404797,
+   "d": "Sun Dec 27 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Frank Ocean Surprise-Drops His First New Song in Nearly Seven Years",
+   "u": "https://variety.com/2026/music/news/frank-ocean-surprise-drop-new-song-1236981690/",
+   "i": "https://variety.com/wp-content/uploads/2023/04/GettyImages-824119706.jpg",
+   "x": "It wasn’t a full-length album and feature film dropping on Christmas Day, as had been widely (if dubiously) rumored, but Frank Ocean did…",
+   "ts": 1798388301,
+   "d": "Sun Dec 27 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Frank Ocean Shares Rare New Song That Opens With a Voicemail From Taylor Russell",
+   "u": "https://www.rollingstone.com/music/music-news/frank-ocean-new-christmas-song-taylor-russell-1235683622/",
+   "i": "",
+   "x": "Sources with knowledge of the matter confirmed to Rolling Stone that the actress, who’s reportedly starring in Ocean's first feature…",
+   "ts": 1798374834,
+   "d": "Sun Dec 27 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Bing Crosby Hits No. 1 on Billboard 200 for First Time Since 1958 With ‘Ultimate Christmas’",
+   "u": "https://www.billboard.com/lists/bing-crosby-first-number-one-album-since-1958-billboard-200/",
+   "i": "",
+   "x": "Plus, a record eight holiday albums decorate the top 10.",
+   "ts": 1798402187,
    "d": "Sun Dec 27 2026"
   },
   {
@@ -47,20 +128,20 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Frank Ocean Shares Rare New Song That Opens With a Voicemail From Taylor Russell",
-   "u": "https://www.rollingstone.com/music/music-news/frank-ocean-new-christmas-song-taylor-russell-1235683622/",
+   "t": "Doja Cat Surprise Releases ‘Girljunk Mixtape,’ Collection of 20 Unreleased Songs",
+   "u": "https://www.rollingstone.com/music/music-news/doja-cat-surprise-releases-girljunk-mixtape-1235683558/",
    "i": "",
-   "x": "Sources with knowledge of the matter confirmed to Rolling Stone that the actress, who’s reportedly starring in Ocean's first feature…",
-   "ts": 1798374834,
-   "d": "Sun Dec 27 2026"
+   "x": "“Enjoy my mixtape or don’t but i hope you do,” singer wrote Saturday",
+   "ts": 1798317626,
+   "d": "Sat Dec 26 2026"
   },
   {
    "s": "Billboard",
-   "t": "Meek Mill Releases DJ Akademiks Diss Track ‘AK47’",
-   "u": "https://www.billboard.com/music/rb-hip-hop/meek-mill-dj-akademiks-ak47-diss-track-1236413583/",
+   "t": "Deadly Stampede Ahead of Tiakola Concert in Cameroon Kills at Least 21",
+   "u": "https://www.billboard.com/music/music-news/tiakola-concert-cameroon-stampede-deaths-1236413599/",
    "i": "",
-   "x": "The Philadelphia rapper released the song alongside a Kid Art-directed video, three months after tensions between the pair resurfaced.",
-   "ts": 1798359085,
+   "x": "It was the second show on the artist’s African tour to face major issues.",
+   "ts": 1798396796,
    "d": "Sun Dec 27 2026"
   },
   {
@@ -74,20 +155,20 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Doja Cat Surprise Releases ‘Girljunk Mixtape,’ Collection of 20 Unreleased Songs",
-   "u": "https://www.rollingstone.com/music/music-news/doja-cat-surprise-releases-girljunk-mixtape-1235683558/",
+   "t": "Everything We Know About Lana Del Rey’s Tenth Album",
+   "u": "https://www.rollingstone.com/music/music-news/lana-del-rey-stove-release-date-double-album-1235679586/",
    "i": "",
-   "x": "“Enjoy my mixtape or don’t but i hope you do,” singer wrote Saturday",
-   "ts": 1798317626,
+   "x": "The project has changed names, release dates, and genres — but the singer-songwriter says her next release is finally finished",
+   "ts": 1798314355,
    "d": "Sat Dec 26 2026"
   },
   {
    "s": "Billboard",
-   "t": "Lana Del Rey Teases New Ballad, Says There’s More to Come on New Year’s Eve",
-   "u": "https://www.billboard.com/music/music-news/lana-del-rey-new-song-teaser-christmas-new-years-eve-2026-1236413568/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/lana-del-rey-oct-2026-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "An unreleased ballad plays in her Christmas message to fans.",
-   "ts": 1798330703,
+   "t": "Frank Ocean Returns With New Christmas Song, Introduced by Taylor Russell",
+   "u": "https://www.billboard.com/music/rb-hip-hop/frank-ocean-christmas-song-taylor-russell-1236413590/",
+   "i": "https://www.billboard.com/wp-content/uploads/2023/04/Frank-Ocean-2019-met-gala-billboard-1548.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "The elusive singer's latest release marks his first new music since 2021.",
+   "ts": 1798394315,
    "d": "Sun Dec 27 2026"
   },
   {
@@ -101,33 +182,6 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Everything We Know About Lana Del Rey’s Tenth Album",
-   "u": "https://www.rollingstone.com/music/music-news/lana-del-rey-stove-release-date-double-album-1235679586/",
-   "i": "",
-   "x": "The project has changed names, release dates, and genres — but the singer-songwriter says her next release is finally finished",
-   "ts": 1798314355,
-   "d": "Sat Dec 26 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Ye Teases ‘Wedding Film’ With Bianca Censori After Star-Studded Celebration",
-   "u": "https://www.billboard.com/music/music-news/kanye-west-wedding-film-bianca-censori-1236413562/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/2298597919-e1798042564468.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "The lavish event took place Dec. 20 in Los Angeles.",
-   "ts": 1798321768,
-   "d": "Sat Dec 26 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "CMAT, One of 2026’s Music Breakthroughs, on Her Rise to Stardom: ‘I Love Fame — I Just Don’t Know That I Love It for Me’",
-   "u": "https://variety.com/2026/music/news/cmat-rising-star-irish-interview-1236984045/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/image-e1798057182796.jpeg",
-   "x": "As the music world catalogs the breakout stars of 2026, one who must be counted among these — at least in the U.S.; she’d already broken…",
-   "ts": 1798058620,
-   "d": "Wed Dec 23 2026"
-  },
-  {
-   "s": "Rolling Stone",
    "t": "Norbert Putnam, Famed Bassist for Muscle Shoals and Elvis Presley, Dead at 84",
    "u": "https://www.rollingstone.com/music/music-news/norbert-putnam-bassist-muscle-shoals-elvis-presley-dead-obit-1235683457/",
    "i": "",
@@ -137,20 +191,20 @@
   },
   {
    "s": "Billboard",
-   "t": "Doja Cat Drops Surprise ‘GIRLJUNK MIXTAPE’ With Unreleased Songs: Stream it Here",
-   "u": "https://www.billboard.com/music/rb-hip-hop/doja-cat-girljunk-mixtape-stream-1236413557/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/best-rap-songs-2026-staff-picks-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "\"These are all leaks,\" she wrote on Instagram.",
-   "ts": 1798317355,
-   "d": "Sat Dec 26 2026"
+   "t": "Meek Mill Releases DJ Akademiks Diss Track ‘AK47’",
+   "u": "https://www.billboard.com/music/rb-hip-hop/meek-mill-dj-akademiks-ak47-diss-track-1236413583/",
+   "i": "",
+   "x": "The Philadelphia rapper released the song alongside a Kid Art-directed video, three months after tensions between the pair resurfaced.",
+   "ts": 1798359085,
+   "d": "Sun Dec 27 2026"
   },
   {
    "s": "Variety",
-   "t": "Spain Will Not Participate in Eurovision Song Contest 2027",
-   "u": "https://variety.com/2026/music/global/spain-eurovision-song-contest-2027-1236983764/",
-   "i": "https://variety.com/wp-content/uploads/2026/07/Dara-Eurovision.jpg",
-   "x": "Spanish national broadcaster RTVE has confirmed it will not participate in next year’s Eurovision Song Contest. The 2027 is scheduled to…",
-   "ts": 1798048846,
+   "t": "CMAT, One of 2026’s Music Breakthroughs, on Her Rise to Stardom: ‘I Love Fame — I Just Don’t Know That I Love It for Me’",
+   "u": "https://variety.com/2026/music/news/cmat-rising-star-irish-interview-1236984045/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/image-e1798057182796.jpeg",
+   "x": "As the music world catalogs the breakout stars of 2026, one who must be counted among these — at least in the U.S.; she’d already broken…",
+   "ts": 1798058620,
    "d": "Wed Dec 23 2026"
   },
   {
@@ -164,20 +218,20 @@
   },
   {
    "s": "Billboard",
-   "t": "North Carolina vs. Illinois Livestream: How to Watch the Duke’s Mayo Bowl Streaming Online Free",
-   "u": "https://www.billboard.com/culture/product-recommendations/north-carolina-illinois-stream-dukes-mayo-bowl-online-free-1236413542/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/Get-Fubo-free-trial.jpg?w=447&amp;h=447&amp;crop=1",
-   "x": "The college bowl season continues with a Boxing Day game airing live on national TV",
-   "ts": 1798311525,
-   "d": "Sat Dec 26 2026"
+   "t": "Lana Del Rey Teases New Ballad, Says There’s More to Come on New Year’s Eve",
+   "u": "https://www.billboard.com/music/music-news/lana-del-rey-new-song-teaser-christmas-new-years-eve-2026-1236413568/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/lana-del-rey-oct-2026-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "An unreleased ballad plays in her Christmas message to fans.",
+   "ts": 1798330703,
+   "d": "Sun Dec 27 2026"
   },
   {
    "s": "Variety",
-   "t": "Charli xcx Denies Sky Ferreira’s Claims Over ‘Chains of Love’ Song Origins: ‘It’s Hurtful and Destructive’",
-   "u": "https://variety.com/2026/music/news/charli-xcx-denies-sky-ferreira-claims-chains-of-love-origin-1236983367/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/charli-sky.jpg",
-   "x": "Charli xcx and Sky Ferreira engaged in a back-and-forth on Tuesday over original credits for the former’s “Wuthering Heights”…",
-   "ts": 1797998279,
+   "t": "Spain Will Not Participate in Eurovision Song Contest 2027",
+   "u": "https://variety.com/2026/music/global/spain-eurovision-song-contest-2027-1236983764/",
+   "i": "https://variety.com/wp-content/uploads/2026/07/Dara-Eurovision.jpg",
+   "x": "Spanish national broadcaster RTVE has confirmed it will not participate in next year’s Eurovision Song Contest. The 2027 is scheduled to…",
+   "ts": 1798048846,
    "d": "Wed Dec 23 2026"
   },
   {
@@ -191,20 +245,20 @@
   },
   {
    "s": "Billboard",
-   "t": "Mariah Carey Says ‘All I Want for Christmas Is You’ Is Her Favorite Holiday Song: ‘Changed My Life’",
-   "u": "https://www.billboard.com/music/pop/mariah-carey-all-i-want-for-christmas-is-you-favorite-song-1236413544/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/10/P106DV7E-e1792443186142.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "\"#1!! My favorite Christmas song of mine is…,\" she captioned a video of herself lip-syncing the 1994 classic.",
-   "ts": 1798311314,
+   "t": "Ye Teases ‘Wedding Film’ With Bianca Censori After Star-Studded Celebration",
+   "u": "https://www.billboard.com/music/music-news/kanye-west-wedding-film-bianca-censori-1236413562/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/2298597919-e1798042564468.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "The lavish event took place Dec. 20 in Los Angeles.",
+   "ts": 1798321768,
    "d": "Sat Dec 26 2026"
   },
   {
    "s": "Variety",
-   "t": "Inside ‘Timberlake’: How Fisher Stevens Convinced Justin Timberlake to Open Up About Britney Spears, Janet Jackson and His Most Private Experiences",
-   "u": "https://variety.com/2026/music/news/timberlake-director-justin-trust-sexual-abuse-dui-1236983147/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/Timberlake.MAIN_.jpg",
-   "x": "Before he first worked with him, Fisher Stevens admittedly didn’t care for Justin Timberlake. He had seen him in “The Social Network”…",
-   "ts": 1797997500,
+   "t": "Charli xcx Denies Sky Ferreira’s Claims Over ‘Chains of Love’ Song Origins: ‘It’s Hurtful and Destructive’",
+   "u": "https://variety.com/2026/music/news/charli-xcx-denies-sky-ferreira-claims-chains-of-love-origin-1236983367/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/charli-sky.jpg",
+   "x": "Charli xcx and Sky Ferreira engaged in a back-and-forth on Tuesday over original credits for the former’s “Wuthering Heights”…",
+   "ts": 1797998279,
    "d": "Wed Dec 23 2026"
   },
   {
@@ -215,61 +269,7 @@
    "x": "It’s one of the rapper's two songs featured in the official soundtrack for Grand Theft Auto VI",
    "ts": 1798073316,
    "d": "Thu Dec 24 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time",
-   "u": "https://www.billboard.com/music/chart-beat/wham-uk-christmas-number-one-last-christmas-chart-1236413537/",
-   "i": "https://i.imgur.com/2HpFicp.png",
-   "x": "The song has spent 14 non-consecutive weeks at the summit over the years.",
-   "ts": 1798300139,
-   "d": "Sat Dec 26 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest: ‘There Were Some Demons Coming Up’",
-   "u": "https://variety.com/2026/music/news/justin-timberlake-struggles-alcohol-cheating-dui-arrest-1236983290/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/Timberlake-JessicaBiel.1.jpg",
-   "x": "SPOILER ALERT: The following story contains details from the fourth and final episode of “Timberlake,” now streaming on Apple TV. Justin…",
-   "ts": 1797991200,
-   "d": "Wed Dec 23 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "See Black Sabbath’s Tony Iommi Recall Band’s Earliest Days in New Documentary",
-   "u": "https://www.rollingstone.com/music/music-news/black-sabbath-tony-iommi-first-album-documentary-1235683295/",
-   "i": "",
-   "x": "“We had two days,” the guitarist recalls in Godfather of Heavy Metal: Volume Two . “One day was for recording and the second was for…",
-   "ts": 1798065293,
-   "d": "Wed Dec 23 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Los Angeles Rams vs. Seattle Seahawks: Here’s Where to Watch NFL on Christmas Day Game Live Online Free",
-   "u": "https://www.billboard.com/culture/product-recommendations/la-rams-seattle-seahawks-watch-nfl-christmas-live-online-free-1236412972/",
-   "i": "https://www.billboard.com/wp-content/uploads/2024/11/directv-stream.png?w=512&amp;h=512&amp;crop=1",
-   "x": "Livestream the NFL holiday game on Friday, Dec. 25 — watch online free.",
-   "ts": 1798240500,
-   "d": "Fri Dec 25 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "The Best Concerts of 2026",
-   "u": "https://variety.com/lists/best-concerts-of-2026/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/MixCollage-22-Dec-2026-06-37-AM-3346.jpg",
-   "x": "The only thing soaring higher than ticket prices this year: everyone’s hearts, once they got inside the building. The joy of seeing a…",
-   "ts": 1797969049,
-   "d": "Tue Dec 22 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Charli XCX Responds to Sky Ferreira’s ‘Chains’ Missing Credits Claim: ‘It’s Hurtful and Destructive’",
-   "u": "https://www.rollingstone.com/music/music-news/charli-xcx-responds-sky-ferreira-chains-of-love-1235682581/",
-   "i": "",
-   "x": "Ferreira alleged that “Chains of Love” on the Wuthering Heights soundtrack was based largely on her old demos",
-   "ts": 1797993904,
-   "d": "Wed Dec 23 2026"
   }
  ],
- "generated_at": "2026-12-27T18:49:08Z"
+ "generated_at": "2026-12-28T01:13:45Z"
 }
