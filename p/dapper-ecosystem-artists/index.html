@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Dapper Ecosystem Artists & Music Hub | Olificec Music Entertainment</title>
-  <meta name="description" content="Explore the comprehensive Dapper ecosystem artist directory and music hub on Olificec Music Entertainment, featuring Seyi Vibez, Shallipopi, Balloranking, and key affiliated Afrobeats hitmakers.">
+  <title>Dapper Ecosystem Artists & Music Hub (A-Z) | Olificec Music Entertainment</title>
+  <meta name="description" content="Explore the comprehensive A-Z Dapper ecosystem artist directory and music hub on Olificec Music Entertainment, featuring Seyi Vibez, Shallipopi, Balloranking, and key affiliated Afrobeats hitmakers.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Syne:wght@700;800&display=swap" rel="stylesheet">
@@ -21,6 +21,7 @@
       line-height: 1.6;
       padding-bottom: 60px;
       -webkit-font-smoothing: antialiased;
+      scroll-behavior: smooth;
     }
     a {
       color: #d4a017;
@@ -156,8 +157,40 @@
       border-color: #d4a017;
       color: #f5d77a;
     }
+    .alphabet-nav {
+      display: flex;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 6px;
+      margin: 30px 0 10px;
+      position: sticky;
+      top: 88px;
+      background: rgba(11, 9, 5, 0.9);
+      padding: 12px 0;
+      z-index: 40;
+      backdrop-filter: blur(6px);
+      border-bottom: 1px solid #1a160f;
+    }
+    .alphabet-nav a {
+      width: 32px;
+      height: 32px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: #14110b;
+      border: 1px solid #241e13;
+      color: #f5d77a;
+      font-weight: 700;
+      font-size: 0.85rem;
+      border-radius: 6px;
+    }
+    .alphabet-nav a:hover {
+      background: #d4a017;
+      color: #0b0905;
+      border-color: #d4a017;
+    }
     .directory-section {
-      padding: 50px 0 30px;
+      padding: 40px 0 30px;
     }
     .section-head {
       margin-bottom: 36px;
@@ -174,6 +207,17 @@
     .section-head p {
       color: #a89f8d;
       font-size: 0.95rem;
+    }
+    .letter-group {
+      margin-bottom: 40px;
+    }
+    .letter-heading {
+      font-family: 'Syne', sans-serif;
+      font-size: 1.5rem;
+      color: #d4a017;
+      border-bottom: 1px solid #241e13;
+      padding-bottom: 8px;
+      margin-bottom: 20px;
     }
     .artist-grid {
       display: grid;
@@ -319,6 +363,14 @@
       .artist-grid {
         grid-template-columns: 1fr;
       }
+      .alphabet-nav {
+        gap: 4px;
+      }
+      .alphabet-nav a {
+        width: 28px;
+        height: 28px;
+        font-size: 0.75rem;
+      }
     }
   </style>
 </head>
@@ -341,323 +393,397 @@
   <main>
     <section class="hero">
       <div class="container">
-        <div class="badge">Directory & Music Hub</div>
-        <h1>Dapper Ecosystem <span>Artists & Affiliates</span></h1>
-        <p>A comprehensive roster and sound index tracking the powerhouse figures, street-hop visionaries, and chart-topping collaborators defining the Dapper ecosystem.</p>
+        <div class="badge">A-Z Directory & Music Hub</div>
+        <h1>Dapper Ecosystem <span>Artists A to Z</span></h1>
+        <p>A comprehensive, alphabetically organized roster and sound index tracking the powerhouse figures, street-hop visionaries, and chart-topping collaborators defining the Dapper ecosystem.</p>
         <div class="hero-actions">
-          <a href="#roster" class="btn btn-primary">Browse Artist Directory</a>
+          <a href="#directory" class="btn btn-primary">Browse A-Z Directory</a>
           <a href="https://olificec.dpdns.org/links.html" class="btn btn-outline">Official Portal Links</a>
         </div>
       </div>
     </section>
 
-    <section id="roster" class="container directory-section">
+    <div class="container">
+      <nav class="alphabet-nav">
+        <a href="#letter-B">B</a>
+        <a href="#letter-C">C</a>
+        <a href="#letter-I">I</a>
+        <a href="#letter-L">L</a>
+        <a href="#letter-M">M</a>
+        <a href="#letter-O">O</a>
+        <a href="#letter-R">R</a>
+        <a href="#letter-S">S</a>
+        <a href="#letter-T">T</a>
+        <a href="#letter-Z">Z</a>
+      </nav>
+    </div>
+
+    <section id="directory" class="container directory-section">
       <div class="section-head">
-        <h2>Roster & Affiliated Hitmakers</h2>
-        <p>Explore official profiles, signature styles, and music distribution associations across the ecosystem.</p>
+        <h2>Alphabetical Artist Roster & Archives</h2>
+        <p>Explore official profiles, signature styles, and music distribution associations sorted from A to Z.</p>
       </div>
 
-      <div class="artist-grid">
-        <article class="artist-card">
-          <div class="card-top">
-            <div class="avatar-placeholder">BR</div>
-            <div class="artist-meta">
-              <h3>Balloranking</h3>
-              <span class="artist-tag">Core Artist</span>
+      
+      <div id="letter-B" class="letter-group">
+        <h3 class="letter-heading">B</h3>
+        <div class="artist-grid">
+          <article class="artist-card">
+            <div class="card-top">
+              <div class="avatar-placeholder">BR</div>
+              <div class="artist-meta">
+                <h3>Balloranking</h3>
+                <span class="artist-tag">Core Artist</span>
+              </div>
             </div>
-          </div>
-          <p class="artist-desc">Heartfelt street-soul vocalist and songwriter known for evocative chronicles of grit, struggle, and triumphant breakthrough.</p>
-          <div class="card-footer">
-            <span>Afrobeats / Street-Hop</span>
-            <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
-          </div>
-        </article>
+            <p class="artist-desc">Heartfelt street-soul vocalist and songwriter known for evocative chronicles of grit, struggle, and triumphant breakthrough.</p>
+            <div class="card-footer">
+              <span>Afrobeats / Street-Hop</span>
+              <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
+            </div>
+          </article>
 
-        <article class="artist-card">
-          <div class="card-top">
-            <div class="avatar-placeholder">TV</div>
-            <div class="artist-meta">
-              <h3>TML Vibez</h3>
-              <span class="artist-tag">Core Artist</span>
+          <article class="artist-card">
+            <div class="card-top">
+              <div class="avatar-placeholder">BJ</div>
+              <div class="artist-meta">
+                <h3>Barry Jhay</h3>
+                <span class="artist-tag">Affiliated Vocalist</span>
+              </div>
             </div>
-          </div>
-          <p class="artist-desc">Vibrant melodic performer delivering contagious hooks, youthful resonance, and energetic rhythms across recent sound waves.</p>
-          <div class="card-footer">
-            <span>Afro-Pop / Melodic</span>
-            <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
-          </div>
-        </article>
+            <p class="artist-desc">Fuji-infused vocal master renowned for extraordinary pitch control, spiritual wisdom, and deeply traditional Yoruba lyricism.</p>
+            <div class="card-footer">
+              <span>Afro-Fuji / Melodic</span>
+              <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
+            </div>
+          </article>
 
-        <article class="artist-card">
-          <div class="card-top">
-            <div class="avatar-placeholder">RH</div>
-            <div class="artist-meta">
-              <h3>Reehaa</h3>
-              <span class="artist-tag">Core Artist</span>
+          <article class="artist-card">
+            <div class="card-top">
+              <div class="avatar-placeholder">BO</div>
+              <div class="artist-meta">
+                <h3>Bhadboi OML</h3>
+                <span class="artist-tag">Affiliated Artist</span>
+              </div>
             </div>
-          </div>
-          <p class="artist-desc">Distinctive female vocalist and songwriter bringing soulful cadence, sleek delivery, and fresh creative dimensions to the roster.</p>
-          <div class="card-footer">
-            <span>Soul / Afro-Fusion</span>
-            <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
-          </div>
-        </article>
-
-        <article class="artist-card">
-          <div class="card-top">
-            <div class="avatar-placeholder">CZ</div>
-            <div class="artist-meta">
-              <h3>Cazulee</h3>
-              <span class="artist-tag">Core Artist</span>
+            <p class="artist-desc">Introspective street-hop songwriter respected for moody melodies, vivid storytelling, and deep emotional resonance.</p>
+            <div class="card-footer">
+              <span>Street-Pop / Soul</span>
+              <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
             </div>
-          </div>
-          <p class="artist-desc">Dynamic street-pop prospect celebrated for infectious lyrical bounce, grassroots charisma, and soaring anthems.</p>
-          <div class="card-footer">
-            <span>Street-Pop</span>
-            <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
-          </div>
-        </article>
-
-        <article class="artist-card">
-          <div class="card-top">
-            <div class="avatar-placeholder">SV</div>
-            <div class="artist-meta">
-              <h3>Seyi Vibez</h3>
-              <span class="artist-tag">Frontrunner</span>
-            </div>
-          </div>
-          <p class="artist-desc">Prolific cultural sensation leading the modern street-hop renaissance with spiritual delivery, indigenous poetry, and historic hits.</p>
-          <div class="card-footer">
-            <span>Indigenous Afrobeats</span>
-            <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
-          </div>
-        </article>
-
-        <article class="artist-card">
-          <div class="card-top">
-            <div class="avatar-placeholder">SP</div>
-            <div class="artist-meta">
-              <h3>Shallipopi</h3>
-              <span class="artist-tag">Frontrunner</span>
-            </div>
-          </div>
-          <p class="artist-desc">Pioneering headline sensation whose distinct flow, high-energy slang, and undeniable magnetism redefined viral Afrobeats soundscapes.</p>
-          <div class="card-footer">
-            <span>Afro-Pluto / Hip-Hop</span>
-            <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
-          </div>
-        </article>
-
-        <article class="artist-card">
-          <div class="card-top">
-            <div class="avatar-placeholder">BO</div>
-            <div class="artist-meta">
-              <h3>Bhadboi OML</h3>
-              <span class="artist-tag">Affiliated Artist</span>
-            </div>
-          </div>
-          <p class="artist-desc">Introspective street-hop songwriter respected for moody melodies, vivid storytelling, and deep emotional resonance.</p>
-          <div class="card-footer">
-            <span>Street-Pop / Soul</span>
-            <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
-          </div>
-        </article>
-
-        <article class="artist-card">
-          <div class="card-top">
-            <div class="avatar-placeholder">TB</div>
-            <div class="artist-meta">
-              <h3>T.I Blaze</h3>
-              <span class="artist-tag">Affiliated Artist</span>
-            </div>
-          </div>
-          <p class="artist-desc">Soul-stirring hitmaker delivering relatable street anthems detailing perseverance, hustle, and modern Lagos dreams.</p>
-          <div class="card-footer">
-            <span>Street-Hop</span>
-            <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
-          </div>
-        </article>
-
-        <article class="artist-card">
-          <div class="card-top">
-            <div class="avatar-placeholder">OL</div>
-            <div class="artist-meta">
-              <h3>Omah Lay</h3>
-              <span class="artist-tag">Affiliated Powerhouse</span>
-            </div>
-          </div>
-          <p class="artist-desc">Global superstar whose introspective Afro-fusion, sultry vocal texture, and profound vulnerability dominate worldwide streaming charts.</p>
-          <div class="card-footer">
-            <span>Afro-Fusion</span>
-            <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
-          </div>
-        </article>
-
-        <article class="artist-card">
-          <div class="card-top">
-            <div class="avatar-placeholder">MR</div>
-            <div class="artist-meta">
-              <h3>Mr. Real</h3>
-              <span class="artist-tag">Affiliated Veteran</span>
-            </div>
-          </div>
-          <p class="artist-desc">Street music trailblazer renowned for explosive club bangers, crowd-rallying anthems, and long-standing energy across dancefloors.</p>
-          <div class="card-footer">
-            <span>Street-Pop / Club</span>
-            <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
-          </div>
-        </article>
-
-        <article class="artist-card">
-          <div class="card-top">
-            <div class="avatar-placeholder">ZL</div>
-            <div class="artist-meta">
-              <h3>Zlatan</h3>
-              <span class="artist-tag">Affiliated Giant</span>
-            </div>
-          </div>
-          <p class="artist-desc">Zanku pioneer and indigenous rap titan bringing high octane lyricism, iconic catchphrases, and unyielding mainstream influence.</p>
-          <div class="card-footer">
-            <span>Indigenous Rap</span>
-            <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
-          </div>
-        </article>
-
-        <article class="artist-card">
-          <div class="card-top">
-            <div class="avatar-placeholder">IP</div>
-            <div class="artist-meta">
-              <h3>Ice Prince</h3>
-              <span class="artist-tag">Ecosystem Icon</span>
-            </div>
-          </div>
-          <p class="artist-desc">Legendary continental rap pioneer whose smooth crossover hooks and timeless catalogue cemented African hip-hop worldwide.</p>
-          <div class="card-footer">
-            <span>Hip-Hop / Afro-Pop</span>
-            <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
-          </div>
-        </article>
-
-        <article class="artist-card">
-          <div class="card-top">
-            <div class="avatar-placeholder">RX</div>
-            <div class="artist-meta">
-              <h3>Rexxie</h3>
-              <span class="artist-tag">Producer & Hitmaker</span>
-            </div>
-          </div>
-          <p class="artist-desc">Grammy-certified producer and beat architect who designed the signature percussion drives defining modern Lagos street anthems.</p>
-          <div class="card-footer">
-            <span>Afrobeats Production</span>
-            <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
-          </div>
-        </article>
-
-        <article class="artist-card">
-          <div class="card-top">
-            <div class="avatar-placeholder">BJ</div>
-            <div class="artist-meta">
-              <h3>Barry Jhay</h3>
-              <span class="artist-tag">Affiliated Vocalist</span>
-            </div>
-          </div>
-          <p class="artist-desc">Fuji-infused vocal master renowned for extraordinary pitch control, spiritual wisdom, and deeply traditional Yoruba lyricism.</p>
-          <div class="card-footer">
-            <span>Afro-Fuji / Melodic</span>
-            <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
-          </div>
-        </article>
-
-        <article class="artist-card">
-          <div class="card-top">
-            <div class="avatar-placeholder">SK</div>
-            <div class="artist-meta">
-              <h3>Skales</h3>
-              <span class="artist-tag">Ecosystem Veteran</span>
-            </div>
-          </div>
-          <p class="artist-desc">Seasoned Afropop luminary with decades of dancehall-infused hits, versatile flows, and memorable crossover tracks.</p>
-          <div class="card-footer">
-            <span>Afro-Dancehall / Pop</span>
-            <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
-          </div>
-        </article>
-
-        <article class="artist-card">
-          <div class="card-top">
-            <div class="avatar-placeholder">SB</div>
-            <div class="artist-meta">
-              <h3>Skiibii</h3>
-              <span class="artist-tag">Affiliated Artist</span>
-            </div>
-          </div>
-          <p class="artist-desc">Charismatic hitmaker known for trendsetting cadence, sleek dance floor melodies, and high-profile collaborations.</p>
-          <div class="card-footer">
-            <span>Afro-Pop</span>
-            <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
-          </div>
-        </article>
-
-        <article class="artist-card">
-          <div class="card-top">
-            <div class="avatar-placeholder">OT</div>
-            <div class="artist-meta">
-              <h3>Otega</h3>
-              <span class="artist-tag">Affiliated Lyricist</span>
-            </div>
-          </div>
-          <p class="artist-desc">Grassroots street philosopher delivering gritty poetic verses, heartfelt realities, and profound urban narratives.</p>
-          <div class="card-footer">
-            <span>Street-Hop / Rap</span>
-            <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
-          </div>
-        </article>
-
-        <article class="artist-card">
-          <div class="card-top">
-            <div class="avatar-placeholder">SY</div>
-            <div class="artist-meta">
-              <h3>Spyro</h3>
-              <span class="artist-tag">Affiliated Artist</span>
-            </div>
-          </div>
-          <p class="artist-desc">Smooth romantic balladeer and uplifting songwriter who swept global charts with feel-good, family-friendly Afrobeats smash records.</p>
-          <div class="card-footer">
-            <span>Afro-Pop / R&B</span>
-            <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
-          </div>
-        </article>
-
-        <article class="artist-card">
-          <div class="card-top">
-            <div class="avatar-placeholder">CB</div>
-            <div class="artist-meta">
-              <h3>Candy Bleakz</h3>
-              <span class="artist-tag">Affiliated Artist</span>
-            </div>
-          </div>
-          <p class="artist-desc">Fierce street-hop lyricist, dynamic performer, and formidable force commanding indigenous rap with grit and passion.</p>
-          <div class="card-footer">
-            <span>Indigenous Rap</span>
-            <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
-          </div>
-        </article>
-
-        <article class="artist-card">
-          <div class="card-top">
-            <div class="avatar-placeholder">LY</div>
-            <div class="artist-meta">
-              <h3>Lyta</h3>
-              <span class="artist-tag">Affiliated Artist</span>
-            </div>
-          </div>
-          <p class="artist-desc">Longtime fan favorite whose emotional high-range vocals, melodic confessions, and sweet Afropop ballads remain unforgettable.</p>
-          <div class="card-footer">
-            <span>Afro-Pop / Melodic</span>
-            <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
-          </div>
-        </article>
+          </article>
+        </div>
       </div>
+
+      
+      <div id="letter-C" class="letter-group">
+        <h3 class="letter-heading">C</h3>
+        <div class="artist-grid">
+          <article class="artist-card">
+            <div class="card-top">
+              <div class="avatar-placeholder">CB</div>
+              <div class="artist-meta">
+                <h3>Candy Bleakz</h3>
+                <span class="artist-tag">Affiliated Artist</span>
+              </div>
+            </div>
+            <p class="artist-desc">Fierce street-hop lyricist, dynamic performer, and formidable force commanding indigenous rap with grit and passion.</p>
+            <div class="card-footer">
+              <span>Indigenous Rap</span>
+              <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
+            </div>
+          </article>
+
+          <article class="artist-card">
+            <div class="card-top">
+              <div class="avatar-placeholder">CZ</div>
+              <div class="artist-meta">
+                <h3>Cazulee</h3>
+                <span class="artist-tag">Core Artist</span>
+              </div>
+            </div>
+            <p class="artist-desc">Dynamic street-pop prospect celebrated for infectious lyrical bounce, grassroots charisma, and soaring anthems.</p>
+            <div class="card-footer">
+              <span>Street-Pop</span>
+              <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      
+      <div id="letter-I" class="letter-group">
+        <h3 class="letter-heading">I</h3>
+        <div class="artist-grid">
+          <article class="artist-card">
+            <div class="card-top">
+              <div class="avatar-placeholder">IP</div>
+              <div class="artist-meta">
+                <h3>Ice Prince</h3>
+                <span class="artist-tag">Ecosystem Icon</span>
+              </div>
+            </div>
+            <p class="artist-desc">Legendary continental rap pioneer whose smooth crossover hooks and timeless catalogue cemented African hip-hop worldwide.</p>
+            <div class="card-footer">
+              <span>Hip-Hop / Afro-Pop</span>
+              <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      
+      <div id="letter-L" class="letter-group">
+        <h3 class="letter-heading">L</h3>
+        <div class="artist-grid">
+          <article class="artist-card">
+            <div class="card-top">
+              <div class="avatar-placeholder">LY</div>
+              <div class="artist-meta">
+                <h3>Lyta</h3>
+                <span class="artist-tag">Affiliated Artist</span>
+              </div>
+            </div>
+            <p class="artist-desc">Longtime fan favorite whose emotional high-range vocals, melodic confessions, and sweet Afropop ballads remain unforgettable.</p>
+            <div class="card-footer">
+              <span>Afro-Pop / Melodic</span>
+              <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      
+      <div id="letter-M" class="letter-group">
+        <h3 class="letter-heading">M</h3>
+        <div class="artist-grid">
+          <article class="artist-card">
+            <div class="card-top">
+              <div class="avatar-placeholder">MR</div>
+              <div class="artist-meta">
+                <h3>Mr. Real</h3>
+                <span class="artist-tag">Affiliated Veteran</span>
+              </div>
+            </div>
+            <p class="artist-desc">Street music trailblazer renowned for explosive club bangers, crowd-rallying anthems, and long-standing energy across dancefloors.</p>
+            <div class="card-footer">
+              <span>Street-Pop / Club</span>
+              <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      
+      <div id="letter-O" class="letter-group">
+        <h3 class="letter-heading">O</h3>
+        <div class="artist-grid">
+          <article class="artist-card">
+            <div class="card-top">
+              <div class="avatar-placeholder">OL</div>
+              <div class="artist-meta">
+                <h3>Omah Lay</h3>
+                <span class="artist-tag">Affiliated Powerhouse</span>
+              </div>
+            </div>
+            <p class="artist-desc">Global superstar whose introspective Afro-fusion, sultry vocal texture, and profound vulnerability dominate worldwide streaming charts.</p>
+            <div class="card-footer">
+              <span>Afro-Fusion</span>
+              <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
+            </div>
+          </article>
+
+          <article class="artist-card">
+            <div class="card-top">
+              <div class="avatar-placeholder">OT</div>
+              <div class="artist-meta">
+                <h3>Otega</h3>
+                <span class="artist-tag">Affiliated Lyricist</span>
+              </div>
+            </div>
+            <p class="artist-desc">Grassroots street philosopher delivering gritty poetic verses, heartfelt realities, and profound urban narratives.</p>
+            <div class="card-footer">
+              <span>Street-Hop / Rap</span>
+              <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      
+      <div id="letter-R" class="letter-group">
+        <h3 class="letter-heading">R</h3>
+        <div class="artist-grid">
+          <article class="artist-card">
+            <div class="card-top">
+              <div class="avatar-placeholder">RH</div>
+              <div class="artist-meta">
+                <h3>Reehaa</h3>
+                <span class="artist-tag">Core Artist</span>
+              </div>
+            </div>
+            <p class="artist-desc">Distinctive female vocalist and songwriter bringing soulful cadence, sleek delivery, and fresh creative dimensions to the roster.</p>
+            <div class="card-footer">
+              <span>Soul / Afro-Fusion</span>
+              <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
+            </div>
+          </article>
+
+          <article class="artist-card">
+            <div class="card-top">
+              <div class="avatar-placeholder">RX</div>
+              <div class="artist-meta">
+                <h3>Rexxie</h3>
+                <span class="artist-tag">Producer & Hitmaker</span>
+              </div>
+            </div>
+            <p class="artist-desc">Grammy-certified producer and beat architect who designed the signature percussion drives defining modern Lagos street anthems.</p>
+            <div class="card-footer">
+              <span>Afrobeats Production</span>
+              <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      
+      <div id="letter-S" class="letter-group">
+        <h3 class="letter-heading">S</h3>
+        <div class="artist-grid">
+          <article class="artist-card">
+            <div class="card-top">
+              <div class="avatar-placeholder">SP</div>
+              <div class="artist-meta">
+                <h3>Shallipopi</h3>
+                <span class="artist-tag">Frontrunner</span>
+              </div>
+            </div>
+            <p class="artist-desc">Pioneering headline sensation whose distinct flow, high-energy slang, and undeniable magnetism redefined viral Afrobeats soundscapes.</p>
+            <div class="card-footer">
+              <span>Afro-Pluto / Hip-Hop</span>
+              <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
+            </div>
+          </article>
+
+          <article class="artist-card">
+            <div class="card-top">
+              <div class="avatar-placeholder">SV</div>
+              <div class="artist-meta">
+                <h3>Seyi Vibez</h3>
+                <span class="artist-tag">Frontrunner</span>
+              </div>
+            </div>
+            <p class="artist-desc">Prolific cultural sensation leading the modern street-hop renaissance with spiritual delivery, indigenous poetry, and historic hits.</p>
+            <div class="card-footer">
+              <span>Indigenous Afrobeats</span>
+              <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
+            </div>
+          </article>
+
+          <article class="artist-card">
+            <div class="card-top">
+              <div class="avatar-placeholder">SK</div>
+              <div class="artist-meta">
+                <h3>Skales</h3>
+                <span class="artist-tag">Ecosystem Veteran</span>
+              </div>
+            </div>
+            <p class="artist-desc">Seasoned Afropop luminary with decades of dancehall-infused hits, versatile flows, and memorable crossover tracks.</p>
+            <div class="card-footer">
+              <span>Afro-Dancehall / Pop</span>
+              <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
+            </div>
+          </article>
+
+          <article class="artist-card">
+            <div class="card-top">
+              <div class="avatar-placeholder">SB</div>
+              <div class="artist-meta">
+                <h3>Skiibii</h3>
+                <span class="artist-tag">Affiliated Artist</span>
+              </div>
+            </div>
+            <p class="artist-desc">Charismatic hitmaker known for trendsetting cadence, sleek dance floor melodies, and high-profile collaborations.</p>
+            <div class="card-footer">
+              <span>Afro-Pop</span>
+              <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
+            </div>
+          </article>
+
+          <article class="artist-card">
+            <div class="card-top">
+              <div class="avatar-placeholder">SY</div>
+              <div class="artist-meta">
+                <h3>Spyro</h3>
+                <span class="artist-tag">Affiliated Artist</span>
+              </div>
+            </div>
+            <p class="artist-desc">Smooth romantic balladeer and uplifting songwriter who swept global charts with feel-good, family-friendly Afrobeats smash records.</p>
+            <div class="card-footer">
+              <span>Afro-Pop / R&B</span>
+              <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      
+      <div id="letter-T" class="letter-group">
+        <h3 class="letter-heading">T</h3>
+        <div class="artist-grid">
+          <article class="artist-card">
+            <div class="card-top">
+              <div class="avatar-placeholder">TB</div>
+              <div class="artist-meta">
+                <h3>T.I Blaze</h3>
+                <span class="artist-tag">Affiliated Artist</span>
+              </div>
+            </div>
+            <p class="artist-desc">Soul-stirring hitmaker delivering relatable street anthems detailing perseverance, hustle, and modern Lagos dreams.</p>
+            <div class="card-footer">
+              <span>Street-Hop</span>
+              <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
+            </div>
+          </article>
+
+          <article class="artist-card">
+            <div class="card-top">
+              <div class="avatar-placeholder">TV</div>
+              <div class="artist-meta">
+                <h3>TML Vibez</h3>
+                <span class="artist-tag">Core Artist</span>
+              </div>
+            </div>
+            <p class="artist-desc">Vibrant melodic performer delivering contagious hooks, youthful resonance, and energetic rhythms across recent sound waves.</p>
+            <div class="card-footer">
+              <span>Afro-Pop / Melodic</span>
+              <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      
+      <div id="letter-Z" class="letter-group">
+        <h3 class="letter-heading">Z</h3>
+        <div class="artist-grid">
+          <article class="artist-card">
+            <div class="card-top">
+              <div class="avatar-placeholder">ZL</div>
+              <div class="artist-meta">
+                <h3>Zlatan</h3>
+                <span class="artist-tag">Affiliated Giant</span>
+              </div>
+            </div>
+            <p class="artist-desc">Zanku pioneer and indigenous rap titan bringing high octane lyricism, iconic catchphrases, and unyielding mainstream influence.</p>
+            <div class="card-footer">
+              <span>Indigenous Rap</span>
+              <a href="https://olificec.dpdns.org/links.html">Explore &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
     </section>
 
     <section class="container">
