@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Featured Artists: Bhadboi OML & Balloranking | Olificec Music Entertainment</title>
+<meta name="description" content="Discover the profiles of Bhadboi OML and Balloranking. Explore their background, hit records, style, and their impact on new-age Afrobeats and Street-Pop with Olificec Music Entertainment in Ikorodu, Lagos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&family=Playfair+Display:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-color: #0b0905;
+  --card-bg: #15120a;
+  --card-border: #2a2211;
+  --gold: #d4a017;
+  --gold-light: #f5d77a;
+  --text-main: #f4efe2;
+  --text-muted: #b3aba0;
+  --transition: all 0.3s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Plus Jakarta+ Sans', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+a {
+  color: var(--gold-light);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+a:hover {
+  color: var(--gold);
+}
+
+header {
+  background: linear-gradient(180deg, rgba(11, 9, 5, 0.95) 0%, rgba(11, 9, 5, 0.8) 100%), url('https://olificec.dpdns.org/images/temi-mills-400.jpg') center/cover no-repeat;
+  border-bottom: 1px solid var(--card-border);
+  padding: 2rem 1rem;
+  text-align: center;
+  position: relative;
+}
+
+.logo-area {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--gold-light);
+  letter-spacing: 2px;
+  margin-bottom: 1rem;
+  text-transform: uppercase;
+  display: inline-block;
+}
+
+.logo-area span {
+  color: var(--text-main);
+}
+
+.hero-content {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 2rem 0;
+}
+
+h1 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  color: var(--gold-light);
+  margin-bottom: 1rem;
+  font-weight: 800;
+  line-height: 1.2;
+}
+
+@media (min-width: 768px) {
+  h1 {
+    font-size: 3.5rem;
+  }
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  margin-bottom: 2rem;
+}
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 3rem 1rem;
+}
+
+.intro-section {
+  text-align: center;
+  max-width: 750px;
+  margin: 0 auto 4rem auto;
+}
+
+.intro-section p {
+  font-size: 1.05rem;
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+}
+
+.artists-grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 3rem;
+  margin-bottom: 4rem;
+}
+
+@media (min-width: 900px) {
+  .artists-grid {
+    grid-template-columns: 1fr 1fr;
+    gap: 2rem;
+  }
+}
+
+.artist-card {
+  background-color: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.5);
+  transition: var(--transition);
+}
+
+.artist-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+}
+
+.artist-header {
+  padding: 2rem 2rem 1rem 2rem;
+  border-bottom: 1px solid var(--card-border);
+}
+
+.artist-tag {
+  display: inline-block;
+  background-color: rgba(212, 160, 23, 0.15);
+  color: var(--gold-light);
+  padding: 0.25rem 0.75rem;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.75rem;
+}
+
+.artist-name {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  color: var(--text-main);
+  margin-bottom: 0.5rem;
+}
+
+.artist-body {
+  padding: 2rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  flex-grow: 1;
+}
+
+.section-block h3 {
+  font-size: 1.1rem;
+  color: var(--gold);
+  margin-bottom: 0.5rem;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.section-block p, .section-block ul {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.section-block ul {
+  list-style-type: none;
+  padding-left: 0;
+}
+
+.section-block li {
+  position: relative;
+  padding-left: 1.25rem;
+  margin-bottom: 0.4rem;
+}
+
+.section-block li::before {
+  content: "■";
+  position: absolute;
+  left: 0;
+  color: var(--gold);
+  font-size: 0.6rem;
+  top: 2px;
+}
+
+.olificec-fit {
+  background: linear-gradient(135deg, var(--card-bg) 0%, #1d170c 100%);
+  border: 1px solid var(--gold);
+  border-radius: 16px;
+  padding: 3rem 2rem;
+  text-align: center;
+  margin-bottom: 4rem;
+}
+
+.olificec-fit h2 {
+  font-family: 'Playfair Display', serif;
+  font-size: 2rem;
+  color: var(--gold-light);
+  margin-bottom: 1rem;
+}
+
+.olificec-fit p {
+  max-width: 800px;
+  margin: 0 auto;
+  color: var(--text-muted);
+  font-size: 1.05rem;
+}
+
+.cta-section {
+  text-align: center;
+  padding: 2rem 1rem;
+}
+
+.btn {
+  display: inline-block;
+  background-color: var(--gold);
+  color: var(--bg-color);
+  font-weight: 700;
+  padding: 0.85rem 2rem;
+  border-radius: 50px;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  font-size: 0.9rem;
+  box-shadow: 0 4px 14px rgba(212, 160, 23, 0.3);
+  transition: var(--transition);
+}
+
+.btn:hover {
+  background-color: var(--gold-light);
+  color: var(--bg-color);
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(212, 160, 23, 0.5);
+}
+
+footer {
+  border-top: 1px solid var(--card-border);
+  padding: 2rem 1rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-muted);
+  background-color: var(--bg-color);
+}
+
+footer a {
+  color: var(--gold-light);
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo-area">
+    Olificec <span>Music</span>
+  </div>
+  <div class="hero-content">
+    <h1>New-Age Afrobeats & Street-Pop Titans</h1>
+    <p class="subtitle">Celebrating the raw talent, global impact, and cultural resonance of Bhadboi OML and Balloranking.</p>
+  </div>
+</header>
+
+<main class="container">
+  
+  <section class="intro-section">
+    <p>Under the visionary direction of Temi Mills in Ikorodu, Lagos, Olificec Music Entertainment champions the vibrant sounds defining the contemporary African music landscape. Here, we spotlight two extraordinary voices pushing the boundaries of Street-Pop and Melodic Afrobeats.</p>
+  </section>
+
+  <div class="artists-grid">
+    
+    
+    <article class="artist-card">
+      <div class="artist-header">
+        <span class="artist-tag">Street-Pop Innovator</span>
+        <h2 class="artist-name">Bhadboi OML</h2>
+      </div>
+      <div class="artist-body">
+        <div class="section-block">
+          <h3>Background & Style</h3>
+          <p>Bhadboi OML has quickly captured the pulse of the streets with his infectious melodies, unfiltered storytelling, and distinct vocal texture. Merging traditional street-hop cadence with silky-smooth Afrobeats harmonies, his music echoes the hustle, joy, and daily realities of youth culture.</p>
+        </div>
+        
+        <div class="section-block">
+          <h3>Hit Records & Highlights</h3>
+          <ul>
+            <li>Breakout anthems dominating neighborhood speakers and streaming charts alike.</li>
+            <li>Consistent delivery of high-energy singles that bridge the gap between gritty street narratives and refined pop production.</li>
+            <li>Fan-favorite collaborations showcasing his effortless versatility on any tempo.</li>
+          </ul>
+        </div>
+
+        <div class="section-block">
+          <h3>Cultural Impact</h3>
+          <p>He represents the unyielding voice of the new generation—fearless, authentic, and deeply connected to his roots. Bhadboi OML’s artistic journey continues to inspire aspiring talents across Lagos and beyond.</p>
+        </div>
+      </div>
+    </article>
+
+    
+    <article class="artist-card">
+      <div class="artist-header">
+        <span class="artist-tag">Melodic Maestro</span>
+        <h2 class="artist-name">Balloranking</h2>
+      </div>
+      <div class="artist-body">
+        <div class="section-block">
+          <h3>Background & Style</h3>
+          <p>Balloranking stands out with his rich, soulful delivery and uncanny ability to craft hypnotic hooks. His sound effortlessly fuses Afropop, highlife influences, and street-conscious lyricism, creating an immersive auditory experience that resonates deeply with listeners worldwide.</p>
+        </div>
+        
+        <div class="section-block">
+          <h3>Hit Records & Highlights</h3>
+          <ul>
+            <li>Critically acclaimed streaming successes establishing him as a heavyweight in the melodic sub-genre.</li>
+            <li>Masterful project rollouts that highlight deep introspection alongside club-ready bangers.</li>
+            <li>Standout features that elevate every track he touches into an instant replay.</li>
+          </ul>
+        </div>
+
+        <div class="section-block">
+          <h3>Cultural Impact</h3>
+          <p>By blending emotional vulnerability with aggressive street cadence, Balloranking has carved out a unique lane that redefines what modern Afrobeats and Street-Pop can achieve on a global scale.</p>
+        </div>
+      </div>
+    </article>
+
+  </div>
+
+  <section class="olificec-fit">
+    <h2>Why They Fit the Olificec Sound</h2>
+    <p>At Olificec Music Entertainment, headquartered in Ikorodu, Lagos, we believe true music must mirror the heartbeat of the people while retaining world-class sonic integrity. Bhadboi OML and Balloranking embody this philosophy. Their fearless experimentation, dedication to craft, and authentic connection to street culture align perfectly with Temi Mills' blueprint for shaping the future of African entertainment.</p>
+  </section>
+
+  <div class="cta-section">
+    <a href="https://olificec.dpdns.org/links.html" class="btn">Explore All Olificec Releases</a>
+  </div>
+
+</main>
+
+<footer>
+  <p>&copy; Olificec Music Entertainment. Visit our main portal at <a href="https://olificec.dpdns.org">olificec.dpdns.org</a>.</p>
+</footer>
+
+</body>
+</html>
