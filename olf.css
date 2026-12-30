@@ -102,7 +102,15 @@ button{font:inherit}
 .skel{background:linear-gradient(90deg,#eef0f3,#f6f7f9,#eef0f3);border-radius:10px;height:14px;margin:8px 0}
 #adsterra-slot{background:#fff;border-radius:14px;border-radius:var(--r);box-shadow:0 1px 2px rgba(0,0,0,.08),0 2px 8px rgba(0,0,0,.04);box-shadow:var(--sh);padding:10px 0;margin:0 0 14px!important}
 #adsterra-native{max-width:680px!important}
-.hark-rec{border-radius:14px!important;border-radius:var(--r)!important;border:0!important;box-shadow:0 1px 2px rgba(0,0,0,.08),0 2px 8px rgba(0,0,0,.04);box-shadow:var(--sh)}
+.olf-glow{position:relative;overflow:hidden;padding:0!important;border:0!important;border-radius:14px;border-radius:var(--r,14px);background:#0b0612;aspect-ratio:9/5;box-shadow:0 0 0 1px rgba(246,178,40,.25),0 6px 22px rgba(255,70,150,.18)}
+.olf-glow video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block;background:transparent}
+.olf-glow-fb{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;background:radial-gradient(ellipse at center,#2e163c 0,#0b0612 72%)}
+.olf-glow-fb b{font:900 clamp(30px,9vw,46px)/1 Arial,Helvetica,sans-serif;letter-spacing:1px;color:#f6b228;background:linear-gradient(100deg,#f6b228 0,#f6b228 40%,#fffae1 50%,#f6b228 60%,#f6b228 100%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;filter:drop-shadow(0 0 6px rgba(255,196,64,.9)) drop-shadow(0 0 18px rgba(255,70,150,.6));animation:olfSweep 3s linear infinite,olfPulse 3s ease-in-out infinite}
+.olf-glow-fb span{margin-top:10px;font:700 11px/1 Arial,Helvetica,sans-serif;letter-spacing:4px;text-transform:uppercase;color:#ffe1eb;text-shadow:0 0 8px rgba(255,90,170,.9)}
+@keyframes olfSweep{0%{background-position:120% 0}100%{background-position:-120% 0}}
+@keyframes olfPulse{0%,100%{opacity:.85}50%{opacity:1}}
+@supports not (aspect-ratio:1){.olf-glow{height:0;padding-top:55.5%!important}}
+@media (prefers-reduced-motion:reduce){.olf-glow-fb b{animation:none}}
 @media(prefers-reduced-motion:no-preference){.card,.btn,.acts button{transition:background .15s,box-shadow .15s}}
 .song{align-items:flex-start}.song .btn{padding:6px 10px;font-size:13px;margin:4px 4px 0 0}
 @media(max-width:900px){.artist img{max-height:280px}}
