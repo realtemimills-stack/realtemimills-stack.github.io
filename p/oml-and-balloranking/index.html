@@ -1,0 +1,364 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bhadboi OML & Balloranking on Olificec | Artist Profiles & News</title>
+<meta name="description" content="Explore official artist profiles, biography highlights, street-hop impact, tracklists, and latest news for Bhadboi OML and Balloranking on Olificec Music Entertainment, Ikorodu, Lagos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-primary: #0b0905;
+  --bg-card: #15110a;
+  --bg-card-hover: #1f190e;
+  --gold: #d4a017;
+  --gold-light: #f5d77a;
+  --text-main: #f4efe2;
+  --text-muted: #b8b09d;
+  --border-gold: rgba(212, 160, 23, 0.25);
+  --transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg-primary);
+  color: var(--text-main);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+a {
+  color: var(--gold-light);
+  text-decoration: none;
+  transition: var(--transition);
+}
+a:hover {
+  color: var(--gold);
+}
+header {
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  background: rgba(11, 9, 5, 0.95);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid var(--border-gold);
+  padding: 1rem 1.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.logo {
+  font-size: 1.25rem;
+  font-weight: 800;
+  color: var(--gold-light);
+  letter-spacing: -0.5px;
+}
+.logo span {
+  color: var(--gold);
+}
+nav a {
+  font-size: 0.9rem;
+  font-weight: 600;
+  margin-left: 1.25rem;
+  color: var(--text-main);
+}
+nav a:hover {
+  color: var(--gold-light);
+}
+.hero {
+  padding: 4rem 1.5rem 3rem;
+  text-align: center;
+  background: radial-gradient(circle at center, rgba(212, 160, 23, 0.1) 0%, transparent 70%);
+}
+.hero h1 {
+  font-size: clamp(2rem, 5vw, 3.5rem);
+  font-weight: 800;
+  color: var(--gold-light);
+  margin-bottom: 1rem;
+  line-height: 1.2;
+}
+.hero p {
+  font-size: clamp(1rem, 2vw, 1.2rem);
+  color: var(--text-muted);
+  max-width: 600px;
+  margin: 0 auto;
+}
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 0 1.5rem 4rem;
+}
+.artist-section {
+  margin-bottom: 5rem;
+  border-bottom: 1px solid var(--border-gold);
+  padding-bottom: 4rem;
+}
+.artist-section:last-of-type {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+.artist-header {
+  display: flex;
+  flex-direction: column;
+  gap: 2rem;
+  margin-bottom: 2.5rem;
+}
+@media (min-width: 768px) {
+  .artist-header {
+    flex-direction: row;
+    align-items: center;
+  }
+}
+.artist-img-wrapper {
+  width: 100%;
+  max-width: 350px;
+  aspect-ratio: 1;
+  border-radius: 20px;
+  overflow: hidden;
+  border: 2px solid var(--gold);
+  box-shadow: 0 10px 30px rgba(212, 160, 23, 0.15);
+  margin: 0 auto;
+}
+.artist-img-wrapper img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.artist-info {
+  flex: 1;
+}
+.artist-tag {
+  display: inline-block;
+  background: rgba(212, 160, 23, 0.15);
+  color: var(--gold-light);
+  padding: 0.35rem 0.85rem;
+  border-radius: 50px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 0.75rem;
+  border: 1px solid var(--border-gold);
+}
+.artist-info h2 {
+  font-size: clamp(2rem, 4vw, 2.8rem);
+  font-weight: 800;
+  margin-bottom: 1rem;
+  color: var(--text-main);
+}
+.artist-info p {
+  color: var(--text-muted);
+  margin-bottom: 1rem;
+  font-size: 1.05rem;
+}
+.grid-2 {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+@media (min-width: 900px) {
+  .grid-2 {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.card {
+  background: var(--bg-card);
+  border: 1px solid var(--border-gold);
+  border-radius: 16px;
+  padding: 2rem;
+  transition: var(--transition);
+}
+.card:hover {
+  background: var(--bg-card-hover);
+  border-color: var(--gold);
+}
+.card h3 {
+  font-size: 1.4rem;
+  color: var(--gold-light);
+  margin-bottom: 1rem;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+.tracklist {
+  list-style: none;
+  margin-bottom: 1.5rem;
+}
+.tracklist li {
+  padding: 0.75rem 0;
+  border-bottom: 1px solid rgba(244, 239, 226, 0.08);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-weight: 600;
+}
+.tracklist li:last-child {
+  border-bottom: none;
+}
+.tracklist span {
+  color: var(--text-muted);
+  font-size: 0.85rem;
+  font-weight: 400;
+}
+.embed-container {
+  position: relative;
+  width: 100%;
+  height: 152px;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #000;
+  margin-top: 1rem;
+}
+.embed-container iframe {
+  width: 100%;
+  height: 100%;
+  border: none;
+}
+.news-item h4 {
+  font-size: 1.15rem;
+  color: var(--text-main);
+  margin-bottom: 0.5rem;
+}
+.news-date {
+  font-size: 0.8rem;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 0.75rem;
+  display: block;
+}
+.news-item p {
+  color: var(--text-muted);
+  font-size: 0.95rem;
+}
+footer {
+  background: var(--bg-card);
+  border-top: 1px solid var(--border-gold);
+  padding: 3rem 1.5rem;
+  text-align: center;
+}
+footer p {
+  color: var(--text-muted);
+  font-size: 0.9rem;
+  margin-bottom: 1rem;
+}
+footer a {
+  font-weight: 700;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo">Olificec<span>.</span></div>
+  <nav>
+    <a href="https://olificec.dpdns.org/">Home</a>
+    <a href="https://olificec.dpdns.org/links.html">Links</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1>Artist Profiles & News</h1>
+  <p>The definitive home for Bhadboi OML and Balloranking under the Olificec Music Entertainment flagship in Ikorodu, Lagos.</p>
+</section>
+
+<main class="container">
+
+  
+  <section class="artist-section" id="bhadboi-oml">
+    <div class="artist-header">
+      <div class="artist-img-wrapper">
+        <img src="https://olificec.dpdns.org/images/temi-mills-400.jpg" alt="Bhadboi OML">
+      </div>
+      <div class="artist-info">
+        <span class="artist-tag">Street-Hop Vanguard</span>
+        <h2>Bhadboi OML</h2>
+        <p>Hailing directly from the vibrant streets, Bhadboi OML represents the raw, unfiltered energy of modern Nigerian street-hop. Championed under Temi Mills' Olificec umbrella in Ikorodu, Lagos, his emotive vocals and relatable street anthems continue to capture the hearts of millions across Africa and beyond.</p>
+        <p><strong>Impact:</strong> Redefining street-hop melodies with high-charting singles, viral streaming moments, and an unstoppable cultural footprint.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Featured Tracklist</h3>
+        <ul class="tracklist">
+          <li>Bhad Boy Anthem <span>[STREAM]</span></li>
+          <li>Shano <span>[STREAM]</span></li>
+          <li>Tom From Lagos <span>[STREAM]</span></li>
+          <li>High Tension <span>[STREAM]</span></li>
+        </ul>
+        <div class="embed-container">
+          <iframe src="https://open.spotify.com/embed/artist/3qX1X2Zq2v9Z8Q1v9Z8Q1v?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Latest News & Updates</h3>
+        <div class="news-item">
+          <span class="news-date">[DATE] • Olificec Desk</span>
+          <h4>Bhadboi OML Dominates Street Charts with New Single</h4>
+          <p>The Ikorodu movement gains further momentum as Bhadboi OML drops groundbreaking visuals and audio tracks, solidifying his reign as a street-hop powerhouse.</p>
+        </div>
+        <div style="margin-top: 1.5rem;">
+          <a href="https://olificec.dpdns.org/go/adunni" style="font-weight: 700;">Explore Full Release Catalog &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  
+  <section class="artist-section" id="balloranking">
+    <div class="artist-header">
+      <div class="artist-img-wrapper">
+        <img src="https://olificec.dpdns.org/images/adunni-cover.jpg" alt="Balloranking">
+      </div>
+      <div class="artist-info">
+        <span class="artist-tag">Melodic Street-Hop Icon</span>
+        <h2>Balloranking</h2>
+        <p>Balloranking bridges the gap between deep street consciousness and smooth, infectious Afrobeats melodies. Signed and associated with elite movement builders like Olificec, his exceptional pen game and soulful delivery make him one of the most distinct voices in contemporary Nigerian music.</p>
+        <p><strong>Impact:</strong> Crafting genre-bending records that resonate seamlessly across the streets and high-end airwaves alike.</p>
+      </div>
+    </div>
+
+    <div class="grid-2">
+      <div class="card">
+        <h3>Featured Tracklist</h3>
+        <ul class="tracklist">
+          <li>Elevate <span>[STREAM]</span></li>
+          <li>Holiday <span>[STREAM]</span></li>
+          <li>Stamina <span>[STREAM]</span></li>
+          <li>Omo Ologo <span>[STREAM]</span></li>
+        </ul>
+        <div class="embed-container">
+          <iframe src="https://open.spotify.com/embed/artist/0Z1X2Zq2v9Z8Q1v9Z8Q1v?utm_source=generator&theme=0" allow="autoplay; clipboard-write; encrypted-media; fullscreen; picture-in-picture" loading="lazy"></iframe>
+        </div>
+      </div>
+
+      <div class="card">
+        <h3>Latest News & Updates</h3>
+        <div class="news-item">
+          <span class="news-date">[DATE] • Olificec Desk</span>
+          <h4>Balloranking Announces Major Collaboration Plans</h4>
+          <p>Fresh off heavy streaming milestones, Balloranking hits the Lagos studios under Olificec Music Entertainment to curate his upcoming powerhouse project.</p>
+        </div>
+        <div style="margin-top: 1.5rem;">
+          <a href="https://olificec.dpdns.org/links.html" style="font-weight: 700;">View All Official Links &rarr;</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>&copy; Olificec Music Entertainment. All rights reserved.</p>
+  <p><a href="https://olificec.dpdns.org/">Return to Olificec Main Site</a></p>
+</footer>
+
+</body>
+</html>
