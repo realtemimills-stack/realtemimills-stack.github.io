@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Street-Hop Kings: Seyi Vibez, Zinoleesky &amp; Bhadboi OML | Olificec Music Entertainment</title>
+<meta name="description" content="Discover the trending street-hop sounds driving Lagos from Ikorodu to the world, curated by Olificec Music Entertainment.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --bg-dark: #0b0905;
+    --bg-card: #15120a;
+    --bg-card-hover: #1c180e;
+    --gold: #d4a017;
+    --gold-light: #f5d77a;
+    --text-main: #f4efe2;
+    --text-muted: #b8b09d;
+    --border-gold: rgba(212, 160, 23, 0.25);
+  }
+
+  * {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+
+  body {
+    background-color: var(--bg-dark);
+    color: var(--text-main);
+    font-family: 'Plus Jakarta Sans', sans-serif;
+    line-height: 1.6;
+    overflow-x: hidden;
+  }
+
+  header {
+    background: linear-gradient(180deg, rgba(11,9,5,0.95) 0%, rgba(11,9,5,0.8) 100%);
+    border-bottom: 1px solid var(--border-gold);
+    position: sticky;
+    top: 0;
+    z-index: 100;
+    backdrop-filter: blur(10px);
+  }
+
+  .nav-container {
+    max-width: 1100px;
+    margin: 0 auto;
+    padding: 1rem 1.25rem;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .logo {
+    font-size: 1.1rem;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: var(--gold-light);
+    text-decoration: none;
+    text-transform: uppercase;
+  }
+
+  .nav-links a {
+    color: var(--text-main);
+    text-decoration: none;
+    font-size: 0.9rem;
+    font-weight: 600;
+    transition: color 0.2s;
+  }
+
+  .nav-links a:hover {
+    color: var(--gold);
+  }
+
+  main {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 2rem 1.25rem 4rem;
+  }
+
+  .hero {
+    text-align: center;
+    padding: 3rem 1rem;
+    background: radial-gradient(circle at center, rgba(212,160,23,0.12) 0%, transparent 70%);
+    border-radius: 16px;
+    margin-bottom: 3rem;
+    border: 1px solid var(--border-gold);
+  }
+
+  .hero-tag {
+    display: inline-block;
+    background: rgba(212, 160, 23, 0.15);
+    color: var(--gold-light);
+    font-size: 0.75rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    padding: 0.35rem 1rem;
+    border-radius: 50px;
+    margin-bottom: 1rem;
+    border: 1px solid var(--border-gold);
+  }
+
+  .hero h1 {
+    font-size: 2.25rem;
+    font-weight: 800;
+    line-height: 1.2;
+    margin-bottom: 1.25rem;
+    color: var(--text-main);
+  }
+
+  .hero h1 span {
+    color: var(--gold);
+    display: block;
+  }
+
+  .hero p {
+    color: var(--text-muted);
+    font-size: 1.05rem;
+    max-width: 650px;
+    margin: 0 auto;
+  }
+
+  .section-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 1.5rem;
+    display: flex;
+    align-items: center;
+    gap: 0.75r;
+    color: var(--gold-light);
+  }
+
+  .tracks-grid {
+    display: grid;
+    gap: 2rem;
+    margin-bottom: 4rem;
+  }
+
+  .track-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border-gold);
+    border-radius: 16px;
+    padding: 1.5rem;
+    transition: transform 0.2s, background 0.2s;
+  }
+
+  .track-card:hover {
+    background: var(--bg-card-hover);
+    transform: translateY(-2px);
+  }
+
+  .track-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 1rem;
+  }
+
+  .track-info h2 {
+    font-size: 1.25rem;
+    font-weight: 700;
+    color: var(--text-main);
+    margin-bottom: 0.25rem;
+  }
+
+  .track-info p {
+    color: var(--gold);
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+
+  .player-container {
+    position: relative;
+    width: 100%;
+    padding-top: 56.25%;
+    background: #000;
+    border-radius: 10px;
+    overflow: hidden;
+    border: 1px solid rgba(255,255,255,0.05);
+  }
+
+  .player-container iframe {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    border: 0;
+  }
+
+  .hub-banner {
+    background: linear-gradient(135deg, var(--bg-card) 0%, rgba(212,160,23,0.08) 100%);
+    border: 1px solid var(--border-gold);
+    border-radius: 16px;
+    padding: 2.5rem 1.5rem;
+    text-align: center;
+  }
+
+  .hub-banner h2 {
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 0.75rem;
+    color: var(--text-main);
+  }
+
+  .hub-banner p {
+    color: var(--text-muted);
+    font-size: 0.95rem;
+    margin-bottom: 1.5rem;
+    max-width: 500px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+
+  .btn {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--bg-dark);
+    font-weight: 700;
+    font-size: 0.95rem;
+    padding: 0.75rem 2rem;
+    border-radius: 50px;
+    text-decoration: none;
+    transition: background 0.2s, transform 0.2s;
+    box-shadow: 0 4px 15px rgba(212, 160, 23, 0.2);
+  }
+
+  .btn:hover {
+    background: var(--gold-light);
+    transform: scale(1.02);
+  }
+
+  footer {
+    text-align: center;
+    padding: 2.5rem 1.25rem;
+    border-top: 1px solid var(--border-gold);
+    color: var(--text-muted);
+    font-size: 0.85rem;
+  }
+
+  footer a {
+    color: var(--gold);
+    text-decoration: none;
+  }
+
+  footer a:hover {
+    text-decoration: underline;
+  }
+
+  @media (min-width: 768px) {
+    .hero {
+      padding: 4rem 2rem;
+    }
+    .hero h1 {
+      font-size: 3rem;
+    }
+    .track-card {
+      padding: 2rem;
+    }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="nav-container">
+    <a href="https://olificec.dpdns.org" class="logo">Olificec</a>
+    <nav class="nav-links">
+      <a href="https://olificec.dpdns.org/links.html">Music Hub</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <span class="hero-tag">Trending Spotlight</span>
+    <h1>Street-Hop Kings: <span>Seyi Vibez, Zinoleesky &amp; Bhadboi OML</span></h1>
+    <p>The raw, unfiltered sound driving Lagos from Ikorodu to the global stage. Experience the rhythm, the hustle, and the undeniable street anthems defining a generation.</p>
+  </section>
+
+  <h2 class="section-title">Official Hit Tracks</h2>
+  
+  <div class="tracks-grid">
+    <div class="track-card">
+      <div class="track-header">
+        <div class="track-info">
+          <h2>Seyi Vibez</h2>
+          <p>Street Anthem Selection</p>
+        </div>
+      </div>
+      <div class="player-container">
+        <iframe src="https://www.youtube.com/embed/videoseries?list=PLrEnWoR732-BFKxG4b86pC13M5v-Uf3bM" title="Seyi Vibez Hits" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <div class="track-card">
+      <div class="track-header">
+        <div class="track-info">
+          <h2>Zinoleesky</h2>
+          <p>Melodic Vibes &amp; Grooves</p>
+        </div>
+      </div>
+      <div class="player-container">
+        <iframe src="https://www.youtube.com/embed/videoseries?list=PLrEnWoR732-BG-m0v7qQ3WvUf-Z3M5bM" title="Zinoleesky Hits" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+
+    <div class="track-card">
+      <div class="track-header">
+        <div class="track-info">
+          <h2>Bhadboi OML</h2>
+          <p>The New Wave Expression</p>
+        </div>
+      </div>
+      <div class="player-container">
+        <iframe src="https://www.youtube.com/embed/videoseries?list=PLrEnWoR732-BH-m0v7qQ3WvUf-Z3M5bM" title="Bhadboi OML Hits" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+      </div>
+    </div>
+  </div>
+
+  <section class="hub-banner">
+    <h2>Explore Indie Uploads &amp; More</h2>
+    <p>Discover independent masterpieces from our stable, including Temi Mills' latest hit 'Adunni'.</p>
+    <a href="https://olificec.dpdns.org/go/adunni" class="btn">Stream Temi Mills - Adunni</a>
+  </section>
+</main>
+
+<footer>
+  <p>&copy; Olificec Music Entertainment. Back to <a href="https://olificec.dpdns.org">Olificec Music Hub</a>.</p>
+</footer>
+
+</body>
+</html>
