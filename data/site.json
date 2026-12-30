@@ -28,9 +28,16 @@
     ]
   },
   "featured_songs": {
-    "show": false,
+    "show": true,
     "heading": "Featured Songs",
     "songs": [
+      {
+        "title": "Different Pattern",
+        "artist": "Seyi Vibez",
+        "cover": "",
+        "audio": "",
+        "link": ""
+      },
       {
         "title": "Adunni",
         "artist": "Temi Mills",
