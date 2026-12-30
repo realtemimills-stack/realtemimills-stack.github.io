@@ -36,11 +36,12 @@ def own_channel(artist, ch):
     return bool(n) and (n in c or (c.endswith("vevo") and c[:-4] and c[:-4] in n))
 
 def channel_id(url, cache):
-    if url in cache: return cache[url]
+    if cache.get(url): return cache[url]
     cid = ""
     try:
         h = get(url)
-        m = re.search(r'"(?:externalId|channelId)":"(UC[\w-]{22})"', h) or re.search(r'<link rel="canonical" href="https://www\.youtube\.com/channel/(UC[\w-]{22})"', h)
+        m = (re.search(r'<link rel="canonical" href="https://www\.youtube\.com/channel/(UC[\w-]{22})"', h) or re.search(r'"externalId":"(UC[\w-]{22})"', h)
+             or re.search(r'<meta itemprop="identifier" content="(UC[\w-]{22})"', h))
         cid = m.group(1) if m else ""
     except Exception as e:
         log("channel page", url, e)

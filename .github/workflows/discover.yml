@@ -15,6 +15,9 @@ concurrency:
   group: auto-update
   cancel-in-progress: false
 
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+
 jobs:
   discover:
     runs-on: ubuntu-latest
@@ -37,11 +40,11 @@ jobs:
         run: |
           git config user.name "Olificec Auto-Pilot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A song artist video artists.html videos.html upload.html upload-video.html advertise.html dmca.html play.html index.html sitemap.xml data images music
+          git add -A song artist video artists.html videos.html charts.html upload.html upload-video.html advertise.html dmca.html play.html index.html sitemap.xml data images music
           if git diff --cached --quiet; then
             echo "No new songs today."
           else
             git commit -m "Auto-Pilot: new official releases"
-            git pull --rebase origin main
+            git pull --rebase --autostash origin main
             git push
           fi

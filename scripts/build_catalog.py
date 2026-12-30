@@ -14,7 +14,7 @@ Merges data/catalog.json (hand-picked songs) with songs published from the priva
 Runs on GitHub Actions (free) and locally. Never copies audio the artist did not upload with download allowed.
 """
 import json, os, re, html, hashlib, unicodedata, urllib.request, urllib.parse, base64, io, sys
-from datetime import datetime, timezone
+from datetime import datetime, timezone, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 SITE = "https://olificec.dpdns.org"
@@ -29,7 +29,7 @@ GENRES = ["Afrobeats", "Afropop", "Amapiano", "Afro-House", "Street-hop", "Hip-H
           "Dancehall", "Reggae", "Grime", "Drill", "Soul", "Reggaeton", "Latin Pop", "K-Pop", "Bollywood", "Bhangra", "Other"]
 AFRICA = {"Naija", "Africa", "Ghana", "South Africa", "East Africa", "Francophone Africa"}
 REGION_CHIPS = [("", "All"), ("Naija", "🇳🇬 Naija"), ("Africa", "Africa"), ("Ghana", "🇬🇭 Ghana"), ("South Africa", "🇿🇦 South Africa"), ("East Africa", "East Africa"),
-                ("Francophone", "Francophone"), ("USA", "🇺🇸 USA"), ("UK", "🇬🇧 UK"), ("Latin", "Latin"), ("Korea", "🇰🇷 K-Pop"), ("India", "🇮🇳 India"), ("Caribbean", "Caribbean")]
+                ("Francophone", "Francophone"), ("USA", "🇺🇸 USA"), ("UK", "🇬🇧 UK"), ("Latin", "Latin"), ("Korea", "🇰🇷 K-Pop"), ("India", "🇮🇳 India"), ("Caribbean", "Caribbean"), ("Free to download", "⬇ Free to download")]
 NO_SPLIT = {"Bob Marley & The Wailers"}
 
 def region_tags(r):
@@ -312,6 +312,9 @@ def load_all():
     for b in base:
         s = dict(b); s["slug"] = slugify(s["artist"] + "-" + s["title"]); s.setdefault("updated", TODAY); s.setdefault("added", TODAY)
         if s.get("cover", "").startswith("/"): s["cover_local"] = s["cover"]
+        if not s.get("desc") and s.get("origin") == "open":
+            s["desc"] = (f"{s['title']} by {s['artist']}{(' from ' + s['album']) if s.get('album') else ''}, shared by the artist under {s['license']}. "
+                         f"Free to play, download and share with credit. The original file is served unedited from {s['source_name']}.")
         if not s.get("desc"):
             what = "official audio" if s.get("official_audio") else "official video"
             yr = f" ({s['year']})" if s.get("year") else ""
@@ -459,9 +462,12 @@ def player(s, eager=True):
     if k == "audio":
         dl = s.get("download") and s["src"] == s["download"]
         body = f'<audio controls preload="none" src="{esc(s["src"])}" data-slug="{s["slug"]}" aria-label="Play {esc(s["title"])}"></audio>'
+        if s.get("origin") == "open" and s.get("cover"):
+            body = f'<img class="pcov" src="{esc(s["cover"])}" alt="{esc(s["title"])} cover art" width="300" height="300" loading=lazy decoding="async">' + body
         if s.get("cover_local"):
             body = f'<img class="pcov" src="{esc(s["cover_local"])}" alt="{esc(s["title"])} cover art" width="300" height="300"{"" if eager else " loading=lazy"} decoding="async">' + body
-        who = "Hosted by Olificec with the artist's permission" if s.get("origin") != "olificec" else "Olificec Music Entertainment"
+        who = ("Olificec Music Entertainment" if s.get("origin") == "olificec" else
+               f'{esc(s.get("license", ""))} · file from {esc(s.get("source_name", ""))}' if s.get("origin") == "open" else "Hosted by Olificec with the artist's permission")
     else:
         img = ""
         if k == "youtube":
@@ -499,7 +505,8 @@ def song_page(s, songs):
     url = SITE + path
     title = f"{s['artist']} – {s['title']}"
     desc = (s.get("desc") or f"Listen to {s['title']} by {s['artist']} on Olificec.")
-    meta_desc = f"{title}: play the official {SRC_NAME.get(s['kind'], '')} {'video' if s['kind'] == 'youtube' else 'track'} free on Olificec. {desc}"[:300]
+    meta_desc = (f"{title}: play and download free ({s.get('license', '')}) on Olificec. {desc}"[:300] if s.get("origin") == "open" else None)
+    meta_desc = meta_desc or f"{title}: play the official {SRC_NAME.get(s['kind'], '')} {'video' if s['kind'] == 'youtube' else 'track'} free on Olificec. {desc}"[:300]
     rec = {"@type": "MusicRecording", "@id": url + "#song", "name": s["title"], "url": url, "genre": s["genre"],
            "byArtist": {"@type": "MusicGroup", "name": s["artist"]}, "image": (SITE + s["cover"]) if s.get("cover", "").startswith("/") else s.get("cover") or SITE + s["og"],
            "description": desc, "isFamilyFriendly": True}
@@ -512,18 +519,23 @@ def song_page(s, songs):
     elif s["kind"] != "audio":
         rec["sameAs"] = open_url(s)
     if s.get("download"):
-        rec["audio"] = {"@type": "AudioObject", "contentUrl": SITE + s["download"], "encodingFormat": "audio/mpeg"}
+        rec["audio"] = {"@type": "AudioObject", "contentUrl": s["download"] if s["download"].startswith("https://") else SITE + s["download"], "encodingFormat": "audio/mpeg"}
+    if s.get("license_url"): rec["license"] = s["license_url"]
     if s.get("origin") == "olificec":
         rec["byArtist"] = {"@type": "MusicGroup", "name": s["artist"], "@id": SITE + "/#temi", "url": f"{SITE}/artist/{slugify(s['artist'])}.html"}; rec["recordLabel"] = {"@id": SITE + "/#org"}
     crumbs = {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
               {"@type": "ListItem", "position": 2, "name": "Artists", "item": SITE + "/artists.html"},
               {"@type": "ListItem", "position": 3, "name": artists_of(s)[0], "item": f"{SITE}/artist/{slugify(artists_of(s)[0])}.html"}, {"@type": "ListItem", "position": 4, "name": s["title"], "item": url}]}
     btns = ""
-    if s.get("download"):
+    if s.get("download") and s.get("origin") == "open":
+        btns += (f'<a class="btn" href="{esc(s["download"])}" download data-dl="{s["slug"]}" rel="noopener">⬇ Download MP3 (free, {esc(s["license"])})</a>'
+                 f'<a class="btn g" href="{esc(s["license_url"])}" target="_blank" rel="noopener license">Licence: {esc(s["license"])}</a>'
+                 f'<a class="btn g" href="{esc(s["source_url"])}" target="_blank" rel="noopener">Source: {esc(s["source_name"])}</a>')
+    elif s.get("download") and s.get("origin") in ("olificec", "artist"):
         btns += f'<a class="btn" href="{esc(s["download"])}" download="{esc(dl_name(s))}" data-dl="{s["slug"]}">⬇ Download MP3 (free)</a>'
     if s.get("origin") == "curated":
         btns += f'<a class="btn g" href="{esc(open_url(s))}" target="_blank" rel="noopener">Stream on official site ({SRC_NAME[s["kind"]]})</a>'
-    else:
+    elif s.get("origin") != "open":
         for name, l in (s.get("links") or {}).items():
             btns += f'<a class="btn g" href="{esc(l)}" target="_blank" rel="noopener">{esc(name)}</a>'
     if not s.get("links") and s["kind"] not in ("audio",) and s.get("origin") != "curated":
@@ -532,6 +544,8 @@ def song_page(s, songs):
     same = [x for x in songs if mine & set(artists_of(x)) and x["slug"] != s["slug"]][:4]
     more = [x for x in TRENDING if x["slug"] != s["slug"] and x not in same][:6]
     src_note = ("This song is hosted by Olificec Music Entertainment." if s.get("origin") == "olificec" else
+                f'Credit: {esc(s["artist"])}. Shared by the artist under <a href="{esc(s.get("license_url", ""))}" rel="license noopener" target="_blank">{esc(s.get("license", ""))}</a>; '
+                f'the original file is served unedited from <a href="{esc(s.get("source_url", ""))}" rel="noopener" target="_blank">{esc(s.get("source_name", ""))}</a>.' if s.get("origin") == "open" else
                 "Uploaded by the artist, who owns or controls the rights." if s.get("origin") == "artist" else
                 f"Played from the rights holder's official {SRC_NAME[s['kind']]} page. Olificec does not host or copy this recording.")
     main = f'''<nav class="bc" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/artists.html">Artists</a> › <a href="/artist/{slugify(artists_of(s)[0])}.html">{esc(artists_of(s)[0])}</a> › <span>{esc(s["title"])}</span></nav>
@@ -539,6 +553,7 @@ def song_page(s, songs):
 <h1>{esc(s["artist"])} – {esc(s["title"])}</h1>
 <p class="byl">By {", ".join(f'<a href="/artist/{slugify(a)}.html">{esc(a)}</a>' for a in artists_of(s))}{f' · {s["year"]}' if s.get("year") else ""}</p>
 <p class="meta">{badge(s)}<span class="bdg g">{esc(s["genre"])}</span>{f'<span class="bdg g">{esc(s.get("region"))}</span>' if s.get("region") else ""}</p>
+<p class="plc" data-plays="{s["slug"]}">{fmt_plays(s.get("plays", 0))}{f" · +{s['plays24']:,} in the last 24 h" if s.get("plays24") else ""}</p>
 {player(s)}
 <p class="desc">{esc(desc)}</p>
 <div class="acts2">{btns}</div>
@@ -546,19 +561,20 @@ def song_page(s, songs):
 <p class="mut small">{src_note} Rights issue? <a href="/dmca.html">Copyright &amp; takedown</a>.</p>
 </article>
 {f'<section class="card pad"><h2>More from {esc(s["artist"])}</h2><div class="sl">{"".join(card(x) for x in same)}</div></section>' if same else ""}
+{(lambda fa: f'<section class="card pad"><h2>Fans of {esc(s["genre"])} also played</h2><div class="sl">{"".join(card(x) for x in fa)}</div><p class="mut small">From plays on Olificec. <a href="/charts.html">See the charts</a></p></section>' if fa else "")(fans_also(s, songs))}
 <section class="card pad"><h2>Artist profile</h2><p>{" ".join(f'<a class="btn g" href="/artist/{slugify(a)}.html">{esc(a)} – all songs &amp; bio</a>' for a in artists_of(s))}</p></section>
 <div class="card pad pa-slot" data-partner-ads data-placement="songs" hidden></div>
 <section class="card pad"><h2>Trending on Olificec</h2><div class="sl">{"".join(card(x) for x in more)}</div><p><a class="btn g" href="/artists.html">All artists &amp; songs</a></p></section>
 <section class="card pad cta"><h2>Are you an artist?</h2>{FREE_LINE}<a class="btn" href="/upload.html">Upload your song free</a></section>'''
     return page(f"{title} | Olificec", meta_desc, path, "/artists.html", main, CSP, og=SITE + s["og"], ld=[{"@context": "https://schema.org", "@graph": [rec, crumbs]}],
-                js=f'<script src="/js/song.js?v={V}" defer></script>\n<script src="/js/partner-ads.js?v={V}" defer></script>\n')
+                extra=CHCSS, js=f'<script src="/js/song.js?v={V}" defer></script>\n<script src="/js/partner-ads.js?v={V}" defer></script>\n<script src="/js/plays.js?v={AV}" defer></script>\n')
 
 def artists_page(songs):
     temi = [s for s in songs if s.get("featured")]
     promo = [s for s in songs if s.get("promote") and not s.get("featured")]
     allsongs = sorted(songs, key=lambda s: (s["artist"].lower(), s["title"].lower()))
     genres = [g for g in GENRES if any(s["genre"] == g for s in songs)] + sorted({s["genre"] for s in songs} - set(GENRES))
-    tl = "".join(f'<li><span class="n">{i + 1}</span>{card(s)}</li>' for i, s in enumerate(TRENDING[:10]))
+    tl = "".join(f'<li><span class="n">{i + 1}</span>{card(s)}</li>' for i, s in enumerate((trending_now(songs, 10) + [x for x in TRENDING if not x.get("plays24")])[:10]))
     feat = "".join(f'''<div class="ft">{thumb(s, 72, lazy=False)}<div class="tx"><a href="/song/{s["slug"]}.html"><b>{esc(s["title"])}</b></a><small>{esc(s["artist"])} · {esc(s["genre"])}</small>
 <audio controls preload="none" src="{esc(s["src"])}" data-slug="{s["slug"]}" aria-label="Play {esc(s["title"])}"></audio>
 <a class="btn" href="{esc(s["download"])}" download="{esc(dl_name(s))}" data-dl="{s["slug"]}">⬇ Download MP3</a></div></div>''' for s in temi)
@@ -575,7 +591,8 @@ def artists_page(songs):
 <p class="mut small" id="acount" aria-live="polite"></p>
 </section>
 <section class="card pad" id="featured"><h2>Featured: Temi Mills <span class="bdg o">Olificec</span></h2>{feat}</section>
-<section class="card pad" id="trending"><h2>Trending</h2><ol class="tr">{tl}</ol></section>
+<section class="card pad" id="trending"><h2>Trending Now <small class="mut">(Olificec plays, last 24 h)</small> <a href="/charts.html" style="font-size:14px">Charts</a></h2><ol class="tr">{tl}</ol></section>
+<section class="card pad" id="free"><h2>⬇ Free to download</h2><p class="mut small" style="margin:0 0 8px">Openly licensed tracks (CC0, public domain, CC BY, CC BY-SA, CC BY-ND) that anyone may share. Each file is unedited from its source; credit, licence and source are on every song page.</p><div class="sl">{"".join(card(x) for x in [x for x in songs if x.get("origin") == "open"][:12])}</div><p><a class="btn g" href="/artists.html?r=free" data-free>All free downloads ({sum(1 for x in songs if x.get("origin") == "open")})</a></p></section>
 <div class="card pad pa-slot" data-partner-ads data-placement="artists" hidden></div>
 <section class="card pad" id="new"><h2>New on Olificec</h2><div class="sl" id="newlist">{"".join(card(s) for s in sorted(songs, key=lambda s: (s.get("added", ""), -s.get("rank", 0)), reverse=True)[:8])}</div></section>
 <section class="card pad" id="promoted"><h2>Promoted picks</h2><div class="sl">{"".join(card(s) for s in promo[:12])}</div></section>
@@ -605,7 +622,11 @@ def promo_block(songs):
             f'<a class="btn wpb-cta" href="/upload.html">⬆ Upload your music free</a></div>'
             f'<h2>World picks on Olificec <a href="/artists.html">All artists</a></h2>'
             f'<div class="pcs">{"".join(pc(s) for s in picks)}</div>'
+            + (f'<h2>Trending Now <small class="mut">(Olificec plays, 24 h)</small> <a href="/charts.html#trending-now">Charts</a></h2><div class="pcs">{"".join(pc(s) for s in trending_now(songs, 10))}</div>' if trending_now(songs) else "")
+            + (f'<h2>Top Played on Olificec <a href="/charts.html#top-played">Top 20</a></h2><div class="pcs">{"".join(pc(s) for s in top_played(songs, 20))}</div>' if top_played(songs) else "")
+            + f'<p class="mut small" style="margin:4px 0 0">Charts count plays on Olificec, not YouTube views.</p>'
             f'<p class="mut small" style="margin:8px 0 0">Independent or signed, any country, any genre: <a href="/upload.html">upload your song free</a> and get your own artist page. · <a href="/advertise.html">Advertise with us</a></p></section>'
+            f'{news_box("world", "World music news", "card pad wnews", 8, link_artists=True)}{NCSS}<script src="/js/news-strip.js?v={AV}" defer></script>'
             f'<style>.wpb{{display:flex;flex-wrap:wrap;align-items:center;gap:6px 12px;margin:0 0 12px;padding:14px;border-radius:14px;background:#141414;color:#fff}}'
             f'.wpb b{{font-size:18px;color:#f5c542;flex:1 1 100%}}.wpb span{{font-size:13px;color:#ddd;flex:1 1 200px}}.wpb .wpb-cta{{background:#f5c542;color:#141414;font-size:15px;padding:11px 16px}}</style><!--/PROMO-->')
 
@@ -750,6 +771,75 @@ def live_ads():
         open(fp, "w", encoding="utf-8").write(body)
 
 
+# ---------------- plays: all-time (Firestore counts of real plays on Olificec) and last 24 hours ----------------
+def plays_history(songs):
+    """Hourly snapshots of the all-time counts, so the last-24-hour change can be worked out without extra Firestore writes."""
+    fp = P("data", "plays-history.json")
+    try: h = json.load(open(fp, encoding="utf-8"))
+    except Exception: h = {"snaps": []}
+    now = datetime.now(timezone.utc); stamp = now.strftime("%Y-%m-%dT%H:%MZ")
+    cur = {s["slug"]: s.get("plays", 0) for s in songs if s.get("plays")}
+    snaps = h.get("snaps", [])
+    if not snaps or snaps[-1]["t"] <= (now - timedelta(minutes=55)).strftime("%Y-%m-%dT%H:%MZ"):
+        snaps.append({"t": stamp, "p": cur})
+    cut = (now - timedelta(hours=49)).strftime("%Y-%m-%dT%H:%MZ")
+    snaps = [x for x in snaps if x["t"] >= cut][-60:]
+    day_ago = (now - timedelta(hours=24)).strftime("%Y-%m-%dT%H:%MZ")
+    base = next((x for x in reversed(snaps) if x["t"] <= day_ago), snaps[0] if snaps else {"p": {}})
+    for s in songs: s["plays24"] = max(0, s.get("plays", 0) - base["p"].get(s["slug"], 0))
+    body = json.dumps({"snaps": snaps}, separators=(",", ":"), sort_keys=True) + "\n"
+    if not os.path.exists(fp) or open(fp, encoding="utf-8").read() != body: open(fp, "w", encoding="utf-8").write(body)
+
+def fmt_plays(n):
+    return f"{n:,} Olificec play{'' if n == 1 else 's'}"
+
+def trending_now(songs, n=20):
+    return sorted([s for s in songs if s.get("plays24")], key=lambda s: (-s["plays24"], -s.get("plays", 0)))[:n]
+
+def top_played(songs, n=20):
+    return sorted([s for s in songs if s.get("plays")], key=lambda s: (-s["plays"], s["title"]))[:n]
+
+def fans_also(s, songs, n=6):
+    """What fans of this genre/region are playing on Olificec (last 24 h first, then all-time)."""
+    mine = set(artists_of(s))
+    pool = [x for x in songs if x["slug"] != s["slug"] and not (mine & set(artists_of(x))) and (x["genre"] == s["genre"] or x.get("region") == s.get("region"))]
+    return sorted(pool, key=lambda x: (-x.get("plays24", 0), -x.get("plays", 0), x.get("rank", 999)))[:n]
+
+def chart_rows(lst, key):
+    return "".join(f'<li><span class="n">{i + 1}</span>{card(s)}<span class="pc24">{fmt_plays(s.get(key, 0)) if key == "plays" else f"+{s.get(key, 0):,} in 24 h"}</span></li>' for i, s in enumerate(lst))
+
+def charts_page(songs):
+    tn, tp = trending_now(songs), top_played(songs)
+    ld = {"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": SITE + "/charts.html", "url": SITE + "/charts.html", "name": "Olificec Charts: Top Played and Trending Now"},
+          {"@type": "ItemList", "name": "Top Played on Olificec", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/song/{s['slug']}.html", "name": f"{s['artist']} – {s['title']}"} for i, s in enumerate(tp)]}]}
+    main = f'''<section class="card pad"><h1>Olificec Charts</h1><p class="mut" style="margin:0">Ranked by plays on Olificec only: each time someone presses play here, counted anonymously. These are Olificec plays, not YouTube views or sales.</p>{FREE_LINE}</section>
+<section class="card pad" id="trending-now"><h2>Trending Now <small class="mut">(last 24 hours)</small></h2>{f'<ol class="tr ch">{chart_rows(tn, "plays24")}</ol>' if tn else '<p class="mut">Plays from the last 24 hours show here within the hour. Press play on any song to move it up.</p>'}</section>
+<section class="card pad" id="top-played"><h2>Top Played <small class="mut">(all time, top 20)</small></h2>{f'<ol class="tr ch">{chart_rows(tp, "plays")}</ol>' if tp else '<p class="mut">No plays counted yet.</p>'}</section>
+<section class="card pad cta"><h2>Get your song on the chart</h2>{FREE_LINE}<a class="btn" href="/upload.html">Upload your music free</a></section>'''
+    return page("Olificec Charts: Top Played & Trending Now | Olificec", "The most-played songs on Olificec: all-time Top 20 and what is trending in the last 24 hours, counted from real plays on Olificec.",
+                "/charts.html", "/artists.html", main, CSP, ld=[ld], extra=CHCSS, js=f'<script src="/js/plays.js?v={AV}" defer></script>\n')
+
+CHCSS = '<style>.ch li{display:flex;align-items:center;gap:8px;flex-wrap:wrap}.ch .sc{flex:1 1 220px}.pc24{font-size:12px;color:#8a8d91;white-space:nowrap}.plc{font-size:13px;color:#65676b;margin:2px 0 8px}</style>\n'
+
+# ---------------- news strips (headlines only, link to the original source) ----------------
+def news_items(name):
+    try: return json.load(open(P("data", "news", name + ".json"), encoding="utf-8")).get("items", [])
+    except Exception: return []
+
+def news_yt(name):
+    try: return [x for x in json.load(open(P("data", "news", name + ".json"), encoding="utf-8")).get("yt", []) if str(x.get("u", "")).startswith("https://www.youtube.com/")]
+    except Exception: return []
+
+def news_box(name, title, cls, max_n=6, link_artists=False):
+    it = [x for x in news_items(name) if str(x.get("u", "")).startswith("https://")][:max_n]
+    lis = "".join(f'<li><a href="{esc(x["u"])}" target="_blank" rel="noopener nofollow">{esc(x["t"])}</a><small>{esc(x.get("s", ""))} · {esc(x.get("d", "")[:10])}'
+                  + (f' · <a class="na" href="/artist/{esc(x["a"])}.html">Artist page</a>' if link_artists and x.get("a") else "") + '</small></li>' for x in it)
+    return (f'<section class="{cls}" data-news="/data/news/{name}.json" data-max="{max_n}"{"" if it else " hidden"}><h2>{title}</h2><ul class="nws">{lis}</ul>'
+            f'<p class="mut small" style="margin:6px 0 0">Headlines link to the original publishers. Olificec does not copy their articles.</p></section>')
+
+NCSS = ('<style>.nws{list-style:none;margin:0;padding:0}.nws li{padding:8px 0;border-bottom:1px solid rgba(128,128,128,.25)}.nws li>a{font-weight:600;line-height:1.3;display:block}'
+        '.nws small{color:#8a8d91;font-size:12px}.nws .na{color:#d71920;font-weight:700}body.dk .nws li>a{color:#f1f1f1}body.dk .nws .na{color:#f5c542}</style>')
+
 # ---------------- Olificec Videos (hosted only when the artist uploaded or owns the video) ----------------
 def load_videos():
     try: vs = json.load(open(P("data", "olf-videos.json"), encoding="utf-8")).get("videos", [])
@@ -886,7 +976,11 @@ def build_artists(songs):
         x["regions"] = sorted({s.get("region", "") for s in x["songs"] if s.get("region")})
         if not x["bio"]:
             top = ", ".join(s["title"] for s in x["songs"][:3])
-            x["bio"] = f"{x['name']} is a {'/'.join(x['genres'])} artist{(' from ' + x['regions'][0]) if x['regions'] else ''}. Songs on Olificec: {top}."
+            if any(s.get("origin") == "open" for s in x["songs"]):
+                lic = sorted({s.get("license", "") for s in x["songs"] if s.get("license")})
+                x["bio"] = f"{x['name']} is an independent {'/'.join(x['genres'])} artist who shares music under an open licence ({', '.join(lic)}). Free to play and download on Olificec: {top}."
+            else:
+                x["bio"] = f"{x['name']} is a {'/'.join(x['genres'])} artist{(' from ' + x['regions'][0]) if x['regions'] else ''}. Songs on Olificec: {top}."
         x["updated"] = max([(s.get("updated") or TODAY) for s in x["songs"]] + [v.get("date", TODAY) for v in x["videos"]])
     return arts
 
@@ -898,9 +992,12 @@ def ap_row(i, s):
     k = s["kind"]
     data = f'data-kind="{k}" data-slug="{s["slug"]}" data-t="{esc(s["title"])}" data-a="{esc(s["artist"])}" data-c="{esc(s.get("cover") or "")}"'
     data += f' data-src="{esc(s["src"] if k == "audio" else embed_url(k, s["src"]))}"'
-    sub = " · ".join(str(v) for v in (s.get("year"), s["genre"]) if v)
+    sub = " · ".join(str(v) for v in (s.get("year"), s["genre"], f'{s.get("plays", 0):,} plays' if s.get("plays") else "", s.get("license", "")) if v)
     menu = f'<a href="/song/{s["slug"]}.html">Open song page</a>'
-    if s.get("download"):
+    if s.get("download") and s.get("origin") == "open":
+        menu += (f'<a href="{esc(s["download"])}" download rel="noopener" data-dl="{s["slug"]}">⬇ Download (free, {esc(s["license"])})</a>'
+                 f'<a href="{esc(s["license_url"])}" target="_blank" rel="license noopener">Licence: {esc(s["license"])}</a><a href="{esc(s["source_url"])}" target="_blank" rel="noopener">Source: {esc(s["source_name"])}</a>')
+    elif s.get("download"):
         menu += f'<a href="{esc(s["download"])}" download="{esc(dl_name(s))}" data-dl="{s["slug"]}">⬇ Download MP3 (free)</a>'
     elif s.get("origin") == "curated":
         menu += f'<a href="{esc(open_url(s))}" target="_blank" rel="noopener">Stream / download on official site</a>'
@@ -921,7 +1018,12 @@ def artist_page(a, arts):
         ph = f'<img src="{esc(photo)}" alt="{esc(a["name"])}" width="220" height="220" decoding="async" fetchpriority="high">'
     else:
         ph = f'<span class="ap-in" role="img" aria-label="{esc(a["name"])}">{esc(initials(a["name"]))}</span>'
+    soc = dict(SOCIALS.get(a["slug"], {})); soc.pop("wikidata", None)
+    for k, u in a["links"].items(): soc.setdefault(k, u)
+    a["links"] = {k: u for k, u in soc.items() if str(u).startswith("https://")}
     links = "".join(f'<a href="{esc(u)}" target="_blank" rel="noopener me">{esc(k)}</a>' for k, u in a["links"].items())
+    yt = news_yt(a["slug"])
+    latest = ("".join(f'<a class="ly" href="{esc(x["u"])}" target="_blank" rel="noopener"><img src="https://i.ytimg.com/vi/{esc(x["id"])}/mqdefault.jpg" alt="" width="160" height="90" loading="lazy" decoding="async"><b>{esc(x["t"])}</b><small>YouTube · {esc(x["d"][:10])}</small></a>' for x in yt[:6]))
     chans = "".join(f'<a href="{esc(u)}" target="_blank" rel="noopener">YouTube: {esc(ch)}</a>' for u, (ch, o) in a["channels"].items() if u != a["links"].get("YouTube"))
     rel = [x for x in arts.values() if x["slug"] != a["slug"] and set(x["regions"]) & set(a["regions"])]
     rel = sorted(rel, key=lambda x: (-len(x["songs"]), x["name"]))[:10]
@@ -951,17 +1053,20 @@ def artist_page(a, arts):
 <button type="button" class="ap-play" aria-label="Play {esc(a["name"])}"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button></div></header>
 <section class="ap-pop" aria-labelledby="pop-h"><h2 id="pop-h">Popular</h2><ol class="ap-list">{"".join(ap_row(i + 1, s) for i, s in enumerate(songs))}</ol>
 {f'<h2 id="vid-h">Videos</h2><div class="vrow ap-vr">{"".join(vid_card(v) for v in a["videos"])}</div><p class="ap-note">Hosted by Olificec. Uploaded by the artist. <a href="/upload-video.html" style="color:#f5c542">Upload your video free</a></p>' if a["videos"] else ""}
-<p class="ap-note">{"Free downloads are offered only for songs the artist uploaded to Olificec." if has_dl else "Played from the official YouTube player. Olificec does not host or copy these recordings: stream or download them on the official sites."}</p></section>
+<p class="ap-note">{"Free downloads: songs the artist uploaded to Olificec, or openly licensed tracks credited with their licence and source." if has_dl else "Played from the official YouTube player. Olificec does not host or copy these recordings: stream or download them on the official sites."}</p></section>
+{f'<section class="ap-sec"><h2>Socials</h2><div class="ap-links">{links}</div><p class="ap-note">Official accounts from the artist&#39;s official sources (Wikidata, matched by their verified YouTube channel).</p></section>' if links else ""}
+{f'<section class="ap-sec"><h2>Latest from {esc(a["name"])}</h2><div class="ap-ly">{latest}</div><p class="ap-note">Newest public uploads from the official YouTube channel. Each opens the original post.</p></section>' if latest else ""}
+{news_box(a["slug"], "Latest news", "ap-sec ap-news")}
 <section class="ap-sec"><h2>About</h2><p>{esc(a["bio"])}</p>
-{f'<div class="ap-links">{links}{chans}</div>' if links or chans else ""}</section>
+{f'<div class="ap-links">{chans}</div>' if chans else ""}</section>
 <section class="ap-sec ap-claim"><h2>Are you {esc(a["name"])} or their team?</h2><p>Claim this page to add your photo, bio and links, and put new songs in front of fans worldwide. It is free for every artist.</p>
 <a class="ap-btn" href="/upload.html?claim={a["slug"]}">Claim this page &amp; upload free</a></section>
 {f'<section class="ap-sec"><h2>Fans also like</h2><div class="ap-rel">{"".join(f"""<a href="/artist/{x['slug']}.html"><span class="ap-in s">{esc(initials(x['name']))}</span><b>{esc(x['name'])}</b></a>""" for x in rel)}</div></section>' if rel else ""}
 </article>
 <div class="mp" id="mp" hidden><div class="mp-v" id="mpv"></div><div class="mp-b"><span class="mp-c" id="mpc"></span><span class="mp-tx"><b id="mpt"></b><small id="mpa"></small></span><a id="mpl" href="#" class="mp-l">Song page</a><button type="button" id="mpx" aria-label="Close player">✕</button></div></div>'''
     return page(title, meta, path, "/artists.html", main, CSP, ld=ld, bodycls="dk",
-                extra=f'<link rel="stylesheet" href="/artist.css?v={AV}">\n' + (VCSS if a["videos"] else ""),
-                js=f'<script src="/js/artist.js?v={AV}" defer></script>\n')
+                extra=f'<link rel="stylesheet" href="/artist.css?v={AV}">\n' + (VCSS if a["videos"] else "") + NCSS + "\n",
+                js=f'<script src="/js/artist.js?v={AV}" defer></script>\n<script src="/js/news-strip.js?v={AV}" defer></script>\n')
 
 def write_artists(arts):
     os.makedirs(P("artist"), exist_ok=True)
@@ -1013,6 +1118,10 @@ def main():
         make_og(s)
     TRENDING = sorted(songs, key=lambda s: (-s.get("plays", 0), s.get("rank", 999), s["title"]))
     for i, s in enumerate(TRENDING): s["trend"] = i + 1
+    plays_history(songs)
+    global SOCIALS
+    try: SOCIALS = json.load(open(P("data", "socials.json"), encoding="utf-8")).get("artists", {})
+    except Exception: SOCIALS = {}
     VIDEOS = load_videos()
     ARTISTS = build_artists(songs)
     os.makedirs(P("song"), exist_ok=True)
@@ -1033,6 +1142,7 @@ def main():
     open(P("artists.html"), "w", encoding="utf-8").write(artists_page(songs))
     write_artists(ARTISTS)
     write_videos(VIDEOS)
+    open(P("charts.html"), "w", encoding="utf-8").write(charts_page(songs))
     world_charts(songs)
     for name, fn in (("upload.html", upload_page), ("advertise.html", advertise_page), ("dmca.html", dmca_page), ("play.html", play_page)):
         open(P(name), "w", encoding="utf-8").write(fn())

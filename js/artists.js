@@ -27,6 +27,8 @@
   for (var k = 0; k < az.length; k++) az[k].addEventListener("click", function () { q.value = this.textContent; apply(); });
   var m = /[?&]q=([^&]+)/.exec(location.search);
   if (m) { q.value = decodeURIComponent(m[1].replace(/\+/g, " ")); }
+  var rm = /[?&]r=([^&]+)/.exec(location.search);
+  if (rm) { var want = rm[1] === "free" ? "Free to download" : decodeURIComponent(rm[1]); for (var c = 0; c < chips.length; c++) if (chips[c].getAttribute("data-r") === want) { chips[c].click(); break; } }
   apply();
 
   /* Songs approved in admin show here at once; their full page is built automatically within about 30 minutes. */
