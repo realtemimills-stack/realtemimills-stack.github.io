@@ -4,14 +4,6 @@
   "entries": [
     {
       "position": 1,
-      "title": "Love Me JeJe",
-      "artist": "Tems",
-      "cover": "https://i.ytimg.com/vi/Y_NTooezadU/mqdefault.jpg",
-      "link": "/song/tems-love-me-jeje.html",
-      "show": true
-    },
-    {
-      "position": 2,
       "title": "Laho",
       "artist": "Shallipopi",
       "cover": "https://i.ytimg.com/vi/qARrn7G067w/mqdefault.jpg",
@@ -19,19 +11,27 @@
       "show": true
     },
     {
+      "position": 2,
+      "title": "Love Me JeJe",
+      "artist": "Tems",
+      "cover": "https://i.ytimg.com/vi/Y_NTooezadU/mqdefault.jpg",
+      "link": "/song/tems-love-me-jeje.html",
+      "show": true
+    },
+    {
       "position": 3,
-      "title": "PUSH 2 START",
-      "artist": "Tyla",
-      "cover": "https://i.ytimg.com/vi/uLK2r3sG4lE/mqdefault.jpg",
-      "link": "/song/tyla-push-2-start.html",
+      "title": "Sukari",
+      "artist": "Zuchu",
+      "cover": "https://i.ytimg.com/vi/CCmItvVgn6Q/mqdefault.jpg",
+      "link": "/song/zuchu-sukari.html",
       "show": true
     },
     {
       "position": 4,
-      "title": "Not Like Us",
-      "artist": "Kendrick Lamar",
-      "cover": "https://i.ytimg.com/vi/H58vbez_m4E/mqdefault.jpg",
-      "link": "/song/kendrick-lamar-not-like-us.html",
+      "title": "PUSH 2 START",
+      "artist": "Tyla",
+      "cover": "https://i.ytimg.com/vi/uLK2r3sG4lE/mqdefault.jpg",
+      "link": "/song/tyla-push-2-start.html",
       "show": true
     },
     {
@@ -44,6 +44,14 @@
     },
     {
       "position": 6,
+      "title": "Not Like Us",
+      "artist": "Kendrick Lamar",
+      "cover": "https://i.ytimg.com/vi/H58vbez_m4E/mqdefault.jpg",
+      "link": "/song/kendrick-lamar-not-like-us.html",
+      "show": true
+    },
+    {
+      "position": 7,
       "title": "Die With A Smile",
       "artist": "Lady Gaga & Bruno Mars",
       "cover": "https://i.ytimg.com/vi/kPa7bsKwL-c/mqdefault.jpg",
@@ -51,7 +59,7 @@
       "show": true
     },
     {
-      "position": 7,
+      "position": 8,
       "title": "Oceans (Where Feet May Fail)",
       "artist": "Hillsong UNITED",
       "cover": "https://i.ytimg.com/vi/PfpEefKiG2I/mqdefault.jpg",
@@ -59,7 +67,7 @@
       "show": true
     },
     {
-      "position": 8,
+      "position": 9,
       "title": "Bo Noo Ni (feat. Luigi Maclean)",
       "artist": "Joe Mettle",
       "cover": "https://i.ytimg.com/vi/JiFM6t0k8JU/mqdefault.jpg",
@@ -67,19 +75,11 @@
       "show": true
     },
     {
-      "position": 9,
+      "position": 10,
       "title": "Waah (feat. Koffi Olomide)",
       "artist": "Diamond Platnumz",
       "cover": "https://i.ytimg.com/vi/HCuTwNgY3_M/mqdefault.jpg",
       "link": "/song/diamond-platnumz-waah-feat-koffi-olomide.html",
-      "show": true
-    },
-    {
-      "position": 10,
-      "title": "Djadja",
-      "artist": "Aya Nakamura",
-      "cover": "https://i.ytimg.com/vi/iPGgnzc34tY/mqdefault.jpg",
-      "link": "/song/aya-nakamura-djadja.html",
       "show": true
     }
   ]
