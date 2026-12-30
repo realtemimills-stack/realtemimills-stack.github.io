@@ -1,10 +1,13 @@
 {
- "_note": "One setting for paid ads: price in naira and how many days the ad runs. Temi's own ads from admin.html are free.",
+ "_note": "Paid ads: price per month in naira (about $8), advertisers buy as many months as they want (max 12 per request); each ad runs until its paid time ends. Temi's own ads from admin.html are free.",
  "currency": "NGN",
  "symbol": "₦",
- "price": 13000,
- "days": 60,
- "duration_label": "2 months",
+ "price": 12500,
+ "usd_price": 8,
+ "unit": "month",
+ "days": 30,
+ "duration_label": "1 month",
+ "max_months": 12,
  "placements": [
   {
    "id": "home",
