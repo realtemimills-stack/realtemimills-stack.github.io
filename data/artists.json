@@ -1,0 +1,1879 @@
+{
+"artists": [
+{
+"name": "2Baba",
+"regions": [
+"Naija"
+],
+"slug": "2baba",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "50 Cent",
+"regions": [
+"USA"
+],
+"slug": "50-cent",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "A.R. Rahman",
+"regions": [
+"India"
+],
+"slug": "a-r-rahman",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Adele",
+"regions": [
+"UK"
+],
+"slug": "adele",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "aespa",
+"regions": [
+"Korea"
+],
+"slug": "aespa",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Alex Warren",
+"regions": [
+"USA"
+],
+"slug": "alex-warren",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Alicia Keys",
+"regions": [
+"USA"
+],
+"slug": "alicia-keys",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Alikiba",
+"regions": [
+"East Africa"
+],
+"slug": "alikiba",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "AlmA",
+"regions": [
+"Free to download"
+],
+"slug": "alma",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Amaarae",
+"regions": [
+"Ghana"
+],
+"slug": "amaarae",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Amy Winehouse",
+"regions": [
+"UK"
+],
+"slug": "amy-winehouse",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Andreas Florin",
+"regions": [
+"Free to download"
+],
+"slug": "andreas-florin",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "AP Dhillon",
+"regions": [
+"India"
+],
+"slug": "ap-dhillon",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Aquatone",
+"regions": [
+"Free to download"
+],
+"slug": "aquatone",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Ariana Grande",
+"regions": [
+"USA"
+],
+"slug": "ariana-grande",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Arijit Singh",
+"regions": [
+"India"
+],
+"slug": "arijit-singh",
+"songs": 4,
+"updated": "2026-12-30"
+},
+{
+"name": "Asake",
+"regions": [
+"Naija"
+],
+"slug": "asake",
+"songs": 3,
+"updated": "2026-12-30"
+},
+{
+"name": "Aya Nakamura",
+"regions": [
+"Francophone Europe"
+],
+"slug": "aya-nakamura",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Ayra Starr",
+"regions": [
+"Naija"
+],
+"slug": "ayra-starr",
+"songs": 3,
+"updated": "2026-12-30"
+},
+{
+"name": "Bad Bunny",
+"regions": [
+"Latin"
+],
+"slug": "bad-bunny",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Badshah",
+"regions": [
+"India"
+],
+"slug": "badshah",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Benson Boone",
+"regions": [
+"USA"
+],
+"slug": "benson-boone",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Beyoncé",
+"regions": [
+"USA"
+],
+"slug": "beyonce",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Billie Eilish",
+"regions": [
+"USA"
+],
+"slug": "billie-eilish",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Black Coffee",
+"regions": [
+"South Africa"
+],
+"slug": "black-coffee",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Black Sherif",
+"regions": [
+"Ghana"
+],
+"slug": "black-sherif",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "BLACKPINK",
+"regions": [
+"Korea"
+],
+"slug": "blackpink",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Bob Marley & The Wailers",
+"regions": [
+"Caribbean"
+],
+"slug": "bob-marley-the-wailers",
+"songs": 3,
+"updated": "2026-12-30"
+},
+{
+"name": "Bobby Marleni",
+"regions": [
+"Free to download"
+],
+"slug": "bobby-marleni",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Brandon Lake",
+"regions": [
+"USA"
+],
+"slug": "brandon-lake",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Brazilian Dub System",
+"regions": [
+"Free to download"
+],
+"slug": "brazilian-dub-system",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Brian Redfern",
+"regions": [
+"Free to download"
+],
+"slug": "brian-redfern",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Bruno Mars",
+"regions": [
+"Korea",
+"USA"
+],
+"slug": "bruno-mars",
+"songs": 3,
+"updated": "2026-12-30"
+},
+{
+"name": "BTS",
+"regions": [
+"Korea"
+],
+"slug": "bts",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Burna Boy",
+"regions": [
+"Naija"
+],
+"slug": "burna-boy",
+"songs": 4,
+"updated": "2026-12-30"
+},
+{
+"name": "Calvin Harris",
+"regions": [
+"UK"
+],
+"slug": "calvin-harris",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Camidoh",
+"regions": [
+"Ghana"
+],
+"slug": "camidoh",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Cardi B",
+"regions": [
+"USA"
+],
+"slug": "cardi-b",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "CeCe Winans",
+"regions": [
+"USA"
+],
+"slug": "cece-winans",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Central Cee",
+"regions": [
+"UK"
+],
+"slug": "central-cee",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Chappell Roan",
+"regions": [
+"USA"
+],
+"slug": "chappell-roan",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Childish Gambino",
+"regions": [
+"USA"
+],
+"slug": "childish-gambino",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Chris Brown",
+"regions": [
+"USA"
+],
+"slug": "chris-brown",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Chronixx",
+"regions": [
+"Caribbean"
+],
+"slug": "chronixx",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "CKay",
+"regions": [
+"Naija"
+],
+"slug": "ckay",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Coldplay",
+"regions": [
+"UK"
+],
+"slug": "coldplay",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "D'banj",
+"regions": [
+"Naija"
+],
+"slug": "d-banj",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Daddy Yankee",
+"regions": [
+"Latin"
+],
+"slug": "daddy-yankee",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Dadju",
+"regions": [
+"Francophone Europe"
+],
+"slug": "dadju",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Damian Marley",
+"regions": [
+"Caribbean"
+],
+"slug": "damian-marley",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Dave",
+"regions": [
+"UK"
+],
+"slug": "dave",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "David Guetta",
+"regions": [
+"South Africa"
+],
+"slug": "david-guetta",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Davido",
+"regions": [
+"Naija"
+],
+"slug": "davido",
+"songs": 4,
+"updated": "2026-12-30"
+},
+{
+"name": "Delilah Montagu",
+"regions": [
+"South Africa"
+],
+"slug": "delilah-montagu",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Diamond Platnumz",
+"regions": [
+"East Africa"
+],
+"slug": "diamond-platnumz",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Diana Fire",
+"regions": [
+"Free to download"
+],
+"slug": "diana-fire",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Diljit Dosanjh",
+"regions": [
+"India"
+],
+"slug": "diljit-dosanjh",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "DJ Snake",
+"regions": [
+"Latin"
+],
+"slug": "dj-snake",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "DJ Tunez",
+"regions": [
+"Naija"
+],
+"slug": "dj-tunez",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Dmitriy Samoylenko",
+"regions": [
+"Free to download"
+],
+"slug": "dmitriy-samoylenko",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Doc",
+"regions": [
+"Free to download"
+],
+"slug": "doc",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Doechii",
+"regions": [
+"USA"
+],
+"slug": "doechii",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Doja Cat",
+"regions": [
+"USA"
+],
+"slug": "doja-cat",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Drake",
+"regions": [
+"USA"
+],
+"slug": "drake",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Dua Lipa",
+"regions": [
+"UK"
+],
+"slug": "dua-lipa",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Dubmastor",
+"regions": [
+"Free to download"
+],
+"slug": "dubmastor",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Dunsin Oyekan",
+"regions": [
+"Naija"
+],
+"slug": "dunsin-oyekan",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "E.M.B.",
+"regions": [
+"Free to download"
+],
+"slug": "e-m-b",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Ed Sheeran",
+"regions": [
+"Naija",
+"UK"
+],
+"slug": "ed-sheeran",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Eddy Kenzo",
+"regions": [
+"East Africa"
+],
+"slug": "eddy-kenzo",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Elevation Worship",
+"regions": [
+"USA"
+],
+"slug": "elevation-worship",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Eminem",
+"regions": [
+"USA"
+],
+"slug": "eminem",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Enrique Iglesias",
+"regions": [
+"Latin"
+],
+"slug": "enrique-iglesias",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Fally Ipupa",
+"regions": [
+"Francophone Africa"
+],
+"slug": "fally-ipupa",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Fela Kuti",
+"regions": [
+"Naija"
+],
+"slug": "fela-kuti",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Fido",
+"regions": [
+"Naija"
+],
+"slug": "fido",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Fireboy DML",
+"regions": [
+"Naija"
+],
+"slug": "fireboy-dml",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Flavour",
+"regions": [
+"Naija"
+],
+"slug": "flavour",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Focalistic",
+"regions": [
+"South Africa"
+],
+"slug": "focalistic",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Gims",
+"regions": [
+"Francophone Europe"
+],
+"slug": "gims",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "graphite412",
+"regions": [
+"Free to download"
+],
+"slug": "graphite412",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Gyakie",
+"regions": [
+"Ghana"
+],
+"slug": "gyakie",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Harmonize",
+"regions": [
+"East Africa"
+],
+"slug": "harmonize",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Harry Styles",
+"regions": [
+"UK"
+],
+"slug": "harry-styles",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Hillsong UNITED",
+"regions": [
+"Australia"
+],
+"slug": "hillsong-united",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Humdrm",
+"regions": [
+"Free to download"
+],
+"slug": "humdrm",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Innoss'B",
+"regions": [
+"Francophone Africa"
+],
+"slug": "innoss-b",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Interplanetary Criminal",
+"regions": [
+"Free to download"
+],
+"slug": "interplanetary-criminal",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "IVE",
+"regions": [
+"Korea"
+],
+"slug": "ive",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "J Balvin",
+"regions": [
+"Latin"
+],
+"slug": "j-balvin",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "J Hus",
+"regions": [
+"UK"
+],
+"slug": "j-hus",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Joe Mettle",
+"regions": [
+"Ghana"
+],
+"slug": "joe-mettle",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Joeboy",
+"regions": [
+"Naija"
+],
+"slug": "joeboy",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Jubin Nautiyal",
+"regions": [
+"India"
+],
+"slug": "jubin-nautiyal",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Jung Kook",
+"regions": [
+"Korea"
+],
+"slug": "jung-kook",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Kamo Mphela",
+"regions": [
+"South Africa"
+],
+"slug": "kamo-mphela",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Kansas Beach Patrol",
+"regions": [
+"Free to download"
+],
+"slug": "kansas-beach-patrol",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Karan Aujla",
+"regions": [
+"India"
+],
+"slug": "karan-aujla",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Karol G",
+"regions": [
+"Latin"
+],
+"slug": "karol-g",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Kendrick Lamar",
+"regions": [
+"USA"
+],
+"slug": "kendrick-lamar",
+"songs": 3,
+"updated": "2026-12-30"
+},
+{
+"name": "King Promise",
+"regions": [
+"Ghana"
+],
+"slug": "king-promise",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Kirk Franklin",
+"regions": [
+"USA"
+],
+"slug": "kirk-franklin",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Kizz Daniel",
+"regions": [
+"Naija"
+],
+"slug": "kizz-daniel",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Koffee",
+"regions": [
+"Caribbean"
+],
+"slug": "koffee",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Kuami Eugene",
+"regions": [
+"Ghana"
+],
+"slug": "kuami-eugene",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Lady Gaga",
+"regions": [
+"USA"
+],
+"slug": "lady-gaga",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Lasmid",
+"regions": [
+"Ghana"
+],
+"slug": "lasmid",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "LE SSERAFIM",
+"regions": [
+"Korea"
+],
+"slug": "le-sserafim",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Lena Selyanina",
+"regions": [
+"Free to download"
+],
+"slug": "lena-selyanina",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Letmeknowyouanatole",
+"regions": [
+"Free to download"
+],
+"slug": "letmeknowyouanatole",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Lil Nas X",
+"regions": [
+"USA"
+],
+"slug": "lil-nas-x",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Lingua Lustra",
+"regions": [
+"Free to download"
+],
+"slug": "lingua-lustra",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Luis Fonsi",
+"regions": [
+"Latin"
+],
+"slug": "luis-fonsi",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Mafikizolo",
+"regions": [
+"South Africa"
+],
+"slug": "mafikizolo",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Magic System",
+"regions": [
+"Francophone Africa"
+],
+"slug": "magic-system",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Makhadzi",
+"regions": [
+"South Africa"
+],
+"slug": "makhadzi",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Maluma",
+"regions": [
+"Latin"
+],
+"slug": "maluma",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Marc Anthony",
+"regions": [
+"Latin"
+],
+"slug": "marc-anthony",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Mariah Carey",
+"regions": [
+"USA"
+],
+"slug": "mariah-carey",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Mark Ronson",
+"regions": [
+"USA"
+],
+"slug": "mark-ronson",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Master KG",
+"regions": [
+"South Africa"
+],
+"slug": "master-kg",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Maverick City Music",
+"regions": [
+"USA"
+],
+"slug": "maverick-city-music",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Megan Thee Stallion",
+"regions": [
+"USA"
+],
+"slug": "megan-thee-stallion",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Mehta",
+"regions": [
+"Free to download"
+],
+"slug": "mehta",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Michael Jackson",
+"regions": [
+"USA"
+],
+"slug": "michael-jackson",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Microbit Project",
+"regions": [
+"Free to download"
+],
+"slug": "microbit-project",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Microfluid",
+"regions": [
+"Free to download"
+],
+"slug": "microfluid",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Miriam Makeba",
+"regions": [
+"South Africa"
+],
+"slug": "miriam-makeba",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Moses Bliss",
+"regions": [
+"Naija"
+],
+"slug": "moses-bliss",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Mr Eazi",
+"regions": [
+"Naija"
+],
+"slug": "mr-eazi",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Nasty C",
+"regions": [
+"South Africa"
+],
+"slug": "nasty-c",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Nathaniel Bassey",
+"regions": [
+"Naija"
+],
+"slug": "nathaniel-bassey",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "NewJeans",
+"regions": [
+"Korea"
+],
+"slug": "newjeans",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Odumodublvck",
+"regions": [
+"Naija"
+],
+"slug": "odumodublvck",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Olamide",
+"regions": [
+"Naija"
+],
+"slug": "olamide",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Olivia Rodrigo",
+"regions": [
+"USA"
+],
+"slug": "olivia-rodrigo",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Omah Lay",
+"regions": [
+"Naija"
+],
+"slug": "omah-lay",
+"songs": 4,
+"updated": "2026-12-30"
+},
+{
+"name": "P-Square",
+"regions": [
+"Naija"
+],
+"slug": "p-square",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Pheelz",
+"regions": [
+"Naija"
+],
+"slug": "pheelz",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Phish Funk",
+"regions": [
+"Free to download"
+],
+"slug": "phish-funk",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Pixel Nya",
+"regions": [
+"Free to download"
+],
+"slug": "pixel-nya",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Post Malone",
+"regions": [
+"USA"
+],
+"slug": "post-malone",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Protoje",
+"regions": [
+"Caribbean"
+],
+"slug": "protoje",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "PSY",
+"regions": [
+"Korea"
+],
+"slug": "psy",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Rauw Alejandro",
+"regions": [
+"Latin"
+],
+"slug": "rauw-alejandro",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Raye",
+"regions": [
+"UK"
+],
+"slug": "raye",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Rayvanny",
+"regions": [
+"East Africa"
+],
+"slug": "rayvanny",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Red Trees",
+"regions": [
+"Free to download"
+],
+"slug": "red-trees",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Rema",
+"regions": [
+"Naija"
+],
+"slug": "rema",
+"songs": 3,
+"updated": "2026-12-30"
+},
+{
+"name": "Rihanna",
+"regions": [
+"USA"
+],
+"slug": "rihanna",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Rosalía",
+"regions": [
+"Latin"
+],
+"slug": "rosalia",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "ROSÉ",
+"regions": [
+"Korea"
+],
+"slug": "rose",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Ruger",
+"regions": [
+"Naija"
+],
+"slug": "ruger",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Sabrina Carpenter",
+"regions": [
+"USA"
+],
+"slug": "sabrina-carpenter",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Sam Smith",
+"regions": [
+"UK"
+],
+"slug": "sam-smith",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Sans Nom",
+"regions": [
+"Free to download"
+],
+"slug": "sans-nom",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Sarkodie",
+"regions": [
+"Ghana"
+],
+"slug": "sarkodie",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Sauti Sol",
+"regions": [
+"East Africa"
+],
+"slug": "sauti-sol",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Sean Paul",
+"regions": [
+"Caribbean"
+],
+"slug": "sean-paul",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Seyi Vibez",
+"regions": [
+"Naija"
+],
+"slug": "seyi-vibez",
+"songs": 3,
+"updated": "2026-12-30"
+},
+{
+"name": "Shaboozey",
+"regions": [
+"USA"
+],
+"slug": "shaboozey",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Shaggy",
+"regions": [
+"Caribbean"
+],
+"slug": "shaggy",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Shaggy Haggard",
+"regions": [
+"Free to download"
+],
+"slug": "shaggy-haggard",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Shakira",
+"regions": [
+"Latin"
+],
+"slug": "shakira",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Shallipopi",
+"regions": [
+"Naija"
+],
+"slug": "shallipopi",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Shatta Wale",
+"regions": [
+"Ghana"
+],
+"slug": "shatta-wale",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Shenseea",
+"regions": [
+"Caribbean"
+],
+"slug": "shenseea",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Shilpa Rao",
+"regions": [
+"India"
+],
+"slug": "shilpa-rao",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Sinach",
+"regions": [
+"Naija"
+],
+"slug": "sinach",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Sir Leaks",
+"regions": [
+"Free to download"
+],
+"slug": "sir-leaks",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Skepta",
+"regions": [
+"UK"
+],
+"slug": "skepta",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Skillibeng",
+"regions": [
+"Caribbean"
+],
+"slug": "skillibeng",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Spice",
+"regions": [
+"Caribbean"
+],
+"slug": "spice",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Stark's Pond",
+"regions": [
+"Free to download"
+],
+"slug": "stark-s-pond",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Steve Combs",
+"regions": [
+"Free to download"
+],
+"slug": "steve-combs",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Stonebwoy",
+"regions": [
+"Ghana"
+],
+"slug": "stonebwoy",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Stormzy",
+"regions": [
+"UK"
+],
+"slug": "stormzy",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Stray Kids",
+"regions": [
+"Korea"
+],
+"slug": "stray-kids",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Stromae",
+"regions": [
+"Francophone Europe"
+],
+"slug": "stromae",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "SZA",
+"regions": [
+"USA"
+],
+"slug": "sza",
+"songs": 3,
+"updated": "2026-12-30"
+},
+{
+"name": "Tale Twist",
+"regions": [
+"Free to download"
+],
+"slug": "tale-twist",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Tayc",
+"regions": [
+"Francophone Europe"
+],
+"slug": "tayc",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Taylor Swift",
+"regions": [
+"USA"
+],
+"slug": "taylor-swift",
+"songs": 3,
+"updated": "2026-12-30"
+},
+{
+"name": "Teddy Swims",
+"regions": [
+"USA"
+],
+"slug": "teddy-swims",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Temi Mills",
+"regions": [
+"Naija"
+],
+"slug": "temi-mills",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Tempoe",
+"regions": [
+"Naija"
+],
+"slug": "tempoe",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Tems",
+"regions": [
+"Naija"
+],
+"slug": "tems",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "The Dubbstyle",
+"regions": [
+"Free to download"
+],
+"slug": "the-dubbstyle",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "The Weeknd",
+"regions": [
+"USA"
+],
+"slug": "the-weeknd",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Thomas Park",
+"regions": [
+"Free to download"
+],
+"slug": "thomas-park",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Tiwa Savage",
+"regions": [
+"Naija"
+],
+"slug": "tiwa-savage",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Tony Duardo",
+"regions": [
+"South Africa"
+],
+"slug": "tony-duardo",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Travis Scott",
+"regions": [
+"Naija",
+"USA"
+],
+"slug": "travis-scott",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Tumelo.za",
+"regions": [
+"South Africa"
+],
+"slug": "tumelo-za",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "TWICE",
+"regions": [
+"Korea"
+],
+"slug": "twice",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Tyla",
+"regions": [
+"South Africa"
+],
+"slug": "tyla",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Tyler ICU",
+"regions": [
+"South Africa"
+],
+"slug": "tyler-icu",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Uncle Waffles",
+"regions": [
+"South Africa"
+],
+"slug": "uncle-waffles",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Usher",
+"regions": [
+"USA"
+],
+"slug": "usher",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Victony",
+"regions": [
+"Naija"
+],
+"slug": "victony",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Vybz Kartel",
+"regions": [
+"Caribbean"
+],
+"slug": "vybz-kartel",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Wande Coal",
+"regions": [
+"Naija"
+],
+"slug": "wande-coal",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Whitney Houston",
+"regions": [
+"USA"
+],
+"slug": "whitney-houston",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Wizkid",
+"regions": [
+"Naija"
+],
+"slug": "wizkid",
+"songs": 4,
+"updated": "2026-12-30"
+},
+{
+"name": "Yemi Alade",
+"regions": [
+"Naija"
+],
+"slug": "yemi-alade",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Yuhup",
+"regions": [
+"Free to download"
+],
+"slug": "yuhup",
+"songs": 1,
+"updated": "2026-12-30"
+},
+{
+"name": "Zero V",
+"regions": [
+"Free to download"
+],
+"slug": "zero-v",
+"songs": 2,
+"updated": "2026-12-30"
+},
+{
+"name": "Zuchu",
+"regions": [
+"East Africa"
+],
+"slug": "zuchu",
+"songs": 1,
+"updated": "2026-12-30"
+}
+]
+}
