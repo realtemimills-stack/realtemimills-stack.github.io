@@ -82,6 +82,33 @@
 "year": null
 },
 {
+"added": "2026-12-30",
+"artist": "Seyi Vibez",
+"channel": "SeyiVibezVEVO",
+"cover": "https://i.ytimg.com/vi/BfIUgmQG9c4/hqdefault.jpg",
+"desc": "The official video for Chance (Na Ham) by Seyi Vibez (2023), a Street-hop favourite from Naija, played from the official YouTube channel SeyiVibezVEVO.",
+"download": "",
+"featured": false,
+"fs_id": null,
+"genre": "Street-hop",
+"kind": "youtube",
+"links": {
+"YouTube": "https://www.youtube.com/watch?v=BfIUgmQG9c4"
+},
+"oe": null,
+"og": "/images/og/seyi-vibez-chance-na-ham.jpg",
+"origin": "curated",
+"plays": 2,
+"promote": false,
+"region": "Naija",
+"slug": "seyi-vibez-chance-na-ham",
+"src": "BfIUgmQG9c4",
+"title": "Chance (Na Ham)",
+"trend": 4,
+"updated": "2026-12-30",
+"year": 2023
+},
+{
 "added": "2026-12-07",
 "artist": "Davido",
 "channel": "DavidoVEVO",
@@ -104,7 +131,7 @@
 "slug": "davido-with-you-feat-omah-lay",
 "src": "XCjU9qbfv1U",
 "title": "With You (feat. Omah Lay)",
-"trend": 4,
+"trend": 5,
 "updated": "2026-12-30",
 "year": null
 },
@@ -131,7 +158,7 @@
 "slug": "asake-travis-scott-active",
 "src": "JRF_sdTXpGw",
 "title": "Active",
-"trend": 5,
+"trend": 6,
 "updated": "2026-12-30",
 "year": null
 },
@@ -158,7 +185,7 @@
 "slug": "burna-boy-higher",
 "src": "eKzmRnetw-c",
 "title": "Higher",
-"trend": 6,
+"trend": 7,
 "updated": "2026-12-30",
 "year": null
 },
@@ -185,7 +212,7 @@
 "slug": "wizkid-essence-feat-tems",
 "src": "jipQpjUA_o8",
 "title": "Essence (feat. Tems)",
-"trend": 7,
+"trend": 8,
 "updated": "2026-12-30",
 "year": 2020
 },
@@ -212,7 +239,7 @@
 "slug": "diamond-platnumz-waah-feat-koffi-olomide",
 "src": "HCuTwNgY3_M",
 "title": "Waah (feat. Koffi Olomide)",
-"trend": 8,
+"trend": 9,
 "updated": "2026-12-30",
 "year": 2020
 },
@@ -239,7 +266,7 @@
 "slug": "zuchu-sukari",
 "src": "CCmItvVgn6Q",
 "title": "Sukari",
-"trend": 9,
+"trend": 10,
 "updated": "2026-12-30",
 "year": 2021
 },
@@ -266,7 +293,7 @@
 "slug": "burna-boy-on-the-low",
 "src": "Ecl8Aod0Tl0",
 "title": "On the Low",
-"trend": 10,
+"trend": 11,
 "updated": "2026-12-30",
 "year": 2018
 },
@@ -293,7 +320,7 @@
 "slug": "davido-fall",
 "src": "3Iyuym-Gci0",
 "title": "Fall",
-"trend": 11,
+"trend": 12,
 "updated": "2026-12-30",
 "year": 2017
 },
@@ -320,7 +347,7 @@
 "slug": "davido-if",
 "src": "helEv0kGHd4",
 "title": "If",
-"trend": 12,
+"trend": 13,
 "updated": "2026-12-30",
 "year": 2017
 },
@@ -347,7 +374,7 @@
 "slug": "sam-smith-stay-with-me",
 "src": "pB-5XG-DbAA",
 "title": "Stay With Me",
-"trend": 13,
+"trend": 14,
 "updated": "2026-12-30",
 "year": 2014
 },
@@ -355,28 +382,55 @@
 "added": "2026-12-30",
 "artist": "Seyi Vibez",
 "channel": "SeyiVibezVEVO",
-"cover": "https://i.ytimg.com/vi/BfIUgmQG9c4/hqdefault.jpg",
-"desc": "The official video for Chance (Na Ham) by Seyi Vibez (2023), a Street-hop favourite from Naija, played from the official YouTube channel SeyiVibezVEVO.",
+"cover": "https://i.ytimg.com/vi/_zml7X7qtno/hqdefault.jpg",
+"desc": "The official video for Akpan Akpari (Remix) (feat. Burna Boy) by Seyi Vibez (2026), a Street-hop favourite from Naija, played from the official YouTube channel SeyiVibezVEVO.",
 "download": "",
 "featured": false,
 "fs_id": null,
 "genre": "Street-hop",
 "kind": "youtube",
 "links": {
-"YouTube": "https://www.youtube.com/watch?v=BfIUgmQG9c4"
+"YouTube": "https://www.youtube.com/watch?v=_zml7X7qtno"
 },
 "oe": null,
-"og": "/images/og/seyi-vibez-chance-na-ham.jpg",
+"og": "/images/og/seyi-vibez-akpan-akpari-remix-feat-burna-boy.jpg",
 "origin": "curated",
 "plays": 1,
 "promote": false,
 "region": "Naija",
-"slug": "seyi-vibez-chance-na-ham",
-"src": "BfIUgmQG9c4",
-"title": "Chance (Na Ham)",
-"trend": 14,
+"slug": "seyi-vibez-akpan-akpari-remix-feat-burna-boy",
+"src": "_zml7X7qtno",
+"title": "Akpan Akpari (Remix) (feat. Burna Boy)",
+"trend": 15,
 "updated": "2026-12-30",
-"year": 2023
+"year": 2026
+},
+{
+"added": "2026-12-30",
+"artist": "Seyi Vibez",
+"channel": "SeyiVibezVEVO",
+"cover": "https://i.ytimg.com/vi/jPFXFGStPtc/hqdefault.jpg",
+"desc": "The official video for Korin (feat. Burna Boy) by Seyi Vibez (2026), a Street-hop favourite from Naija, played from the official YouTube channel SeyiVibezVEVO.",
+"download": "",
+"featured": false,
+"fs_id": null,
+"genre": "Street-hop",
+"kind": "youtube",
+"links": {
+"YouTube": "https://www.youtube.com/watch?v=jPFXFGStPtc"
+},
+"oe": null,
+"og": "/images/og/seyi-vibez-korin-feat-burna-boy.jpg",
+"origin": "curated",
+"plays": 1,
+"promote": false,
+"region": "Naija",
+"slug": "seyi-vibez-korin-feat-burna-boy",
+"src": "jPFXFGStPtc",
+"title": "Korin (feat. Burna Boy)",
+"trend": 16,
+"updated": "2026-12-30",
+"year": 2026
 },
 {
 "added": "2026-12-07",
@@ -404,7 +458,7 @@
 "slug": "temi-mills-adunni",
 "src": "/music/temi-mills-adunni.mp3",
 "title": "Adunni",
-"trend": 15,
+"trend": 17,
 "updated": "2026-12-30",
 "year": null
 },
@@ -433,7 +487,7 @@
 "slug": "temi-mills-sexy-mama-feat-sheyboy",
 "src": "/music/temi-mills-sexy-mama-ft-sheyboy.mp3",
 "title": "Sexy Mama (feat. Sheyboy)",
-"trend": 16,
+"trend": 18,
 "updated": "2026-12-30",
 "year": null
 },
@@ -460,7 +514,7 @@
 "slug": "rema-baby-is-it-a-crime",
 "src": "MsZhYgo9MoA",
 "title": "Baby (Is It a Crime)",
-"trend": 17,
+"trend": 19,
 "updated": "2026-12-30",
 "year": null
 },
@@ -487,7 +541,7 @@
 "slug": "fido-joy-is-coming",
 "src": "GZD53_7aFCs",
 "title": "Joy Is Coming",
-"trend": 18,
+"trend": 20,
 "updated": "2026-12-30",
 "year": null
 },
@@ -514,7 +568,7 @@
 "slug": "ayra-starr-commas",
 "src": "EhyzYPSHRQU",
 "title": "Commas",
-"trend": 19,
+"trend": 21,
 "updated": "2026-12-30",
 "year": null
 },
@@ -541,7 +595,7 @@
 "slug": "omah-lay-moving",
 "src": "dulzKNE0Yww",
 "title": "Moving",
-"trend": 20,
+"trend": 22,
 "updated": "2026-12-30",
 "year": null
 },
@@ -568,7 +622,7 @@
 "slug": "tyla-push-2-start",
 "src": "uLK2r3sG4lE",
 "title": "PUSH 2 START",
-"trend": 21,
+"trend": 23,
 "updated": "2026-12-30",
 "year": null
 },
@@ -595,7 +649,7 @@
 "slug": "kendrick-lamar-not-like-us",
 "src": "H58vbez_m4E",
 "title": "Not Like Us",
-"trend": 22,
+"trend": 24,
 "updated": "2026-12-30",
 "year": null
 },
@@ -622,7 +676,7 @@
 "slug": "kendrick-lamar-sza-luther",
 "src": "sNY_2TEmzho",
 "title": "luther",
-"trend": 23,
+"trend": 25,
 "updated": "2026-12-30",
 "year": null
 },
@@ -649,7 +703,7 @@
 "slug": "lady-gaga-bruno-mars-die-with-a-smile",
 "src": "kPa7bsKwL-c",
 "title": "Die With A Smile",
-"trend": 24,
+"trend": 26,
 "updated": "2026-12-30",
 "year": null
 },
@@ -676,7 +730,7 @@
 "slug": "billie-eilish-birds-of-a-feather",
 "src": "V9PVRfjEBTI",
 "title": "BIRDS OF A FEATHER",
-"trend": 25,
+"trend": 27,
 "updated": "2026-12-30",
 "year": null
 },
@@ -703,7 +757,7 @@
 "slug": "sabrina-carpenter-manchild",
 "src": "aSugSGCC12I",
 "title": "Manchild",
-"trend": 26,
+"trend": 28,
 "updated": "2026-12-30",
 "year": null
 },
@@ -730,7 +784,7 @@
 "slug": "taylor-swift-the-fate-of-ophelia",
 "src": "ko70cExuzZM",
 "title": "The Fate of Ophelia",
-"trend": 27,
+"trend": 29,
 "updated": "2026-12-30",
 "year": null
 },
@@ -757,7 +811,7 @@
 "slug": "alex-warren-ordinary",
 "src": "u2ah9tWTkmk",
 "title": "Ordinary",
-"trend": 28,
+"trend": 30,
 "updated": "2026-12-30",
 "year": null
 },
@@ -784,7 +838,7 @@
 "slug": "doechii-anxiety",
 "src": "riCP9x31Kuk",
 "title": "Anxiety",
-"trend": 29,
+"trend": 31,
 "updated": "2026-12-30",
 "year": null
 },
@@ -811,7 +865,7 @@
 "slug": "chappell-roan-pink-pony-club",
 "src": "GR3Liudev18",
 "title": "Pink Pony Club",
-"trend": 30,
+"trend": 32,
 "updated": "2026-12-30",
 "year": null
 },
@@ -838,7 +892,7 @@
 "slug": "kirk-franklin-love-theory",
 "src": "3aD8OK07iIY",
 "title": "Love Theory",
-"trend": 31,
+"trend": 33,
 "updated": "2026-12-30",
 "year": 2019
 },
@@ -865,7 +919,7 @@
 "slug": "hillsong-united-oceans-where-feet-may-fail",
 "src": "PfpEefKiG2I",
 "title": "Oceans (Where Feet May Fail)",
-"trend": 32,
+"trend": 34,
 "updated": "2026-12-30",
 "year": 2013
 },
@@ -892,7 +946,7 @@
 "slug": "joe-mettle-bo-noo-ni-feat-luigi-maclean",
 "src": "JiFM6t0k8JU",
 "title": "Bo Noo Ni (feat. Luigi Maclean)",
-"trend": 33,
+"trend": 35,
 "updated": "2026-12-30",
 "year": 2016
 },
@@ -919,7 +973,7 @@
 "slug": "tyla-water",
 "src": "XoiOOiuH8iI",
 "title": "Water",
-"trend": 34,
+"trend": 36,
 "updated": "2026-12-30",
 "year": 2023
 },
@@ -946,7 +1000,7 @@
 "slug": "aya-nakamura-djadja",
 "src": "iPGgnzc34tY",
 "title": "Djadja",
-"trend": 35,
+"trend": 37,
 "updated": "2026-12-30",
 "year": 2018
 },
@@ -973,7 +1027,7 @@
 "slug": "fally-ipupa-eloko-oyo",
 "src": "T4KNVT2w0mU",
 "title": "Eloko Oyo",
-"trend": 36,
+"trend": 38,
 "updated": "2026-12-30",
 "year": 2016
 },
@@ -1000,7 +1054,7 @@
 "slug": "ed-sheeran-shape-of-you",
 "src": "JGwWNGJdvx8",
 "title": "Shape of You",
-"trend": 37,
+"trend": 39,
 "updated": "2026-12-30",
 "year": 2017
 },
@@ -1027,7 +1081,7 @@
 "slug": "bad-bunny-titi-me-pregunto",
 "src": "Cr8K88UcO0s",
 "title": "Tití Me Preguntó",
-"trend": 38,
+"trend": 40,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -1054,7 +1108,7 @@
 "slug": "bts-dynamite",
 "src": "gdZLi9oWNZg",
 "title": "Dynamite",
-"trend": 39,
+"trend": 41,
 "updated": "2026-12-30",
 "year": 2020
 },
@@ -1081,7 +1135,7 @@
 "slug": "arijit-singh-tum-hi-ho",
 "src": "BjL7AuPsmEk",
 "title": "Tum Hi Ho",
-"trend": 40,
+"trend": 42,
 "updated": "2026-12-30",
 "year": 2013
 },
@@ -1108,7 +1162,7 @@
 "slug": "bob-marley-the-wailers-one-love-people-get-ready",
 "src": "IN0KkGeEURw",
 "title": "One Love / People Get Ready",
-"trend": 41,
+"trend": 43,
 "updated": "2026-12-30",
 "year": 1977
 },
@@ -1135,7 +1189,7 @@
 "slug": "wizkid-ojuelegba",
 "src": "Q7QiLceJSLQ",
 "title": "Ojuelegba",
-"trend": 42,
+"trend": 44,
 "updated": "2026-12-30",
 "year": 2014
 },
@@ -1162,7 +1216,7 @@
 "slug": "cece-winans-goodness-of-god",
 "src": "9sE5kEnitqE",
 "title": "Goodness of God",
-"trend": 43,
+"trend": 45,
 "updated": "2026-12-30",
 "year": 2021
 },
@@ -1189,7 +1243,7 @@
 "slug": "sarkodie-adonai-feat-castro",
 "src": "ipZvlG-wwWk",
 "title": "Adonai (feat. Castro)",
-"trend": 44,
+"trend": 46,
 "updated": "2026-12-30",
 "year": 2014
 },
@@ -1216,7 +1270,7 @@
 "slug": "uncle-waffles-tony-duardo-tanzania-feat-sino-msolo-boibizza",
 "src": "WvxADzZMkEI",
 "title": "Tanzania (feat. Sino Msolo & Boibizza)",
-"trend": 45,
+"trend": 47,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -1243,7 +1297,7 @@
 "slug": "diamond-platnumz-jeje",
 "src": "g5rFro4XdZ0",
 "title": "Jeje",
-"trend": 46,
+"trend": 48,
 "updated": "2026-12-30",
 "year": 2020
 },
@@ -1270,7 +1324,7 @@
 "slug": "aya-nakamura-pookie",
 "src": "_bPa-VG0AWo",
 "title": "Pookie",
-"trend": 47,
+"trend": 49,
 "updated": "2026-12-30",
 "year": 2019
 },
@@ -1297,7 +1351,7 @@
 "slug": "innoss-b-yo-pe",
 "src": "uJpjHW07mwE",
 "title": "Yo Pe",
-"trend": 48,
+"trend": 50,
 "updated": "2026-12-30",
 "year": 2019
 },
@@ -1324,7 +1378,7 @@
 "slug": "adele-hello",
 "src": "YQHsXMglC9A",
 "title": "Hello",
-"trend": 49,
+"trend": 51,
 "updated": "2026-12-30",
 "year": 2015
 },
@@ -1351,7 +1405,7 @@
 "slug": "luis-fonsi-despacito-feat-daddy-yankee",
 "src": "kJQP7kiw5Fk",
 "title": "Despacito (feat. Daddy Yankee)",
-"trend": 50,
+"trend": 52,
 "updated": "2026-12-30",
 "year": 2017
 },
@@ -1378,7 +1432,7 @@
 "slug": "bts-butter",
 "src": "WMweEpGlu_U",
 "title": "Butter",
-"trend": 51,
+"trend": 53,
 "updated": "2026-12-30",
 "year": 2021
 },
@@ -1405,7 +1459,7 @@
 "slug": "arijit-singh-kesariya",
 "src": "BddP6PYo2gs",
 "title": "Kesariya",
-"trend": 52,
+"trend": 54,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -1432,7 +1486,7 @@
 "slug": "bob-marley-the-wailers-three-little-birds",
 "src": "HNBCVM4KbUM",
 "title": "Three Little Birds",
-"trend": 53,
+"trend": 55,
 "updated": "2026-12-30",
 "year": 1977
 },
@@ -1459,7 +1513,7 @@
 "slug": "wizkid-joro",
 "src": "FCUk7rIBBAE",
 "title": "Joro",
-"trend": 54,
+"trend": 56,
 "updated": "2026-12-30",
 "year": 2019
 },
@@ -1486,7 +1540,7 @@
 "slug": "elevation-worship-maverick-city-music-jireh",
 "src": "mC-zw0zCCtg",
 "title": "Jireh",
-"trend": 55,
+"trend": 57,
 "updated": "2026-12-30",
 "year": 2021
 },
@@ -1513,7 +1567,7 @@
 "slug": "stonebwoy-putuu-freestyle-pray",
 "src": "6iAZZIdJcys",
 "title": "Putuu Freestyle (Pray)",
-"trend": 56,
+"trend": 58,
 "updated": "2026-12-30",
 "year": 2023
 },
@@ -1540,7 +1594,7 @@
 "slug": "focalistic-ke-star-feat-vigro-deep",
 "src": "a9_da2P5JjQ",
 "title": "Ke Star (feat. Vigro Deep)",
-"trend": 57,
+"trend": 59,
 "updated": "2026-12-30",
 "year": 2020
 },
@@ -1567,7 +1621,7 @@
 "slug": "harmonize-single-again",
 "src": "5YbLZjoiRho",
 "title": "Single Again",
-"trend": 58,
+"trend": 60,
 "updated": "2026-12-30",
 "year": 2023
 },
@@ -1594,7 +1648,7 @@
 "slug": "stromae-alors-on-danse",
 "src": "VHoT4N43jK8",
 "title": "Alors on danse",
-"trend": 59,
+"trend": 61,
 "updated": "2026-12-30",
 "year": 2009
 },
@@ -1621,7 +1675,7 @@
 "slug": "magic-system-magic-in-the-air",
 "src": "BAkqJT_sMKQ",
 "title": "Magic in the Air",
-"trend": 60,
+"trend": 62,
 "updated": "2026-12-30",
 "year": 2014
 },
@@ -1648,7 +1702,7 @@
 "slug": "adele-rolling-in-the-deep",
 "src": "rYEDA3JcQqw",
 "title": "Rolling in the Deep",
-"trend": 61,
+"trend": 63,
 "updated": "2026-12-30",
 "year": 2010
 },
@@ -1675,7 +1729,7 @@
 "slug": "daddy-yankee-gasolina",
 "src": "CCF1_jI8Prk",
 "title": "Gasolina",
-"trend": 62,
+"trend": 64,
 "updated": "2026-12-30",
 "year": 2004
 },
@@ -1702,7 +1756,7 @@
 "slug": "blackpink-ddu-du-ddu-du",
 "src": "IHNzOHi8sJs",
 "title": "DDU-DU DDU-DU",
-"trend": 63,
+"trend": 65,
 "updated": "2026-12-30",
 "year": 2018
 },
@@ -1729,7 +1783,7 @@
 "slug": "arijit-singh-apna-bana-le",
 "src": "u2NAuswnTKs",
 "title": "Apna Bana Le",
-"trend": 64,
+"trend": 66,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -1756,7 +1810,7 @@
 "slug": "bob-marley-the-wailers-is-this-love",
 "src": "69RdQFDuYPI",
 "title": "Is This Love",
-"trend": 65,
+"trend": 67,
 "updated": "2026-12-30",
 "year": 1978
 },
@@ -1783,7 +1837,7 @@
 "slug": "burna-boy-last-last",
 "src": "421w1j87fEM",
 "title": "Last Last",
-"trend": 66,
+"trend": 68,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -1810,7 +1864,7 @@
 "slug": "brandon-lake-gratitude-live",
 "src": "dQdfs5S6jyA",
 "title": "Gratitude (Live)",
-"trend": 67,
+"trend": 69,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -1837,7 +1891,7 @@
 "slug": "shatta-wale-my-level",
 "src": "AlPJpiklo54",
 "title": "My Level",
-"trend": 68,
+"trend": 70,
 "updated": "2026-12-30",
 "year": 2018
 },
@@ -1864,7 +1918,7 @@
 "slug": "master-kg-jerusalema-feat-nomcebo-zikode",
 "src": "fCZVL_8D048",
 "title": "Jerusalema (feat. Nomcebo Zikode)",
-"trend": 69,
+"trend": 71,
 "updated": "2026-12-30",
 "year": 2019
 },
@@ -1891,7 +1945,7 @@
 "slug": "rayvanny-tetema-feat-diamond-platnumz",
 "src": "n6pCgzHMJY8",
 "title": "Tetema (feat. Diamond Platnumz)",
-"trend": 70,
+"trend": 72,
 "updated": "2026-12-30",
 "year": 2019
 },
@@ -1918,7 +1972,7 @@
 "slug": "stromae-papaoutai",
 "src": "oiKj0Z_Xnjc",
 "title": "Papaoutai",
-"trend": 71,
+"trend": 73,
 "updated": "2026-12-30",
 "year": 2013
 },
@@ -1945,7 +1999,7 @@
 "slug": "dua-lipa-levitating-feat-dababy",
 "src": "TUVcZfQe-Kw",
 "title": "Levitating (feat. DaBaby)",
-"trend": 72,
+"trend": 74,
 "updated": "2026-12-30",
 "year": 2020
 },
@@ -1972,7 +2026,7 @@
 "slug": "j-balvin-mi-gente-feat-willy-william",
 "src": "wnJ6LuUFpMo",
 "title": "Mi Gente (feat. Willy William)",
-"trend": 73,
+"trend": 75,
 "updated": "2026-12-30",
 "year": 2017
 },
@@ -1999,7 +2053,7 @@
 "slug": "blackpink-how-you-like-that",
 "src": "ioNng23DkIM",
 "title": "How You Like That",
-"trend": 74,
+"trend": 76,
 "updated": "2026-12-30",
 "year": 2020
 },
@@ -2026,7 +2080,7 @@
 "slug": "arijit-singh-jhoome-jo-pathaan",
 "src": "YxWlaYCA8MU",
 "title": "Jhoome Jo Pathaan",
-"trend": 75,
+"trend": 77,
 "updated": "2026-12-30",
 "year": 2023
 },
@@ -2053,7 +2107,7 @@
 "slug": "sean-paul-temperature",
 "src": "0M-7gAy5lBA",
 "title": "Temperature",
-"trend": 76,
+"trend": 78,
 "updated": "2026-12-30",
 "year": 2005
 },
@@ -2080,7 +2134,7 @@
 "slug": "burna-boy-ye",
 "src": "lPe09eE6Xio",
 "title": "Ye",
-"trend": 77,
+"trend": 79,
 "updated": "2026-12-30",
 "year": 2018
 },
@@ -2107,7 +2161,7 @@
 "slug": "elevation-worship-graves-into-gardens-feat-brandon-lake-live",
 "src": "KwX1f2gYKZ4",
 "title": "Graves Into Gardens (feat. Brandon Lake) (Live)",
-"trend": 78,
+"trend": 80,
 "updated": "2026-12-30",
 "year": 2020
 },
@@ -2134,7 +2188,7 @@
 "slug": "black-sherif-kwaku-the-traveller",
 "src": "GIDiI5kyBDQ",
 "title": "Kwaku the Traveller",
-"trend": 79,
+"trend": 81,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -2161,7 +2215,7 @@
 "slug": "kamo-mphela-nkulunkulu",
 "src": "Fyhq8GJJPQA",
 "title": "Nkulunkulu",
-"trend": 80,
+"trend": 82,
 "updated": "2026-12-30",
 "year": 2021
 },
@@ -2188,7 +2242,7 @@
 "slug": "gims-sapes-comme-jamais-feat-niska",
 "src": "4bPGxLxogvw",
 "title": "Sapés comme jamais (feat. Niska)",
-"trend": 81,
+"trend": 83,
 "updated": "2026-12-30",
 "year": 2015
 },
@@ -2215,7 +2269,7 @@
 "slug": "dua-lipa-houdini",
 "src": "suAR1PYFNYA",
 "title": "Houdini",
-"trend": 82,
+"trend": 84,
 "updated": "2026-12-30",
 "year": 2023
 },
@@ -2242,7 +2296,7 @@
 "slug": "karol-g-tusa-feat-nicki-minaj",
 "src": "tbneQDc2H3I",
 "title": "Tusa (feat. Nicki Minaj)",
-"trend": 83,
+"trend": 85,
 "updated": "2026-12-30",
 "year": 2019
 },
@@ -2269,7 +2323,7 @@
 "slug": "psy-gangnam-style",
 "src": "9bZkp7q19f0",
 "title": "Gangnam Style",
-"trend": 84,
+"trend": 86,
 "updated": "2026-12-30",
 "year": 2012
 },
@@ -2296,7 +2350,7 @@
 "slug": "a-r-rahman-jai-ho",
 "src": "Yc5OyXmHD0w",
 "title": "Jai Ho",
-"trend": 85,
+"trend": 87,
 "updated": "2026-12-30",
 "year": 2008
 },
@@ -2323,7 +2377,7 @@
 "slug": "sean-paul-get-busy-like-glue",
 "src": "oPQ3o14ksaM",
 "title": "Get Busy / Like Glue",
-"trend": 86,
+"trend": 88,
 "updated": "2026-12-30",
 "year": 2002
 },
@@ -2350,7 +2404,7 @@
 "slug": "drake-god-s-plan",
 "src": "xpVfcZ0ZcFM",
 "title": "God's Plan",
-"trend": 87,
+"trend": 89,
 "updated": "2026-12-30",
 "year": 2018
 },
@@ -2377,7 +2431,7 @@
 "slug": "black-sherif-second-sermon",
 "src": "jFdD3Y8mqPI",
 "title": "Second Sermon",
-"trend": 88,
+"trend": 90,
 "updated": "2026-12-30",
 "year": 2021
 },
@@ -2404,7 +2458,7 @@
 "slug": "black-coffee-david-guetta-delilah-montagu-drive",
 "src": "7_pFEKWHmrM",
 "title": "Drive",
-"trend": 89,
+"trend": 91,
 "updated": "2026-12-30",
 "year": 2021
 },
@@ -2431,7 +2485,7 @@
 "slug": "sauti-sol-suzanna",
 "src": "mFBJtuQ1Llc",
 "title": "Suzanna",
-"trend": 90,
+"trend": 92,
 "updated": "2026-12-30",
 "year": 2019
 },
@@ -2458,7 +2512,7 @@
 "slug": "dadju-reine",
 "src": "tVKaN_H35xs",
 "title": "Reine",
-"trend": 91,
+"trend": 93,
 "updated": "2026-12-30",
 "year": 2019
 },
@@ -2485,7 +2539,7 @@
 "slug": "harry-styles-as-it-was",
 "src": "H5v3kku4y6Q",
 "title": "As It Was",
-"trend": 92,
+"trend": 94,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -2512,7 +2566,7 @@
 "slug": "karol-g-provenza",
 "src": "ca48oMV59LU",
 "title": "Provenza",
-"trend": 93,
+"trend": 95,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -2539,7 +2593,7 @@
 "slug": "rose-bruno-mars-apt",
 "src": "ekr2nIex040",
 "title": "APT.",
-"trend": 94,
+"trend": 96,
 "updated": "2026-12-30",
 "year": 2024
 },
@@ -2566,7 +2620,7 @@
 "slug": "badshah-kala-chashma",
 "src": "k4yXQkG2s1E",
 "title": "Kala Chashma",
-"trend": 95,
+"trend": 97,
 "updated": "2026-12-30",
 "year": 2016
 },
@@ -2593,7 +2647,7 @@
 "slug": "shaggy-it-wasn-t-me-feat-rikrok",
 "src": "sTMgX1PDGAE",
 "title": "It Wasn't Me (feat. Rikrok)",
-"trend": 96,
+"trend": 98,
 "updated": "2026-12-30",
 "year": 2000
 },
@@ -2620,7 +2674,7 @@
 "slug": "drake-hotline-bling",
 "src": "uxpDa-c-4Mc",
 "title": "Hotline Bling",
-"trend": 97,
+"trend": 99,
 "updated": "2026-12-30",
 "year": 2015
 },
@@ -2647,7 +2701,7 @@
 "slug": "king-promise-terminator-feat-young-jonn",
 "src": "NPCC02SaJVg",
 "title": "Terminator (feat. Young Jonn)",
-"trend": 98,
+"trend": 100,
 "updated": "2026-12-30",
 "year": 2023
 },
@@ -2674,7 +2728,7 @@
 "slug": "nasty-c-hell-naw",
 "src": "6uWnKPVW9Ig",
 "title": "Hell Naw",
-"trend": 99,
+"trend": 101,
 "updated": "2026-12-30",
 "year": 2017
 },
@@ -2701,7 +2755,7 @@
 "slug": "sauti-sol-melanin-feat-patoranking",
 "src": "D8LFwC1nEpU",
 "title": "Melanin (feat. Patoranking)",
-"trend": 100,
+"trend": 102,
 "updated": "2026-12-30",
 "year": 2018
 },
@@ -2728,7 +2782,7 @@
 "slug": "tayc-n-y-pense-plus",
 "src": "-kG7RlDD7tg",
 "title": "N'y pense plus",
-"trend": 101,
+"trend": 103,
 "updated": "2026-12-30",
 "year": 2021
 },
@@ -2755,7 +2809,7 @@
 "slug": "stormzy-shut-up",
 "src": "RqQGUJK7Na4",
 "title": "Shut Up",
-"trend": 102,
+"trend": 104,
 "updated": "2026-12-30",
 "year": 2015
 },
@@ -2782,7 +2836,7 @@
 "slug": "shakira-hips-don-t-lie-feat-wyclef-jean",
 "src": "DUT5rEU6pqM",
 "title": "Hips Don't Lie (feat. Wyclef Jean)",
-"trend": 103,
+"trend": 105,
 "updated": "2026-12-30",
 "year": 2006
 },
@@ -2809,7 +2863,7 @@
 "slug": "newjeans-super-shy",
 "src": "ArmDp-zijuc",
 "title": "Super Shy",
-"trend": 104,
+"trend": 106,
 "updated": "2026-12-30",
 "year": 2023
 },
@@ -2836,7 +2890,7 @@
 "slug": "karan-aujla-tauba-tauba",
 "src": "LK7-_dgAVQE",
 "title": "Tauba Tauba",
-"trend": 105,
+"trend": 107,
 "updated": "2026-12-30",
 "year": 2024
 },
@@ -2863,7 +2917,7 @@
 "slug": "shaggy-boombastic",
 "src": "6W5pq4bIzIw",
 "title": "Boombastic",
-"trend": 106,
+"trend": 108,
 "updated": "2026-12-30",
 "year": 1995
 },
@@ -2890,7 +2944,7 @@
 "slug": "davido-unavailable-feat-musa-keys",
 "src": "OSBan_sH_b8",
 "title": "Unavailable (feat. Musa Keys)",
-"trend": 107,
+"trend": 109,
 "updated": "2026-12-30",
 "year": 2023
 },
@@ -2917,7 +2971,7 @@
 "slug": "kendrick-lamar-humble",
 "src": "tvTRZJ-4EyI",
 "title": "HUMBLE.",
-"trend": 108,
+"trend": 110,
 "updated": "2026-12-30",
 "year": 2017
 },
@@ -2944,7 +2998,7 @@
 "slug": "kuami-eugene-angela",
 "src": "TlSyWYnCEzg",
 "title": "Angela",
-"trend": 109,
+"trend": 111,
 "updated": "2026-12-30",
 "year": 2018
 },
@@ -2971,7 +3025,7 @@
 "slug": "mafikizolo-khona",
 "src": "XoQvvBYvHcg",
 "title": "Khona",
-"trend": 110,
+"trend": 112,
 "updated": "2026-12-30",
 "year": 2013
 },
@@ -2998,7 +3052,7 @@
 "slug": "alikiba-seduce-me",
 "src": "j7g8SNtaVVE",
 "title": "Seduce Me",
-"trend": 111,
+"trend": 113,
 "updated": "2026-12-30",
 "year": 2017
 },
@@ -3025,7 +3079,7 @@
 "slug": "stormzy-vossi-bop",
 "src": "9ClYy0MxsU0",
 "title": "Vossi Bop",
-"trend": 112,
+"trend": 114,
 "updated": "2026-12-30",
 "year": 2019
 },
@@ -3052,7 +3106,7 @@
 "slug": "shakira-waka-waka-this-time-for-africa",
 "src": "pRpeEdMmmQ0",
 "title": "Waka Waka (This Time for Africa)",
-"trend": 113,
+"trend": 115,
 "updated": "2026-12-30",
 "year": 2010
 },
@@ -3079,7 +3133,7 @@
 "slug": "stray-kids-s-class",
 "src": "JsOOis4bBFg",
 "title": "S-Class",
-"trend": 114,
+"trend": 116,
 "updated": "2026-12-30",
 "year": 2023
 },
@@ -3106,7 +3160,7 @@
 "slug": "shilpa-rao-besharam-rang",
 "src": "huxhqphtDrM",
 "title": "Besharam Rang",
-"trend": 115,
+"trend": 117,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -3133,7 +3187,7 @@
 "slug": "damian-marley-welcome-to-jamrock",
 "src": "_GZlJGERbvE",
 "title": "Welcome to Jamrock",
-"trend": 116,
+"trend": 118,
 "updated": "2026-12-30",
 "year": 2005
 },
@@ -3160,7 +3214,7 @@
 "slug": "travis-scott-sicko-mode",
 "src": "6ONRf7h3Mdk",
 "title": "SICKO MODE",
-"trend": 117,
+"trend": 119,
 "updated": "2026-12-30",
 "year": 2018
 },
@@ -3187,7 +3241,7 @@
 "slug": "gyakie-forever",
 "src": "6unnNvyupos",
 "title": "Forever",
-"trend": 118,
+"trend": 120,
 "updated": "2026-12-30",
 "year": 2020
 },
@@ -3214,7 +3268,7 @@
 "slug": "miriam-makeba-pata-pata-live-1967",
 "src": "lNeP3hrm__k",
 "title": "Pata Pata (Live, 1967)",
-"trend": 119,
+"trend": 121,
 "updated": "2026-12-30",
 "year": 1967
 },
@@ -3241,7 +3295,7 @@
 "slug": "eddy-kenzo-sitya-loss",
 "src": "ex0NwMcf8iE",
 "title": "Sitya Loss",
-"trend": 120,
+"trend": 122,
 "updated": "2026-12-30",
 "year": 2014
 },
@@ -3268,7 +3322,7 @@
 "slug": "central-cee-dave-sprinter",
 "src": "pSY3i5XHHXo",
 "title": "Sprinter",
-"trend": 121,
+"trend": 123,
 "updated": "2026-12-30",
 "year": 2023
 },
@@ -3295,7 +3349,7 @@
 "slug": "rosalia-despecha",
 "src": "5g2hT4GmAGU",
 "title": "Despechá",
-"trend": 122,
+"trend": 124,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -3322,7 +3376,7 @@
 "slug": "twice-fancy",
 "src": "kOHB85vDuow",
 "title": "FANCY",
-"trend": 123,
+"trend": 125,
 "updated": "2026-12-30",
 "year": 2019
 },
@@ -3349,7 +3403,7 @@
 "slug": "jubin-nautiyal-raataan-lambiyan",
 "src": "gvyUuxdRdR4",
 "title": "Raataan Lambiyan",
-"trend": 124,
+"trend": 126,
 "updated": "2026-12-30",
 "year": 2021
 },
@@ -3376,7 +3430,7 @@
 "slug": "vybz-kartel-fever",
 "src": "Yw-8dD_6MmY",
 "title": "Fever",
-"trend": 125,
+"trend": 127,
 "updated": "2026-12-30",
 "year": 2016
 },
@@ -3403,7 +3457,7 @@
 "slug": "rema-calm-down",
 "src": "CQLsdm1ZYAw",
 "title": "Calm Down",
-"trend": 126,
+"trend": 128,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -3430,7 +3484,7 @@
 "slug": "sza-kill-bill",
 "src": "MSRcC626prw",
 "title": "Kill Bill",
-"trend": 127,
+"trend": 129,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -3457,7 +3511,7 @@
 "slug": "amaarae-sad-girlz-luv-money-feat-moliy",
 "src": "4sqH6q-xtUM",
 "title": "Sad Girlz Luv Money (feat. Moliy)",
-"trend": 128,
+"trend": 130,
 "updated": "2026-12-30",
 "year": 2021
 },
@@ -3484,7 +3538,7 @@
 "slug": "tyler-icu-tumelo-za-mnike-feat-dj-maphorisa-nandipha808-ceeka-rsa-tyron-dee",
 "src": "g_hgm2Mf6Ag",
 "title": "Mnike (feat. DJ Maphorisa, Nandipha808, Ceeka RSA & Tyron Dee)",
-"trend": 129,
+"trend": 131,
 "updated": "2026-12-30",
 "year": 2023
 },
@@ -3511,7 +3565,7 @@
 "slug": "j-hus-did-you-see",
 "src": "3rk6_Ax0mQo",
 "title": "Did You See",
-"trend": 130,
+"trend": 132,
 "updated": "2026-12-30",
 "year": 2017
 },
@@ -3538,7 +3592,7 @@
 "slug": "dj-snake-taki-taki-feat-selena-gomez-ozuna-cardi-b",
 "src": "ixkoVwKQaJg",
 "title": "Taki Taki (feat. Selena Gomez, Ozuna & Cardi B)",
-"trend": 131,
+"trend": 133,
 "updated": "2026-12-30",
 "year": 2018
 },
@@ -3565,7 +3619,7 @@
 "slug": "jung-kook-seven-feat-latto",
 "src": "QU9c0053UAU",
 "title": "Seven (feat. Latto)",
-"trend": 132,
+"trend": 134,
 "updated": "2026-12-30",
 "year": 2023
 },
@@ -3592,7 +3646,7 @@
 "slug": "diljit-dosanjh-g-o-a-t",
 "src": "cl0a3i2wFcc",
 "title": "G.O.A.T.",
-"trend": 133,
+"trend": 135,
 "updated": "2026-12-30",
 "year": 2020
 },
@@ -3619,7 +3673,7 @@
 "slug": "shenseea-blessed-feat-tyga",
 "src": "cg3myULHqiE",
 "title": "Blessed (feat. Tyga)",
-"trend": 134,
+"trend": 136,
 "updated": "2026-12-30",
 "year": 2019
 },
@@ -3646,7 +3700,7 @@
 "slug": "rema-dumebi",
 "src": "zUU1bIWpH5c",
 "title": "Dumebi",
-"trend": 135,
+"trend": 137,
 "updated": "2026-12-30",
 "year": 2019
 },
@@ -3673,7 +3727,7 @@
 "slug": "sza-snooze",
 "src": "LDY_XyxBu8A",
 "title": "Snooze",
-"trend": 136,
+"trend": 138,
 "updated": "2026-12-30",
 "year": 2023
 },
@@ -3700,7 +3754,7 @@
 "slug": "camidoh-sugarcane-feat-phantom",
 "src": "hOGIUgEP83Q",
 "title": "Sugarcane (feat. Phantom)",
-"trend": 137,
+"trend": 139,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -3727,7 +3781,7 @@
 "slug": "makhadzi-ghanama-feat-prince-benza",
 "src": "1sStPGlrmvc",
 "title": "Ghanama (feat. Prince Benza)",
-"trend": 138,
+"trend": 140,
 "updated": "2026-12-30",
 "year": 2021
 },
@@ -3754,7 +3808,7 @@
 "slug": "raye-escapism-feat-070-shake",
 "src": "Dll6VJ2C7wo",
 "title": "Escapism. (feat. 070 Shake)",
-"trend": 139,
+"trend": 141,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -3781,7 +3835,7 @@
 "slug": "rauw-alejandro-todo-de-ti",
 "src": "CFPLIaMpGrY",
 "title": "Todo de Ti",
-"trend": 140,
+"trend": 142,
 "updated": "2026-12-30",
 "year": 2021
 },
@@ -3808,7 +3862,7 @@
 "slug": "aespa-supernova",
 "src": "phuiiNCxRMg",
 "title": "Supernova",
-"trend": 141,
+"trend": 143,
 "updated": "2026-12-30",
 "year": 2024
 },
@@ -3835,7 +3889,7 @@
 "slug": "ap-dhillon-brown-munde",
 "src": "VNs_cCtdbPc",
 "title": "Brown Munde",
-"trend": 142,
+"trend": 144,
 "updated": "2026-12-30",
 "year": 2020
 },
@@ -3862,7 +3916,7 @@
 "slug": "koffee-toast",
 "src": "p8HoEvDh70Y",
 "title": "Toast",
-"trend": 143,
+"trend": 145,
 "updated": "2026-12-30",
 "year": 2018
 },
@@ -3889,7 +3943,7 @@
 "slug": "tems-free-mind-live-in-lagos",
 "src": "sUJMlnLkCHo",
 "title": "Free Mind (Live in Lagos)",
-"trend": 144,
+"trend": 146,
 "updated": "2026-12-30",
 "year": 2020
 },
@@ -3916,7 +3970,7 @@
 "slug": "the-weeknd-blinding-lights",
 "src": "4NRXx6U8ABQ",
 "title": "Blinding Lights",
-"trend": 145,
+"trend": 147,
 "updated": "2026-12-30",
 "year": 2019
 },
@@ -3943,7 +3997,7 @@
 "slug": "lasmid-friday-night",
 "src": "jNCH6ahLXIs",
 "title": "Friday Night",
-"trend": 146,
+"trend": 148,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -3970,7 +4024,7 @@
 "slug": "coldplay-viva-la-vida",
 "src": "dvgZkm1xWPE",
 "title": "Viva La Vida",
-"trend": 147,
+"trend": 149,
 "updated": "2026-12-30",
 "year": 2008
 },
@@ -3997,7 +4051,7 @@
 "slug": "maluma-hawai",
 "src": "pK060iUFWXg",
 "title": "Hawái",
-"trend": 148,
+"trend": 150,
 "updated": "2026-12-30",
 "year": 2020
 },
@@ -4024,7 +4078,7 @@
 "slug": "ive-love-dive",
 "src": "Y8JFxS1HlDo",
 "title": "LOVE DIVE",
-"trend": 149,
+"trend": 151,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -4051,7 +4105,7 @@
 "slug": "chronixx-here-comes-trouble",
 "src": "LfeIfiiBTfY",
 "title": "Here Comes Trouble",
-"trend": 150,
+"trend": 152,
 "updated": "2026-12-30",
 "year": 2014
 },
@@ -4078,7 +4132,7 @@
 "slug": "ayra-starr-rush",
 "src": "crtQSTYWtqE",
 "title": "Rush",
-"trend": 151,
+"trend": 153,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -4105,7 +4159,7 @@
 "slug": "beyonce-halo",
 "src": "bnVUHWCynig",
 "title": "Halo",
-"trend": 152,
+"trend": 154,
 "updated": "2026-12-30",
 "year": 2008
 },
@@ -4132,7 +4186,7 @@
 "slug": "enrique-iglesias-bailando-feat-descemer-bueno-gente-de-zona",
 "src": "NUsoVlDFqZg",
 "title": "Bailando (feat. Descemer Bueno & Gente De Zona)",
-"trend": 153,
+"trend": 155,
 "updated": "2026-12-30",
 "year": 2014
 },
@@ -4159,7 +4213,7 @@
 "slug": "le-sserafim-antifragile",
 "src": "pyf8cbqyfPs",
 "title": "ANTIFRAGILE",
-"trend": 154,
+"trend": 156,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -4186,7 +4240,7 @@
 "slug": "protoje-who-knows-feat-chronixx",
 "src": "hzqFmXZ8tOE",
 "title": "Who Knows (feat. Chronixx)",
-"trend": 155,
+"trend": 157,
 "updated": "2026-12-30",
 "year": 2015
 },
@@ -4213,7 +4267,7 @@
 "slug": "ayra-starr-bloody-samaritan",
 "src": "zcR0PWGfUhs",
 "title": "Bloody Samaritan",
-"trend": 156,
+"trend": 158,
 "updated": "2026-12-30",
 "year": 2021
 },
@@ -4240,7 +4294,7 @@
 "slug": "beyonce-crazy-in-love-feat-jay-z",
 "src": "ViwtNLUqkMY",
 "title": "Crazy In Love (feat. Jay-Z)",
-"trend": 157,
+"trend": 159,
 "updated": "2026-12-30",
 "year": 2003
 },
@@ -4267,7 +4321,7 @@
 "slug": "skepta-shutdown",
 "src": "MQOG5BkY2Bc",
 "title": "Shutdown",
-"trend": 158,
+"trend": 160,
 "updated": "2026-12-30",
 "year": 2015
 },
@@ -4294,7 +4348,7 @@
 "slug": "marc-anthony-vivir-mi-vida",
 "src": "YXnjy5YlDwk",
 "title": "Vivir Mi Vida",
-"trend": 159,
+"trend": 161,
 "updated": "2026-12-30",
 "year": 2013
 },
@@ -4321,7 +4375,7 @@
 "slug": "spice-so-mi-like-it",
 "src": "3yHmiixs3qI",
 "title": "So Mi Like It",
-"trend": 160,
+"trend": 162,
 "updated": "2026-12-30",
 "year": 2014
 },
@@ -4348,7 +4402,7 @@
 "slug": "asake-lonely-at-the-top",
 "src": "bbVZo4Yw7pI",
 "title": "Lonely At The Top",
-"trend": 161,
+"trend": 163,
 "updated": "2026-12-30",
 "year": 2023
 },
@@ -4375,7 +4429,7 @@
 "slug": "rihanna-diamonds",
 "src": "lWA2pjMjpBs",
 "title": "Diamonds",
-"trend": 162,
+"trend": 164,
 "updated": "2026-12-30",
 "year": 2012
 },
@@ -4402,7 +4456,7 @@
 "slug": "amy-winehouse-rehab",
 "src": "KUmZp8pR1uc",
 "title": "Rehab",
-"trend": 163,
+"trend": 165,
 "updated": "2026-12-30",
 "year": 2006
 },
@@ -4429,7 +4483,7 @@
 "slug": "skillibeng-whap-whap-feat-fivio-foreign",
 "src": "PsQr3EsWVC0",
 "title": "Whap Whap (feat. Fivio Foreign)",
-"trend": 164,
+"trend": 166,
 "updated": "2026-12-30",
 "year": 2021
 },
@@ -4456,7 +4510,7 @@
 "slug": "asake-terminator",
 "src": "qrIP_igi76U",
 "title": "Terminator",
-"trend": 165,
+"trend": 167,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -4483,7 +4537,7 @@
 "slug": "rihanna-umbrella-feat-jay-z",
 "src": "CvBfHwUxHIk",
 "title": "Umbrella (feat. JAY-Z)",
-"trend": 166,
+"trend": 168,
 "updated": "2026-12-30",
 "year": 2007
 },
@@ -4510,7 +4564,7 @@
 "slug": "calvin-harris-summer",
 "src": "ebXbLfLACGM",
 "title": "Summer",
-"trend": 167,
+"trend": 169,
 "updated": "2026-12-30",
 "year": 2014
 },
@@ -4537,7 +4591,7 @@
 "slug": "omah-lay-soso",
 "src": "k6eE3c70hgg",
 "title": "Soso",
-"trend": 168,
+"trend": 170,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -4564,7 +4618,7 @@
 "slug": "mark-ronson-uptown-funk-feat-bruno-mars",
 "src": "OPf0YbXqDm0",
 "title": "Uptown Funk (feat. Bruno Mars)",
-"trend": 169,
+"trend": 171,
 "updated": "2026-12-30",
 "year": 2014
 },
@@ -4591,7 +4645,7 @@
 "slug": "fireboy-dml-ed-sheeran-peru",
 "src": "pekzpzNCNDQ",
 "title": "Peru",
-"trend": 170,
+"trend": 172,
 "updated": "2026-12-30",
 "year": 2021
 },
@@ -4618,7 +4672,7 @@
 "slug": "bruno-mars-24k-magic",
 "src": "UqyT8IEBkvY",
 "title": "24K Magic",
-"trend": 171,
+"trend": 173,
 "updated": "2026-12-30",
 "year": 2016
 },
@@ -4645,7 +4699,7 @@
 "slug": "fireboy-dml-jealous",
 "src": "00R4dOtzDIA",
 "title": "Jealous",
-"trend": 172,
+"trend": 174,
 "updated": "2026-12-30",
 "year": 2019
 },
@@ -4672,7 +4726,7 @@
 "slug": "taylor-swift-shake-it-off",
 "src": "nfWlot6h_JM",
 "title": "Shake It Off",
-"trend": 173,
+"trend": 175,
 "updated": "2026-12-30",
 "year": 2014
 },
@@ -4699,7 +4753,7 @@
 "slug": "ckay-love-nwantiti-acoustic-version",
 "src": "QEbBuW8u1bA",
 "title": "Love Nwantiti (Acoustic Version)",
-"trend": 174,
+"trend": 176,
 "updated": "2026-12-30",
 "year": 2019
 },
@@ -4726,7 +4780,7 @@
 "slug": "taylor-swift-anti-hero",
 "src": "b1kbLwvqugk",
 "title": "Anti-Hero",
-"trend": 175,
+"trend": 177,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -4753,7 +4807,7 @@
 "slug": "kizz-daniel-buga-feat-tekno",
 "src": "bLF90M96m2Q",
 "title": "Buga (feat. Tekno)",
-"trend": 176,
+"trend": 178,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -4780,7 +4834,7 @@
 "slug": "billie-eilish-bad-guy",
 "src": "DyDfgMOUjCI",
 "title": "bad guy",
-"trend": 177,
+"trend": 179,
 "updated": "2026-12-30",
 "year": 2019
 },
@@ -4807,7 +4861,7 @@
 "slug": "p-square-personally",
 "src": "ttdU19Kwce8",
 "title": "Personally",
-"trend": 178,
+"trend": 180,
 "updated": "2026-12-30",
 "year": 2012
 },
@@ -4834,7 +4888,7 @@
 "slug": "ariana-grande-7-rings",
 "src": "QYh6mYIJG2Y",
 "title": "7 rings",
-"trend": 179,
+"trend": 181,
 "updated": "2026-12-30",
 "year": 2019
 },
@@ -4861,7 +4915,7 @@
 "slug": "2baba-african-queen",
 "src": "_A0fWBHu9pM",
 "title": "African Queen",
-"trend": 180,
+"trend": 182,
 "updated": "2026-12-30",
 "year": 2004
 },
@@ -4888,7 +4942,7 @@
 "slug": "post-malone-circles",
 "src": "wXhTHyIgQ_U",
 "title": "Circles",
-"trend": 181,
+"trend": 183,
 "updated": "2026-12-30",
 "year": 2019
 },
@@ -4915,7 +4969,7 @@
 "slug": "tiwa-savage-koroba",
 "src": "5goMslKxEWs",
 "title": "Koroba",
-"trend": 182,
+"trend": 184,
 "updated": "2026-12-30",
 "year": 2020
 },
@@ -4942,7 +4996,7 @@
 "slug": "doja-cat-say-so",
 "src": "pok8H_KF1FA",
 "title": "Say So",
-"trend": 183,
+"trend": 185,
 "updated": "2026-12-30",
 "year": 2020
 },
@@ -4969,7 +5023,7 @@
 "slug": "yemi-alade-johnny",
 "src": "C_XkTKoDI18",
 "title": "Johnny",
-"trend": 184,
+"trend": 186,
 "updated": "2026-12-30",
 "year": 2014
 },
@@ -4996,7 +5050,7 @@
 "slug": "cardi-b-bodak-yellow",
 "src": "PEGccV-NOm8",
 "title": "Bodak Yellow",
-"trend": 185,
+"trend": 187,
 "updated": "2026-12-30",
 "year": 2017
 },
@@ -5023,7 +5077,7 @@
 "slug": "olamide-science-student",
 "src": "3nVkhp2xtHg",
 "title": "Science Student",
-"trend": 186,
+"trend": 188,
 "updated": "2026-12-30",
 "year": 2018
 },
@@ -5050,7 +5104,7 @@
 "slug": "megan-thee-stallion-hiss",
 "src": "XVgCLQ_JQfU",
 "title": "Hiss",
-"trend": 187,
+"trend": 189,
 "updated": "2026-12-30",
 "year": 2024
 },
@@ -5077,7 +5131,7 @@
 "slug": "olamide-wo",
 "src": "j2u5Gbadn7o",
 "title": "Wo!!",
-"trend": 188,
+"trend": 190,
 "updated": "2026-12-30",
 "year": 2016
 },
@@ -5104,7 +5158,7 @@
 "slug": "usher-yeah-feat-lil-jon-ludacris",
 "src": "GxBSyx85Kp8",
 "title": "Yeah! (feat. Lil Jon & Ludacris)",
-"trend": 189,
+"trend": 191,
 "updated": "2026-12-30",
 "year": 2004
 },
@@ -5131,7 +5185,7 @@
 "slug": "alicia-keys-no-one",
 "src": "rywUS-ohqeE",
 "title": "No One",
-"trend": 190,
+"trend": 192,
 "updated": "2026-12-30",
 "year": 2007
 },
@@ -5158,7 +5212,7 @@
 "slug": "mr-eazi-leg-over",
 "src": "v15sS1sL_S4",
 "title": "Leg Over",
-"trend": 191,
+"trend": 193,
 "updated": "2026-12-30",
 "year": 2016
 },
@@ -5185,7 +5239,7 @@
 "slug": "chris-brown-under-the-influence",
 "src": "pfxyk1glEq4",
 "title": "Under The Influence",
-"trend": 192,
+"trend": 194,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -5212,7 +5266,7 @@
 "slug": "joeboy-baby",
 "src": "EOD8vlyi0wY",
 "title": "Baby",
-"trend": 193,
+"trend": 195,
 "updated": "2026-12-30",
 "year": 2019
 },
@@ -5239,7 +5293,7 @@
 "slug": "michael-jackson-billie-jean",
 "src": "Zi_XLOBDo_Y",
 "title": "Billie Jean",
-"trend": 194,
+"trend": 196,
 "updated": "2026-12-30",
 "year": 1983
 },
@@ -5266,7 +5320,7 @@
 "slug": "pheelz-finesse-feat-bnxn",
 "src": "Vcwhe0pY4Bg",
 "title": "Finesse (feat. BNXN)",
-"trend": 195,
+"trend": 197,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -5293,7 +5347,7 @@
 "slug": "whitney-houston-i-wanna-dance-with-somebody",
 "src": "eH3giaIzONA",
 "title": "I Wanna Dance with Somebody",
-"trend": 196,
+"trend": 198,
 "updated": "2026-12-30",
 "year": 1987
 },
@@ -5320,7 +5374,7 @@
 "slug": "ruger-asiwaju",
 "src": "MqqBH9Fa4NQ",
 "title": "Asiwaju",
-"trend": 197,
+"trend": 199,
 "updated": "2026-12-30",
 "year": 2023
 },
@@ -5347,7 +5401,7 @@
 "slug": "eminem-lose-yourself",
 "src": "xFYQQPAOz7Y",
 "title": "Lose Yourself",
-"trend": 198,
+"trend": 200,
 "updated": "2026-12-30",
 "year": 2002
 },
@@ -5374,7 +5428,7 @@
 "slug": "victony-tempoe-soweto",
 "src": "DPBRGWUgQsA",
 "title": "Soweto",
-"trend": 199,
+"trend": 201,
 "updated": "2026-12-30",
 "year": 2022
 },
@@ -5401,7 +5455,7 @@
 "slug": "50-cent-in-da-club",
 "src": "5qm8PH4xAss",
 "title": "In Da Club",
-"trend": 200,
+"trend": 202,
 "updated": "2026-12-30",
 "year": 2003
 },
@@ -5428,7 +5482,7 @@
 "slug": "odumodublvck-declan-rice",
 "src": "eB7Ayp1kOc8",
 "title": "Declan Rice",
-"trend": 201,
+"trend": 203,
 "updated": "2026-12-30",
 "year": 2023
 },
@@ -5455,7 +5509,7 @@
 "slug": "lil-nas-x-old-town-road-feat-billy-ray-cyrus",
 "src": "r7qovpFAGrQ",
 "title": "Old Town Road (feat. Billy Ray Cyrus)",
-"trend": 202,
+"trend": 204,
 "updated": "2026-12-30",
 "year": 2019
 },
@@ -5482,7 +5536,7 @@
 "slug": "shallipopi-elon-musk",
 "src": "546V71zODtk",
 "title": "Elon Musk",
-"trend": 203,
+"trend": 205,
 "updated": "2026-12-30",
 "year": 2023
 },
@@ -5509,7 +5563,7 @@
 "slug": "olivia-rodrigo-drivers-license",
 "src": "ZmDBbnmKpqQ",
 "title": "drivers license",
-"trend": 204,
+"trend": 206,
 "updated": "2026-12-30",
 "year": 2021
 },
@@ -5536,7 +5590,7 @@
 "slug": "wande-coal-dj-tunez-iskaba",
 "src": "kbvlfT3SRHs",
 "title": "Iskaba",
-"trend": 205,
+"trend": 207,
 "updated": "2026-12-30",
 "year": 2017
 },
@@ -5563,7 +5617,7 @@
 "slug": "childish-gambino-this-is-america",
 "src": "VYOjWnS4cMY",
 "title": "This Is America",
-"trend": 206,
+"trend": 208,
 "updated": "2026-12-30",
 "year": 2018
 },
@@ -5590,7 +5644,7 @@
 "slug": "d-banj-oliver-twist",
 "src": "I45Uu6ExQZo",
 "title": "Oliver Twist",
-"trend": 207,
+"trend": 209,
 "updated": "2026-12-30",
 "year": 2011
 },
@@ -5617,7 +5671,7 @@
 "slug": "mariah-carey-all-i-want-for-christmas-is-you",
 "src": "aAkMkVFwAoo",
 "title": "All I Want for Christmas Is You",
-"trend": 208,
+"trend": 210,
 "updated": "2026-12-30",
 "year": 1994
 },
@@ -5644,7 +5698,7 @@
 "slug": "flavour-ada-ada",
 "src": "2lUFM8yTtUc",
 "title": "Ada Ada",
-"trend": 209,
+"trend": 211,
 "updated": "2026-12-30",
 "year": 2014
 },
@@ -5671,7 +5725,7 @@
 "slug": "benson-boone-beautiful-things",
 "src": "Oa_RSwwpPaA",
 "title": "Beautiful Things",
-"trend": 210,
+"trend": 212,
 "updated": "2026-12-30",
 "year": 2024
 },
@@ -5698,7 +5752,7 @@
 "slug": "fela-kuti-water-no-get-enemy",
 "src": "kisTH3SFegc",
 "title": "Water No Get Enemy",
-"trend": 211,
+"trend": 213,
 "updated": "2026-12-30",
 "year": 1975
 },
@@ -5725,7 +5779,7 @@
 "slug": "teddy-swims-lose-control-the-village-sessions",
 "src": "9gWIIIr2Asw",
 "title": "Lose Control (The Village Sessions)",
-"trend": 212,
+"trend": 214,
 "updated": "2026-12-30",
 "year": 2023
 },
@@ -5752,7 +5806,7 @@
 "slug": "sinach-way-maker",
 "src": "QM8jQHE5AAk",
 "title": "Way Maker",
-"trend": 213,
+"trend": 215,
 "updated": "2026-12-30",
 "year": 2016
 },
@@ -5779,7 +5833,7 @@
 "slug": "shaboozey-a-bar-song-tipsy",
 "src": "t7bQwwqW-Hc",
 "title": "A Bar Song (Tipsy)",
-"trend": 214,
+"trend": 216,
 "updated": "2026-12-30",
 "year": 2024
 },
@@ -5806,7 +5860,7 @@
 "slug": "moses-bliss-bigger-everyday-live",
 "src": "SuQWzw2qcmo",
 "title": "Bigger Everyday (Live)",
-"trend": 215,
+"trend": 217,
 "updated": "2026-12-30",
 "year": 2020
 },
@@ -5833,7 +5887,7 @@
 "slug": "nathaniel-bassey-imela",
 "src": "Jx84DLwIII4",
 "title": "Imela",
-"trend": 216,
+"trend": 218,
 "updated": "2026-12-30",
 "year": 2015
 },
@@ -5860,7 +5914,7 @@
 "slug": "dunsin-oyekan-fragrance-to-fire",
 "src": "gqIwEbCyxBo",
 "title": "Fragrance to Fire",
-"trend": 217,
+"trend": 219,
 "updated": "2026-12-30",
 "year": 2020
 },
@@ -5887,7 +5941,7 @@
 "slug": "omah-lay-coping-mechanism-feat-elmah",
 "src": "5v5A86uX_00",
 "title": "COPING MECHANISM (feat. ELMAH)",
-"trend": 218,
+"trend": 220,
 "updated": "2026-12-30",
 "year": 2026
 },
@@ -5914,7 +5968,7 @@
 "slug": "nasty-c-ama-feelings-feat-funktone",
 "src": "1lz9ruXKjsQ",
 "title": "Ama Feelings (feat. FunkTone)",
-"trend": 219,
+"trend": 221,
 "updated": "2026-12-30",
 "year": 2026
 },
@@ -5941,60 +5995,6 @@
 "slug": "shenseea-body-language",
 "src": "xSc1p6ttvjw",
 "title": "Body Language",
-"trend": 220,
-"updated": "2026-12-30",
-"year": 2026
-},
-{
-"added": "2026-12-30",
-"artist": "Seyi Vibez",
-"channel": "SeyiVibezVEVO",
-"cover": "https://i.ytimg.com/vi/_zml7X7qtno/hqdefault.jpg",
-"desc": "The official video for Akpan Akpari (Remix) (feat. Burna Boy) by Seyi Vibez (2026), a Street-hop favourite from Naija, played from the official YouTube channel SeyiVibezVEVO.",
-"download": "",
-"featured": false,
-"fs_id": null,
-"genre": "Street-hop",
-"kind": "youtube",
-"links": {
-"YouTube": "https://www.youtube.com/watch?v=_zml7X7qtno"
-},
-"oe": null,
-"og": "/images/og/seyi-vibez-akpan-akpari-remix-feat-burna-boy.jpg",
-"origin": "curated",
-"plays": 0,
-"promote": false,
-"region": "Naija",
-"slug": "seyi-vibez-akpan-akpari-remix-feat-burna-boy",
-"src": "_zml7X7qtno",
-"title": "Akpan Akpari (Remix) (feat. Burna Boy)",
-"trend": 221,
-"updated": "2026-12-30",
-"year": 2026
-},
-{
-"added": "2026-12-30",
-"artist": "Seyi Vibez",
-"channel": "SeyiVibezVEVO",
-"cover": "https://i.ytimg.com/vi/jPFXFGStPtc/hqdefault.jpg",
-"desc": "The official video for Korin (feat. Burna Boy) by Seyi Vibez (2026), a Street-hop favourite from Naija, played from the official YouTube channel SeyiVibezVEVO.",
-"download": "",
-"featured": false,
-"fs_id": null,
-"genre": "Street-hop",
-"kind": "youtube",
-"links": {
-"YouTube": "https://www.youtube.com/watch?v=jPFXFGStPtc"
-},
-"oe": null,
-"og": "/images/og/seyi-vibez-korin-feat-burna-boy.jpg",
-"origin": "curated",
-"plays": 0,
-"promote": false,
-"region": "Naija",
-"slug": "seyi-vibez-korin-feat-burna-boy",
-"src": "jPFXFGStPtc",
-"title": "Korin (feat. Burna Boy)",
 "trend": 222,
 "updated": "2026-12-30",
 "year": 2026
