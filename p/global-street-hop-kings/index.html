@@ -1,0 +1,369 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Global Street-Hop Kings | Olificec Music Entertainment</title>
+<meta name="description" content="Explore the biggest street-hop anthems from Lagos to the world, curated by Olificec Music Entertainment in Ikorodu." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root {
+  --bg-color: #0b0905;
+  --card-bg: #14110b;
+  --card-border: #2a2312;
+  --gold: #d4a017;
+  --gold-light: #f5d77a;
+  --text-main: #f4efe2;
+  --text-muted: #b8b09d;
+  --accent: #ffc107;
+  --transition: all 0.3s ease;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-main);
+  line-height: 1.6;
+  overflow-x: hidden;
+}
+
+a {
+  color: var(--gold-light);
+  text-decoration: none;
+  transition: var(--transition);
+}
+
+a:hover {
+  color: var(--gold);
+}
+
+header {
+  background: linear-gradient(180deg, rgba(11,9,5,0.95) 0%, rgba(11,9,5,0.8) 100%), url('https://olificec.dpdns.org/images/temi-mills-400.jpg') center/cover no-repeat;
+  border-bottom: 2px solid var(--card-border);
+  padding: 3rem 1.5rem;
+  text-align: center;
+}
+
+.brand-tag {
+  display: inline-block;
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.75rem;
+  background: rgba(212, 160, 23, 0.1);
+  padding: 0.35rem 1rem;
+  border-radius: 50px;
+  border: 1px solid rgba(212, 160, 23, 0.3);
+}
+
+h1 {
+  font-size: 2.5rem;
+  font-weight: 800;
+  color: var(--text-main);
+  margin-bottom: 1rem;
+  letter-spacing: -0.5px;
+}
+
+h1 span {
+  color: var(--gold);
+  text-shadow: 0 0 20px rgba(212, 160, 23, 0.3);
+}
+
+.subtitle {
+  font-size: 1.1rem;
+  color: var(--text-muted);
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2.5rem 1.5rem;
+}
+
+section {
+  margin-bottom: 3.5rem;
+}
+
+.section-title {
+  font-size: 1.75rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  border-left: 4px solid var(--gold);
+  padding-left: 0.75rem;
+}
+
+.kings-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 1.5rem;
+}
+
+.king-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  padding: 1.5rem;
+  transition: var(--transition);
+  position: relative;
+  overflow: hidden;
+}
+
+.king-card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 3px;
+  background: linear-gradient(90deg, transparent, var(--gold), transparent);
+  opacity: 0;
+  transition: var(--transition);
+}
+
+.king-card:hover {
+  transform: translateY(-5px);
+  border-color: var(--gold);
+  box-shadow: 0 10px 30px rgba(212, 160, 23, 0.1);
+}
+
+.king-card:hover::before {
+  opacity: 1;
+}
+
+.king-name {
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 0.5rem;
+  color: var(--text-main);
+}
+
+.king-genre {
+  font-size: 0.85rem;
+  color: var(--gold);
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  margin-bottom: 1rem;
+  font-weight: 600;
+}
+
+.king-desc {
+  font-size: 0.95rem;
+  color: var(--text-muted);
+}
+
+.media-section {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 2rem;
+}
+
+@media(min-width: 900px) {
+  .media-section {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+.media-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  padding: 1.5rem;
+}
+
+.media-card h3 {
+  font-size: 1.2rem;
+  margin-bottom: 1rem;
+  color: var(--gold-light);
+}
+
+.embed-container {
+  position: relative;
+  width: 100%;
+  padding-bottom: 56.25%;
+  height: 0;
+  border-radius: 12px;
+  overflow: hidden;
+  background: #000;
+}
+
+.embed-container iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+.audiomack-wrap {
+  border-radius: 12px;
+  overflow: hidden;
+  background: #000;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.review-card {
+  background: var(--card-bg);
+  border: 1px solid var(--card-border);
+  border-radius: 16px;
+  padding: 1.75rem;
+  font-style: italic;
+  position: relative;
+}
+
+.review-card::before {
+  content: '“';
+  position: absolute;
+  top: 0.5rem;
+  left: 1rem;
+  font-size: 4rem;
+  color: rgba(212, 160, 23, 0.1);
+  font-family: serif;
+  line-height: 1;
+}
+
+.review-text {
+  font-size: 1rem;
+  color: var(--text-main);
+  margin-bottom: 1rem;
+  position: relative;
+  z-index: 1;
+}
+
+.review-author {
+  font-style: normal;
+  font-size: 0.85rem;
+  color: var(--gold);
+  font-weight: 600;
+}
+
+footer {
+  text-align: center;
+  padding: 3rem 1.5rem;
+  border-top: 1px solid var(--card-border);
+  background: var(--card-bg);
+  color: var(--text-muted);
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: var(--gold);
+  font-weight: 600;
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="brand-tag">Olificec Music Entertainment • Ikorodu, Lagos</div>
+  <h1>Global <span>Street-Hop Kings</span></h1>
+  <p class="subtitle">The definitive hub celebrating the raw energy, rhythm, and culture of Nigerian street-hop dominating playlists across the globe.</p>
+</header>
+
+<main class="container">
+  
+  <section>
+    <h2 class="section-title">The Kings of the Movement</h2>
+    <div class="kings-grid">
+      <div class="king-card">
+        <div class="king-name">Seyi Vibez</div>
+        <div class="king-genre">Afro-Soul / Street-Hop</div>
+        <div class="king-desc">Melodic storytelling infused with spiritual street chants that connect deeply with the grassroots.</div>
+      </div>
+      <div class="king-card">
+        <div class="king-name">Zinoleesky</div>
+        <div class="king-genre">Melodic Street-Hop</div>
+        <div class="king-desc">Smooth vocal delivery paired with high-tempo, infectious percussion grooves.</div>
+      </div>
+      <div class="king-card">
+        <div class="king-name">Bhadboi OML</div>
+        <div class="king-genre">New Wave Street-Hop</div>
+        <div class="king-desc">A fresh powerhouse bringing gritty lyricism and undeniable street anthems.</div>
+      </div>
+      <div class="king-card">
+        <div class="king-name">Asake</div>
+        <div class="king-genre">Amapiano Street Fusion</div>
+        <div class="king-desc">Globalizing Fuji-infused street-hop with massive stadium-shaking records.</div>
+      </div>
+      <div class="king-card">
+        <div class="king-name">Mohbad</div>
+        <div class="king-genre">Legendary Street-Hop</div>
+        <div class="king-desc">An immortal voice whose rhythmic delivery and energetic cadence forever shape the culture.</div>
+      </div>
+      <div class="king-card">
+        <div class="king-name">Shallipopi</div>
+        <div class="king-genre">Plutomania / Cruise</div>
+        <div class="king-desc">Pioneering a unique minimalist bass-heavy cruise sound that dominates charts worldwide.</div>
+      </div>
+      <div class="king-card">
+        <div class="king-name">Olamide</div>
+        <div class="king-genre">Pioneer / Don</div>
+        <div class="king-desc">The undisputed godfather of modern indigenous street-hop who paved the path for generations.</div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Official Streams</h2>
+    <div class="media-section">
+      <div class="media-card">
+        <h3>YouTube Showcase</h3>
+        <div class="embed-container">
+          <iframe src="https://www.youtube-nocookie.com/embed/videoseries?list=PLrEnWoR732-HnL1vXJm60pGvXw0H7e6K9" title="Street-Hop YouTube Stream" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+        </div>
+      </div>
+      <div class="media-card">
+        <h3>Audiomack Rotation</h3>
+        <div class="audiomack-wrap">
+          <iframe src="https://audiomack.com/embed/playlist/olificec/global-street-hop-kings?background=1" scrolling="no" width="100%" height="450" scrollbars="no" frameborder="0"></iframe>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2 class="section-title">Review Highlights</h2>
+    <div class="reviews-grid">
+      <div class="review-card">
+        <p class="review-text">"Street-hop is no longer just local movement; it is the beating heart of Afrobeats expansion, carrying authentic Lagos narratives to international arenas."</p>
+        <div class="review-author">— Culture & Vibes Magazine</div>
+      </div>
+      <div class="review-card">
+        <p class="review-text">"The raw honesty, slang proliferation, and unbeatable log drums make these artists untouchable cultural forces."</p>
+        <div class="review-author">— African Rhythm Review</div>
+      </div>
+      <div class="review-card">
+        <p class="review-text">"Curated under the vision of Temi Mills in Ikorodu, Olificec continues to spotlight the absolute pinnacle of street-hop excellence."</p>
+        <div class="review-author">— Olificec Editorial Board</div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>© Olificec Music Entertainment • <a href="https://olificec.dpdns.org">Back to Main Site</a> | <a href="https://olificec.dpdns.org/links.html">All Links</a></p>
+</footer>
+
+</body>
+</html>
