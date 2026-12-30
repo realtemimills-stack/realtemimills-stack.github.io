@@ -52,6 +52,14 @@
     },
     {
       "position": 7,
+      "title": "They Surrender",
+      "artist": "Vybz Kartel",
+      "cover": "https://i.ytimg.com/vi/sSLQz0I8wdo/mqdefault.jpg",
+      "link": "/song/vybz-kartel-they-surrender.html",
+      "show": true
+    },
+    {
+      "position": 8,
       "title": "PUSH 2 START",
       "artist": "Tyla",
       "cover": "https://i.ytimg.com/vi/uLK2r3sG4lE/mqdefault.jpg",
@@ -59,7 +67,7 @@
       "show": true
     },
     {
-      "position": 8,
+      "position": 9,
       "title": "Not Like Us",
       "artist": "Kendrick Lamar",
       "cover": "https://i.ytimg.com/vi/H58vbez_m4E/mqdefault.jpg",
@@ -67,19 +75,11 @@
       "show": true
     },
     {
-      "position": 9,
+      "position": 10,
       "title": "Die With A Smile",
       "artist": "Lady Gaga & Bruno Mars",
       "cover": "https://i.ytimg.com/vi/kPa7bsKwL-c/mqdefault.jpg",
       "link": "/song/lady-gaga-bruno-mars-die-with-a-smile.html",
-      "show": true
-    },
-    {
-      "position": 10,
-      "title": "Oceans (Where Feet May Fail)",
-      "artist": "Hillsong UNITED",
-      "cover": "https://i.ytimg.com/vi/PfpEefKiG2I/mqdefault.jpg",
-      "link": "/song/hillsong-united-oceans-where-feet-may-fail.html",
       "show": true
     }
   ]
