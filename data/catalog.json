@@ -2,6 +2,21 @@
  "_note": "Hand-picked catalogue. YouTube entries use the rights holder's official video. Artist uploads and curator picks from admin.html are merged in from Firestore by scripts/build_catalog.py. Curated entries use only the artist's or label's own official YouTube/VEVO upload (checked with YouTube oEmbed); no audio is hosted for them. Bios live in data/artist-info.json.",
  "songs": [
   {
+   "artist": "Olificec Test",
+   "title": "Olificec Test Tone",
+   "genre": "Afrobeats",
+   "region": "Naija",
+   "kind": "audio",
+   "src": "/music/olificec-test-olificec-test-tone.mp3",
+   "cover": "/images/temi-mills-400.jpg",
+   "desc": "Olificec Test - \"Olificec Test Tone\". Stream it free or download the MP3 from Olificec Music Entertainment.",
+   "download": "/music/olificec-test-olificec-test-tone.mp3",
+   "origin": "olificec",
+   "featured": true,
+   "promote": true,
+   "links": {}
+  },
+  {
    "artist": "Temi Mills",
    "title": "Adunni",
    "genre": "Afrobeats",
