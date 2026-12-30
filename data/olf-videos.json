@@ -1,0 +1,7 @@
+{
+ "_note": "Videos hosted by Olificec itself. Only videos the artist uploaded or owns. Never copy other artists' videos from other sites. Files live in /media/videos (keep each under 20 MB).",
+ "videos": [
+  {"slug": "temi-mills-alert-don-land-monica", "artist": "Temi Mills", "title": "Alert Don Land (#Monica50MChallenge entry)", "file": "/media/videos/temi-mills-alert-don-land-monica.mp4", "poster": "/images/videos/temi-mills-alert-don-land-monica.jpg", "duration": 59, "width": 480, "height": 854, "date": "2026-12-05", "genre": "Afrobeats", "desc": "Temi Mills sings Alert Don Land, his entry for the Monica 50M Challenge, filmed on his phone. Hosted by Olificec Music Entertainment."},
+  {"slug": "temi-mills-adunni-tiktok", "artist": "Temi Mills", "title": "Adunni (30-second clip)", "file": "/media/videos/temi-mills-adunni-tiktok.mp4", "poster": "/images/videos/temi-mills-adunni-tiktok.jpg", "duration": 30, "width": 480, "height": 854, "date": "2026-12-04", "genre": "Afrobeats", "song": "temi-mills-adunni", "desc": "A 30-second clip of Adunni, Temi Mills' love song from Ikorodu, Lagos. Hosted by Olificec Music Entertainment."}
+ ]
+}

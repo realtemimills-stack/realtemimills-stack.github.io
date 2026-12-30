@@ -8,7 +8,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["data/catalog.json", "data/ad-prices.json", "scripts/build_catalog.py"]
+    paths: ["data/catalog.json", "data/artist-info.json", "data/olf-videos.json", "data/ad-prices.json", "scripts/build_catalog.py", "media/videos/**"]
 
 permissions:
   contents: write
@@ -30,11 +30,14 @@ jobs:
         run: pip install --quiet pillow mutagen
       - name: Build catalogue
         run: python scripts/build_catalog.py
+      - name: Tell search engines (IndexNow, free)
+        continue-on-error: true
+        run: python scripts/ping_search.py
       - name: Commit only if something changed
         run: |
           git config user.name "Olificec Auto-Pilot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A song artists.html upload.html advertise.html dmca.html play.html index.html sitemap.xml data images music
+          git add -A song artist video artists.html videos.html upload.html upload-video.html advertise.html dmca.html play.html index.html sitemap.xml data images music
           if git diff --cached --quiet; then
             echo "Nothing changed."
           else

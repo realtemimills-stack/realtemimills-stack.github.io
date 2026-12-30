@@ -6,7 +6,7 @@
   function apply() {
     var t = (q.value || "").toLowerCase().trim(), gv = g.value, n = 0, cs = cards();
     for (var i = 0; i < cs.length; i++) {
-      var c = cs[i], ok = (!t || c.getAttribute("data-q").indexOf(t) > -1) && (!gv || c.getAttribute("data-g") === gv) && (!region || c.getAttribute("data-r") === region);
+      var c = cs[i], ok = (!t || c.getAttribute("data-q").indexOf(t) > -1) && (!gv || c.getAttribute("data-g") === gv) && (!region || ("|" + c.getAttribute("data-r") + "|").indexOf("|" + region + "|") > -1);
       c.hidden = !ok; if (ok) n++;
     }
     var filtering = !!(t || gv || region);
