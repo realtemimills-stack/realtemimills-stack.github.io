@@ -23,7 +23,7 @@ PROJECT = "olificec-community"
 API_KEY = "AIzaSyBbOa0azEWkfviJc8RvGFq9V3EVLh-g1Qo"  # public web key, same as community.js; Firestore rules protect the data
 FS = f"https://firestore.googleapis.com/v1/projects/{PROJECT}/databases/(default)/documents"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; OlificecBot/1.0; +https://olificec.dpdns.org)", "Referer": SITE + "/"}
-V = "7"
+V = "8"
 TODAY = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 GENRES = ["Afrobeats", "Afropop", "Amapiano", "Street-hop", "Hip-Hop", "R&B", "Pop", "Gospel", "Highlife", "Fuji", "Alté", "Dancehall", "Drill", "Other"]
 P = lambda *a: os.path.join(ROOT, *a)
@@ -610,9 +610,11 @@ def advertise_page():
     try: pr = json.load(open(P("data", "ad-prices.json"), encoding="utf-8"))
     except Exception: pr = {}
     places = pr.get("placements") or []
-    price, days, dlabel = int(pr.get("price") or 13000), int(pr.get("days") or 60), pr.get("duration_label") or "2 months"
+    price, days, dlabel = int(pr.get("price") or 12500), int(pr.get("days") or 30), pr.get("duration_label") or "1 month"
+    usd, maxm = pr.get("usd_price") or 8, int(pr.get("max_months") or 12)
     naira = lambda n: "₦{:,}".format(n)
-    OFFER = f"{naira(price)} — your ad runs for {dlabel}"
+    OFFER = f"${usd} per month (about {naira(price)}) — buy more months to run longer"
+    MONTHS = "".join(f'<option value="{m}">{m} month{"s" if m > 1 else ""} · {naira(price * m)}</option>' for m in range(1, maxm + 1))
     NOTICE = f'<p class="free">Promoting your music is free. Ad posts are paid: {OFFER}.</p>'
     main = f"""<section class="card pad"><h1>Advertise with Olificec</h1>
 <p class="mut" style="margin:0 0 6px">Reach young Afrobeats and Naija music fans with your brand, data or airtime offer, app, product, show or event, across olificec.dpdns.org, song pages and Temi Mills' pages.</p>
@@ -633,7 +635,8 @@ def advertise_page():
 <div class="prev" id="aPrev" hidden><img id="aPrevImg" alt="Ad preview" width="96" height="96"></div>
 <label for="aLink">Where the ad should go (https link)</label><input id="aLink" type="url" required maxlength="500" placeholder="https://">
 <label for="aPlace">Placement</label><select id="aPlace" required>{"".join(f'<option value="{esc(x["id"])}">{esc(x["label"])}</option>' for x in places)}</select>
-<p class="tok" id="aCost" aria-live="polite" data-price="{price}" data-days="{days}"><b>Price:</b> <span>{OFFER}</span><br><small class="mut">Your ad starts when payment is confirmed and ends by itself {days} days later.</small></p>
+<label for="aMonths">How many months</label><select id="aMonths">{MONTHS}</select>
+<p class="tok" id="aCost" aria-live="polite" data-price="{price}" data-days="{days}" data-usd="{usd}"><b>Price:</b> <span>{OFFER}</span><br><small class="mut" id="aRun">Your ad starts when payment is confirmed and ends by itself when its paid months are over.</small></p>
 <label for="aContact">Your email or WhatsApp (private)</label><input id="aContact" required maxlength="120">
 <input class="hp" id="aWeb" tabindex="-1" autocomplete="off" aria-hidden="true">
 <label class="ck"><input type="checkbox" id="aOk" required> My ad is honest and legal, and I agree it is labelled "Sponsored".</label>
