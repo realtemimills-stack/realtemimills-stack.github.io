@@ -55,7 +55,15 @@
   "news": {
     "show": true,
     "heading": "Olificec News",
-    "items": []
+    "items": [
+      {
+        "title": "Street-Hop Heavyweights: Seyi Vibez, Zinoleesky & Bhadboi OML Dominate the Vibe",
+        "date": "2026-12-30",
+        "image": "",
+        "text": "Dive into the street-hop sounds driving Lagos right now. From Seyi Vibez's soul-stirring melodies to Zinoleesky's smooth flows and Bhadboi OML's undeniable energy, these artists are defining the modern Naija soundscape. Stream their official hits right here on Olificec.",
+        "link": ""
+      }
+    ]
   },
   "sidebar": {
     "community": {
