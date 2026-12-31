@@ -2,11 +2,92 @@
  "items": [
   {
    "s": "Billboard",
-   "t": "Shihad Saluted With New Zealand’s Order of Merit",
-   "u": "https://www.billboard.com/music/awards/shihad-saluted-new-zealand-order-of-merit-1236415402/",
+   "t": "Zara Larsson Addresses Street Fight Rumors After Video Goes Viral: ‘I Can’t Help Myself’",
+   "u": "https://www.billboard.com/music/music-news/zara-larsson-debunks-viral-street-fight-video-not-me-1236415481/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/11/zara-larsson-sesame-street-cr-richard-termine-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "The star also shouted out her boyfriend, Lamin, for keeping her grounded.",
+   "ts": 1798740413,
+   "d": "Thu Dec 31 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Lana Del Rey Announces Two Albums, ‘Stove’ and ‘You’ve Got a Friend,’ Both Due This Spring",
+   "u": "https://variety.com/2026/music/news/lana-del-rey-announces-two-albums-stove-youve-got-a-friend-1236985328/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/lana-del-rey.jpg",
+   "x": "Lana Del Rey kept her promise that she’d reveal something on New Year’s Eve as she announced two albums, “Stove” and “You’ve Got a…",
+   "ts": 1798740673,
+   "d": "Thu Dec 31 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Underscores Enters the End Zone in ‘Innuendo (I Get U)’ Video",
+   "u": "https://www.rollingstone.com/music/music-news/underscores-innuendo-i-get-u-music-video-1235685489/",
    "i": "",
-   "x": "“To be recognized by our own country, and to receive it together, means more than we can easily put into words,\" reads a statement from…",
-   "ts": 1798693271,
+   "x": "\"Innuendo (I Get U)\" appears on Underscores' third album, U , released in March and named among Rolling Stone 's 100 Best Albums of 2026",
+   "ts": 1798741379,
+   "d": "Thu Dec 31 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Billboard’s Music Industry Events Calendar",
+   "u": "https://www.billboard.com/pro/music-industry-events-calendar-festivals-awards-conferences/",
+   "i": "https://www.billboard.com/wp-content/uploads/2021/09/London-Skyline-2020-billboard-1548-1631033399.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "A complete rundown of the most important events across the music business.",
+   "ts": 1798739160,
+   "d": "Thu Dec 31 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Adéla Drops New Song and Video, ‘Nasty Dirty Gross,’ to Close Out Blockbuster 2026",
+   "u": "https://variety.com/2026/music/news/adela-drops-new-song-video-nasty-dirty-gross-1236987057/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/Adela-NDG-Final-Cover-e1798738741423.jpg",
+   "x": "Fast-rising pop star Adéla is closing out her breakthrough year with a new song and video, “Nasty Dirty Gross,” released on the morning…",
+   "ts": 1798738778,
+   "d": "Thu Dec 31 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "GloRilla Indicted on Felony Drug Charge After Cops Called to Catch Burglars Focused on Marijuana",
+   "u": "https://www.rollingstone.com/music/music-news/glorilla-indicted-felony-drug-charge-burglary-marijuana-1235685812/",
+   "i": "",
+   "x": "The rapper's family members called police to report a home invasion, and police said they subsequently found nearly three pounds of…",
+   "ts": 1798739340,
+   "d": "Thu Dec 31 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "7 Things to Know About ‘The End of the World,’ the 1962 Heartbreak Classic That Sienna Spiro Brought Back to the Hot 100",
+   "u": "https://www.billboard.com/lists/the-end-of-the-world-skeeter-davis-1962-song/",
+   "i": "",
+   "x": "The song has been covered by everyone from the Carpenters to Patti Smith.",
+   "ts": 1798738687,
+   "d": "Thu Dec 31 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Remembering Celebrities Who Died in 2026",
+   "u": "https://variety.com/2026/film/news/celebrity-deaths-2026-clint-eastwood-dolly-parton-1236985394/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/Celebrity-Deaths-2027.jpg",
+   "x": "If it seems like this year has been rougher than usual for the deaths of entertainment icons, a case could certainly be made that it’s…",
+   "ts": 1798731000,
+   "d": "Thu Dec 31 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Atlanta Rapper Lil Tony Arrested on Felony Murder Charges",
+   "u": "https://www.rollingstone.com/music/music-news/atlanta-rapper-lil-tony-arrested-felony-murder-charges-1235685804/",
+   "i": "",
+   "x": "The 22-year-old rapper born Tekai Key also faces aggravated assault and possession of a firearm during the commission of a felony in…",
+   "ts": 1798737797,
+   "d": "Thu Dec 31 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "John Legend Mourns Father’s Death in Heartbreaking Tribute: ‘I Can’t Remember Crying So Much’",
+   "u": "https://www.billboard.com/music/music-news/john-legend-father-dies-death-tribute-1236415472/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/06/P105OUXA-e1781189911146.jpg?crop=0px%2C53px%2C1800px%2C1116px&#038;resize=237%2C147",
+   "x": "The news comes months after Chrissy Teigen’s father died in June.",
+   "ts": 1798735715,
    "d": "Thu Dec 31 2026"
   },
   {
@@ -20,20 +101,20 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Adéla Pens Candid 2026 Recap on the Good, the Bad, and the Fame",
-   "u": "https://www.rollingstone.com/music/music-news/adela-2026-recap-prima-1235685605/",
+   "t": "Adéla Pays Homage to Beyoncé With ‘Nasty Dirty Gross’ Video",
+   "u": "https://www.rollingstone.com/music/music-news/adela-beyonce-nasty-dirty-gross-video-1235684617/",
    "i": "",
-   "x": "The artist reflected on the massive success of Prima , sticking to her guts, and the price of pop stardom",
-   "ts": 1798679961,
+   "x": "\"Thank you for a crazy fucking year,\" the breakout pop star tells her fans",
+   "ts": 1798736507,
    "d": "Thu Dec 31 2026"
   },
   {
    "s": "Billboard",
-   "t": "Miley Cyrus Reveals Secret to Sculpted Arms After Grammys Performance Had Everyone Talking: Shop Equipment Here",
-   "u": "https://www.billboard.com/culture/product-recommendations/miley-cyrus-workout-secret-shop-fitness-equipment-online-1236415330/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/Shop-Miley-Cyrus-Favorite-Workout-ViPR-PRO-4KG-Online.jpg?w=942&#038;h=623&#038;crop=1",
-   "x": "As many of us map out our fitness goals for the new year, Miley Cyrus is letting us in on one of her go-to workouts.",
-   "ts": 1798687254,
+   "t": "9 Songs Released in 2026 That Should Be Your Mantra for the New Year",
+   "u": "https://www.billboard.com/lists/new-year-songs-top-picks-2027-mantra/",
+   "i": "",
+   "x": "These pop stars defined the type of energy we should all carry into 2027.",
+   "ts": 1798732570,
    "d": "Thu Dec 31 2026"
   },
   {
@@ -47,20 +128,20 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Tinashe Unveils Mini Documentary on the Making of ‘Popstar’: ‘I Like to Prove People Wrong’",
-   "u": "https://www.rollingstone.com/music/music-news/tinashe-popstar-documentary-1235685587/",
+   "t": "Sting on the Harmonies That Inspire Him: The Beach Boys and the Beatles ‘Were My Professors’",
+   "u": "https://www.rollingstone.com/music/music-news/sting-my-life-10-songs-video-interview-1235685341/",
    "i": "",
-   "x": "The singer takes fans behind the scenes of her eighth studio album",
-   "ts": 1798672855,
-   "d": "Wed Dec 30 2026"
+   "x": "The Police bassist spotlights classic tracks by the Beach Boys, Bob Marley, and Charles Mingus, as well as favorites from his own catalogs",
+   "ts": 1798726644,
+   "d": "Thu Dec 31 2026"
   },
   {
    "s": "Billboard",
-   "t": "Atlanta Rapper Lil Tony Arrested on Murder Charge in Connection With Fatal 2025 Shooting",
-   "u": "https://www.billboard.com/music/music-news/rapper-lil-tony-arrested-murder-charge-fatal-shooting-1236415380/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/2308165933-e1798567183418.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "The rapper faces three felony charges following his Tuesday (Dec. 29) arrest.",
-   "ts": 1798680327,
+   "t": "What Are Our Pop Star New Year’s Resolutions for 2027? (Greatest Pop Stars Podcast)",
+   "u": "https://www.billboard.com/music/pop/greatest-pop-stars-podcast-new-years-resolutions-2027-1236415420/",
+   "i": "",
+   "x": "On this final 'Greatest Pop Stars' podcast episode of 2026. we have some thoughts about ways our favorite stars — and us ourselves — can…",
+   "ts": 1798732560,
    "d": "Thu Dec 31 2026"
   },
   {
@@ -74,11 +155,92 @@
   },
   {
    "s": "Rolling Stone",
+   "t": "Adéla Pens Candid 2026 Recap on the Good, the Bad, and the Fame",
+   "u": "https://www.rollingstone.com/music/music-news/adela-2026-recap-prima-1235685605/",
+   "i": "",
+   "x": "The artist reflected on the massive success of Prima , sticking to her guts, and the price of pop stardom",
+   "ts": 1798679961,
+   "d": "Thu Dec 31 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Shihad Saluted With New Zealand’s Order of Merit",
+   "u": "https://www.billboard.com/music/awards/shihad-saluted-new-zealand-order-of-merit-1236415402/",
+   "i": "",
+   "x": "“To be recognized by our own country, and to receive it together, means more than we can easily put into words,\" reads a statement from…",
+   "ts": 1798693271,
+   "d": "Thu Dec 31 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Magnolia Pictures Acquires U.S. Rights to ‘Patti Smith: Year Of Horses’ Concert Documentary — Film News in Brief",
+   "u": "https://variety.com/2026/film/news/film-news-in-brief-dec-31-2026-1236986329/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/Patti-Smith-Year-of-Horses.jpg",
+   "x": "Magnolia Pictures has acquired the rights to “Patti Smith: Year Of Horses,” the concert documentary chronicling the live tour and…",
+   "ts": 1798666436,
+   "d": "Wed Dec 30 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Tinashe Unveils Mini Documentary on the Making of ‘Popstar’: ‘I Like to Prove People Wrong’",
+   "u": "https://www.rollingstone.com/music/music-news/tinashe-popstar-documentary-1235685587/",
+   "i": "",
+   "x": "The singer takes fans behind the scenes of her eighth studio album",
+   "ts": 1798672855,
+   "d": "Wed Dec 30 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Miley Cyrus Reveals Secret to Sculpted Arms After Grammys Performance Had Everyone Talking: Shop Equipment Here",
+   "u": "https://www.billboard.com/culture/product-recommendations/miley-cyrus-workout-secret-shop-fitness-equipment-online-1236415330/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/Shop-Miley-Cyrus-Favorite-Workout-ViPR-PRO-4KG-Online.jpg?w=942&#038;h=623&#038;crop=1",
+   "x": "As many of us map out our fitness goals for the new year, Miley Cyrus is letting us in on one of her go-to workouts.",
+   "ts": 1798687254,
+   "d": "Thu Dec 31 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "Future Accused of Sexual Assault and Battery in Domestic Violence Lawsuit",
+   "u": "https://variety.com/2026/music/news/future-accused-sexual-assault-battery-violence-lawsuit-1236986480/",
+   "i": "https://variety.com/wp-content/uploads/2024/09/GettyImages-1426380394-e1726084692154.jpg",
+   "x": "Rapper Future has been sued by an ex-girlfriend accusing him of sexual assault, battery and domestic violence across a relationship that…",
+   "ts": 1798664483,
+   "d": "Wed Dec 30 2026"
+  },
+  {
+   "s": "Rolling Stone",
    "t": "Aaron Carter’s Son to Seek $20 Million From Xanax-Prescribing Dentist as Trial Pushed to April",
    "u": "https://www.rollingstone.com/music/music-news/aaron-carter-son-xanax-prescribing-dentist-trial-delayed-1235685391/",
    "i": "",
    "x": "The 5-year-old boy's lawyer tells Rolling Stone he expects the evidence will show the boy would have received $20 million from his…",
    "ts": 1798665783,
+   "d": "Wed Dec 30 2026"
+  },
+  {
+   "s": "Billboard",
+   "t": "Atlanta Rapper Lil Tony Arrested on Murder Charge in Connection With Fatal 2025 Shooting",
+   "u": "https://www.billboard.com/music/music-news/rapper-lil-tony-arrested-murder-charge-fatal-shooting-1236415380/",
+   "i": "https://www.billboard.com/wp-content/uploads/2026/12/2308165933-e1798567183418.jpg?w=237&#038;h=147&#038;crop=1",
+   "x": "The rapper faces three felony charges following his Tuesday (Dec. 29) arrest.",
+   "ts": 1798680327,
+   "d": "Thu Dec 31 2026"
+  },
+  {
+   "s": "Variety",
+   "t": "‘Bloodhounds’ Star Rain Under Pressure to Scrap Myanmar New Year’s Eve Concert Over Organizer’s Alleged Military Ties",
+   "u": "https://variety.com/2026/music/news/bloodhounds-star-rain-under-pressure-scrap-myanmar-concert-1236986016/",
+   "i": "https://variety.com/wp-content/uploads/2026/12/Rain.jpg",
+   "x": "K-pop star Rain is facing pressure from a United Nations human rights expert and Myanmar pro-democracy campaigners to pull out of a New…",
+   "ts": 1798644812,
+   "d": "Wed Dec 30 2026"
+  },
+  {
+   "s": "Rolling Stone",
+   "t": "Neil Young Plotting Return to Road With Canadian Tour",
+   "u": "https://www.rollingstone.com/music/music-news/neil-young-planning-2027-canada-tour-1235685430/",
+   "i": "",
+   "x": "After canceling all 2026 tour plans, the rocker and the Chrome Hearts might embark on Canada jaunt next summer or 2028, Young says",
+   "ts": 1798661365,
    "d": "Wed Dec 30 2026"
   },
   {
@@ -92,87 +254,6 @@
   },
   {
    "s": "Variety",
-   "t": "Magnolia Pictures Acquires U.S. Rights to ‘Patti Smith: Year Of Horses’ Concert Documentary — Film News in Brief",
-   "u": "https://variety.com/2026/film/news/film-news-in-brief-dec-31-2026-1236986329/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/Patti-Smith-Year-of-Horses.jpg",
-   "x": "Magnolia Pictures has acquired the rights to “Patti Smith: Year Of Horses,” the concert documentary chronicling the live tour and…",
-   "ts": 1798666436,
-   "d": "Wed Dec 30 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Neil Young Plotting Return to Road With Canadian Tour",
-   "u": "https://www.rollingstone.com/music/music-news/neil-young-planning-2027-canada-tour-1235685430/",
-   "i": "",
-   "x": "After canceling all 2026 tour plans, rocker and the Chrome Hearts might embark on Canada jaunt next summer or 2028, Young says",
-   "ts": 1798661365,
-   "d": "Wed Dec 30 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Everything’s Coming Up ‘Roses’ for ‘American Boy’ Singer Estelle: ‘My Default Setting Is Always Look For the Joy’",
-   "u": "https://www.billboard.com/music/rb-hip-hop/estelle-american-boy-new-book-rose-parade-interview-1236415121/",
-   "i": "",
-   "x": "Ahead of headlining the annual Rose Parade’s Grand Finale, the singer discusses the sixth anniversary of her Apple Music show and…",
-   "ts": 1798667365,
-   "d": "Wed Dec 30 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Future Accused of Sexual Assault and Battery in Domestic Violence Lawsuit",
-   "u": "https://variety.com/2026/music/news/future-accused-sexual-assault-battery-violence-lawsuit-1236986480/",
-   "i": "https://variety.com/wp-content/uploads/2024/09/GettyImages-1426380394-e1726084692154.jpg",
-   "x": "Rapper Future has been sued by an ex-girlfriend accusing him of sexual assault, battery and domestic violence across a relationship that…",
-   "ts": 1798664483,
-   "d": "Wed Dec 30 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Patti Smith ‘Year of Horses’ Concert Documentary Sets Theatrical Release Date",
-   "u": "https://www.rollingstone.com/music/music-news/patti-smith-year-of-the-horses-documentary-theater-release-1235685173/",
-   "i": "",
-   "x": "Magnolia Pictures will release the Steven Sebring-directed film in theaters on Feb. 12",
-   "ts": 1798649175,
-   "d": "Wed Dec 30 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "The Biggest Music Business Stories of 2026 & A Look Ahead to 2027 (Year-End Roundup)",
-   "u": "https://www.billboard.com/pro/biggest-music-business-stories-2026-labels-ai-streaming/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/Question-mark-with-headphones-1800.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "Check out this roundup of our year-end roundups — and a rundown of the big unresolved topics that will spill into next year.",
-   "ts": 1798665627,
-   "d": "Wed Dec 30 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "‘Bloodhounds’ Star Rain Under Pressure to Scrap Myanmar New Year’s Eve Concert Over Organizer’s Alleged Military Ties",
-   "u": "https://variety.com/2026/music/news/bloodhounds-star-rain-under-pressure-scrap-myanmar-concert-1236986016/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/Rain.jpg",
-   "x": "K-pop star Rain is facing pressure from a United Nations human rights expert and Myanmar pro-democracy campaigners to pull out of a New…",
-   "ts": 1798644812,
-   "d": "Wed Dec 30 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Zach Bryan Expecting First Child With Wife: ‘I Haven’t Stopped Smiling in Months’",
-   "u": "https://www.rollingstone.com/music/music-news/zach-bryan-expecting-first-child-1235685043/",
-   "i": "",
-   "x": "The musician married his now-wife, Samantha Leonard, during a private ceremony in San Sebastian, Spain, last December",
-   "ts": 1798643615,
-   "d": "Wed Dec 30 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "ADÉLA Slams ‘Inappropriate’ Fan Behavior Toward Her Family, Including ‘Strangers Showing Up at Our House’",
-   "u": "https://www.billboard.com/music/music-news/adela-invasive-fan-behavior-family-1236415091/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/adela-billboard-2026-bb-14-luisa-opalesky-1200.jpg?crop=0px%2C272px%2C1200px%2C745px&#038;resize=237%2C147",
-   "x": "The rising star also described the ways she's felt \"dehumanized\" by pop stardom in a new essay.",
-   "ts": 1798660867,
-   "d": "Wed Dec 30 2026"
-  },
-  {
-   "s": "Variety",
    "t": "Journey’s Neal Schon and Jonathan Cain Say They’ve Reconciled, With the Help of Their Wives, the Lord and ChatGPT",
    "u": "https://variety.com/2026/music/news/journey-neal-schon-jonathan-cain-reconcile-1236985664/",
    "i": "https://variety.com/wp-content/uploads/2026/12/GettyImages-2307222759-e1798577554974.jpg",
@@ -182,94 +263,13 @@
   },
   {
    "s": "Rolling Stone",
-   "t": "Journey’s Neal Schon and Jonathan Cain End Bitter Feud Thanks to Their Wives",
-   "u": "https://www.rollingstone.com/music/music-news/journey-neal-schon-jonathan-end-feud-1235685022/",
+   "t": "Patti Smith ‘Year of Horses’ Concert Documentary Sets Theatrical Release Date",
+   "u": "https://www.rollingstone.com/music/music-news/patti-smith-year-of-the-horses-documentary-theater-release-1235685173/",
    "i": "",
-   "x": "“They got us together to talk, and they say, ‘Look at all these fans. Are you guys gonna end up going out hating each other?’” said Cain",
-   "ts": 1798604430,
+   "x": "Magnolia Pictures will release the Steven Sebring-directed film in theaters on Feb. 12",
+   "ts": 1798649175,
    "d": "Wed Dec 30 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Future Sued by Ex-Girlfriend for Rape and Domestic Abuse: Read the Full Lawsuit",
-   "u": "https://www.billboard.com/pro/future-sued-rape-domestic-abuse-read-full-lawsuit/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/06/2268079269-e1780506028550.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "Brittni Mealy claims the rapper abused her for years. Billboard has now obtained a public copy of the legal filing.",
-   "ts": 1798660834,
-   "d": "Wed Dec 30 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Mazzy Star Founding Member Suki Ewers Dies at 66",
-   "u": "https://variety.com/2026/music/obituaries-people-news/suki-ewers-dead-mazzy-star-1236985554/",
-   "i": "https://variety.com/wp-content/uploads/2026/12/GettyImages-142884211-e1798567638530.jpg",
-   "x": "Suki Ewers, one of the founding members of Mazzy Star, the “dream-pop” group best known for the song “Fade Into You,” died Sunday at 66.…",
-   "ts": 1798570936,
-   "d": "Tue Dec 29 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "PJ Harvey Closes Out the Year With Two-Hour Playlist Featuring Kim Gordon, Fontaines D.C.",
-   "u": "https://www.rollingstone.com/music/music-news/pj-harvey-2026-playlist-1235684807/",
-   "i": "",
-   "x": "Singer-songwriter picked 35 songs she said inspired her as she worked on her new book and album this year",
-   "ts": 1798577324,
-   "d": "Tue Dec 29 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Songs With the Most Weeks Atop All of Billboard’s Airplay Charts Combined: Alex Warren’s ‘Ordinary’ & More",
-   "u": "https://www.billboard.com/lists/miley-cyrus-songs-most-weeks-number-one-airplay-charts/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/11/Mariah-Carey-2026-credit-Dennis-Leupold-billboard-1800.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "Warren’s smash took the baton from Miley Cyrus’ “Flowers.”",
-   "ts": 1798654104,
-   "d": "Wed Dec 30 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Diddy’s Prison Release Date Moves Up to First Week of 2028",
-   "u": "https://variety.com/2026/music/news/diddy-prison-release-date-moves-to-first-week-2028-1236985536/",
-   "i": "https://variety.com/wp-content/uploads/2025/06/GettyImages-1183500242-e1750799285124.jpg",
-   "x": "Sean “Diddy” Combs may be getting out of prison a bit earlier than expected as his release date has been moved up to the first week of…",
-   "ts": 1798566394,
-   "d": "Tue Dec 29 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Mazzy Star’s Suki Ewers Dead at 66",
-   "u": "https://www.rollingstone.com/music/music-news/mazzy-star-suki-ewers-dead-obituary-1235684727/",
-   "i": "",
-   "x": "Multi-instrumentalist was previously a member of Opal, which became the “Fade Into You” band",
-   "ts": 1798575239,
-   "d": "Tue Dec 29 2026"
-  },
-  {
-   "s": "Billboard",
-   "t": "Travis Kelce Reveals the ‘Sweet’ Gifts He & Taylor Swift Got From Family on Their First Christmas As a Married Couple",
-   "u": "https://www.billboard.com/music/music-news/travis-kelce-taylor-swift-gifts-first-christmas-married-1236414990/",
-   "i": "https://www.billboard.com/wp-content/uploads/2026/12/2311123551-e1797952661811.jpg?w=237&#038;h=147&#038;crop=1",
-   "x": "\"Papa Swift got me a good one,\" the tight end shared.",
-   "ts": 1798653951,
-   "d": "Wed Dec 30 2026"
-  },
-  {
-   "s": "Variety",
-   "t": "Mariah Carey’s ‘All I Want for Christmas’ Leads a Record 49 Holiday Songs in the Billboard Hot 100’s Top 50",
-   "u": "https://variety.com/2026/music/news/mariah-carey-record-billboard-hot-100-holiday-songs-1236985211/",
-   "i": "https://variety.com/wp-content/uploads/2020/11/AP_877479951133-e1798483623703.jpg",
-   "x": "If holiday songs seemed more inescapable than ever last week, it’s not your imagination: A record 49 of the Top 50 songs in the…",
-   "ts": 1798483812,
-   "d": "Mon Dec 28 2026"
-  },
-  {
-   "s": "Rolling Stone",
-   "t": "Jay-Z Demands Tony Buzbee’s Cellphone, Seeks Polygraph Results for Accuser Who Recanted",
-   "u": "https://www.rollingstone.com/music/music-news/jay-z-tony-buzbee-cellphone-polygraph-accuser-recanted-1235684663/",
-   "i": "",
-   "x": "The music mogul, who is suing Buzbee for malicious prosecution, says discovery has confirmed his rape accuser took a lie detector test…",
-   "ts": 1798571506,
-   "d": "Tue Dec 29 2026"
   }
  ],
- "generated_at": "2026-12-31T12:58:46Z"
+ "generated_at": "2026-12-31T18:51:45Z"
 }
