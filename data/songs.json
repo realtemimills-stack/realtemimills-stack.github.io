@@ -159,7 +159,7 @@
 "src": "JRF_sdTXpGw",
 "title": "Active",
 "trend": 6,
-"updated": "2026-12-30",
+"updated": "2026-12-31",
 "year": null
 },
 {
@@ -4457,7 +4457,7 @@
 "src": "bbVZo4Yw7pI",
 "title": "Lonely At The Top",
 "trend": 165,
-"updated": "2026-12-30",
+"updated": "2026-12-31",
 "year": 2023
 },
 {
@@ -4565,7 +4565,7 @@
 "src": "qrIP_igi76U",
 "title": "Terminator",
 "trend": 169,
-"updated": "2026-12-30",
+"updated": "2026-12-31",
 "year": 2022
 },
 {
@@ -7213,7 +7213,34 @@
 "trend": 267,
 "updated": "2026-12-30",
 "year": 2026
+},
+{
+"added": "2026-12-31",
+"artist": "Asake",
+"channel": "AsakeVEVO",
+"cover": "https://i.ytimg.com/vi/-vjrBqk-dNo/hqdefault.jpg",
+"desc": "The official video for Wa by Asake (2026), a Afrobeats favourite from Naija, played from the official YouTube channel AsakeVEVO.",
+"download": "",
+"featured": false,
+"fs_id": null,
+"genre": "Afrobeats",
+"kind": "youtube",
+"links": {
+"YouTube": "https://www.youtube.com/watch?v=-vjrBqk-dNo"
+},
+"oe": null,
+"og": "/images/og/asake-wa.jpg",
+"origin": "curated",
+"plays": 0,
+"promote": false,
+"region": "Naija",
+"slug": "asake-wa",
+"src": "-vjrBqk-dNo",
+"title": "Wa",
+"trend": 268,
+"updated": "2026-12-31",
+"year": 2026
 }
 ],
-"updated": "2026-12-30"
+"updated": "2026-12-31"
 }

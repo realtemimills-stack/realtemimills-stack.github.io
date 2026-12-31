@@ -5702,6 +5702,29 @@
    "rank": 344,
    "auto": true,
    "found": "2026-12-30"
+  },
+  {
+   "artist": "Asake",
+   "title": "Wa",
+   "genre": "Afrobeats",
+   "region": "Naija",
+   "year": 2026,
+   "kind": "youtube",
+   "src": "-vjrBqk-dNo",
+   "channel": "AsakeVEVO",
+   "channel_url": "https://www.youtube.com/@asakevevo372",
+   "cover": "https://i.ytimg.com/vi/-vjrBqk-dNo/hqdefault.jpg",
+   "desc": "",
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=-vjrBqk-dNo"
+   },
+   "origin": "curated",
+   "promote": false,
+   "featured": false,
+   "download": "",
+   "rank": 345,
+   "auto": true,
+   "found": "2026-12-31"
   }
  ]
 }
