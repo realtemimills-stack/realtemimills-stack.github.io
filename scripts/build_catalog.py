@@ -350,8 +350,23 @@ def load_all():
 
 
 # ---------------- page chrome (taken from the built homepage so menus stay identical) ----------------
+DOMAINS_A = '<a href="/domains.html"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3c2.5 2.7 3.8 5.7 3.8 9s-1.3 6.3-3.8 9c-2.5-2.7-3.8-5.7-3.8-9S9.5 5.7 12 3z"/></svg></span>Free artist address</a>'
+
+def with_domains_link(h):
+    """Olificec Domains: keep one 'Free artist address' link in the side menu and footer (after 'Upload a song')."""
+    for start, end, link in (('<nav class="left menu"', "</nav>", DOMAINS_A), ('<footer class="foot">', "</footer>", '<a href="/domains.html">Free artist address</a>')):
+        i = h.find(start)
+        if i < 0: continue
+        j = h.find(end, i)
+        blk = h[i:j]
+        if "/domains.html" in blk: continue
+        k = blk.find('<a href="/upload.html">')
+        k = blk.find("</a>", k) + 4 if k >= 0 else len(blk)
+        h = h[:i] + blk[:k] + link + blk[k:] + h[j:]
+    return h
+
 def chrome():
-    h = open(P("index.html"), encoding="utf-8").read()
+    h = with_domains_link(open(P("index.html"), encoding="utf-8").read())
     cut = lambda a, b: h[h.index(a): h.index(b, h.index(a)) + len(b)]
     top = cut('<a class="skip"', "</header>")
     menu = cut('<nav class="left menu"', "</nav>")
@@ -1148,7 +1163,7 @@ def main():
         open(P(name), "w", encoding="utf-8").write(fn())
     live_ads()
     ix = open(P("index.html"), encoding="utf-8").read()
-    ix2 = re.sub(r"<!--PROMO-->.*?<!--/PROMO-->", lambda m: promo_block(songs), ix, flags=re.S)
+    ix2 = with_domains_link(re.sub(r"<!--PROMO-->.*?<!--/PROMO-->", lambda m: promo_block(songs), ix, flags=re.S))
     if ix2 != ix: open(P("index.html"), "w", encoding="utf-8").write(ix2)
     for s in songs:
         if s.get("origin") == "curated" and s["kind"] in OEMBED: s["oe"] = [open_url(s), s.get("cover", "")]

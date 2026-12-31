@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Olificec</title>
+<link rel="icon" href="/icons/olificec-192.png">
+<style>
+body{margin:0;background:#0b0b0d;color:#f3ead2;font:16px/1.5 -apple-system,Segoe UI,Roboto,Arial,sans-serif;text-align:center}
+.w{max-width:520px;margin:0 auto;padding:60px 20px}
+h1{color:#e9c46a;font-size:26px;margin:0 0 8px}
+a{color:#e9c46a}
+.b{display:inline-block;margin:6px;padding:11px 18px;border-radius:999px;background:#e9c46a;color:#141008;text-decoration:none;font-weight:700}
+.g{background:transparent;border:1px solid #e9c46a;color:#e9c46a}
+p{color:#c9bfa6}
+</style>
+</head>
+<body>
+<div class="w">
+<img src="/icons/olificec-192.png" alt="Olificec" width="64" height="64">
+<h1 id="t">Page not found</h1>
+<p id="m">This page is not on Olificec. It may have moved.</p>
+<p><a class="b" href="/">Olificec home</a><a class="b g" href="/domains.html">Free artist address</a></p>
+<noscript><p>Looking for an artist address like olificec.dpdns.org/@name? <a href="/domains.html">Search it here</a>.</p></noscript>
+</div>
+<script>
+/* Olificec Domains router: olificec.dpdns.org/@name -> the artist's page (data/domains.json). ES5 only. */
+(function () {
+  var path = location.pathname || "", m = /^\/@([A-Za-z0-9-]{1,40})\/?$/.exec(path);
+  if (!m) return;
+  var name = m[1].toLowerCase();
+  document.getElementById("t").innerHTML = "Opening " + name + ".olificec.dpdns.org&hellip;";
+  document.getElementById("m").innerHTML = "One moment.";
+  function go(u) { if (location.replace) location.replace(u); else location.href = u; }
+  function miss() { go("/domains.html?q=" + encodeURIComponent(name)); }
+  var x; try { x = new XMLHttpRequest(); } catch (e) { return miss(); }
+  x.open("GET", "/data/domains.json?t=" + Math.floor(new Date().getTime() / 300000), true);
+  x.onreadystatechange = function () {
+    if (x.readyState !== 4) return;
+    var d = null; try { d = JSON.parse(x.responseText); } catch (e) {}
+    if (!d) return miss();
+    var e = (d.domains || {})[name], r = (d.reserved_redirects || {})[name], to = e ? e.to : r;
+    if (to && (to.charAt(0) === "/" && to.charAt(1) !== "/" || to.indexOf("https://") === 0)) return go(to);
+    miss();
+  };
+  x.send(null);
+})();
+</script>
+</body>
+</html>

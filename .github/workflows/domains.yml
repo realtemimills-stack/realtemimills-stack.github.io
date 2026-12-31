@@ -1,0 +1,41 @@
+name: Olificec Domains
+
+# Rebuilds data/domains.json (free artist addresses) from artist profiles and approved claims. Free on GitHub Actions.
+on:
+  schedule:
+    - cron: "22,52 * * * *"   # every 30 minutes, between catalogue runs
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: ["scripts/sync_domains.py", "data/artists.json"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-update
+  cancel-in-progress: false
+
+jobs:
+  sync:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Build domain registry
+        run: python scripts/sync_domains.py
+      - name: Commit only if something changed
+        run: |
+          git config user.name "Olificec Auto-Pilot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/domains.json
+          if git diff --cached --quiet; then
+            echo "Nothing changed."
+          else
+            git commit -m "Domains: refresh registry"
+            git pull --rebase --autostash origin main
+            git push
+          fi

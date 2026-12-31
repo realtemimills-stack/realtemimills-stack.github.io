@@ -31,6 +31,7 @@ async function loadQueue() {
   box.innerHTML = "";
   snap.forEach(d => {
     const s = d.data(), p = window.OLF.parseLink(s.link);
+    if (s.genre === "domain-claim") return domainClaimRow(box, d, s);
     const row = document.createElement("div"); row.className = "mrow";
     row.innerHTML = `<img src="${E(s.cover)}" alt="" width="64" height="64"><div class="mtx"><b>${E(s.artist)} – ${E(s.title)}</b>
       <small>${E(s.genre)} · ${p ? window.OLF.NAMES[p.kind] : "link?"}${s.allowDownload ? " · download allowed" : ""} · rights ✓</small>
@@ -55,6 +56,35 @@ async function loadQueue() {
     };
     box.appendChild(row);
   });
+}
+
+/* ---------- Olificec Domains: free artist address claims (domains.html) ----------
+   Approve writes songs/domain-<name> with status "domain" (never shown as a song);
+   scripts/sync_domains.py adds it to data/domains.json within about 30 minutes. */
+function domainClaimRow(box, d, s) {
+  const name = String(s.title || "").split(".")[0].toLowerCase();
+  const row = document.createElement("div"); row.className = "mrow";
+  row.innerHTML = `<div class="mtx"><b>🌐 Address claim: ${E(name)}.olificec.dpdns.org</b>
+    <small>Artist: ${E(s.artist)} · Contact: ${E(s.contact)}</small><small>Opens: <a href="${E(s.link)}" target="_blank" rel="noopener">${E(s.link)}</a></small>
+    <div class="mbtn"><button class="nb p ok">✅ Approve address</button><button class="nb no">✖ Reject</button></div><small class="mres" hidden></small></div>`;
+  row.querySelector(".ok").onclick = async e => {
+    e.target.disabled = true;
+    try {
+      if (!/^[a-z0-9][a-z0-9-]{1,28}[a-z0-9]$/.test(name)) throw new Error("bad name");
+      if ((await getDoc(doc(db, "songs", "domain-" + name))).exists()) throw new Error("already approved for someone");
+      await setDoc(doc(db, "songs", "domain-" + name), { status: "domain", genre: "domain", domain: name, artist: s.artist, title: name + ".olificec.dpdns.org",
+        link: s.link, fromSubmission: d.id, approvedAt: serverTimestamp() });
+      await updateDoc(doc(db, "submissions", d.id), { status: "approved", songId: "domain-" + name });
+      const r = row.querySelector(".mres"); r.hidden = false;
+      r.innerHTML = `Approved. olificec.dpdns.org/@${E(name)} goes live within about 30 minutes. Email ${E(s.contact)} to tell them.`;
+      row.querySelector(".mbtn").remove();
+    } catch (err) { flash(row.querySelector(".mres"), "Could not approve: " + err.message, false); e.target.disabled = false; }
+  };
+  row.querySelector(".no").onclick = async () => {
+    await updateDoc(doc(db, "submissions", d.id), { status: "rejected" }); row.remove();
+    $("mqCount").textContent = Math.max(0, +$("mqCount").textContent - 1);
+  };
+  box.appendChild(row);
 }
 
 /* ---------- curator: Add a song ---------- */
@@ -98,7 +128,8 @@ async function loadSongs() {
   if (!snap.size) { box.innerHTML = "<p>No songs added from here yet. The 22 starter songs are built into the site.</p>"; return; }
   box.innerHTML = "";
   snap.forEach(d => {
-    const s = d.data(), row = document.createElement("div"); row.className = "mrow";
+    const s = d.data(); if (s.status === "domain") return;
+    const row = document.createElement("div"); row.className = "mrow";
     row.innerHTML = `${s.cover ? `<img src="${E(s.cover)}" alt="" width="48" height="48">` : ""}<div class="mtx"><b>${E(s.artist)} – ${E(s.title)}</b>
       <small>${s.origin === "artist" ? "Artist upload" : "Curated pick"} · ${E(s.status)}${s.promote ? " · Promoted" : ""}</small>
       <div class="mbtn"><a class="nb" href="/play.html?s=${d.id}" target="_blank">Open</a><button class="nb pr">${s.promote ? "★ Unpromote" : "☆ Promote"}</button>
