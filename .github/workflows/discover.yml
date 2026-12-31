@@ -1,8 +1,10 @@
 name: Olificec Catalog Auto-Pilot (new songs)
 
 # Daily: finds new official releases on the artists' own YouTube channels (public RSS),
-# checks each with YouTube oEmbed, adds them to data/catalog.json and rebuilds song + artist pages.
-# Never downloads or re-hosts audio or video. Free on GitHub Actions.
+# backfills popular official songs from seed artists (data/seed-artists.json, refreshed weekly from
+# Wikidata CC0 + emerging acts with an official YouTube artist channel), checks every video with YouTube
+# oEmbed, finds the official Audiomack / SoundCloud audio embed, fills artist profiles, then rebuilds pages.
+# Grows the catalogue by up to ~80 songs a day toward 5,000. Never downloads or re-hosts audio or video.
 on:
   schedule:
     - cron: "17 5 * * *"    # 06:17 Lagos time, every day
@@ -17,11 +19,19 @@ concurrency:
 
 env:
   PYTHONDONTWRITEBYTECODE: "1"
+  OLF_MAX_NEW: "20"        # new releases per day from channels already in the catalogue
+  OLF_BACKFILL: "60"       # popular official songs per day from seed artists
+  OLF_PER_ARTIST: "12"     # songs per artist before moving on
+  OLF_AUDIO_MAX: "200"     # official audio embeds checked per day
+  OLF_AM_FIND: "30"        # artists probed for a verified Audiomack page per day
+  OLF_EMERGING: "20"       # emerging names checked per weekly seed refresh
+  OLF_PHOTOS: "60"         # Commons photos checked per day
+  OLF_BUDGET: "1080"       # seconds of discovery before saving and building
 
 jobs:
   discover:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 30
     steps:
       - uses: actions/checkout@v5
       - uses: actions/setup-python@v6

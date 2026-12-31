@@ -14,7 +14,7 @@ from email.utils import parsedate_to_datetime
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda *a: os.path.join(ROOT, *a)
 UA = {"User-Agent": "Mozilla/5.0 (compatible; OlificecBot/1.0; +https://olificec.dpdns.org)"}
-BATCH = int(os.environ.get("OLF_NEWS_BATCH", "35"))
+BATCH = int(os.environ.get("OLF_NEWS_BATCH", "60"))  # every catalogue artist refreshed about every 6 h at 350 artists
 KEEP, MAX_AGE = 8, 45  # headlines per artist, days
 BLOG_FEEDS = [  # music blogs' public RSS: headline, date, source and link only
     ("NotJustOk", "https://notjustok.com/feed/"),

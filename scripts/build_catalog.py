@@ -182,6 +182,8 @@ def wrap(draw, text, f, width):
 def make_og(s):
     """1200x630 share image: cover (only when we own/were given it) + song + Olificec signature."""
     from PIL import Image, ImageDraw
+    if s.get("found") and s.get("kind") == "youtube" and not (s.get("promote") or s.get("featured")):
+        s["og"] = f"https://i.ytimg.com/vi/{s['src']}/hqdefault.jpg"; return
     out = P("images", "og", s["slug"] + ".jpg")
     key = hashlib.sha1(json.dumps([s["artist"], s["title"], s.get("cover_local"), "og3"]).encode()).hexdigest()[:10]
     s["og"] = f"/images/og/{s['slug']}.jpg"
@@ -475,6 +477,32 @@ def card(s, lazy=True):
             f'<span class="cv">{thumb(s, 64, lazy)}</span><span class="tx"><b>{esc(s["title"])}</b><small>{esc(s["artist"])} · {esc(s["genre"])}</small><span>{badge1(s)}</span></span>'
             f'<span class="tp" aria-hidden="true">▶ Tap to play</span></a>')
 
+def og_abs(s):
+    return s["og"] if s.get("og", "").startswith("https://") else SITE + s.get("og", "/images/og-olificec.jpg")
+
+AU_NAME = {"audiomack": "Audiomack", "soundcloud": "SoundCloud"}
+AUCSS = ('<style>.ofr-b .acv{position:relative}.fac.au{min-height:0;display:flex;align-items:center;gap:10px;padding:12px 14px;background:#d71920;text-align:left}'
+         '.fac.au .pl{position:static;margin:0;width:44px;height:44px;flex:0 0 44px;background:#fff;box-shadow:none}.fac.au .pl:after{left:17px;top:12px;border-width:10px 0 10px 15px;border-color:transparent transparent transparent #d71920}'
+         '.fac.au .fl{position:static;padding:0;background:none;font-size:15px;text-align:left}.fac.au .fl small{display:block;font-weight:600;font-size:12px;opacity:.9}'
+         '.vid2{margin-top:6px}.vid2>h2{font-size:17px;margin:14px 0 0}</style>\n')
+
+def audio_player(s, eager=True):
+    """Audio-style card like Adunni's: cover art + the official audio player (Audiomack or SoundCloud embed, loads on tap). Nothing is hosted or copied."""
+    a = s["audio"]; k = a["kind"]; name = AU_NAME.get(k, k)
+    cov = a.get("cover") or s.get("cover") or ""
+    if "i.ytimg.com" in cov: cov = cov.replace("mqdefault", "hqdefault")
+    img = (f'<img class="pcov" src="{esc(cov)}" alt="{esc(s["title"])} cover art" width="300" height="300"{"" if eager else " loading=lazy"} decoding="async">' if cov else "")
+    h = 252 if k == "audiomack" else 166
+    body = (f'<div class="acv">{img}</div><a class="fac au" href="{esc(a["url"])}" rel="noopener" role="button" data-embed="{esc(embed_url(k, a["src"]))}" data-h="{h}" data-slug="{s["slug"]}" '
+            f'aria-label="Play {esc(s["title"])} by {esc(s["artist"])} (official {name} audio)"><span class="pl" aria-hidden="true"></span>'
+            f'<span class="fl">▶ Play the song<small>{esc(s["artist"])} · official {name} audio, full track</small></span></a>')
+    who = f'Official {name} player · <a href="{esc(a["url"])}" target="_blank" rel="noopener" style="color:#65676b;font-weight:400">{esc(a.get("via", name))}</a>'
+    return (f'<figure class="ofr"><figcaption class="ofr-h"><picture><source srcset="/images/brand/olificec-signature-light-240.webp" type="image/webp">'
+            f'<img src="/images/brand/olificec-signature-light-240.png" alt="Olificec Music Entertainment" width="120" height="36"></picture>'
+            f'<span class="ofr-p"><i aria-hidden="true"></i>Audio on Olificec</span></figcaption>'
+            f'<div class="ofr-b">{body}</div>'
+            f'<div class="ofr-f"><a href="/">{HOST}</a><span>{who}</span></div></figure>')
+
 def player(s, eager=True):
     """Official player, unchanged, inside an Olificec-branded frame. Loads on tap so pages stay light on cheap phones."""
     k = s["kind"]
@@ -527,11 +555,13 @@ def song_page(s, songs):
     meta_desc = (f"{title}: play and download free ({s.get('license', '')}) on Olificec. {desc}"[:300] if s.get("origin") == "open" else None)
     meta_desc = meta_desc or f"{title}: play the official {SRC_NAME.get(s['kind'], '')} {'video' if s['kind'] == 'youtube' else 'track'} free on Olificec. {desc}"[:300]
     rec = {"@type": "MusicRecording", "@id": url + "#song", "name": s["title"], "url": url, "genre": s["genre"],
-           "byArtist": {"@type": "MusicGroup", "name": s["artist"]}, "image": (SITE + s["cover"]) if s.get("cover", "").startswith("/") else s.get("cover") or SITE + s["og"],
+           "byArtist": {"@type": "MusicGroup", "name": s["artist"]}, "image": (SITE + s["cover"]) if s.get("cover", "").startswith("/") else s.get("cover") or og_abs(s),
            "description": desc, "isFamilyFriendly": True}
     rec["byArtist"] = [{"@type": "MusicGroup", "name": a, "url": f"{SITE}/artist/{slugify(a)}.html", "@id": f"{SITE}/artist/{slugify(a)}.html#artist"} for a in artists_of(s)]
     if len(rec["byArtist"]) == 1: rec["byArtist"] = rec["byArtist"][0]
     if s.get("year"): rec["datePublished"] = str(s["year"])
+    if s.get("audio"):
+        rec["sameAs"] = s["audio"]["url"]
     if s["kind"] == "youtube":
         rec["subjectOf"] = {"@type": "VideoObject", "name": title, "embedUrl": f"https://www.youtube-nocookie.com/embed/{s['src']}", "url": open_url(s),
                             "thumbnailUrl": f"https://i.ytimg.com/vi/{s['src']}/hqdefault.jpg", "uploadDate": s.get("added", TODAY), "description": desc}
@@ -561,7 +591,7 @@ def song_page(s, songs):
         btns += f'<a class="btn g" href="{esc(open_url(s))}" target="_blank" rel="noopener">Open on {SRC_NAME[s["kind"]]}</a>'
     mine = set(artists_of(s))
     same = [x for x in songs if mine & set(artists_of(x)) and x["slug"] != s["slug"]][:4]
-    more = [x for x in TRENDING if x["slug"] != s["slug"] and x not in same][:6]
+    more = [x for x in PICKS if x["slug"] != s["slug"] and x not in same][:6]
     src_note = ("This song is hosted by Olificec Music Entertainment." if s.get("origin") == "olificec" else
                 f'Credit: {esc(s["artist"])}. Shared by the artist under <a href="{esc(s.get("license_url", ""))}" rel="license noopener" target="_blank">{esc(s.get("license", ""))}</a>; '
                 f'the original file is served unedited from <a href="{esc(s.get("source_url", ""))}" rel="noopener" target="_blank">{esc(s.get("source_name", ""))}</a>.' if s.get("origin") == "open" else
@@ -572,22 +602,23 @@ def song_page(s, songs):
 <h1>{esc(s["artist"])} – {esc(s["title"])}</h1>
 <p class="byl">By {", ".join(f'<a href="/artist/{slugify(a)}.html">{esc(a)}</a>' for a in artists_of(s))}{f' · {s["year"]}' if s.get("year") else ""}</p>
 <p class="meta">{badge(s)}<span class="bdg g">{esc(s["genre"])}</span>{f'<span class="bdg g">{esc(s.get("region"))}</span>' if s.get("region") else ""}</p>
-<p class="plc" data-plays="{s["slug"]}">{fmt_plays(s.get("plays", 0))}{f" · +{s['plays24']:,} in the last 24 h" if s.get("plays24") else ""}</p>
-{player(s)}
+<p class="plc" data-plays="{s["slug"]}">{fmt_plays(s.get("plays", 0)) if s.get("plays", 0) >= 10 or not s.get("found") else "New on Olificec"}</p>
+{(audio_player(s) + f'<div class="vid2"><h2>Watch the official video</h2>{player(s, eager=False)}</div>') if s.get("audio") else player(s)}
 <p class="desc">{esc(desc)}</p>
 <div class="acts2">{btns}</div>
 {share(s)}
 <p class="mut small">{src_note} Rights issue? <a href="/dmca.html">Copyright &amp; takedown</a>.</p>
 </article>
 {f'<section class="card pad"><h2>More from {esc(s["artist"])}</h2><div class="sl">{"".join(card(x) for x in same)}</div></section>' if same else ""}
-{(lambda fa: f'<section class="card pad"><h2>Fans of {esc(s["genre"])} also played</h2><div class="sl">{"".join(card(x) for x in fa)}</div><p class="mut small">From plays on Olificec. <a href="/charts.html">See the charts</a></p></section>' if fa else "")(fans_also(s, songs))}
+{(lambda fa: f'<section class="card pad"><h2>More {esc(s["genre"])}</h2><div class="sl">{"".join(card(x) for x in fa)}</div><p class="mut small"><a href="/charts.html">See what is trending</a></p></section>' if fa else "")(fans_also(s, songs))}
 <section class="card pad"><h2>Artist profile</h2><p>{" ".join(f'<a class="btn g" href="/artist/{slugify(a)}.html">{esc(a)} – all songs &amp; bio</a>' for a in artists_of(s))}</p></section>
 <div class="card pad pa-slot" data-partner-ads data-placement="songs" hidden></div>
-<section class="card pad"><h2>Trending on Olificec</h2><div class="sl">{"".join(card(x) for x in more)}</div><p><a class="btn g" href="/artists.html">All artists &amp; songs</a></p></section>
+<section class="card pad"><h2>Picks on Olificec</h2><div class="sl">{"".join(card(x) for x in more)}</div><p><a class="btn g" href="/charts.html">Trending charts</a> <a class="btn g" href="/artists.html">All artists &amp; songs</a></p></section>
 <section class="card pad cta"><h2>Are you an artist?</h2>{FREE_LINE}<a class="btn" href="/upload.html">Upload your song free</a></section>'''
-    return page(f"{title} | Olificec", meta_desc, path, "/artists.html", main, CSP, og=SITE + s["og"], ld=[{"@context": "https://schema.org", "@graph": [rec, crumbs]}],
-                extra=CHCSS, js=f'<script src="/js/song.js?v={V}" defer></script>\n<script src="/js/partner-ads.js?v={V}" defer></script>\n<script src="/js/plays.js?v={AV}" defer></script>\n')
+    return page(f"{title} | Olificec", meta_desc, path, "/artists.html", main, CSP, og=og_abs(s), ld=[{"@context": "https://schema.org", "@graph": [rec, crumbs]}],
+                extra=CHCSS + (AUCSS if s.get("audio") else ""), js=f'<script src="/js/song.js?v={V}" defer></script>\n<script src="/js/partner-ads.js?v={V}" defer></script>\n<script src="/js/plays.js?v={AV}" defer></script>\n')
 
+ALL_MAX = 600
 def artists_page(songs):
     temi = [s for s in songs if s.get("featured")]
     promo = [s for s in songs if s.get("promote") and not s.get("featured")]
@@ -615,7 +646,7 @@ def artists_page(songs):
 <div class="card pad pa-slot" data-partner-ads data-placement="artists" hidden></div>
 <section class="card pad" id="new"><h2>New on Olificec</h2><div class="sl" id="newlist">{"".join(card(s) for s in sorted(songs, key=lambda s: (s.get("added", ""), -s.get("rank", 0)), reverse=True)[:8])}</div></section>
 <section class="card pad" id="promoted"><h2>Promoted picks</h2><div class="sl">{"".join(card(s) for s in promo[:12])}</div></section>
-<section class="card pad" id="all"><h2>All songs <small class="mut">({len(songs)})</small></h2><div class="sl" id="alist">{"".join(card(s) for s in allsongs)}</div><p class="mut" id="anone" hidden>No songs match. Try another name or genre.</p></section>
+<section class="card pad" id="all"><h2>All songs <small class="mut">({len(songs)})</small></h2><div class="sl" id="alist">{"".join(card(s) for s in allsongs[:ALL_MAX])}</div>{f'<p class="mut small">Showing {ALL_MAX} of {len(songs)} songs here. <a href="/search.html">Search all {len(songs)} songs</a> or open an artist below.</p>' if len(allsongs) > ALL_MAX else ""}<p class="mut" id="anone" hidden>No songs match. Try another name or genre.</p></section>
 <section class="card pad" id="az"><h2>Artists A–Z <small class="mut">({len(ARTISTS)})</small></h2><div class="az">{"".join(f'<a href="/artist/{a["slug"]}.html">{esc(a["name"])}</a>' for a in sorted(ARTISTS.values(), key=lambda a: a["name"].lower()))}</div></section>
 <section class="card pad cta"><h2>Put your song on Olificec</h2>{FREE_LINE}<a class="btn" href="/upload.html">Upload your song free</a><a class="btn g" href="/upload-video.html">Upload your video free</a> <a href="/videos.html">Olificec Videos</a></section>'''
     return page("Artists & Songs: World Music Free | Olificec", f"Browse {len(ARTISTS)} artists on Olificec: official videos from Afrobeats, amapiano, Ghana, East Africa, hip-hop, UK, Latin, K-pop, Bollywood, gospel and reggae, plus new independent artists. Free promotion for every artist worldwide.",
@@ -822,7 +853,8 @@ def fans_also(s, songs, n=6):
     """What fans of this genre/region are playing on Olificec (last 24 h first, then all-time)."""
     mine = set(artists_of(s))
     pool = [x for x in songs if x["slug"] != s["slug"] and not (mine & set(artists_of(x))) and (x["genre"] == s["genre"] or x.get("region") == s.get("region"))]
-    return sorted(pool, key=lambda x: (-x.get("plays24", 0), -x.get("plays", 0), x.get("rank", 999)))[:n]
+    h = lambda x: hashlib.md5((s["slug"] + x["slug"]).encode()).hexdigest()  # stable per page: pages only change when songs are added
+    return sorted(pool, key=lambda x: (x.get("rank", 999) > 400, h(x)))[:n]
 
 def chart_rows(lst, key):
     return "".join(f'<li><span class="n">{i + 1}</span>{card(s)}<span class="pc24">{fmt_plays(s.get(key, 0)) if key == "plays" else f"+{s.get(key, 0):,} in 24 h"}</span></li>' for i, s in enumerate(lst))
@@ -982,6 +1014,9 @@ def build_artists(songs):
         meta = info.get(x["name"]) or info.get(sl) or {}
         x["bio"] = meta.get("bio", "")
         x["photo"] = meta.get("photo", "")
+        x["photo_credit"] = meta.get("photo_credit") or {}
+        x["facts"] = meta.get("facts") or {}
+        x["wikidata"] = meta.get("wikidata", "")
         x["links"].update(meta.get("links") or {})
         for s in x["songs"]:
             if s.get("origin") == "olificec":
@@ -1010,7 +1045,8 @@ def initials(n):
 def ap_row(i, s):
     k = s["kind"]
     data = f'data-kind="{k}" data-slug="{s["slug"]}" data-t="{esc(s["title"])}" data-a="{esc(s["artist"])}" data-c="{esc(s.get("cover") or "")}"'
-    data += f' data-src="{esc(s["src"] if k == "audio" else embed_url(k, s["src"]))}"'
+    data += f' data-src="{esc(s["src"] if k == "audio" else embed_url(k, s["src"]))}"' if not s.get("audio") else f' data-src="{esc(embed_url(s["audio"]["kind"], s["audio"]["src"]))}"'
+    if s.get("audio"): data = data.replace(f'data-kind="{k}"', f'data-kind="{s["audio"]["kind"]}"', 1)
     sub = " · ".join(str(v) for v in (s.get("year"), s["genre"], f'{s.get("plays", 0):,} plays' if s.get("plays") else "", s.get("license", "")) if v)
     menu = f'<a href="/song/{s["slug"]}.html">Open song page</a>'
     if s.get("download") and s.get("origin") == "open":
@@ -1024,6 +1060,28 @@ def ap_row(i, s):
     return (f'<li><span class="n">{i}</span><button type="button" class="ap-t" {data} aria-label="Play {esc(s["title"])} by {esc(s["artist"])}">'
             f'{thumb(s, 52, i > 6)}<span class="ap-tx"><b>{esc(s["title"])}</b><small>{esc(sub)}{" · " + badge1(s) if s.get("download") else ""}</small></span></button>'
             f'<details class="ap-m"><summary aria-label="More options for {esc(s["title"])}">⋮</summary><div class="ap-md">{menu}</div></details></li>')
+
+def facts_html(a):
+    """Profile facts from Wikidata (CC0) and the photo credit (Wikimedia Commons, free licence)."""
+    f = a.get("facts") or {}; rows = []
+    if f.get("birth_name") and slugify(f["birth_name"]) != a["slug"]: rows.append(("Real name", f["birth_name"]))
+    if f.get("birthplace") or f.get("countries"): rows.append(("From", ", ".join(x for x in [f.get("birthplace")] + (f.get("countries") or [])[:1] if x)))
+    if str(f.get("start", ""))[:4].isdigit(): rows.append(("Active since", str(f["start"])[:4]))
+    if f.get("genres"): rows.append(("Genres", ", ".join(f["genres"][:4])))
+    if f.get("labels"): rows.append(("Labels", ", ".join(f["labels"][:4])))
+    out = ""
+    if rows:
+        out += '<dl class="ap-facts">' + "".join(f"<dt>{esc(k)}</dt><dd>{esc(v)}</dd>" for k, v in rows) + "</dl>"
+    src = []
+    if a.get("wikidata"): src.append(f'Facts: <a href="{esc(a["wikidata"])}" target="_blank" rel="noopener">Wikidata</a> (CC0)')
+    c = a.get("photo_credit") or {}
+    if a.get("photo") and c:
+        lic = f'<a href="{esc(c.get("license_url"))}" target="_blank" rel="noopener license">{esc(c.get("license"))}</a>' if c.get("license_url") else esc(c.get("license"))
+        src.append(f'Photo: {esc(c.get("author"))}, {lic}, via <a href="{esc(c.get("source"))}" target="_blank" rel="noopener">Wikimedia Commons</a>')
+    if src: out += '<p class="ap-note ap-cred">' + " · ".join(src) + "</p>"
+    return out
+
+FCSS = '<style>.ap-facts{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;margin:10px 0;font-size:14px}.ap-facts dt{color:#a0a3a8}.ap-facts dd{margin:0}.ap-cred{font-size:12px}.ap-cred a{color:#f5c542}.mp-v iframe[src*="audiomack.com"]{aspect-ratio:auto;height:252px;max-height:none}.mp-v iframe[src*="soundcloud.com"]{aspect-ratio:auto;height:166px}</style>\n'
 
 def artist_page(a, arts):
     path = f"/artist/{a['slug']}.html"; url = SITE + path
@@ -1082,7 +1140,7 @@ def artist_page(a, arts):
 {f'<section class="ap-sec"><h2>Socials</h2><div class="ap-links">{links}</div><p class="ap-note">Official accounts from the artist&#39;s official sources (Wikidata, matched by their verified YouTube channel).</p></section>' if links else ""}
 {f'<section class="ap-sec"><h2>Latest from {esc(a["name"])}</h2><div class="ap-ly">{latest}</div><p class="ap-note">Newest public uploads from the official YouTube channel. Each opens the original post.</p></section>' if latest else ""}
 {news_box(a["slug"], "Latest news", "ap-sec ap-news")}
-<section class="ap-sec"><h2>About</h2><p>{esc(a["bio"])}</p>
+<section class="ap-sec"><h2>About</h2><p>{esc(a["bio"])}</p>{facts_html(a)}
 {f'<div class="ap-links">{chans}</div>' if chans else ""}</section>
 <section class="ap-sec ap-claim"><h2>Are you {esc(a["name"])} or their team?</h2><p>Claim this page to add your photo, bio and links, and put new songs in front of fans worldwide. It is free for every artist.</p>
 <a class="ap-btn" href="/upload.html?claim={a["slug"]}">Claim this page &amp; upload free</a></section>
@@ -1090,7 +1148,7 @@ def artist_page(a, arts):
 </article>
 <div class="mp" id="mp" hidden><div class="mp-v" id="mpv"></div><div class="mp-b"><span class="mp-c" id="mpc"></span><span class="mp-tx"><b id="mpt"></b><small id="mpa"></small></span><a id="mpl" href="#" class="mp-l">Song page</a><button type="button" id="mpx" aria-label="Close player">✕</button></div></div>'''
     return page(title, meta, path, "/artists.html", main, CSP, ld=ld, bodycls="dk",
-                extra=f'<link rel="stylesheet" href="/artist.css?v={AV}">\n' + (VCSS if a["videos"] else "") + NCSS + "\n",
+                extra=f'<link rel="stylesheet" href="/artist.css?v={AV}">\n' + (VCSS if a["videos"] else "") + NCSS + "\n" + FCSS,
                 js=f'<script src="/js/artist.js?v={AV}" defer></script>\n<script src="/js/news-strip.js?v={AV}" defer></script>\n')
 
 def write_artists(arts):
@@ -1142,6 +1200,8 @@ def main():
         host_artist_download(s)
         make_og(s)
     TRENDING = sorted(songs, key=lambda s: (-s.get("plays", 0), s.get("rank", 999), s["title"]))
+    global PICKS  # stable picks for song pages: Temi's featured songs, promoted songs, then the hand-picked catalogue order
+    PICKS = sorted(songs, key=lambda s: (not s.get("featured"), not s.get("promote"), s.get("rank", 999), s["title"]))[:12]
     for i, s in enumerate(TRENDING): s["trend"] = i + 1
     plays_history(songs)
     global SOCIALS
@@ -1177,9 +1237,10 @@ def main():
     if ix2 != ix: open(P("index.html"), "w", encoding="utf-8").write(ix2)
     for s in songs:
         if s.get("origin") == "curated" and s["kind"] in OEMBED: s["oe"] = [open_url(s), s.get("cover", "")]
-    pub = [{k: s.get(k) for k in ("slug", "artist", "title", "genre", "region", "year", "kind", "src", "cover", "og", "desc", "origin", "promote", "featured", "download", "plays", "trend", "added", "updated", "channel", "links", "fs_id", "oe")} for s in TRENDING]
-    for x in pub:
-        x = {k: v for k, v in x.items() if v not in (None, "", {}, False) or k in ("plays",)}
+    pub = [{k: s.get(k) for k in ("slug", "artist", "title", "genre", "region", "year", "kind", "src", "cover", "og", "desc", "origin", "promote", "featured", "download", "plays", "trend", "added", "updated", "channel", "links", "fs_id", "oe", "audio")} for s in TRENDING]
+    # compact public list (stays light on phones at 5,000 songs): drop empty fields, and the auto-written text of auto-pilot songs
+    pub = [{k: v for k, v in x.items() if (v not in (None, "", {}, False) or k == "plays") and not (s.get("found") and k in ("desc", "links", "og", "oe"))}
+           for x, s in zip(pub, TRENDING)]
     out = json.dumps({"updated": TODAY, "songs": pub}, ensure_ascii=False, indent=0, sort_keys=True)
     try:
         oldj = json.load(open(P("data", "songs.json"), encoding="utf-8"))
