@@ -12,12 +12,15 @@
 <title>Olificec AI</title>
 <style>
 *{box-sizing:border-box}html,body{margin:0;min-height:100%}
-body{font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,sans-serif;background:radial-gradient(circle at 50% 0%,#3a2c0a 0%,#121008 50%,#070707 100%);color:#f4efe2;display:flex;align-items:center;justify-content:center;padding:24px;text-align:center;min-height:100vh}
-.box{max-width:420px;width:100%}
-.logo{width:84px;height:84px;margin:0 auto 18px;border-radius:24px;background:linear-gradient(135deg,#f5d77a,#b8860b);color:#111;font-weight:800;font-size:44px;display:flex;align-items:center;justify-content:center;box-shadow:0 0 36px #d4a01799}
+body{font-family:Poppins,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;background:#121008;background:radial-gradient(circle at 50% 0%,#3a2c0a 0%,#121008 50%,#070707 100%);color:#f4efe2;display:-webkit-box;display:-webkit-flex;display:flex;-webkit-box-align:center;-webkit-align-items:center;align-items:center;-webkit-box-pack:center;-webkit-justify-content:center;justify-content:center;padding:24px;text-align:center;min-height:100vh}
+.box{max-width:420px;width:100%;margin:0 auto}
+.old{display:none;text-align:left;background:#2a1408;border:1px solid #a0522d;border-radius:14px;padding:12px 14px;margin:0 0 18px;color:#f4efe2;font-size:15px;line-height:1.5}
+.old b{color:#f5d77a}.old a{color:#f5d77a}
+.old.on{display:block}
+.logo{width:84px;height:84px;line-height:84px;text-align:center;margin:0 auto 18px;border-radius:24px;background:#d4a017;background:linear-gradient(135deg,#f5d77a,#b8860b);color:#111;font-weight:800;font-size:44px;box-shadow:0 0 36px #d4a01799}
 h1{color:#f5d77a;margin:0 0 6px;font-size:28px}
 p{color:#c9bd9f;margin:0 0 22px;line-height:1.5}
-a.btn{display:block;padding:15px;border-radius:14px;background:linear-gradient(90deg,#d4a017,#f5d77a);color:#111;font-weight:800;text-decoration:none;font-size:17px}
+a.btn{display:block;padding:15px;border-radius:14px;background:#d4a017;background:linear-gradient(90deg,#d4a017,#f5d77a);color:#111;font-weight:800;text-decoration:none;font-size:17px}
 a.alt{display:block;margin-top:12px;color:#f5d77a;font-size:14px}
 small{display:block;margin-top:16px;color:#8d846e;line-height:1.5}
 details{margin-top:18px;text-align:left;background:#16130c;border:1px solid #3d3216;border-radius:14px;padding:10px 14px}
@@ -28,6 +31,10 @@ details p{font-size:14px;margin:10px 0}
 <div class="logo">O</div>
 <h1>Olificec AI</h1>
 <p>The private space of Olificec Music Entertainment: chat, website updates, uploads and page designs.</p>
+<div class="old" id="old" role="alert"><b>This browser is too old for Olificec AI.</b><br>
+Google sign-in and the AI need a newer browser (Chrome 80+, Safari on iOS 13.4+, Firefox 74+, Samsung Internet 13+, Edge 80+). Opera Mini and UC Browser's "speed" modes can't run it.<br>
+<a href="https://play.google.com/store/apps/details?id=com.android.chrome">Get Chrome on Android</a> &middot; <a href="https://apps.apple.com/app/google-chrome/id535886823">Chrome on iPhone</a> &middot; <a href="https://www.google.com/chrome/">Chrome for computer</a><br>
+Or update this browser, then open <b>ai.olificec.dpdns.org</b> again. The Olificec website itself works on any browser: <a href="https://olificec.dpdns.org/">olificec.dpdns.org</a>.</div>
 <a class="btn" id="go" href="https://accounts.google.com/AccountChooser?Email=ogmakeway%40gmail.com&amp;continue=https%3A%2F%2Fscript.google.com%2Fmacros%2Fs%2FAKfycbx9_SrpPmvJa4nbOTdrMeCsi32WC3YVdvf6aK7vjRZwZjQYWJK1_gcRW3To9l5Q0V0NNg%2Fexec%3Fauthuser%3Dogmakeway%2540gmail.com"><span style="display:inline-flex;width:22px;height:22px;border-radius:50%;background:#fff;color:#4285f4;font-weight:800;align-items:center;justify-content:center;margin-right:8px;font-size:14px;vertical-align:middle">G</span>Sign in with Google</a>
 <a class="alt" href="https://script.google.com/macros/s/AKfycbx9_SrpPmvJa4nbOTdrMeCsi32WC3YVdvf6aK7vjRZwZjQYWJK1_gcRW3To9l5Q0V0NNg/exec?authuser=ogmakeway%40gmail.com">Already signed in? Open directly</a>
 <details id="help"><summary>Seeing "Sorry, unable to open the file"?</summary>
@@ -38,4 +45,10 @@ details p{font-size:14px;margin:10px 0}
 <small>Team only. Sign in with the Olificec owner Google account (ogmakeway@gmail.com).<br>Add to Home Screen: Safari Share button &gt; Add to Home Screen.</small>
 <nav style="display:flex;flex-wrap:wrap;gap:6px 12px;justify-content:center;margin-top:18px;font-size:12px" aria-label="Olificec network"><b style="color:#8d846e">Olificec network:</b><a style="color:#f5d77a" href="https://olificec.dpdns.org/">Olificec</a><a style="color:#f5d77a" href="https://olificecmusic.blogspot.com/">Blog</a><a style="color:#f5d77a" href="https://temimillsmusic.bandcamp.com/">Bandcamp</a><a style="color:#f5d77a" href="https://www.youtube.com/@temimillsmusic">YouTube</a><a style="color:#f5d77a" href="https://www.tiktok.com/@temimillsmusic">TikTok</a><a style="color:#f5d77a" href="https://bsky.app/profile/temimillsmusic.bsky.social">Bluesky</a></nav>
 </div>
+<script>
+(function(){var ok=true;try{ok=!!(window.Promise&&window.fetch&&window.URLSearchParams&&Object.assign&&Array.prototype.includes&&window.CSS&&CSS.supports);
+ if(ok){ok=(new Function('var o={a:{b:1}};var f=async function(){return o?.a?.b??0};return typeof f==="function"'))();}}catch(e){ok=false;}
+ var ua=navigator.userAgent||'';if(/Opera Mini|OPiOS.*Mini|UCBrowser\/(?:[0-9]|1[0-2])\.|MSIE |Trident\//.test(ua))ok=false;
+ if(!ok){var b=document.getElementById('old');if(b)b.className+=' on';}})();
+</script>
 </body></html>
