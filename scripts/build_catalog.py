@@ -371,6 +371,7 @@ def chrome():
     top = cut('<a class="skip"', "</header>")
     menu = cut('<nav class="left menu"', "</nav>")
     foot = cut('<footer class="foot">', "</footer>")
+    if "temimills.dpdns.org" not in foot: foot = foot.replace("</footer>", '<a href="https://temimills.dpdns.org/">Temi Mills official site</a></footer>', 1)
     tabs = cut('<nav class="tabs"', "</nav>")
     csp = re.search(r'<meta http-equiv="Content-Security-Policy" content="([^"]+)"', h).group(1)
     return top, menu, foot, tabs, csp
