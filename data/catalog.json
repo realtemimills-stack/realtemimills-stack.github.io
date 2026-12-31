@@ -7038,7 +7038,7 @@
   },
   {
    "artist": "Shallipopi",
-   "title": "Shallipopi, Burna Boy- Laho II",
+   "title": "Laho II (feat. Burna Boy)",
    "genre": "Street-hop",
    "region": "Naija",
    "year": 2025,
@@ -7368,7 +7368,7 @@
   },
   {
    "artist": "Small Doctor",
-   "title": "small DOCTOR PENALTY",
+   "title": "Penalty",
    "genre": "Street-hop",
    "region": "Naija",
    "year": 2017,
@@ -7567,7 +7567,7 @@
   },
   {
    "artist": "Tems",
-   "title": "Tems- Damages",
+   "title": "Damages",
    "genre": "Afrobeats",
    "region": "Naija",
    "year": 2020,
@@ -9003,7 +9003,7 @@
   },
   {
    "artist": "Moses Bliss",
-   "title": "You Are Great x Festizie, Neeja, Chizie, Son Music & Ajay Asika",
+   "title": "You Are Great (feat. Festizie, Neeja, Chizie, Son Music & Ajay Asika)",
    "genre": "Afrobeats",
    "region": "Naija",
    "year": 2024,
@@ -9190,31 +9190,6 @@
    "download": "",
    "found": "2026-12-31",
    "rank": 426,
-   "auto": true,
-   "seed": "youtube-verified",
-   "audio_checked": "2026-12-31"
-  },
-  {
-   "artist": "Kolaboy",
-   "title": "KOLABOY (feat. Emmanuella)",
-   "genre": "Afrobeats",
-   "region": "Naija",
-   "year": 2018,
-   "kind": "youtube",
-   "src": "o_racmef8W0",
-   "channel": "Kolaboy",
-   "channel_url": "https://www.youtube.com/@KolaboyOfficial",
-   "cover": "https://i.ytimg.com/vi/o_racmef8W0/hqdefault.jpg",
-   "desc": "",
-   "links": {
-    "YouTube": "https://www.youtube.com/watch?v=o_racmef8W0"
-   },
-   "origin": "curated",
-   "promote": false,
-   "featured": false,
-   "download": "",
-   "found": "2026-12-31",
-   "rank": 427,
    "auto": true,
    "seed": "youtube-verified",
    "audio_checked": "2026-12-31"
@@ -9918,7 +9893,7 @@
   },
   {
    "artist": "Kamo Mphela",
-   "title": "Dalie - Amapiano (feat. Baby S.O.N)",
+   "title": "Dalie (feat. Baby S.O.N)",
    "genre": "Amapiano",
    "region": "South Africa",
    "year": 2023,
@@ -10083,31 +10058,6 @@
     "cover": "https://i.audiomack.com/dbn-gogo/023d08cd95.webp",
     "via": "Audiomack (official artist page)"
    }
-  },
-  {
-   "artist": "Major League DJz",
-   "title": "Piano City, Kelvin Momo & Thatohatsi - Amalanga (feat. Tracy & Pyy Log Drum King)",
-   "genre": "Amapiano",
-   "region": "South Africa",
-   "year": 2025,
-   "kind": "youtube",
-   "src": "WCYx8UZwYRc",
-   "channel": "Major League DJz",
-   "channel_url": "https://www.youtube.com/@MajorLeaguedjz",
-   "cover": "https://i.ytimg.com/vi/WCYx8UZwYRc/hqdefault.jpg",
-   "desc": "",
-   "links": {
-    "YouTube": "https://www.youtube.com/watch?v=WCYx8UZwYRc"
-   },
-   "origin": "curated",
-   "promote": false,
-   "featured": false,
-   "download": "",
-   "found": "2026-12-31",
-   "rank": 459,
-   "auto": true,
-   "seed": "youtube-verified",
-   "audio_checked": "2026-12-31"
   },
   {
    "artist": "Nasty C",
@@ -10883,7 +10833,7 @@
   },
   {
    "artist": "Bien",
-   "title": "BIEN X ALIKIBA: FINALE",
+   "title": "Finale (feat. Alikiba)",
    "genre": "Afropop",
    "region": "East Africa",
    "year": 2026,
@@ -11207,7 +11157,7 @@
   },
   {
    "artist": "Serge Beynaud",
-   "title": "Cest Dosé - Clip Officiel",
+   "title": "Cest Dosé",
    "genre": "Coupé-Décalé",
    "region": "Francophone Africa",
    "year": 2022,
@@ -11450,7 +11400,7 @@
   },
   {
    "artist": "Locko",
-   "title": "Locko Supporter (feat. Mr Leo)",
+   "title": "Supporter (feat. Mr Leo)",
    "genre": "Afropop",
    "region": "Francophone Africa",
    "year": 2016,
@@ -11587,7 +11537,7 @@
   },
   {
    "artist": "Youssou N'Dour",
-   "title": "Bukki Yi - Clip Officiel",
+   "title": "Bukki Yi",
    "genre": "Afropop",
    "region": "Francophone Africa",
    "year": 2021,
@@ -13247,7 +13197,7 @@
   },
   {
    "artist": "Blaqbonez",
-   "title": "Blaqbonez- Ikebe 3000 (feat. Asake)",
+   "title": "Ikebe 3000 (feat. Asake)",
    "genre": "Afrobeats",
    "region": "Naija",
    "year": 2026,
@@ -13415,7 +13365,7 @@
   },
   {
    "artist": "Wurld",
-   "title": "Sarafina - Dont Get Used To This (EP)",
+   "title": "Sarafina",
    "genre": "Afrobeats",
    "region": "Naija",
    "year": 2023,
@@ -13677,7 +13627,7 @@
   },
   {
    "artist": "Moses Bliss",
-   "title": "E Dey Flow x Neeja, Ajay Asika, Festizie, Chizie & Son Music",
+   "title": "E Dey Flow (feat. Neeja, Ajay Asika, Festizie, Chizie & Son Music)",
    "genre": "Afrobeats",
    "region": "Naija",
    "year": 2024,
@@ -15051,31 +15001,6 @@
    }
   },
   {
-   "artist": "Mr JazziQ",
-   "title": "Reece Madlisa & Zuma - Sithi Sithi",
-   "genre": "Amapiano",
-   "region": "South Africa",
-   "year": 2020,
-   "kind": "youtube",
-   "src": "ryJjULFAquk",
-   "channel": "Mr JazziQ",
-   "channel_url": "https://www.youtube.com/@mrjazzique",
-   "cover": "https://i.ytimg.com/vi/ryJjULFAquk/hqdefault.jpg",
-   "desc": "",
-   "links": {
-    "YouTube": "https://www.youtube.com/watch?v=ryJjULFAquk"
-   },
-   "origin": "curated",
-   "promote": false,
-   "featured": false,
-   "download": "",
-   "found": "2026-12-31",
-   "rank": 637,
-   "auto": true,
-   "seed": "youtube-verified",
-   "audio_checked": "2026-12-31"
-  },
-  {
    "artist": "Zee Nxumalo",
    "title": "Mamma",
    "genre": "Amapiano",
@@ -15456,31 +15381,6 @@
    "audio_checked": "2026-12-31"
   },
   {
-   "artist": "Sauti Sol",
-   "title": "Bien x Aaron Rimbui - Mbwe Mbwe",
-   "genre": "Afropop",
-   "region": "East Africa",
-   "year": 2021,
-   "kind": "youtube",
-   "src": "AL9yXKjhWXY",
-   "channel": "Sauti Sol",
-   "channel_url": "https://www.youtube.com/@sautisol",
-   "cover": "https://i.ytimg.com/vi/AL9yXKjhWXY/hqdefault.jpg",
-   "desc": "",
-   "links": {
-    "YouTube": "https://www.youtube.com/watch?v=AL9yXKjhWXY"
-   },
-   "origin": "curated",
-   "promote": false,
-   "featured": false,
-   "download": "",
-   "found": "2026-12-31",
-   "rank": 652,
-   "auto": true,
-   "seed": "youtube-verified",
-   "audio_checked": "2026-12-31"
-  },
-  {
    "artist": "Eddy Kenzo",
    "title": "Tweyagale",
    "genre": "Afropop",
@@ -15855,7 +15755,7 @@
   },
   {
    "artist": "Serge Beynaud",
-   "title": "Kabableke - Clip officiel",
+   "title": "Kabableke",
    "genre": "Coupé-Décalé",
    "region": "Francophone Africa",
    "year": 2013,
@@ -18620,7 +18520,7 @@
   },
   {
    "artist": "Blaqbonez",
-   "title": "Blaqbonez- Like Ice Spice",
+   "title": "Like Ice Spice",
    "genre": "Afrobeats",
    "region": "Naija",
    "year": 2023,
@@ -18732,7 +18632,7 @@
   },
   {
    "artist": "Blaqbonez",
-   "title": "Blaqbonez- Ca$h Out",
+   "title": "Ca$h Out",
    "genre": "Afrobeats",
    "region": "Naija",
    "year": 2026,
@@ -18938,7 +18838,7 @@
   },
   {
    "artist": "Serge Beynaud",
-   "title": "Mokodo - Clip officiel",
+   "title": "Mokodo",
    "genre": "Coupé-Décalé",
    "region": "Francophone Africa",
    "year": 2022,
@@ -18963,7 +18863,7 @@
   },
   {
    "artist": "Serge Beynaud",
-   "title": "Babatchai - clip officiel",
+   "title": "Babatchai",
    "genre": "Coupé-Décalé",
    "region": "Francophone Africa",
    "year": 2018,
@@ -18988,7 +18888,7 @@
   },
   {
    "artist": "Serge Beynaud",
-   "title": "Kota na Koto - Clip officiel",
+   "title": "Kota na Koto",
    "genre": "Coupé-Décalé",
    "region": "Francophone Africa",
    "year": 2019,
@@ -19013,7 +18913,7 @@
   },
   {
    "artist": "Serge Beynaud",
-   "title": "Lifuende - Clip officiel",
+   "title": "Lifuende",
    "genre": "Coupé-Décalé",
    "region": "Francophone Africa",
    "year": 2020,
@@ -19038,7 +18938,7 @@
   },
   {
    "artist": "Serge Beynaud",
-   "title": "Zendaka - Clip officiel",
+   "title": "Zendaka",
    "genre": "Coupé-Décalé",
    "region": "Francophone Africa",
    "year": 2019,
@@ -19063,7 +18963,7 @@
   },
   {
    "artist": "Serge Beynaud",
-   "title": "Okeninkpin - clip officiel",
+   "title": "Okeninkpin",
    "genre": "Coupé-Décalé",
    "region": "Francophone Africa",
    "year": 2014,
@@ -19088,7 +18988,7 @@
   },
   {
    "artist": "Serge Beynaud",
-   "title": "Karidjatou - Clip officiel",
+   "title": "Karidjatou",
    "genre": "Coupé-Décalé",
    "region": "Francophone Africa",
    "year": 2016,
@@ -19113,7 +19013,7 @@
   },
   {
    "artist": "Serge Beynaud",
-   "title": "Zam Kolobo - Clip officiel",
+   "title": "Zam Kolobo",
    "genre": "Coupé-Décalé",
    "region": "Francophone Africa",
    "year": 2024,
@@ -19463,31 +19363,6 @@
   },
   {
    "artist": "Gaz Mawete",
-   "title": "YA LÉVIS - K.0",
-   "genre": "Rumba",
-   "region": "Francophone Africa",
-   "year": 2025,
-   "kind": "youtube",
-   "src": "WnIu83zS2Kg",
-   "channel": "Gaz Mawete",
-   "channel_url": "https://www.youtube.com/@GazMawete01",
-   "cover": "https://i.ytimg.com/vi/WnIu83zS2Kg/hqdefault.jpg",
-   "desc": "",
-   "links": {
-    "YouTube": "https://www.youtube.com/watch?v=WnIu83zS2Kg"
-   },
-   "origin": "curated",
-   "promote": false,
-   "featured": false,
-   "download": "",
-   "rank": 800,
-   "auto": true,
-   "found": "2026-12-31",
-   "seed": "wikidata",
-   "audio_checked": "2026-12-31"
-  },
-  {
-   "artist": "Gaz Mawete",
    "title": "Antidote (Ko Boya Nga Te)",
    "genre": "Rumba",
    "region": "Francophone Africa",
@@ -19538,7 +19413,7 @@
   },
   {
    "artist": "Gaz Mawete",
-   "title": "Gaz Mawete x Zakalara- Franklin",
+   "title": "Franklin (feat. Zakalara)",
    "genre": "Rumba",
    "region": "Francophone Africa",
    "year": 2026,

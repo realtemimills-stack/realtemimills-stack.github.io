@@ -54,7 +54,8 @@ def oembed(vid):
 
 def clean_title(t, artist):
     """'Artist - Song (Official Video) ft. X' -> 'Song (feat. X)'."""
-    x = t
+    x = re.sub(r"\s*[-–|]\s*clip officiel\s*$", "", t, flags=re.I)
+    if not re.search(r"\s[-–—|]\s", x): x = re.sub(r"^(.{2,60}?)\s*[-–—]\s+", r"\1 - ", x, count=1)  # "Artist- Song"
     parts = re.split(r"\s+[-–—|]\s+", x, maxsplit=1)
     if len(parts) == 2 and norm(artist)[:5] in norm(parts[0]): x = parts[1]
     elif len(parts) == 2 and norm(artist)[:5] in norm(parts[1]): x = parts[0]
