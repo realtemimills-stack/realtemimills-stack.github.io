@@ -919,7 +919,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:GaitanaUkrainianface.png",
     "via": "Wikimedia Commons"
-   }
+   },
+   "skip": true
   },
   {
    "name": "Rachid Taha",
@@ -5600,7 +5601,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Aquiles_Priester_Cropped_-Aquiles_Priester_El_SALVADOR.jpg",
     "via": "Wikimedia Commons"
-   }
+   },
+   "skip": true
   },
   {
    "name": "Dadju",
@@ -7752,7 +7754,38 @@
    "genre": "R&B",
    "source": "wikidata",
    "added": "2026-12-31",
-   "cap": 15
+   "cap": 15,
+   "facts": {
+    "birth_name": "ساندي عادل أحمد حسين",
+    "birthplace": "Cairo",
+    "countries": [
+     "Egypt"
+    ],
+    "start": "2006-01-01T00:00:00Z",
+    "genres": [
+     "music of Egypt",
+     "rhythm and blues",
+     "pop music",
+     "rock music"
+    ]
+   },
+   "spotify": "2YvRrakSWfzyWwv8JCeeC5",
+   "instagram": "sandyofficial",
+   "soundcloud": "sandystarofficial",
+   "musicbrainz": "236997ca-9ea1-48cf-93a9-1ed4258f552b",
+   "tiktok": "sandyofficialtiktok",
+   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Sandy.png",
+   "facts_checked": "2026-12-31",
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Sandy.png",
+   "photo_credit": {
+    "author": "Akhbar El yom TV",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sandy.png",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Shallipopi",
@@ -7956,7 +7989,17 @@
    "musicbrainz": "cf8a81b7-1c57-41fc-a890-67dc28cb9ccf",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Za%C3%AFko%20Langa%20Langa%20live%20%C3%A0%20La%20Madeleine%202024.jpg",
    "facts_checked": "2026-12-31",
-   "cap": 15
+   "cap": 15,
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9d/Za%C3%AFko_Langa_Langa_live_%C3%A0_La_Madeleine_2024.jpg/500px-Za%C3%AFko_Langa_Langa_live_%C3%A0_La_Madeleine_2024.jpg",
+   "photo_credit": {
+    "author": "Kongo96",
+    "license": "CC BY 4.0",
+    "license_url": "https://creativecommons.org/licenses/by/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Za%C3%AFko_Langa_Langa_live_%C3%A0_La_Madeleine_2024.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Ahmed Rebai",
@@ -8206,7 +8249,17 @@
    "musicbrainz": "ee3f3f84-e95f-4381-83b7-8165c022d760",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gradur.jpg",
    "facts_checked": "2026-12-31",
-   "cap": 15
+   "cap": 15,
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ed/Gradur.jpg/500px-Gradur.jpg",
+   "photo_credit": {
+    "author": "J24N",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gradur.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Hamada Helal",
@@ -8287,7 +8340,36 @@
    "genre": "Hip-Hop",
    "source": "wikidata",
    "added": "2026-12-31",
-   "cap": 15
+   "cap": 15,
+   "facts": {
+    "birth_name": "ⵢⵓⵙⴻⴼ ⴰⵇⴷⵉⵎ",
+    "birthplace": "Marrakech",
+    "countries": [
+     "Morocco"
+    ],
+    "start": "2006-01-01T00:00:00Z",
+    "genres": [
+     "rapping"
+    ],
+    "labels": [
+     "Because Music",
+     "Purple Money"
+    ]
+   },
+   "spotify": "6HhnhnxLsowYuuejvku0Bz",
+   "musicbrainz": "507ccf29-0d49-4219-a1a2-1b98f8e91ad0",
+   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Lartiste%20en%20concert.png",
+   "facts_checked": "2026-12-31",
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3c/Lartiste_en_concert.png/500px-Lartiste_en_concert.png",
+   "photo_credit": {
+    "author": "Polkakaoba38",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lartiste_en_concert.png",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Libianca",
@@ -8327,7 +8409,17 @@
    "musicbrainz": "6f73cf76-8550-459d-935a-d9b932b4266b",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Libianca%20WHTA%20interview%202023%202.png",
    "facts_checked": "2026-12-31",
-   "cap": 15
+   "cap": 15,
+   "audiomack_slug": "iamlibianca",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/Libianca_WHTA_interview_2023_2.png/500px-Libianca_WHTA_interview_2023_2.png",
+   "photo_credit": {
+    "author": "HOTSPOTATL",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Libianca_WHTA_interview_2023_2.png",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "M.I Abaga",
@@ -8363,7 +8455,17 @@
    "musicbrainz": "bfe2ae79-d0fe-463f-87b2-bbc4a3ab0cc2",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/M.I%20Abaga%20%28cropped%29.jpg",
    "facts_checked": "2026-12-31",
-   "cap": 15
+   "cap": 15,
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/9/98/M.I_Abaga_%28cropped%29.jpg",
+   "photo_credit": {
+    "author": "Ameyaw Debrah",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:M.I_Abaga_(cropped).jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Mohamed Fouad",
@@ -8403,7 +8505,17 @@
    "instagram": "officialnandy",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Nandy%20dodoma%20fiesta%20nov%202017.jpg",
    "facts_checked": "2026-12-31",
-   "cap": 15
+   "cap": 15,
+   "audiomack_slug": "nandy",
+   "photo_checked": true,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/09/Nandy_dodoma_fiesta_nov_2017.jpg",
+   "photo_credit": {
+    "author": "Clement Rapudo",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Nandy_dodoma_fiesta_nov_2017.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Nasty C",
@@ -8515,7 +8627,17 @@
    "musicbrainz": "969ddf24-acea-49b5-bcd1-3a2ba19ec049",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/MilanoOnejiru433714827.jpg",
    "facts_checked": "2026-12-31",
-   "cap": 15
+   "cap": 15,
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/MilanoOnejiru433714827.jpg/500px-MilanoOnejiru433714827.jpg",
+   "photo_credit": {
+    "author": "spike aka motorpsykhos\n\nhttps://www.flickr.com/photos/motorpsykhos/",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:MilanoOnejiru433714827.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Reggie Rockstone",
@@ -8558,7 +8680,17 @@
    "musicbrainz": "a0b85283-b193-4558-8ff0-dab1655b55f3",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Simmy.png",
    "facts_checked": "2026-12-31",
-   "cap": 15
+   "cap": 15,
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/4/41/Simmy.png",
+   "photo_credit": {
+    "author": "MacG",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Simmy.png",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Spice Diana",
@@ -8584,7 +8716,17 @@
    "musicbrainz": "07bf0ecd-4591-43c7-bc85-2cdfbd0d3217",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Spice%20Diana001.jpg",
    "facts_checked": "2026-12-31",
-   "cap": 15
+   "cap": 15,
+   "audiomack_slug": "spicediana",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Spice_Diana001.jpg/500px-Spice_Diana001.jpg",
+   "photo_credit": {
+    "author": "Gracenalubega",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Spice_Diana001.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Tamer Ashour",
@@ -8622,7 +8764,36 @@
    "genre": "Hip-Hop",
    "source": "wikidata",
    "added": "2026-12-31",
-   "cap": 15
+   "cap": 15,
+   "facts": {
+    "birth_name": "أحمد علي شحات",
+    "birthplace": "Alexandria",
+    "countries": [
+     "Egypt"
+    ],
+    "genres": [
+     "shaabi",
+     "mahraganat",
+     "electro",
+     "rapping"
+    ]
+   },
+   "spotify": "4BKC2HOGEqtYz2Xbgp9N1q",
+   "instagram": "wegzofficial",
+   "soundcloud": "Wegzofficial",
+   "tiktok": "wegzkrofficial",
+   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Wegz%202023.jpg",
+   "facts_checked": "2026-12-31",
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Wegz_2023.jpg/500px-Wegz_2023.jpg",
+   "photo_credit": {
+    "author": "Benchmark ksa",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Wegz_2023.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Yasmin Ali",
@@ -8662,7 +8833,8 @@
    "instagram": "zoroswagbag",
    "musicbrainz": "e1c5c6f1-1f4f-4ad3-9094-e588519e6ec2",
    "facts_checked": "2026-12-31",
-   "cap": 15
+   "cap": 15,
+   "audiomack_slug": "zoro"
   },
   {
    "name": "Abraham Afewerki",
@@ -8760,7 +8932,25 @@
    "genre": "Reggae",
    "source": "wikidata",
    "added": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "facts": {
+    "countries": [
+     "Morocco"
+    ],
+    "start": "2016-01-01T00:00:00Z",
+    "genres": [
+     "Latin trap",
+     "Afro trap",
+     "drill",
+     "Spanish hip-hop",
+     "reggaeton"
+    ]
+   },
+   "spotify": "22dFwJoRBV51ue5TGnC7Dt",
+   "instagram": "benyjrr",
+   "musicbrainz": "30cd0efd-329c-4325-9582-632eee4b2d7c",
+   "facts_checked": "2026-12-31",
+   "audiomack_slug": "benyjr"
   },
   {
    "name": "Caiphus Semenya",
@@ -8811,7 +9001,17 @@
    "musicbrainz": "69750bf0-094e-41cb-8222-68ea3f904542",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Celma%20ribas%20bellas%20fashion%20%282%29.png",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/7/7a/Celma_ribas_bellas_fashion_%282%29.png",
+   "photo_credit": {
+    "author": "We Are Teekha",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Celma_ribas_bellas_fashion_(2).png",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Christia Visser",
@@ -8911,7 +9111,8 @@
    "instagram": "costatitch",
    "musicbrainz": "025d1f65-856f-4cc0-a0df-92f136bf4c16",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Cutty Ranks",
@@ -8955,7 +9156,17 @@
    "soundcloud": "user-855802267",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Celine%20Banza.jpg",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Celine_Banza.jpg/500px-Celine_Banza.jpg",
+   "photo_credit": {
+    "author": "CapitainAfrika",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Celine_Banza.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "David Kramer",
@@ -9036,7 +9247,17 @@
    "tiktok": "dopesaintjude",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/P2NDopeSaintJude%201.jpg",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/P2NDopeSaintJude_1.jpg/500px-P2NDopeSaintJude_1.jpg",
+   "photo_credit": {
+    "author": "Selbymay",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:P2NDopeSaintJude_1.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "ElGrandeToTo",
@@ -9076,7 +9297,17 @@
    "musicbrainz": "843baaf2-0b36-47a9-a1b9-b0e1cb4262ab",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Amerado%20ft%20Fameye%20-%20Nyame%20Dada.jpg",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "fameyemusic",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Amerado_ft_Fameye_-_Nyame_Dada.jpg/500px-Amerado_ft_Fameye_-_Nyame_Dada.jpg",
+   "photo_credit": {
+    "author": "Fikozee",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Amerado_ft_Fameye_-_Nyame_Dada.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Gyedu-Blay Ambolley",
@@ -9104,7 +9335,17 @@
    "musicbrainz": "ad93763f-9bab-4a3f-a476-22fc9504bef3",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Gyedu-Blay-Ambolley.jpg",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/1/1e/Gyedu-Blay-Ambolley.jpg",
+   "photo_credit": {
+    "author": "Watchamakalit",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Gyedu-Blay-Ambolley.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Haidy Moussa",
@@ -9144,7 +9385,41 @@
    "genre": "Afrobeats",
    "source": "wikidata",
    "added": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "facts": {
+    "birth_name": "Irving Ampofo Adjei",
+    "birthplace": "Tottenham",
+    "countries": [
+     "United Kingdom"
+    ],
+    "start": "2010-01-01T00:00:00Z",
+    "genres": [
+     "Afrobeats",
+     "UK drill",
+     "drill",
+     "trap music",
+     "gangsta rap",
+     "UK rap"
+    ]
+   },
+   "spotify": "6UCQYrcJ6wab6gnQ89OJFh",
+   "instagram": "headieone",
+   "website": "https://www.headie.one/",
+   "soundcloud": "headieone",
+   "musicbrainz": "2e2c71a6-1ac8-4442-ba00-c4dea71abd64",
+   "tiktok": "headieone",
+   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Headie%20One.png",
+   "facts_checked": "2026-12-31",
+   "audiomack_slug": "headieone",
+   "photo_checked": true,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/c/c5/Headie_One.png",
+   "photo_credit": {
+    "author": "Mixtape Madness",
+    "license": "CC BY-SA 3.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Headie_One.png",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Janet Manyowa",
@@ -9169,7 +9444,17 @@
    "website": "https://www.janetmanyowamusic.com/",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Janet%20Manyowa-25.jpg",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/Janet_Manyowa-25.jpg/500px-Janet_Manyowa-25.jpg",
+   "photo_credit": {
+    "author": "Gukura",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Janet_Manyowa-25.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "KeBlack",
@@ -9206,7 +9491,17 @@
    "tiktok": "keblackofficiel",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/KeBlack%2013.jpg",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "keblack",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/KeBlack_13.jpg/500px-KeBlack_13.jpg",
+   "photo_credit": {
+    "author": "Abakar B",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:KeBlack_13.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Khadija Bidaouia",
@@ -9275,7 +9570,17 @@
    "soundcloud": "ladydonli",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Lady%20Donli%20NdaniTV.png",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "lady-donli",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/Lady_Donli_NdaniTV.png/500px-Lady_Donli_NdaniTV.png",
+   "photo_credit": {
+    "author": "NdaniTV",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lady_Donli_NdaniTV.png",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Lu Kala",
@@ -9304,7 +9609,17 @@
    "musicbrainz": "e0ed14a2-89e4-43f8-b173-ac0d4b4ff77b",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Lu%20Kala%20performing%20at%20Caesars%20Windsor%2C%20Windsor%2C%20Ontario%2C%202025-09-26%2014.jpg",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Lu_Kala_performing_at_Caesars_Windsor%2C_Windsor%2C_Ontario%2C_2025-09-26_14.jpg/500px-Lu_Kala_performing_at_Caesars_Windsor%2C_Windsor%2C_Ontario%2C_2025-09-26_14.jpg",
+   "photo_credit": {
+    "author": "Chris Woodrich",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Lu_Kala_performing_at_Caesars_Windsor,_Windsor,_Ontario,_2025-09-26_14.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Lukeny Moço",
@@ -9370,7 +9685,8 @@
    },
    "instagram": "neymamusic",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Nomfusi",
@@ -9449,7 +9765,17 @@
    "spotify": "6voVBz1bN1mWZCLpNZGqzD",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Orezi%20%28cropped%29.jpg",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "orezi",
+   "photo_checked": true,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/2/28/Orezi_%28cropped%29.jpg",
+   "photo_credit": {
+    "author": "BusinessDay NG",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Orezi_(cropped).jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Salim Dada",
@@ -9532,7 +9858,17 @@
    },
    "facts_checked": "2026-12-31",
    "priority": 1,
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Sha_Sha_%282020%29.png/500px-Sha_Sha_%282020%29.png",
+   "photo_credit": {
+    "author": "Plus TV Africa",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Sha_Sha_(2020).png",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Shay Lia",
@@ -9547,7 +9883,19 @@
    "genre": "Afropop",
    "source": "wikidata",
    "added": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "facts": {
+    "birthplace": "Djibouti",
+    "countries": [
+     "Djibouti"
+    ]
+   },
+   "spotify": "3sJQwG0SsGRyv5C5kh4o9a",
+   "instagram": "shayliasphere",
+   "soundcloud": "shay-lia",
+   "musicbrainz": "330763e8-24fb-42cd-b879-83ce6452a451",
+   "facts_checked": "2026-12-31",
+   "audiomack_slug": ""
   },
   {
    "name": "Tayc",
@@ -9621,7 +9969,8 @@
    "website": "https://wasisdiop.fr/",
    "musicbrainz": "0f09e4ba-6821-4c47-8d19-39d5b4fa11fc",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Yaa Yaa",
@@ -9644,7 +9993,17 @@
    },
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Yaa%20Yaa.jpg",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Yaa_Yaa.jpg/500px-Yaa_Yaa.jpg",
+   "photo_credit": {
+    "author": "Jampack1858",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Yaa_Yaa.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Yola Semedo",
@@ -9667,7 +10026,8 @@
    "instagram": "yola_semedo",
    "musicbrainz": "43b9819d-71bf-4e19-96d7-720e22dc2f1e",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Zak Abel",
@@ -9689,7 +10049,42 @@
    "genre": "Highlife",
    "source": "wikidata",
    "added": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "facts": {
+    "birthplace": "London",
+    "countries": [
+     "United Kingdom"
+    ],
+    "start": "2014-01-01T00:00:00Z",
+    "genres": [
+     "tropical music",
+     "highlife",
+     "contemporary R&B",
+     "soul",
+     "pop music",
+     "electronic music"
+    ],
+    "labels": [
+     "Atlantic Records"
+    ]
+   },
+   "spotify": "6Gk5hoM7eW8NSCYhICMDHw",
+   "instagram": "zakabel",
+   "soundcloud": "zakabel",
+   "musicbrainz": "5a987ece-66c5-4781-a2b1-45de0cb23554",
+   "tiktok": "zakabel",
+   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Zak%20Abel%20Gorgon%20City%20Glastonbury%20Festival%202014.jpg",
+   "facts_checked": "2026-12-31",
+   "audiomack_slug": "zak-abel",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Zak_Abel_Gorgon_City_Glastonbury_Festival_2014.jpg/500px-Zak_Abel_Gorgon_City_Glastonbury_Festival_2014.jpg",
+   "photo_credit": {
+    "author": "neal whitehouse piper",
+    "license": "CC BY-SA 2.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zak_Abel_Gorgon_City_Glastonbury_Festival_2014.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Zayn Africa",
@@ -9730,7 +10125,17 @@
    "musicbrainz": "81952b92-1c43-4a7f-be54-be0217702de2",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Zayn%20Africa.jpg",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "zaynafrica",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/Zayn_Africa.jpg/500px-Zayn_Africa.jpg",
+   "photo_credit": {
+    "author": "Themajidi",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Zayn_Africa.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Zuchu",
@@ -9791,7 +10196,36 @@
    "genre": "R&B",
    "source": "wikidata",
    "added": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "facts": {
+    "birthplace": "Casablanca",
+    "countries": [
+     "Morocco"
+    ],
+    "start": "1999-01-01T00:00:00Z",
+    "genres": [
+     "rhythm and blues"
+    ],
+    "labels": [
+     "EMI",
+     "Capitol Records"
+    ]
+   },
+   "spotify": "3OpXEYnkpqSBaJjFWGeJxy",
+   "website": "http://www.aminemusic.com",
+   "musicbrainz": "f0d574e0-638c-463a-92dd-33aa9339cffb",
+   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Amine%20Mounder%20-%20Chanteur%20de%20Ra%C3%AF%27nb.jpg",
+   "facts_checked": "2026-12-31",
+   "audiomack_slug": "amine",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Amine_Mounder_-_Chanteur_de_Ra%C3%AF%27nb.jpg/500px-Amine_Mounder_-_Chanteur_de_Ra%C3%AF%27nb.jpg",
+   "photo_credit": {
+    "author": "Hilht21",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Amine_Mounder_-_Chanteur_de_Ra%C3%AF%27nb.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Amr Mostafa",
@@ -9832,7 +10266,17 @@
    "tiktok": "angelmaxinetv",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Angel%20Maxine%20at%20Christopher%20Street%20Day%20Berlin%202023-07-22%2014.jpg",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Angel_Maxine_at_Christopher_Street_Day_Berlin_2023-07-22_14.jpg/500px-Angel_Maxine_at_Christopher_Street_Day_Berlin_2023-07-22_14.jpg",
+   "photo_credit": {
+    "author": "Leonhard Lenz",
+    "license": "CC0",
+    "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "source": "https://commons.wikimedia.org/wiki/File:Angel_Maxine_at_Christopher_Street_Day_Berlin_2023-07-22_14.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Assassin",
@@ -9960,7 +10404,38 @@
    "genre": "Hip-Hop",
    "source": "wikidata",
    "added": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "facts": {
+    "birth_name": "Maréva Ranarivelo",
+    "birthplace": "Genolier",
+    "countries": [
+     "Madagascar",
+     "France"
+    ],
+    "start": "2016-01-01T00:00:00Z",
+    "genres": [
+     "contemporary R&B",
+     "French hip-hop"
+    ],
+    "labels": [
+     "Capitol Music France"
+    ]
+   },
+   "spotify": "1ywkNtrO3WGuwaehqxyjAO",
+   "soundcloud": "chillamusic",
+   "musicbrainz": "32cccc7b-a96a-42cd-9fad-7d4779a1f5a3",
+   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Chilla%2C%20festival%20Holoc%C3%A8ne%202019.jpg",
+   "facts_checked": "2026-12-31",
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Chilla%2C_festival_Holoc%C3%A8ne_2019.jpg/500px-Chilla%2C_festival_Holoc%C3%A8ne_2019.jpg",
+   "photo_credit": {
+    "author": "Estelleoup",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Chilla,_festival_Holoc%C3%A8ne_2019.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Fancy Gadam",
@@ -9997,7 +10472,17 @@
    "musicbrainz": "77e80d96-665e-4d71-ad8f-72c9d99176ad",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Ahmed%20Mujahid%20Bello.jpg",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "fancy-gadam",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Ahmed_Mujahid_Bello.jpg/500px-Ahmed_Mujahid_Bello.jpg",
+   "photo_credit": {
+    "author": "Ahmed Mujahid Bello",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Ahmed_Mujahid_Bello.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Francois Van Coke",
@@ -10014,7 +10499,34 @@
    "genre": "Afropop",
    "source": "wikidata",
    "added": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "facts": {
+    "birth_name": "Francois Badenhorst",
+    "birthplace": "Brakpan",
+    "countries": [
+     "South Africa"
+    ],
+    "start": "2003-01-01T00:00:00Z",
+    "genres": [
+     "alternative rock"
+    ]
+   },
+   "spotify": "7pJtnZQLPJmqzVfdIz7eFF",
+   "website": "https://www.francoisvancoke.co.za/",
+   "musicbrainz": "903cc4c9-1078-4af6-9da1-b612ca4b4074",
+   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Francois%20van%20coke-1442558278.jpg",
+   "facts_checked": "2026-12-31",
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Francois_van_coke-1442558278.jpg/500px-Francois_van_coke-1442558278.jpg",
+   "photo_credit": {
+    "author": "Harold Brusse",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Francois_van_coke-1442558278.jpg",
+    "via": "Wikimedia Commons"
+   },
+   "skip": true
   },
   {
    "name": "Gana El Maghnaoui",
@@ -10122,7 +10634,22 @@
    "genre": "Reggae",
    "source": "wikidata",
    "added": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "facts": {
+    "birthplace": "Usonigbe",
+    "countries": [
+     "Nigeria"
+    ],
+    "genres": [
+     "reggae"
+    ],
+    "labels": [
+     "VP Records"
+    ]
+   },
+   "musicbrainz": "56209d47-f5ae-4f41-acb2-ddc73f285b9c",
+   "facts_checked": "2026-12-31",
+   "audiomack_slug": ""
   },
   {
    "name": "Koos Kombuis",
@@ -10218,7 +10745,22 @@
    "genre": "Afropop",
    "source": "wikidata",
    "added": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "facts": {
+    "countries": [
+     "South Africa"
+    ],
+    "start": "1984-01-01T00:00:00Z",
+    "genres": [
+     "pop music"
+    ]
+   },
+   "spotify": "2hvddonG8JzzHuYRbmI72J",
+   "instagram": "mangogrooveofficial",
+   "website": "http://www.mangogroove.co.za/",
+   "musicbrainz": "9ca30765-70dc-4677-970b-56c7eaec8813",
+   "facts_checked": "2026-12-31",
+   "audiomack_slug": ""
   },
   {
    "name": "Nahawa Doumbia",
@@ -10305,7 +10847,17 @@
    "musicbrainz": "df3b2387-7b79-4eb0-8a00-6ef1b9a27b86",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Okyeame.jpg",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "okyeame-kwame",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Okyeame.jpg/500px-Okyeame.jpg",
+   "photo_credit": {
+    "author": "Joshua Kofi Tetteh Akwada",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Okyeame.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "OUBEL",
@@ -10486,7 +11038,17 @@
    "musicbrainz": "160d74f7-cc90-4b9b-9150-3440a7a2918e",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Shekhinah.png",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/06/Shekhinah.png/500px-Shekhinah.png",
+   "photo_credit": {
+    "author": "BLACKNATION VIDEO NETWORK",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Shekhinah.png",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Stéphane Legar",
@@ -10523,7 +11085,18 @@
    "musicbrainz": "630f7b31-ff31-4db7-9201-4f5bcfad479d",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Stephane%20Legar%202018%20%28cropped%29.png",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://upload.wikimedia.org/wikipedia/commons/0/04/Stephane_Legar_2018_%28cropped%29.png",
+   "photo_credit": {
+    "author": "Idan Marzook",
+    "license": "CC BY 3.0",
+    "license_url": "https://creativecommons.org/licenses/by/3.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Stephane_Legar_2018_(cropped).png",
+    "via": "Wikimedia Commons"
+   },
+   "skip": true
   },
   {
    "name": "Sun-El Musician",
@@ -10549,7 +11122,8 @@
    "soundcloud": "sun-el",
    "musicbrainz": "5e68c740-29f7-4183-8de7-e59012d74b2c",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Touré Kunda",
@@ -10599,7 +11173,34 @@
    "genre": "Afropop",
    "source": "wikidata",
    "added": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "facts": {
+    "birthplace": "Zululand District Municipality",
+    "countries": [
+     "South Africa"
+    ],
+    "start": "2011-01-01T00:00:00Z",
+    "genres": [
+     "jazz"
+    ]
+   },
+   "spotify": "4I0iGnuW9JgdWr6WsFIHj5",
+   "instagram": "toyadelazy",
+   "website": "http://www.toyadelazy.com/",
+   "soundcloud": "toya-delazy",
+   "musicbrainz": "19a46f49-f8e1-4d8b-926d-6a26bc6c41c6",
+   "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Toya%20Delazy%20-%20SA%20pop%20star.jpg",
+   "facts_checked": "2026-12-31",
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Toya_Delazy_-_SA_pop_star.jpg/500px-Toya_Delazy_-_SA_pop_star.jpg",
+   "photo_credit": {
+    "author": "Jennifer Su",
+    "license": "CC BY 2.0",
+    "license_url": "https://creativecommons.org/licenses/by/2.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Toya_Delazy_-_SA_pop_star.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "Winning Jah",
@@ -10636,7 +11237,17 @@
    "musicbrainz": "0e68006a-7644-403e-874e-3d378f8551a8",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/Winning%20Jah%20singing%202017.jpg",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Winning_Jah_singing_2017.jpg/500px-Winning_Jah_singing_2017.jpg",
+   "photo_credit": {
+    "author": "EXTOLL",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:Winning_Jah_singing_2017.jpg",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "WizTheMc",
@@ -10671,7 +11282,17 @@
    "musicbrainz": "ad5b82cc-e892-4eaa-993a-243a87a1d68e",
    "image": "http://commons.wikimedia.org/wiki/Special:FilePath/WizTheMc%20Opening%20Milan%202023%20Half%20Alive.png",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "",
+   "photo_checked": true,
+   "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/WizTheMc_Opening_Milan_2023_Half_Alive.png/500px-WizTheMc_Opening_Milan_2023_Half_Alive.png",
+   "photo_credit": {
+    "author": "MulberryStreet",
+    "license": "CC BY-SA 4.0",
+    "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "source": "https://commons.wikimedia.org/wiki/File:WizTheMc_Opening_Milan_2023_Half_Alive.png",
+    "via": "Wikimedia Commons"
+   }
   },
   {
    "name": "A-Reece",
@@ -17305,7 +17926,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "skip": true
   },
   {
    "name": "Aftermorning",
@@ -17320,7 +17942,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "skip": true
   },
   {
    "name": "Ajebo Hustlers",
@@ -17393,7 +18016,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "skip": true
   },
   {
    "name": "Amaarae",
@@ -18289,7 +18913,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "skip": true
   },
   {
    "name": "Daddy Yankee",
@@ -18332,7 +18957,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "skip": true
   },
   {
    "name": "Darkoo",
@@ -18376,7 +19002,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "davidjonesdavid"
   },
   {
    "name": "DBN Gogo",
@@ -18592,7 +19219,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "DJ Snake",
@@ -18718,7 +19346,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "skip": true
   },
   {
    "name": "Drake",
@@ -18791,7 +19420,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Element Eleéeh",
@@ -19380,7 +20010,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "skip": true
   },
   {
    "name": "I'M LOISO",
@@ -19395,7 +20026,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "skip": true
   },
   {
    "name": "I- Octane",
@@ -19470,7 +20102,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "skip": true
   },
   {
    "name": "IVE",
@@ -19708,7 +20341,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "skip": true
   },
   {
    "name": "Karan Aujla",
@@ -20005,7 +20639,8 @@
    "emerging": true,
    "qid": "",
    "sitelinks": 0,
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "kweku-smoke"
   },
   {
    "name": "Kwesta",
@@ -20113,7 +20748,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "skip": true
   },
   {
    "name": "LE SSERAFIM",
@@ -20258,7 +20894,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "skip": true
   },
   {
    "name": "Luis Fonsi",
@@ -20280,7 +20917,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "skip": true
   },
   {
    "name": "M.O.R",
@@ -20627,7 +21265,8 @@
    "genre": "Afrobeats",
    "source": "emerging",
    "emerging": true,
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "michaelaurenmusic"
   },
   {
    "name": "Michael Jackson",
@@ -20874,7 +21513,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "skip": true
   },
   {
    "name": "Ndou Advocate",
@@ -21074,7 +21714,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "skip": true
   },
   {
    "name": "Olivia Rodrigo",
@@ -21350,7 +21991,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "skip": true
   },
   {
    "name": "Protoje",
@@ -21542,7 +22184,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "runtown"
   },
   {
    "name": "Rybeena",
@@ -21659,7 +22302,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "skip": true
   },
   {
    "name": "Sarz",
@@ -21688,7 +22332,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "skip": true
   },
   {
    "name": "Scro Que Cuia",
@@ -21791,7 +22436,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "skip": true
   },
   {
    "name": "Sheebah",
@@ -22021,7 +22667,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "skip": true
   },
   {
    "name": "Spirit Of Praise",
@@ -22378,7 +23025,8 @@
    "emerging": true,
    "qid": "",
    "sitelinks": 0,
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "TOLUWANISINGS 🎤",
@@ -22938,7 +23586,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "skip": true
   },
   {
    "name": "Ziqo",
