@@ -25,6 +25,37 @@
  "A.R. Rahman": {
   "bio": "Indian composer from Chennai. Jai Ho won the Oscar for Best Original Song."
  },
+ "AKA": {
+  "auto": true,
+  "bio": "AKA (born Kiernan Jarryd Forbes) is a South African rapper from Cape Town. Music: Afrobeats, hip-hop. On Olificec: Energy (feat. Gemini Major), Company, Lemons (Lemonade).",
+  "facts": {
+   "birth_name": "Kiernan Jarryd Forbes",
+   "birthplace": "Cape Town",
+   "countries": [
+    "South Africa"
+   ],
+   "genres": [
+    "Afrobeats",
+    "hip-hop"
+   ]
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Audiomack": "https://audiomack.com/aka",
+   "Instagram": "https://www.instagram.com/akaworldwide/",
+   "MusicBrainz": "https://musicbrainz.org/artist/52486a37-7ebf-4eb4-b067-ba17417fe9d3",
+   "Spotify": "https://open.spotify.com/artist/1QIghPIrXQQ22G1yNtAKFX"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/AKA_at_Oppikoppi_2015.jpg/500px-AKA_at_Oppikoppi_2015.jpg",
+  "photo_credit": {
+   "author": "Kukumonster",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:AKA_at_Oppikoppi_2015.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q15987642"
+ },
  "AP Dhillon": {
   "bio": "Indian-Canadian Punjabi singer. Brown Munde went viral in 2020."
  },
@@ -96,11 +127,127 @@
   },
   "wikidata": "https://www.wikidata.org/wiki/Q21285312"
  },
+ "Alpha Blondy": {
+  "auto": true,
+  "bio": "Alpha Blondy (born Seydou Koné) is an Ivorian reggae singer from Dimbokro. Active since 1981. Music: reggae. Labels: Wagram Music. On Olificec: Jerusalem, Whole Lotta Love, Masada.",
+  "facts": {
+   "birth_name": "Seydou Koné",
+   "birthplace": "Dimbokro",
+   "countries": [
+    "Ivory Coast"
+   ],
+   "genres": [
+    "reggae"
+   ],
+   "labels": [
+    "Wagram Music"
+   ],
+   "start": "1981-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "MusicBrainz": "https://musicbrainz.org/artist/88502cc3-20e7-4c5d-b583-ea84ed263db4",
+   "Official site": "https://www.alphablondy.net/",
+   "Spotify": "https://open.spotify.com/artist/41ekW4MXG59xJMXR8dX1OG"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Alpha_Blondy_-_F%C3%AAte_de_l%27Humanit%C3%A9_2014_-_050.jpg/500px-Alpha_Blondy_-_F%C3%AAte_de_l%27Humanit%C3%A9_2014_-_050.jpg",
+  "photo_credit": {
+   "author": "Thesupermat",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Alpha_Blondy_-_F%C3%AAte_de_l%27Humanit%C3%A9_2014_-_050.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q323213"
+ },
  "Amaarae": {
   "bio": "Ghanaian-American singer and producer known for her alté sound. Sad Girlz Luv Money went viral in 2021."
  },
+ "Amr Diab": {
+  "auto": true,
+  "bio": "Amr Diab (born عمرو عبد الباسط عبد العزيز دياب) is an Egyptian singer, composer and actor from Port Said. Active since 1983. Music: music of Egypt, Arabic pop, Arabic music. Labels: EMI, Nay for Media, Sony Music. On Olificec: Khatfoony | عمرو دياب واورنچ - خطفوني (الكليب الرسمي), Amaken El Sahar | (عمرو دياب - أماكن السهر (الكليب الرسمي, Lola El Banat - عمرو دياب واورنچ - لولا البنات.",
+  "facts": {
+   "birth_name": "عمرو عبد الباسط عبد العزيز دياب",
+   "birthplace": "Port Said",
+   "countries": [
+    "Egypt"
+   ],
+   "genres": [
+    "music of Egypt",
+    "Arabic pop",
+    "Arabic music",
+    "Khaliji",
+    "Latin pop",
+    "rhythm and blues"
+   ],
+   "labels": [
+    "EMI",
+    "Nay for Media",
+    "Sony Music",
+    "Rotana Music Group",
+    "Alam El Phan",
+    "Delta Sound"
+   ],
+   "start": "1983-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Audiomack": "https://audiomack.com/amrdiab",
+   "Instagram": "https://www.instagram.com/amrdiab/",
+   "MusicBrainz": "https://musicbrainz.org/artist/ba26c1ff-e5e2-42c2-b1d7-b6f82ebc37ac",
+   "Official site": "https://amrdiab.net/",
+   "Spotify": "https://open.spotify.com/artist/5abSRg0xN1NV3gLbuvX24M"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/Amr_Diab_with_Guinness_Record_.jpg/500px-Amr_Diab_with_Guinness_Record_.jpg",
+  "photo_credit": {
+   "author": "Muhammed Rafaat",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Amr_Diab_with_Guinness_Record_.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q477461"
+ },
  "Amy Winehouse": {
   "bio": "English soul singer from London. Rehab won three Grammys."
+ },
+ "Angelique Kidjo": {
+  "auto": true,
+  "bio": "Angelique Kidjo (born Angélique Kpasseloko) is a Beninese-French world music singer from Ouidah. Active since 1982. Music: music of Latin America, zouk, world music. Labels: Island Records. On Olificec: UNICEF - no Pata Pata, Agolo, Wombo Lombo.",
+  "facts": {
+   "birth_name": "Angélique Kpasseloko",
+   "birthplace": "Ouidah",
+   "countries": [
+    "Benin",
+    "France"
+   ],
+   "genres": [
+    "music of Latin America",
+    "zouk",
+    "world music",
+    "gospel music",
+    "jazz"
+   ],
+   "labels": [
+    "Island Records"
+   ],
+   "start": "1982-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Audiomack": "https://audiomack.com/angelique-kidjo",
+   "MusicBrainz": "https://musicbrainz.org/artist/80fe34d0-6b4f-4ccd-81c3-281ab37f0451",
+   "Spotify": "https://open.spotify.com/artist/51qUDJb5AtQX6jIL4VJx6M"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Ang%C3%A9lique_Kidjo_2023.jpg/500px-Ang%C3%A9lique_Kidjo_2023.jpg",
+  "photo_credit": {
+   "author": "Library of Congress Life",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Ang%C3%A9lique_Kidjo_2023.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q231276"
  },
  "Ariana Grande": {
   "bio": "American singer and actor from Florida. 7 rings topped the charts in 2019."
@@ -334,7 +481,7 @@
  },
  "Blaqbonez": {
   "auto": true,
-  "bio": "Blaqbonez is a Nigerian rapper and singer from Lagos. Active since 2012. Music: Afro fusion, Afrobeats, hip-hop. Labels: 100 Crowns (record), Chocolate City. On Olificec: Chanel (feat. Asake), Blaqbonez- Ikebe 3000 (feat. Asake), Back In Uni.",
+  "bio": "Blaqbonez is a Nigerian rapper and singer from Lagos. Active since 2012. Music: Afro fusion, Afrobeats, hip-hop. Labels: 100 Crowns (record), Chocolate City. On Olificec: Chanel (feat. Asake), Ikebe 3000 (feat. Asake), Back In Uni.",
   "facts": {
    "birthplace": "Lagos",
    "countries": [
@@ -484,8 +631,74 @@
  "Central Cee": {
   "bio": "Rapper from West London. Sprinter with Dave was the UK's biggest song of 2023."
  },
+ "Cesária Évora": {
+  "auto": true,
+  "bio": "Cesária Évora is a Cape Verdean singer-songwriter from Mindelo. Active since 1957. Music: modinha, morna, fado. Labels: Lusafrica. On Olificec: Petit pays, Angola, Sangue de Beirona.",
+  "facts": {
+   "birthplace": "Mindelo",
+   "countries": [
+    "Cape Verde"
+   ],
+   "genres": [
+    "modinha",
+    "morna",
+    "fado"
+   ],
+   "labels": [
+    "Lusafrica"
+   ],
+   "start": "1957-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "MusicBrainz": "https://musicbrainz.org/artist/ceafdf2f-bc18-4b99-8c71-d1834b0065c3",
+   "Spotify": "https://open.spotify.com/artist/0Nks3cFWU2a7rooAlFQYgn"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Ces%C3%A1ria_%C3%89vora_%282457851527%29.jpg/500px-Ces%C3%A1ria_%C3%89vora_%282457851527%29.jpg",
+  "photo_credit": {
+   "author": "As fotos da Virada!",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Ces%C3%A1ria_%C3%89vora_(2457851527).jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q103759"
+ },
  "Chappell Roan": {
   "bio": "American pop singer from Missouri. Pink Pony Club became a hit years after its first release."
+ },
+ "Cheikh Lô": {
+  "auto": true,
+  "bio": "Cheikh Lô is a Senegalese musician from Bobo-Dioulasso. Music: soukous, mbalax, reggae. Labels: World Circuit. On Olificec: Degg Gui (feat. Flavia Coelho & Fixi).",
+  "facts": {
+   "birthplace": "Bobo-Dioulasso",
+   "countries": [
+    "Senegal"
+   ],
+   "genres": [
+    "soukous",
+    "mbalax",
+    "reggae"
+   ],
+   "labels": [
+    "World Circuit"
+   ]
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "MusicBrainz": "https://musicbrainz.org/artist/0b1e097a-4afa-4e82-b5ef-b49cfcb54927",
+   "Official site": "https://cheikhlomusic.com/",
+   "Spotify": "https://open.spotify.com/artist/6CFWXwqEBUi0UFoIIxmg9h"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/70/Cheikh_Lo_Way_Out_West_2013_%28cropped%29.jpg/500px-Cheikh_Lo_Way_Out_West_2013_%28cropped%29.jpg",
+  "photo_credit": {
+   "author": "Kim Metso",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Cheikh_Lo_Way_Out_West_2013_(cropped).jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q575989"
  },
  "Childish Gambino": {
   "bio": "Music name of American actor and artist Donald Glover. This Is America won Record of the Year in 2019."
@@ -501,6 +714,39 @@
  },
  "D'banj": {
   "bio": "Nigerian singer and harmonica player, one of the faces of the Mo'Hits era. Oliver Twist was an international hit in 2011."
+ },
+ "DJ Arafat": {
+  "auto": true,
+  "bio": "DJ Arafat (born Ange Didier Houon) is an Ivorian musician, singer and record producer from Yopougon. Music: coupé-décalé. Labels: Universal Music Group. On Olificec: GBOBOLOR, Dj Arafat --Kpadoompo, Tapis Vélo.",
+  "facts": {
+   "birth_name": "Ange Didier Houon",
+   "birthplace": "Yopougon",
+   "countries": [
+    "Ivory Coast"
+   ],
+   "genres": [
+    "coupé-décalé"
+   ],
+   "labels": [
+    "Universal Music Group"
+   ]
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Audiomack": "https://audiomack.com/djarafat",
+   "MusicBrainz": "https://musicbrainz.org/artist/caee69a4-7f3d-40f4-9857-b5cdad222f7e",
+   "Official site": "https://www.djarafatofficiel.com/",
+   "Spotify": "https://open.spotify.com/artist/0ipkUaXENFuJxWcCFfXXQ8"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Arafat_Dj_en_prestation_4_%28cropped%29.jpg/500px-Arafat_Dj_en_prestation_4_%28cropped%29.jpg",
+  "photo_credit": {
+   "author": "Jacquitoz",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Arafat_Dj_en_prestation_4_(cropped).jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q935241"
  },
  "DJ Maphorisa": {
   "auto": true,
@@ -744,6 +990,78 @@
   },
   "wikidata": "https://www.wikidata.org/wiki/Q3064804"
  },
+ "Fatoumata Diawara": {
+  "auto": true,
+  "bio": "Fatoumata Diawara is a Malian musician and actress from Abidjan. Active since 1999. Music: Wassoulou music, desert blues, folk music. Labels: World Circuit, Nonesuch Records. On Olificec: Nterini, Bonya, Mama.",
+  "facts": {
+   "birthplace": "Abidjan",
+   "countries": [
+    "Mali"
+   ],
+   "genres": [
+    "Wassoulou music",
+    "desert blues",
+    "folk music"
+   ],
+   "labels": [
+    "World Circuit",
+    "Nonesuch Records"
+   ],
+   "start": "1999-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Instagram": "https://www.instagram.com/fatoumata_diawara__/",
+   "MusicBrainz": "https://musicbrainz.org/artist/6f5064bb-7dbb-4a44-bac5-04c467394817",
+   "Spotify": "https://open.spotify.com/artist/4G5ZJny3HvX6Il7eHVfnNC"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Fatoumata_Diawara_Rudolstadt_11_%28cropped%29.jpg/500px-Fatoumata_Diawara_Rudolstadt_11_%28cropped%29.jpg",
+  "photo_credit": {
+   "author": "Schorle",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Fatoumata_Diawara_Rudolstadt_11_(cropped).jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q707255"
+ },
+ "Faudel": {
+  "auto": true,
+  "bio": "Faudel (born Faudel Belloua) is a French-Algerian singer from Mantes-la-Jolie. Music: French contemporary R&B, raï, pop music. Labels: Mercury Records, Universal Records. On Olificec: فضيل - فاتي - فيديو كليب حصري, MONICA | فضيل - مونيكا.",
+  "facts": {
+   "birth_name": "Faudel Belloua",
+   "birthplace": "Mantes-la-Jolie",
+   "countries": [
+    "Morocco",
+    "Algeria",
+    "France"
+   ],
+   "genres": [
+    "French contemporary R&B",
+    "raï",
+    "pop music"
+   ],
+   "labels": [
+    "Mercury Records",
+    "Universal Records"
+   ]
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Instagram": "https://www.instagram.com/faudelofficial/",
+   "MusicBrainz": "https://musicbrainz.org/artist/5b330b43-ea98-486f-a15d-4aa09e990ac7",
+   "Spotify": "https://open.spotify.com/artist/3z7JrEEE9McrDXpYigPncZ"
+  },
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/3/32/Faudel_1999.jpg",
+  "photo_credit": {
+   "author": "Georges Biard",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Faudel_1999.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q741850"
+ },
  "Fela Kuti": {
   "bio": "Nigerian musician and activist who created Afrobeat in the 1970s. Water No Get Enemy is one of his classics.",
   "facts": {
@@ -830,6 +1148,40 @@
    "via": "Wikimedia Commons"
   },
   "wikidata": "https://www.wikidata.org/wiki/Q109106572"
+ },
+ "Gaitana": {
+  "auto": true,
+  "bio": "Gaitana is an Ukrainian singer from Kyiv. Active since 2003. Music: folk-pop, funk, soul. On Olificec: Гайтана, Гайтана - Shakhtar the champion!, You Will Like It.",
+  "facts": {
+   "birthplace": "Kyiv",
+   "countries": [
+    "Republic of the Congo",
+    "Ukraine"
+   ],
+   "genres": [
+    "folk-pop",
+    "funk",
+    "soul",
+    "pop music",
+    "jazz"
+   ],
+   "start": "2003-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Instagram": "https://www.instagram.com/gaitanamusic/",
+   "MusicBrainz": "https://musicbrainz.org/artist/913163fe-a214-4eb3-8b16-078c021f4d48",
+   "Spotify": "https://open.spotify.com/artist/7o1vFulYnM0aDDFL3eH6tQ"
+  },
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/3/34/GaitanaUkrainianface.png",
+  "photo_credit": {
+   "author": "Anton Bielousov",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:GaitanaUkrainianface.png",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q209845"
  },
  "Gaz Mawete": {
   "auto": true,
@@ -919,6 +1271,38 @@
   },
   "wikidata": "https://www.wikidata.org/wiki/Q106139190"
  },
+ "Hamza Namira": {
+  "auto": true,
+  "bio": "Hamza Namira (born حمزة حسام مصطفى) is an Egyptian singer, songwriter, and music producer from Diriyah. Active since 2000. Music: rhythm and blues, folk music. On Olificec: Mafeesh Shabahak | حمزة نمرة - مفيش شبهك, Rohi Feeha | حمزة نمرة - روحي فيها, Gat Saleema Ya Alby | حمزة نمرة - جت سليمة يا قلبي.",
+  "facts": {
+   "birth_name": "حمزة حسام مصطفى",
+   "birthplace": "Diriyah",
+   "countries": [
+    "Egypt"
+   ],
+   "genres": [
+    "rhythm and blues",
+    "folk music"
+   ],
+   "start": "2000-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Instagram": "https://www.instagram.com/hamzanamira/",
+   "MusicBrainz": "https://musicbrainz.org/artist/740d185a-5d12-41a0-85c1-570f9ad61868",
+   "Official site": "https://hamzanamira.net/",
+   "Spotify": "https://open.spotify.com/artist/2N72bJ8IYB4KZmKmxz5Xkk"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Hamza_Namira_Concert.jpeg/500px-Hamza_Namira_Concert.jpeg",
+  "photo_credit": {
+   "author": "Awakening Records",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Hamza_Namira_Concert.jpeg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q1103528"
+ },
  "Harmonize": {
   "bio": "Tanzanian Bongo Flava singer and founder of Konde Music Worldwide.",
   "facts": {
@@ -975,6 +1359,30 @@
   },
   "wikidata": "https://www.wikidata.org/wiki/Q21127453"
  },
+ "Helen Meles": {
+  "auto": true,
+  "bio": "Helen Meles is an Eritrean singer and actress from Asmara. Active since 1990. On Olificec: Fir Fir - ፍር ፍር - Eritrean Music, Hleyeley - ሕለየለይ- Eritrean Music, Emeneni - እመነኒ - Eritrean Music.",
+  "facts": {
+   "birthplace": "Asmara",
+   "countries": [
+    "Eritrea"
+   ],
+   "start": "1990-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "MusicBrainz": "https://musicbrainz.org/artist/3a3175b8-cb6b-435c-b210-ba60d1a1b6c5"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Helen_Meles.jpg/500px-Helen_Meles.jpg",
+  "photo_credit": {
+   "author": "Shanetino",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Helen_Meles.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q3375159"
+ },
  "Hillsong UNITED": {
   "bio": "Australian worship band from Hillsong Church in Sydney. Oceans (Where Feet May Fail) is a modern worship classic."
  },
@@ -1008,6 +1416,39 @@
  },
  "IVE": {
   "bio": "South Korean girl group under Starship Entertainment. LOVE DIVE was a 2022 hit."
+ },
+ "Ini Kamoze": {
+  "auto": true,
+  "bio": "Ini Kamoze is a Jamaican singer from Port Maria La luz. Active since 1981. Music: reggae fusion, dancehall, reggae. Labels: Columbia Records. On Olificec: Here Comes The Hotstepper (Remix), Hill and Gully Ride.",
+  "facts": {
+   "birthplace": "Port Maria La luz",
+   "countries": [
+    "Jamaica"
+   ],
+   "genres": [
+    "reggae fusion",
+    "dancehall",
+    "reggae"
+   ],
+   "labels": [
+    "Columbia Records"
+   ],
+   "start": "1981-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "MusicBrainz": "https://musicbrainz.org/artist/ce29fa89-8aed-4f7b-8b3e-a34d0c9ed0c6",
+   "Spotify": "https://open.spotify.com/artist/1VJspRsoC6c0bvqhnSiFCs"
+  },
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/9/97/Ini_Kamoze_980916.jpg",
+  "photo_credit": {
+   "author": "Caspiax",
+   "license": "Public domain",
+   "license_url": "",
+   "source": "https://commons.wikimedia.org/wiki/File:Ini_Kamoze_980916.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q711224"
  },
  "Innoss'B": {
   "bio": "Congolese singer from Goma. Yo Pe became a hit in 2019, with a remix featuring Diamond Platnumz.",
@@ -1075,6 +1516,38 @@
  "J Hus": {
   "bio": "British rapper from East London of Gambian roots who mixes rap with Afrobeats."
  },
+ "Jessy Matador": {
+  "auto": true,
+  "bio": "Jessy Matador is a French and DR Congolese singer from Democratic Republic of the Congo. Active since 2001. Music: zouk. Labels: Wagram Music. On Olificec: Zuluminati, Morena (feat. Romain), FPLG JESSY MATADOR x DJ ALMIGHTY clip officiel.",
+  "facts": {
+   "birthplace": "Democratic Republic of the Congo",
+   "countries": [
+    "Democratic Republic of the Congo",
+    "France"
+   ],
+   "genres": [
+    "zouk"
+   ],
+   "labels": [
+    "Wagram Music"
+   ],
+   "start": "2001-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "MusicBrainz": "https://musicbrainz.org/artist/47042e2b-351e-4256-89a4-ea9bfeec86d2",
+   "Spotify": "https://open.spotify.com/artist/7kg2IelllVmw7WcnSFtlXR"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Jessy_Matador.jpg/500px-Jessy_Matador.jpg",
+  "photo_credit": {
+   "author": "Daniel Kruczynski",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Jessy_Matador.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q220826"
+ },
  "Joe Mettle": {
   "bio": "Ghanaian gospel singer, the first gospel artist to win Artiste of the Year at the Ghana Music Awards."
  },
@@ -1106,6 +1579,36 @@
    "via": "Wikimedia Commons"
   },
   "wikidata": "https://www.wikidata.org/wiki/Q85771346"
+ },
+ "Josey": {
+  "auto": true,
+  "bio": "Josey (born Priscille Josée Gnakrou) is a musician from Abidjan. Music: Afro-zouk, coupé-décalé, soul. On Olificec: Diplome, ESPOIR.",
+  "facts": {
+   "birth_name": "Priscille Josée Gnakrou",
+   "birthplace": "Abidjan",
+   "countries": [
+    "Ivory Coast"
+   ],
+   "genres": [
+    "Afro-zouk",
+    "coupé-décalé",
+    "soul"
+   ]
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "MusicBrainz": "https://musicbrainz.org/artist/bb73ae6e-9175-4ae8-8924-d7e41df2d4fc",
+   "Spotify": "https://open.spotify.com/artist/5Dd8Qrck8pEc9EucV9xdjq"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/66/Josey_Priscille_05.jpg/500px-Josey_Priscille_05.jpg",
+  "photo_credit": {
+   "author": "Aman ADO",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Josey_Priscille_05.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q56300349"
  },
  "Jubin Nautiyal": {
   "bio": "Indian playback singer. Raataan Lambiyan from Shershaah was a 2021 hit."
@@ -1199,6 +1702,48 @@
  "Kendrick Lamar": {
   "bio": "Rapper from Compton, California, and the first rapper to win a Pulitzer Prize for Music. Not Like Us and HUMBLE. are among his biggest hits."
  },
+ "Kenza Farah": {
+  "auto": true,
+  "bio": "Kenza Farah (born Kenza Farah Maouche) is a French-Algerian singer from Béjaïa. Active since 2006. Music: French contemporary R&B, hip-hop soul, French pop. Labels: Jive Records, Parlophone, RedOne Records. On Olificec: Coup de coeur (feat. Soprano), Problèmes (feat. Jul), Il est.",
+  "facts": {
+   "birth_name": "Kenza Farah Maouche",
+   "birthplace": "Béjaïa",
+   "countries": [
+    "Algeria",
+    "France"
+   ],
+   "genres": [
+    "French contemporary R&B",
+    "hip-hop soul",
+    "French pop",
+    "contemporary R&B",
+    "French hip-hop",
+    "soul"
+   ],
+   "labels": [
+    "Jive Records",
+    "Parlophone",
+    "RedOne Records",
+    "TuneCore"
+   ],
+   "start": "2006-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Instagram": "https://www.instagram.com/kenzafarahofficiel/",
+   "MusicBrainz": "https://musicbrainz.org/artist/617884f3-e53c-4ec7-bd83-7231ad5d7788",
+   "Spotify": "https://open.spotify.com/artist/6WBf0WXqyBkCCYAEPUeDxn"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Kenza_Farah_en_concert.jpg/500px-Kenza_Farah_en_concert.jpg",
+  "photo_credit": {
+   "author": "Melin-e",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Kenza_Farah_en_concert.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q272109"
+ },
  "King Promise": {
   "bio": "Ghanaian singer known for smooth Afrobeats. Terminator with Young Jonn came out in 2023."
  },
@@ -1210,6 +1755,37 @@
  },
  "Koffee": {
   "bio": "Jamaican reggae singer who became the youngest winner of the Grammy for Best Reggae Album."
+ },
+ "Koffi Olomide": {
+  "auto": true,
+  "bio": "Koffi Olomide (born Antoine Christophe Agbepa Mumba Indmaik) is a Congolese singer, composer, performer and producer from Kisangani. Active since 1978. Music: Ndombolo. On Olificec: ⁠Fouta Drome, Koukoulou (feat. Cindy Le Coeur), LOI HIPPODROME.",
+  "facts": {
+   "birth_name": "Antoine Christophe Agbepa Mumba Indmaik",
+   "birthplace": "Kisangani",
+   "countries": [
+    "Democratic Republic of the Congo"
+   ],
+   "genres": [
+    "Ndombolo"
+   ],
+   "start": "1978-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Audiomack": "https://audiomack.com/koffi-olomide",
+   "Instagram": "https://www.instagram.com/koffiolomide_officiel/",
+   "MusicBrainz": "https://musicbrainz.org/artist/45d921dd-aaf9-4f72-9a8c-101ec24b9186",
+   "Spotify": "https://open.spotify.com/artist/7e14Bh8oZXNRmZxjhhTARb"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3b/Koffi-bercy-medium.jpg/500px-Koffi-bercy-medium.jpg",
+  "photo_credit": {
+   "author": "Ptityorobo",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Koffi-bercy-medium.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q735736"
  },
  "Kofi Kinaata": {
   "auto": true,
@@ -1347,6 +1923,47 @@
  "Maluma": {
   "bio": "Colombian singer from Medellín. Hawái was a 2020 hit."
  },
+ "Manu Dibango": {
+  "auto": true,
+  "bio": "Manu Dibango (born Odilien Emmanuel Dibango) is a Cameroonian musician and songwriter, recording artist from Douala. Active since 1961. Music: makossa, soukous, groove. Labels: Island Records, Decca, Fania Records. On Olificec: Soul Makossa, Paris je t'aime d'amour.",
+  "facts": {
+   "birth_name": "Odilien Emmanuel Dibango",
+   "birthplace": "Douala",
+   "countries": [
+    "Cameroon",
+    "France"
+   ],
+   "genres": [
+    "makossa",
+    "soukous",
+    "groove",
+    "Afrobeat",
+    "world music",
+    "jazz"
+   ],
+   "labels": [
+    "Island Records",
+    "Decca",
+    "Fania Records",
+    "Philips Records"
+   ],
+   "start": "1961-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "MusicBrainz": "https://musicbrainz.org/artist/826b488f-5164-45ca-abc4-ab11b3c321eb",
+   "Spotify": "https://open.spotify.com/artist/30UIjoCGuL3Fa5BOc3ayNW"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/LesEscales2019ManuDibango_03_%28cropped%29.jpg/500px-LesEscales2019ManuDibango_03_%28cropped%29.jpg",
+  "photo_credit": {
+   "author": "Selbymay",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:LesEscales2019ManuDibango_03_(cropped).jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q445829"
+ },
  "Marc Anthony": {
   "bio": "American singer of Puerto Rican roots and the best-selling salsa artist of all time."
  },
@@ -1357,7 +1974,17 @@
   "bio": "British-American producer and DJ. Uptown Funk with Bruno Mars spent 14 weeks at number one in the US."
  },
  "Master KG": {
-  "bio": "South African producer from Limpopo. Jerusalema with Nomcebo Zikode became a worldwide dance craze in 2020."
+  "bio": "South African producer from Limpopo. Jerusalema with Nomcebo Zikode became a worldwide dance craze in 2020.",
+  "facts": {
+   "birth_name": "Kgaogelo Moagi",
+   "birthplace": "Tzaneen",
+   "countries": [
+    "South Africa"
+   ],
+   "start": "2016-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "wikidata": "https://www.wikidata.org/wiki/Q87368609"
  },
  "Maverick City Music": {
   "bio": "American worship collective from Atlanta. Jireh with Elevation Worship is one of their best-known songs."
@@ -1450,6 +2077,51 @@
    "via": "Wikimedia Commons"
   },
   "wikidata": "https://www.wikidata.org/wiki/Q146256"
+ },
+ "Mohombi": {
+  "auto": true,
+  "bio": "Mohombi is a Congolese-Swedish musician, singer, composer and dancer from Kinshasa. Active since 2010. Music: urban contemporary, dancehall, contemporary R&B. Labels: Cherrytree Records, Island Records, Interscope Records. On Olificec: Mr. Loverman, Mamadona, Hello.",
+  "facts": {
+   "birthplace": "Kinshasa",
+   "countries": [
+    "Democratic Republic of the Congo",
+    "Sweden"
+   ],
+   "genres": [
+    "urban contemporary",
+    "dancehall",
+    "contemporary R&B",
+    "African popular music",
+    "dance-pop",
+    "pop music"
+   ],
+   "labels": [
+    "Cherrytree Records",
+    "Island Records",
+    "Interscope Records",
+    "Universal Republic Records",
+    "Cash Money Records",
+    "Republic Records",
+    "Cat Music",
+    "2101 Records"
+   ],
+   "start": "2010-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Instagram": "https://www.instagram.com/mohombimusic/",
+   "MusicBrainz": "https://musicbrainz.org/artist/257f84f9-a920-40cd-a810-3e48c57d275d",
+   "Spotify": "https://open.spotify.com/artist/37GUqxafAvAKGMZbXCUnmr"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b7/Mohombi%2C_Melodifestivalen_2019%2C_Final%2C_Friends_Arena%2C_Solna-4_%28cropped%29.jpg/500px-Mohombi%2C_Melodifestivalen_2019%2C_Final%2C_Friends_Arena%2C_Solna-4_%28cropped%29.jpg",
+  "photo_credit": {
+   "author": "Kim Metso",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Mohombi,_Melodifestivalen_2019,_Final,_Friends_Arena,_Solna-4_(cropped).jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q379117"
  },
  "Moses Bliss": {
   "bio": "Nigerian gospel singer and songwriter known for joyful praise songs such as Bigger Everyday."
@@ -1576,6 +2248,44 @@
   },
   "wikidata": "https://www.wikidata.org/wiki/Q24255698"
  },
+ "Nneka": {
+  "auto": true,
+  "bio": "Nneka (born Nneka Egbuna) is a Nigerian-German hip hop/soul singer and songwriter from Warri. Active since 2003. Music: ragga, soul, rhythm and blues. Labels: Epic Records, Sony Music, Decon. On Olificec: Book of Job, My Love, My Love, Restless.",
+  "facts": {
+   "birth_name": "Nneka Egbuna",
+   "birthplace": "Warri",
+   "countries": [
+    "Nigeria",
+    "Germany"
+   ],
+   "genres": [
+    "ragga",
+    "soul",
+    "rhythm and blues",
+    "pop music"
+   ],
+   "labels": [
+    "Epic Records",
+    "Sony Music",
+    "Decon"
+   ],
+   "start": "2003-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "MusicBrainz": "https://musicbrainz.org/artist/271973a1-7177-4bcf-9a01-ac75d3691035",
+   "Spotify": "https://open.spotify.com/artist/0VX4MyYhvKRtU1AZUVGLUZ"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Nneka_Summerjam_20150704_IMG_0042_by_Emha.jpg/500px-Nneka_Summerjam_20150704_IMG_0042_by_Emha.jpg",
+  "photo_credit": {
+   "author": "Emha",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Nneka_Summerjam_20150704_IMG_0042_by_Emha.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q291431"
+ },
  "Odumodublvck": {
   "bio": "Abuja rapper known for his loud drill-flavoured Naija hip-hop. Declan Rice went viral in 2023.",
   "facts": {
@@ -1640,6 +2350,39 @@
  "PSY": {
   "bio": "South Korean singer and rapper. Gangnam Style was the first YouTube video to pass one billion views."
  },
+ "Papa Wemba": {
+  "auto": true,
+  "bio": "Papa Wemba (born Jules Shungu Wembadio Pene Kikumba) is a Congolese singer, musician and actor from Lubefu. Active since 1960. Music: soukous, music of Africa. Labels: Real World Records. On Olificec: Triple Option (feat. Barbara Kanam), Blessure, Kaporal.",
+  "facts": {
+   "birth_name": "Jules Shungu Wembadio Pene Kikumba",
+   "birthplace": "Lubefu",
+   "countries": [
+    "Democratic Republic of the Congo"
+   ],
+   "genres": [
+    "soukous",
+    "music of Africa"
+   ],
+   "labels": [
+    "Real World Records"
+   ],
+   "start": "1960-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "MusicBrainz": "https://musicbrainz.org/artist/07f9fb91-1147-4532-a522-ac36dacd1c72",
+   "Spotify": "https://open.spotify.com/artist/6a4cdntqTPN10fph5A8zRQ"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Papa_Wemba.jpg/500px-Papa_Wemba.jpg",
+  "photo_credit": {
+   "author": "Radio Okapi",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Papa_Wemba.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q736274"
+ },
  "Patoranking": {
   "auto": true,
   "bio": "Patoranking (born Patrick Nnaemeka Okorie) is a Nigerian singer-songwriter from Lagos. Active since 2009. Music: reggae. Labels: VP Records. On Olificec: Kolo Kolo (feat. Diamond Platnumz), BABYLON (feat. Victony), Welcome To Lagos (feat. Olamide).",
@@ -1672,6 +2415,34 @@
    "via": "Wikimedia Commons"
   },
   "wikidata": "https://www.wikidata.org/wiki/Q17198434"
+ },
+ "Pedro Fernando": {
+  "auto": true,
+  "bio": "Pedro Fernando (born Paulo Fernando Fazenda Manuel) is an Angolan rapper from Luanda. Active since 2013. Music: SoundCloud rap, drill, trap music. On Olificec: Confiar (feat. Márcio Dallas), Vibe (feat. Rivas TrapKing & Lordes Soldate), I'm That Boy.",
+  "facts": {
+   "birth_name": "Paulo Fernando Fazenda Manuel",
+   "birthplace": "Luanda",
+   "countries": [
+    "Angola"
+   ],
+   "genres": [
+    "SoundCloud rap",
+    "drill",
+    "trap music",
+    "lo-fi music",
+    "contemporary R&B",
+    "hip-hop"
+   ],
+   "start": "2013-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Instagram": "https://www.instagram.com/pedrofernandooficial/",
+   "MusicBrainz": "https://musicbrainz.org/artist/5237eccf-4f58-4ee2-b9ef-b5a02a5eb454",
+   "Official site": "https://pedrofernandooficial.tumblr.com/",
+   "Spotify": "https://open.spotify.com/artist/5FXYXKFyxFuz9UogLpsrc1"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q30201990"
  },
  "Pheelz": {
   "bio": "Nigerian producer and singer from Lagos. Finesse with BNXN was a 2022 smash."
@@ -1727,6 +2498,58 @@
   },
   "facts_source": "Wikidata (CC0)",
   "wikidata": "https://www.wikidata.org/wiki/Q41555515"
+ },
+ "RedOne": {
+  "auto": true,
+  "bio": "RedOne (born Nadir Khayat) is a Moroccan-Swedish songwriter, singer, record producer and record executive from Tétouan. Active since 1991. Music: rock music, hip-hop, pop rap. Labels: Universal Music Group, Interscope Records, Island Records. On Olificec: Don't You Need Somebody, Boom Boom (Tiësto Remix), One World (RED SUPA Remix).",
+  "facts": {
+   "birth_name": "Nadir Khayat",
+   "birthplace": "Tétouan",
+   "countries": [
+    "United States",
+    "Morocco",
+    "Sweden"
+   ],
+   "genres": [
+    "rock music",
+    "hip-hop",
+    "pop rap",
+    "contemporary R&B",
+    "Europop",
+    "pop rock",
+    "dance music",
+    "Eurodance",
+    "dance-pop",
+    "pop music"
+   ],
+   "labels": [
+    "Universal Music Group",
+    "Interscope Records",
+    "Island Records",
+    "RedOne Records",
+    "2101 Records",
+    "Universal Republic Records",
+    "Cash Money Records",
+    "Warner Bros. Records",
+    "Republic Records"
+   ],
+   "start": "1991-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Instagram": "https://www.instagram.com/redone/",
+   "MusicBrainz": "https://musicbrainz.org/artist/8c84402d-f282-4afc-8d64-049bdaabb92d",
+   "Spotify": "https://open.spotify.com/artist/6O9WquDfQTxGRZqZUXVEQx"
+  },
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/3/3e/RedOne_2017_press_image.jpg",
+  "photo_credit": {
+   "author": "Warner Bros. Records",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:RedOne_2017_press_image.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q323470"
  },
  "Reekado Banks": {
   "auto": true,
@@ -1791,7 +2614,67 @@
   "wikidata": "https://www.wikidata.org/wiki/Q65071082"
  },
  "Rihanna": {
-  "bio": "Barbadian singer and businesswoman. Umbrella and Diamonds are among her biggest hits."
+  "bio": "Barbadian singer and businesswoman. Umbrella and Diamonds are among her biggest hits.",
+  "facts": {
+   "birth_name": "Robyn Rihanna Fenty",
+   "birthplace": "Saint Michael",
+   "countries": [
+    "Barbados"
+   ],
+   "genres": [
+    "electronic dance music",
+    "contemporary R&B",
+    "dancehall",
+    "adult contemporary music",
+    "pop music"
+   ],
+   "labels": [
+    "Roc Nation",
+    "Westbury Road Entertainment",
+    "Def Jam Recordings"
+   ],
+   "start": "2003-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/1/16/Rihanna_visits_U.S._Embassy_in_Barbados_2024_%28cropped%29.jpg",
+  "photo_credit": {
+   "author": "U.S. Embassy Bridgetown",
+   "license": "Public domain",
+   "license_url": "",
+   "source": "https://commons.wikimedia.org/wiki/File:Rihanna_visits_U.S._Embassy_in_Barbados_2024_(cropped).jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q36844"
+ },
+ "Rokia Traoré": {
+  "auto": true,
+  "bio": "Rokia Traoré is a Malian-born singer, songwriter and guitarist from Kolokani. Active since 1997. Music: music of Africa, world music. On Olificec: Mélancolie, Ilé, Né So.",
+  "facts": {
+   "birthplace": "Kolokani",
+   "countries": [
+    "Mali",
+    "France"
+   ],
+   "genres": [
+    "music of Africa",
+    "world music"
+   ],
+   "start": "1997-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "MusicBrainz": "https://musicbrainz.org/artist/900fb180-4427-4e56-a99f-84adb74bd3bd",
+   "Spotify": "https://open.spotify.com/artist/6sz0k1q2aEtG5dxEgr4YWV"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Rokia_Traor%C3%A9_-_Festival_du_Bout_du_Monde_2013_-_012.jpg/500px-Rokia_Traor%C3%A9_-_Festival_du_Bout_du_Monde_2013_-_012.jpg",
+  "photo_credit": {
+   "author": "Thesupermat",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Rokia_Traor%C3%A9_-_Festival_du_Bout_du_Monde_2013_-_012.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q256065"
  },
  "Rosalía": {
   "bio": "Spanish singer from Catalonia who blends flamenco with pop and reggaeton."
@@ -1861,7 +2744,7 @@
  },
  "Serge Beynaud": {
   "auto": true,
-  "bio": "Serge Beynaud is an Ivorian singer, songwriter and music producer from Abidjan. Music: coupé-décalé. On Olificec: Cest Dosé - Clip Officiel, Kabableke - Clip officiel, Mokodo - Clip officiel.",
+  "bio": "Serge Beynaud is an Ivorian singer, songwriter and music producer from Abidjan. Music: coupé-décalé. On Olificec: Cest Dosé, Kabableke, Mokodo.",
   "facts": {
    "birthplace": "Abidjan",
    "countries": [
@@ -1963,7 +2846,29 @@
   "wikidata": "https://www.wikidata.org/wiki/Q16885617"
  },
  "Shenseea": {
-  "bio": "Jamaican dancehall singer. Blessed with Tyga came out in 2019."
+  "bio": "Jamaican dancehall singer. Blessed with Tyga came out in 2019.",
+  "facts": {
+   "birth_name": "Chinsea Linda Lee",
+   "birthplace": "Saint Elizabeth Parish",
+   "countries": [
+    "Jamaica"
+   ],
+   "genres": [
+    "dancehall",
+    "reggae"
+   ],
+   "start": "2015-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Shenseea_March_2023.jpg/500px-Shenseea_March_2023.jpg",
+  "photo_credit": {
+   "author": "Amy Lee",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Shenseea_March_2023.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q38236935"
  },
  "Shilpa Rao": {
   "bio": "Indian playback singer who sang Besharam Rang from the film Pathaan."
@@ -2030,8 +2935,73 @@
  "Skillibeng": {
   "bio": "Jamaican dancehall artist. Whap Whap was a 2021 hit."
  },
+ "Soolking": {
+  "auto": true,
+  "bio": "Soolking (born ⵄⴰⴱⴷⴻⵕⵕⴰⵓⴼ ⴷⵕⵕⴰⵊⵉ) is an Algerian-French singer, rapper and dancer from El Hammamet. Active since 2008. Music: trap music, pop rap, contemporary R&B. On Olificec: Liberté Prod by Katakuree, Meleğim Prod by Nyadjiko, Dalida Prod by Diias.",
+  "facts": {
+   "birth_name": "ⵄⴰⴱⴷⴻⵕⵕⴰⵓⴼ ⴷⵕⵕⴰⵊⵉ",
+   "birthplace": "El Hammamet",
+   "countries": [
+    "Algeria"
+   ],
+   "genres": [
+    "trap music",
+    "pop rap",
+    "contemporary R&B",
+    "raï",
+    "reggaeton",
+    "soul",
+    "pop music",
+    "hip-hop",
+    "reggae",
+    "rapping"
+   ],
+   "start": "2008-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Audiomack": "https://audiomack.com/soolking",
+   "Instagram": "https://www.instagram.com/soolkingofficiel/",
+   "MusicBrainz": "https://musicbrainz.org/artist/530a9937-4229-4d7e-8457-4853d7d5dd7a",
+   "Spotify": "https://open.spotify.com/artist/0GgY7hjMoGDsX8ZDe2mwds"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/SoolkingParis2024.jpg/500px-SoolkingParis2024.jpg",
+  "photo_credit": {
+   "author": "Kamistudiovoltaire",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:SoolkingParis2024.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q48964824"
+ },
  "Spice": {
-  "bio": "Jamaican dancehall singer known as the Queen of Dancehall."
+  "bio": "Jamaican dancehall singer known as the Queen of Dancehall.",
+  "facts": {
+   "birth_name": "Grace Latoya Hamilton",
+   "birthplace": "Portmore",
+   "countries": [
+    "Jamaica"
+   ],
+   "genres": [
+    "dancehall",
+    "reggae"
+   ],
+   "labels": [
+    "VP Records"
+   ],
+   "start": "1999-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/Spice_in_Brooklyn%2C_2016.jpg/500px-Spice_in_Brooklyn%2C_2016.jpg",
+  "photo_credit": {
+   "author": "Dayo Kosoko",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Spice_in_Brooklyn,_2016.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q23777380"
  },
  "Stonebwoy": {
   "bio": "Ghanaian Afro-dancehall singer and founder of Burniton Music Group.",
@@ -2072,7 +3042,33 @@
   "bio": "South Korean girl group under JYP Entertainment. FANCY came out in 2019."
  },
  "Tayc": {
-  "bio": "French singer of Cameroonian roots known for Afro-R&B love songs such as N'y pense plus."
+  "bio": "French singer of Cameroonian roots known for Afro-R&B love songs such as N'y pense plus.",
+  "facts": {
+   "birth_name": "Julien Bouadjie",
+   "birthplace": "4th arrondissement of Marseille",
+   "countries": [
+    "France"
+   ],
+   "genres": [
+    "Afrobeats",
+    "French contemporary R&B",
+    "French hip-hop"
+   ],
+   "labels": [
+    "Play Two"
+   ],
+   "start": "2012-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/f/fe/Tayc-2022.jpg",
+  "photo_credit": {
+   "author": "Imedias TV",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Tayc-2022.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q97178211"
  },
  "Taylor Swift": {
   "bio": "American singer-songwriter and one of the best-selling artists of all time."
@@ -2154,6 +3150,37 @@
  "The Weeknd": {
   "bio": "Canadian singer from Toronto. Blinding Lights is one of the most-streamed songs ever."
  },
+ "Tiken Jah Fakoly": {
+  "auto": true,
+  "bio": "Tiken Jah Fakoly is an Ivorian reggae singer from Odienné. Active since 1987. Music: reggae. Labels: Barclay. On Olificec: TATA, Bognan, Gouvernement 20 ans.",
+  "facts": {
+   "birthplace": "Odienné",
+   "countries": [
+    "Ivory Coast"
+   ],
+   "genres": [
+    "reggae"
+   ],
+   "labels": [
+    "Barclay"
+   ],
+   "start": "1987-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "MusicBrainz": "https://musicbrainz.org/artist/edef3cfa-4e5e-4d64-8bd8-20f9dc1d8cad",
+   "Spotify": "https://open.spotify.com/artist/3RhKSqhIE9U22yFEobw68e"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Tiken_Jah_Fakoly-IMG_5344.jpg/500px-Tiken_Jah_Fakoly-IMG_5344.jpg",
+  "photo_credit": {
+   "author": "Rama",
+   "license": "CC BY-SA 2.0 fr",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Tiken_Jah_Fakoly-IMG_5344.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q263170"
+ },
  "Tiwa Savage": {
   "bio": "Nigerian singer and songwriter often called the Queen of Afrobeats. Koroba came out in 2020.",
   "facts": {
@@ -2186,6 +3213,42 @@
    "via": "Wikimedia Commons"
   },
   "wikidata": "https://www.wikidata.org/wiki/Q7810465"
+ },
+ "Tony Allen": {
+  "auto": true,
+  "bio": "Tony Allen (born Anthony Oladipo Allen) is a Nigerian drummer and composer from Lagos. Active since 1968. Music: Afrobeat, reggae, jazz. Labels: Astralwerks. On Olificec: Go Back directed by Bernard Benant (feat. Damon Albarn), LA MAQUINA DE TONY, Cuento (feat. Bejuco).",
+  "facts": {
+   "birth_name": "Anthony Oladipo Allen",
+   "birthplace": "Lagos",
+   "countries": [
+    "Nigeria",
+    "France"
+   ],
+   "genres": [
+    "Afrobeat",
+    "reggae",
+    "jazz"
+   ],
+   "labels": [
+    "Astralwerks"
+   ],
+   "start": "1968-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Instagram": "https://www.instagram.com/allencodrum/",
+   "MusicBrainz": "https://musicbrainz.org/artist/ea524cc6-191a-4c05-ab88-3bb5c0880ca5",
+   "Spotify": "https://open.spotify.com/artist/6JpZEemWmunccsrHXFUOgi"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Tony_Allen_mg_6469.jpg/500px-Tony_Allen_mg_6469.jpg",
+  "photo_credit": {
+   "author": "Rama",
+   "license": "CC BY-SA 2.0 fr",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0/fr/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Tony_Allen_mg_6469.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q1371393"
  },
  "Tony Duardo": {
   "bio": "South African amapiano producer who made Tanzania with Uncle Waffles."
@@ -2227,10 +3290,37 @@
   "wikidata": "https://www.wikidata.org/wiki/Q118105408"
  },
  "Tyler ICU": {
-  "bio": "South African amapiano DJ and producer. Mnike was one of 2023's biggest amapiano songs."
+  "bio": "South African amapiano DJ and producer. Mnike was one of 2023's biggest amapiano songs.",
+  "facts": {
+   "birthplace": "Thembisa",
+   "countries": [
+    "South Africa"
+   ]
+  },
+  "facts_source": "Wikidata (CC0)",
+  "wikidata": "https://www.wikidata.org/wiki/Q121820034"
  },
  "Uncle Waffles": {
-  "bio": "Eswatini-born, Johannesburg-based amapiano DJ and producer. Tanzania became a hit in 2022."
+  "bio": "Eswatini-born, Johannesburg-based amapiano DJ and producer. Tanzania became a hit in 2022.",
+  "facts": {
+   "birthplace": "Eswatini",
+   "countries": [
+    "Eswatini"
+   ],
+   "genres": [
+    "Amapiano"
+   ]
+  },
+  "facts_source": "Wikidata (CC0)",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Uncle_Waffles_01.jpg/500px-Uncle_Waffles_01.jpg",
+  "photo_credit": {
+   "author": "Musiclaborotry",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Uncle_Waffles_01.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q109406884"
  },
  "Usher": {
   "bio": "American R&B singer and dancer. Yeah! was one of the biggest songs of 2004."
@@ -2239,7 +3329,62 @@
   "bio": "Nigerian singer known for emotional Afrobeats. Soweto with Tempoe became a hit in 2022."
  },
  "Vybz Kartel": {
-  "bio": "Jamaican dancehall artist, one of the genre's most influential voices."
+  "bio": "Jamaican dancehall artist, one of the genre's most influential voices.",
+  "facts": {
+   "birthplace": "Kingston",
+   "countries": [
+    "Jamaica"
+   ],
+   "genres": [
+    "reggae fusion",
+    "dancehall",
+    "pop music",
+    "hip-hop",
+    "reggae"
+   ],
+   "start": "2000-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "photo": "https://upload.wikimedia.org/wikipedia/commons/0/09/Vybz_Kartel_at_Freedom_Street_concert.jpg",
+  "photo_credit": {
+   "author": "Pelpa Time Production",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Vybz_Kartel_at_Freedom_Street_concert.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q1357035"
+ },
+ "Waje": {
+  "auto": true,
+  "bio": "Waje (born Aituaje Iruobe) is a Nigerian musician from Akure. Active since 2003. Music: pop music. On Olificec: I Wish, Omini Knowest, VIBES.",
+  "facts": {
+   "birth_name": "Aituaje Iruobe",
+   "birthplace": "Akure",
+   "countries": [
+    "Nigeria"
+   ],
+   "genres": [
+    "pop music"
+   ],
+   "start": "2003-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Audiomack": "https://audiomack.com/waje",
+   "Instagram": "https://www.instagram.com/officialwaje/",
+   "MusicBrainz": "https://musicbrainz.org/artist/b2d22340-61e9-4f5f-9c3e-b9617ce43a45",
+   "Spotify": "https://open.spotify.com/artist/6RaKdMfhnMdLFXvsWSZaa0"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Waje_live_for_NdaniTV_Dec_2018.png/500px-Waje_live_for_NdaniTV_Dec_2018.png",
+  "photo_credit": {
+   "author": "NdaniTV",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Waje_live_for_NdaniTV_Dec_2018.png",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q13140891"
  },
  "Wande Coal": {
   "bio": "Lagos singer first known from the Mo'Hits crew. Iskaba with DJ Tunez is one of his best-known songs.",
@@ -2324,7 +3469,7 @@
  },
  "Youssou N'Dour": {
   "auto": true,
-  "bio": "Youssou N'Dour is a Senegalese singer, composer and politician from Dakar. Active since 1971. Music: mbalax, Afrobeat. Labels: Sony Music. On Olificec: Bukki Yi - Clip Officiel.",
+  "bio": "Youssou N'Dour is a Senegalese singer, composer and politician from Dakar. Active since 1971. Music: mbalax, Afrobeat. Labels: Sony Music. On Olificec: Bukki Yi, Youssou Ndour DJIGUENE GNI, ñi ngi ànd ak yéen.",
   "facts": {
    "birthplace": "Dakar",
    "countries": [
@@ -2354,6 +3499,42 @@
    "via": "Wikimedia Commons"
   },
   "wikidata": "https://www.wikidata.org/wiki/Q210734"
+ },
+ "Zaho": {
+  "auto": true,
+  "bio": "Zaho (born Zehira Darabid) is an Algerian-Canadian singer and songwriter from Algiers. Active since 2005. Music: contemporary R&B, hip-hop. Labels: Sony Music, Parlophone. On Olificec: Laissez-les kouma (feat. MHD), Je Te Promets, C'est Chelou.",
+  "facts": {
+   "birth_name": "Zehira Darabid",
+   "birthplace": "Algiers",
+   "countries": [
+    "Algeria",
+    "Canada"
+   ],
+   "genres": [
+    "contemporary R&B",
+    "hip-hop"
+   ],
+   "labels": [
+    "Sony Music",
+    "Parlophone"
+   ],
+   "start": "2005-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Instagram": "https://www.instagram.com/zahonline/",
+   "MusicBrainz": "https://musicbrainz.org/artist/463814cb-001d-4950-98d2-8822ff765906",
+   "Spotify": "https://open.spotify.com/artist/0vN920jukdAbErvjo2OJ2o"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Zaho-concert.jpg/500px-Zaho-concert.jpg",
+  "photo_credit": {
+   "author": "Zixiid",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Zaho-concert.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q144166"
  },
  "Zinoleesky": {
   "auto": true,

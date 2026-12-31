@@ -63,7 +63,8 @@ def clean_title(t, artist):
     x = re.sub(r"[\(\[][^)\]]*(official|video|audio|visuali|mv|clip|oficial|lyric|dir\.|prod\.)[^)\]]*[\)\]]", "", x, flags=re.I)
     x = re.sub(r"\b(?:ft\.?|feat\.?|featuring)\s+[^()\[\]|]+", "", x, flags=re.I)
     x = re.sub(r"\b(official\s*(music\s*)?(video|audio|visuali[sz]er)|M/?V)\b", "", x, flags=re.I)
-    x = re.sub(r"[\"'‘’“”]", "", x).strip(" -–|:")
+    x = re.sub(r"[\"“”]", "", x); x = re.sub(r"\(\s*\)|\[\s*\]", "", x)
+    x = re.sub(r"^['‘’]+|['‘’]+$", "", x.strip()).strip(" -–|:")
     x = re.sub(r"\s{2,}", " ", x).strip()
     if feat and x: x += f" (feat. {feat.group(1).strip(' -,')})"
     return x[:120]
@@ -446,7 +447,7 @@ def backfill(cat, seeds, max_new):
     now = datetime.now(timezone.utc)
     for a in order:
         if len(added) >= max_new or over(): break
-        room = PER_ARTIST - count.get(norm(a["name"]), 0)
+        room = min(int(a.get("cap") or PER_ARTIST), 20) - count.get(norm(a["name"]), 0)  # cap: 15-20 for big artists, 10 for small (seed-artists.json)
         if room <= 0: continue
         ents, seen = [], set()
         for cid in a["yt"][:2]:
