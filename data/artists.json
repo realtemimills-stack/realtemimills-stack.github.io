@@ -82,6 +82,15 @@
 "updated": "2026-12-31"
 },
 {
+"name": "AKA",
+"regions": [
+"South Africa"
+],
+"slug": "aka",
+"songs": 20,
+"updated": "2026-12-31"
+},
+{
 "name": "Alex Warren",
 "regions": [
 "USA"
@@ -118,12 +127,39 @@
 "updated": "2026-12-31"
 },
 {
+"name": "Alpha Blondy",
+"regions": [
+"Francophone Africa"
+],
+"slug": "alpha-blondy",
+"songs": 20,
+"updated": "2026-12-31"
+},
+{
 "name": "Amaarae",
 "regions": [
 "Ghana"
 ],
 "slug": "amaarae",
 "songs": 3,
+"updated": "2026-12-31"
+},
+{
+"name": "Amadou",
+"regions": [
+"Francophone Africa"
+],
+"slug": "amadou",
+"songs": 20,
+"updated": "2026-12-31"
+},
+{
+"name": "Amr Diab",
+"regions": [
+"Africa"
+],
+"slug": "amr-diab",
+"songs": 4,
 "updated": "2026-12-31"
 },
 {
@@ -142,6 +178,15 @@
 ],
 "slug": "andreas-florin",
 "songs": 1,
+"updated": "2026-12-31"
+},
+{
+"name": "Angelique Kidjo",
+"regions": [
+"Africa"
+],
+"slug": "angelique-kidjo",
+"songs": 20,
 "updated": "2026-12-31"
 },
 {
@@ -569,11 +614,29 @@
 "updated": "2026-12-31"
 },
 {
+"name": "Cesária Évora",
+"regions": [
+"Africa"
+],
+"slug": "cesaria-evora",
+"songs": 18,
+"updated": "2026-12-31"
+},
+{
 "name": "Chappell Roan",
 "regions": [
 "USA"
 ],
 "slug": "chappell-roan",
+"songs": 1,
+"updated": "2026-12-31"
+},
+{
+"name": "Cheikh Lô",
+"regions": [
+"Francophone Africa"
+],
+"slug": "cheikh-lo",
 "songs": 1,
 "updated": "2026-12-31"
 },
@@ -776,6 +839,15 @@
 "updated": "2026-12-31"
 },
 {
+"name": "DJ Arafat",
+"regions": [
+"Francophone Africa"
+],
+"slug": "dj-arafat",
+"songs": 3,
+"updated": "2026-12-31"
+},
+{
 "name": "DJ Maphorisa",
 "regions": [
 "South Africa"
@@ -957,6 +1029,24 @@
 "updated": "2026-12-31"
 },
 {
+"name": "Fatoumata Diawara",
+"regions": [
+"Francophone Africa"
+],
+"slug": "fatoumata-diawara",
+"songs": 20,
+"updated": "2026-12-31"
+},
+{
+"name": "Faudel",
+"regions": [
+"Africa"
+],
+"slug": "faudel",
+"songs": 2,
+"updated": "2026-12-31"
+},
+{
 "name": "Fave",
 "regions": [
 "Naija"
@@ -971,7 +1061,7 @@
 "Naija"
 ],
 "slug": "fela-kuti",
-"songs": 1,
+"songs": 20,
 "updated": "2026-12-31"
 },
 {
@@ -1029,6 +1119,15 @@
 "updated": "2026-12-31"
 },
 {
+"name": "Gaitana",
+"regions": [
+"Francophone Africa"
+],
+"slug": "gaitana",
+"songs": 5,
+"updated": "2026-12-31"
+},
+{
 "name": "Gaz Mawete",
 "regions": [
 "Francophone Africa"
@@ -1040,10 +1139,11 @@
 {
 "name": "Gims",
 "regions": [
+"Francophone Africa",
 "Francophone Europe"
 ],
 "slug": "gims",
-"songs": 1,
+"songs": 20,
 "updated": "2026-12-31"
 },
 {
@@ -1074,6 +1174,15 @@
 "updated": "2026-12-31"
 },
 {
+"name": "Hamza Namira",
+"regions": [
+"Africa"
+],
+"slug": "hamza-namira",
+"songs": 20,
+"updated": "2026-12-31"
+},
+{
 "name": "Harmonize",
 "regions": [
 "East Africa"
@@ -1098,6 +1207,15 @@
 ],
 "slug": "harrysong",
 "songs": 10,
+"updated": "2026-12-31"
+},
+{
+"name": "Helen Meles",
+"regions": [
+"East Africa"
+],
+"slug": "helen-meles",
+"songs": 20,
 "updated": "2026-12-31"
 },
 {
@@ -1134,6 +1252,15 @@
 ],
 "slug": "humdrm",
 "songs": 1,
+"updated": "2026-12-31"
+},
+{
+"name": "Ini Kamoze",
+"regions": [
+"Caribbean"
+],
+"slug": "ini-kamoze",
+"songs": 2,
 "updated": "2026-12-31"
 },
 {
@@ -1188,6 +1315,15 @@
 ],
 "slug": "j-hus",
 "songs": 1,
+"updated": "2026-12-31"
+},
+{
+"name": "Jessy Matador",
+"regions": [
+"Francophone Africa"
+],
+"slug": "jessy-matador",
+"songs": 13,
 "updated": "2026-12-31"
 },
 {
@@ -1344,6 +1480,15 @@
 "updated": "2026-12-31"
 },
 {
+"name": "Kenza Farah",
+"regions": [
+"Africa"
+],
+"slug": "kenza-farah",
+"songs": 20,
+"updated": "2026-12-31"
+},
+{
 "name": "Khaid",
 "regions": [
 "Naija"
@@ -1395,6 +1540,15 @@
 ],
 "slug": "koffee",
 "songs": 1,
+"updated": "2026-12-31"
+},
+{
+"name": "Koffi Olomide",
+"regions": [
+"Francophone Africa"
+],
+"slug": "koffi-olomide",
+"songs": 20,
 "updated": "2026-12-31"
 },
 {
@@ -1623,6 +1777,15 @@
 "updated": "2026-12-31"
 },
 {
+"name": "Manu Dibango",
+"regions": [
+"Francophone Africa"
+],
+"slug": "manu-dibango",
+"songs": 2,
+"updated": "2026-12-31"
+},
+{
 "name": "Marc Anthony",
 "regions": [
 "Latin"
@@ -1638,6 +1801,15 @@
 ],
 "slug": "mariah-carey",
 "songs": 1,
+"updated": "2026-12-31"
+},
+{
+"name": "Mariam",
+"regions": [
+"Francophone Africa"
+],
+"slug": "mariam",
+"songs": 20,
 "updated": "2026-12-31"
 },
 {
@@ -1785,6 +1957,15 @@
 "updated": "2026-12-31"
 },
 {
+"name": "Mohombi",
+"regions": [
+"Francophone Africa"
+],
+"slug": "mohombi",
+"songs": 20,
+"updated": "2026-12-31"
+},
+{
 "name": "Moses Bliss",
 "regions": [
 "Naija"
@@ -1893,6 +2074,15 @@
 "updated": "2026-12-31"
 },
 {
+"name": "Nneka",
+"regions": [
+"Naija"
+],
+"slug": "nneka",
+"songs": 20,
+"updated": "2026-12-31"
+},
+{
 "name": "Nviiri the Storyteller",
 "regions": [
 "East Africa"
@@ -1974,12 +2164,30 @@
 "updated": "2026-12-31"
 },
 {
+"name": "Papa Wemba",
+"regions": [
+"Francophone Africa"
+],
+"slug": "papa-wemba",
+"songs": 20,
+"updated": "2026-12-31"
+},
+{
 "name": "Patoranking",
 "regions": [
 "Naija"
 ],
 "slug": "patoranking",
 "songs": 8,
+"updated": "2026-12-31"
+},
+{
+"name": "Pedro Fernando",
+"regions": [
+"Africa"
+],
+"slug": "pedro-fernando",
+"songs": 7,
 "updated": "2026-12-31"
 },
 {
@@ -2109,6 +2317,15 @@
 "updated": "2026-12-31"
 },
 {
+"name": "RedOne",
+"regions": [
+"Africa"
+],
+"slug": "redone",
+"songs": 3,
+"updated": "2026-12-31"
+},
+{
 "name": "Reekado Banks",
 "regions": [
 "Naija"
@@ -2129,10 +2346,20 @@
 {
 "name": "Rihanna",
 "regions": [
+"Caribbean",
 "USA"
 ],
 "slug": "rihanna",
-"songs": 2,
+"songs": 20,
+"updated": "2026-12-31"
+},
+{
+"name": "Rokia Traoré",
+"regions": [
+"Francophone Africa"
+],
+"slug": "rokia-traore",
+"songs": 6,
 "updated": "2026-12-31"
 },
 {
@@ -2375,7 +2602,7 @@
 "Naija"
 ],
 "slug": "sinach",
-"songs": 1,
+"songs": 18,
 "updated": "2026-12-31"
 },
 {
@@ -2417,10 +2644,11 @@
 {
 "name": "Skepta",
 "regions": [
+"Naija",
 "UK"
 ],
 "slug": "skepta",
-"songs": 1,
+"songs": 20,
 "updated": "2026-12-31"
 },
 {
@@ -2451,12 +2679,21 @@
 "updated": "2026-12-31"
 },
 {
+"name": "Soolking",
+"regions": [
+"Africa"
+],
+"slug": "soolking",
+"songs": 20,
+"updated": "2026-12-31"
+},
+{
 "name": "Spice",
 "regions": [
 "Caribbean"
 ],
 "slug": "spice",
-"songs": 2,
+"songs": 20,
 "updated": "2026-12-31"
 },
 {
@@ -2667,6 +2904,15 @@
 "updated": "2026-12-31"
 },
 {
+"name": "Tiken Jah Fakoly",
+"regions": [
+"Francophone Africa"
+],
+"slug": "tiken-jah-fakoly",
+"songs": 20,
+"updated": "2026-12-31"
+},
+{
 "name": "Timaya",
 "regions": [
 "Naija"
@@ -2682,6 +2928,15 @@
 ],
 "slug": "tiwa-savage",
 "songs": 3,
+"updated": "2026-12-31"
+},
+{
+"name": "Tony Allen",
+"regions": [
+"Naija"
+],
+"slug": "tony-allen",
+"songs": 5,
 "updated": "2026-12-31"
 },
 {
@@ -2785,6 +3040,15 @@
 "updated": "2026-12-31"
 },
 {
+"name": "Waje",
+"regions": [
+"Naija"
+],
+"slug": "waje",
+"songs": 20,
+"updated": "2026-12-31"
+},
+{
 "name": "Wally Seck",
 "regions": [
 "Francophone Africa"
@@ -2871,7 +3135,7 @@
 "Francophone Africa"
 ],
 "slug": "youssou-n-dour",
-"songs": 1,
+"songs": 20,
 "updated": "2026-12-31"
 },
 {
@@ -2881,6 +3145,15 @@
 ],
 "slug": "yuhup",
 "songs": 1,
+"updated": "2026-12-31"
+},
+{
+"name": "Zaho",
+"regions": [
+"Africa"
+],
+"slug": "zaho",
+"songs": 20,
 "updated": "2026-12-31"
 },
 {
