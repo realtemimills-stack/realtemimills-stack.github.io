@@ -23,11 +23,11 @@
     f.onload = function () { box.className = box.className.replace(/\s*ld\b/, ""); };
     setTimeout(function () { box.className = box.className.replace(/\s*ld\b/, ""); }, 12000);
     box.replaceChild(f, btn);
-    var nos = box.querySelector("noscript"); if (nos) box.removeChild(nos);
+    var nos = box.querySelector("noscript"); if (nos && nos.parentNode) nos.parentNode.removeChild(nos);
     countPlay(btn.getAttribute("data-slug"));
   }
   var facs = document.querySelectorAll(".fac");
-  for (var i = 0; i < facs.length; i++) facs[i].addEventListener("click", function () { load(this); });
+  for (var i = 0; i < facs.length; i++) facs[i].addEventListener("click", function (ev) { if (ev && ev.preventDefault) ev.preventDefault(); load(this); });
   var auds = document.querySelectorAll("audio[data-slug]");
   for (var j = 0; j < auds.length; j++) auds[j].addEventListener("play", function () { countPlay(this.getAttribute("data-slug")); });
   /* Arriving from a "Tap to play" card: get the player ready straight away. */

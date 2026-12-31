@@ -23,7 +23,10 @@ PROJECT = "olificec-community"
 API_KEY = "AIzaSyBbOa0azEWkfviJc8RvGFq9V3EVLh-g1Qo"  # public web key, same as community.js; Firestore rules protect the data
 FS = f"https://firestore.googleapis.com/v1/projects/{PROJECT}/databases/(default)/documents"
 UA = {"User-Agent": "Mozilla/5.0 (compatible; OlificecBot/1.0; +https://olificec.dpdns.org)", "Referer": SITE + "/"}
-V = "8"
+V = "9"
+TEMI_ALT = ["Temi Mills", "TemiMills", "Temimills", "Temi Mill", "Temi Milz", "Temi Mills Music", "temimillsmusic"]
+TEMI_SAME = ["https://www.youtube.com/@temimillsmusic", "https://www.tiktok.com/@temimillsmusic", "https://temimillsmusic.bandcamp.com/",
+             "https://soundcloud.com/temi-mills", "https://audiomack.com/temimillsofficial", "https://bsky.app/profile/temimillsmusic.bsky.social", "https://olificecmusic.blogspot.com/"]
 TODAY = datetime.now(timezone.utc).strftime("%Y-%m-%d")
 GENRES = ["Afrobeats", "Afropop", "Amapiano", "Afro-House", "Street-hop", "Hip-Hop", "R&B", "Pop", "Gospel", "Highlife", "Fuji", "Alté", "Bongo Flava", "Rumba", "Coupé-Décalé",
           "Dancehall", "Reggae", "Grime", "Drill", "Soul", "Reggaeton", "Latin Pop", "K-Pop", "Bollywood", "Bhangra", "Other"]
@@ -415,7 +418,8 @@ def head(title, desc, path, csp, og=None, ld=None, noindex=False, extra=""):
 <meta name="twitter:title" content="{t}">
 <meta name="twitter:description" content="{d}">
 <meta name="twitter:image" content="{og}">
-<link rel="stylesheet" href="/olf.css?v=6">
+<script src="/js/compat.js?v=1" defer></script>
+<link rel="stylesheet" href="/olf.css?v=9">
 <link rel="stylesheet" href="/mp.css?v={V}">
 {extra}{lds}</head>
 '''
@@ -493,10 +497,9 @@ def player(s, eager=True):
         else:
             img = placeholder(s, 300)
         h = {"youtube": 0, "spotify": 152, "audiomack": 252, "soundcloud": 166, "drive": 120, "archive": 140}.get(k, 160)
-        body = (f'<button type="button" class="fac{" v" if k == "youtube" else ""}" data-embed="{esc(embed_url(k, s["src"]))}" data-h="{h}" data-slug="{s["slug"]}" '
+        body = (f'<a class="fac{" v" if k == "youtube" else ""}" href="{esc(open_url(s))}" rel="noopener" role="button" data-embed="{esc(embed_url(k, s["src"]))}" data-h="{h}" data-slug="{s["slug"]}" '
                 f'aria-label="Play {esc(s["title"])} by {esc(s["artist"])} ({src_name} player)">{img}<span class="pl" aria-hidden="true"></span>'
-                f'<span class="fl">Tap to play · official {src_name} player</span></button>'
-                f'<noscript><a class="btn" href="{esc(open_url(s))}" rel="noopener">Play on {src_name}</a></noscript>')
+                f'<span class="fl">Tap to play · official {src_name} player</span></a>')
         who = f"Official {src_name} player" + (f" · {esc(s['channel'])}" if s.get("channel") else "")
     return (f'<figure class="ofr"><figcaption class="ofr-h"><picture><source srcset="/images/brand/olificec-signature-light-240.webp" type="image/webp">'
             f'<img src="/images/brand/olificec-signature-light-240.png" alt="Olificec Music Entertainment" width="120" height="36"></picture>'
@@ -872,9 +875,9 @@ def vid_card(v):
     return (f'<a class="vc" href="/video/{v["slug"]}.html" aria-label="Watch {esc(v["title"])} by {esc(v["artist"])}"><span class="vp"><img src="{esc(v["poster"])}" alt="{esc(v["title"])}" width="144" height="256" loading="lazy" decoding="async">'
             f'<span class="vd">{int(v.get("duration", 0)) // 60}:{int(v.get("duration", 0)) % 60:02d}</span></span><b>{esc(v["title"])}</b><small>{esc(v["artist"])}</small></a>')
 
-VCSS = ('<style>.vrow{display:flex;gap:12px;overflow-x:auto;padding:4px 0 8px}.vc{flex:none;width:144px;color:inherit;text-decoration:none}.vp{position:relative;display:block;border-radius:12px;overflow:hidden;background:#111;aspect-ratio:9/16}'
+VCSS = ('<style>.vrow{display:-webkit-box;display:-webkit-flex;display:flex;gap:12px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:4px 0 8px}.vc{-webkit-flex:none;flex:none;width:144px;color:inherit;text-decoration:none}.vp{position:relative;display:block;border-radius:12px;overflow:hidden;background:#111;height:256px;aspect-ratio:9/16}@supports (aspect-ratio:1){.vp{height:auto}}@supports not (inset:0){.vc+.vc{margin-left:12px}}'
         '.vp img{width:100%;height:100%;object-fit:cover;display:block}.vd{position:absolute;right:6px;bottom:6px;background:rgba(0,0,0,.75);color:#fff;font-size:11px;padding:1px 6px;border-radius:6px}'
-        '.vc b{display:block;font-size:13px;margin-top:6px;line-height:1.25}.vc small{color:#8a8d91;font-size:12px}.ovp{background:#000;border-radius:14px;overflow:hidden;max-width:420px;margin:8px auto}'
+        '.vc b{display:block;font-size:13px;margin-top:6px;line-height:1.25;word-wrap:break-word;word-break:break-word;overflow-wrap:anywhere}.vc small{color:#8a8d91;font-size:12px}.ovp{background:#000;border-radius:14px;overflow:hidden;max-width:420px;margin:8px auto}'
         '.ovp video{display:block;width:100%;height:auto;max-height:78vh;background:#000}</style>\n')
 
 def video_page(v, vids):
@@ -954,7 +957,7 @@ def write_videos(vids):
 
 
 # ---------------- artist profile pages ----------------
-AV = "1"
+AV = "2"
 def load_info():
     try: return json.load(open(P("data", "artist-info.json"), encoding="utf-8"))
     except Exception as e: log("artist-info", e); return {}
@@ -1028,6 +1031,7 @@ def artist_page(a, arts):
     if not songs and not a["videos"]: return ""
     titles = ", ".join(s["title"] for s in songs[:3])
     title = f"{a['name']} – Songs, Videos & Bio | Olificec"
+    if a["slug"] == "temi-mills": title = "Temi Mills (TemiMills) – Songs, Videos & Bio | Olificec Music"
     meta = f"{a['name']}: play {n} official song{'s' if n != 1 else ''} free on Olificec – {titles}. {a['bio']}"[:300]
     photo = a.get("photo")
     if photo:
@@ -1051,7 +1055,11 @@ def artist_page(a, arts):
     if a["videos"]:
         group["subjectOf"] = [{"@type": "VideoObject", "name": f"{v['artist']} – {v['title']}", "url": f"{SITE}/video/{v['slug']}.html", "thumbnailUrl": SITE + v["poster"],
                                "contentUrl": SITE + v["file"], "uploadDate": v.get("date", TODAY), "description": v.get("desc", "")} for v in a["videos"]]
-    if a["slug"] == "temi-mills": group["@id"] = SITE + "/#temi"; group["recordLabel"] = {"@id": SITE + "/#org"}
+    if a["slug"] == "temi-mills":
+        group["@id"] = SITE + "/#temi"; group["recordLabel"] = {"@id": SITE + "/#org"}
+        group["alternateName"] = TEMI_ALT
+        group["foundingLocation"] = {"@type": "Place", "name": "Ikorodu, Lagos, Nigeria"}
+        group["sameAs"] = list(dict.fromkeys((group.get("sameAs") or []) + TEMI_SAME))
     ld = [{"@context": "https://schema.org", "@graph": [
         {"@type": "ProfilePage", "@id": url, "url": url, "name": title, "mainEntity": {"@id": group["@id"]}, "isPartOf": {"@id": SITE + "/#site"}, "dateModified": a["updated"]},
         group,
@@ -1062,6 +1070,7 @@ def artist_page(a, arts):
 <article class="ap" data-artist="{a["slug"]}">
 <header class="ap-hero"><div class="ap-ph">{ph}</div>
 <h1>{esc(a["name"])}</h1>
+{'<p class="ap-aka">Temi Mills (TemiMills) · Olificec Music Entertainment, Ikorodu, Lagos</p>' if a["slug"] == "temi-mills" else ""}
 <p class="ap-sub">{n} song{"s" if n != 1 else ""} on Olificec · {esc(" / ".join(a["genres"]))}{(" · " + esc(", ".join(a["regions"]))) if a["regions"] else ""}</p>
 <div class="ap-row"><button type="button" class="ap-fl" data-slug="{a["slug"]}" aria-pressed="false">Follow</button>
 <button type="button" class="ap-sh" data-url="{url}" data-title="{esc(a["name"])} on Olificec" aria-label="Share {esc(a["name"])}"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
