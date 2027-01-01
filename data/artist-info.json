@@ -3328,6 +3328,40 @@
   },
   "wikidata": "https://www.wikidata.org/wiki/Q466741"
  },
+ "Mhd": {
+  "auto": true,
+  "bio": "Mhd (born Mohamed Sylla) is a musician from La Roche-sur-Yon. Active since 2015. Music: hip-hop, Afro trap, rapping. On Olificec: Pololo, Sagacité, AFRO TRAP Part.7 (La Puissance).",
+  "facts": {
+   "birth_name": "Mohamed Sylla",
+   "birthplace": "La Roche-sur-Yon",
+   "countries": [
+    "France"
+   ],
+   "genres": [
+    "hip-hop",
+    "Afro trap",
+    "rapping"
+   ],
+   "start": "2015-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Audiomack": "https://audiomack.com/mhd",
+   "Instagram": "https://www.instagram.com/mhdofficiel/",
+   "MusicBrainz": "https://musicbrainz.org/artist/923b5d99-4020-40d8-9db5-1390986bb4cf",
+   "Official site": "https://mhdmusic.com",
+   "Spotify": "https://open.spotify.com/artist/4WnAHZz1pgl8hus8hidIRV"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Festival_des_Vieilles_Charrues_2017_-_MHD_-_011.jpg/500px-Festival_des_Vieilles_Charrues_2017_-_MHD_-_011.jpg",
+  "photo_credit": {
+   "author": "Thesupermat",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Festival_des_Vieilles_Charrues_2017_-_MHD_-_011.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q23820256"
+ },
  "Michael Jackson": {
   "bio": "American singer known as the King of Pop. Billie Jean comes from Thriller, the best-selling album ever."
  },
