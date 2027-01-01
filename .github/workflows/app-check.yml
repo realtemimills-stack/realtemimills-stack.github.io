@@ -1,0 +1,36 @@
+name: Olificec App Check
+
+# Takes real screenshots of the live site for the app manifest (images/app/) and checks every key page at 320 px wide
+# (no sideways scroll, 6 bottom tabs fit). Runs when this file or the check script changes, or by hand. Free.
+on:
+  workflow_dispatch: {}
+  push:
+    branches: [main]
+    paths: [".github/workflows/app-check.yml", "scripts/app_check.js"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: auto-update
+  cancel-in-progress: false
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+      - run: npm install --no-save --no-package-lock puppeteer-core@23
+      - run: node scripts/app_check.js
+        env:
+          CHROME: /usr/bin/google-chrome
+      - name: Commit screenshots and check
+        run: |
+          git config user.name "Olificec Auto-Pilot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add images/app data/app-check.json
+          git diff --cached --quiet || { git commit -m "App check: screenshots + 320px layout check"; git pull --rebase --autostash origin main; git push; }
