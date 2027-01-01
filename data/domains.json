@@ -46,6 +46,16 @@
   "blog": "https://www.olificec.dpdns.org/"
  },
  "domains": {
+  "100-facon": {
+   "to": "/artist/100-facon.html",
+   "artist": "100 FAÇON",
+   "type": "artist"
+  },
+  "113-le-groupe": {
+   "to": "/artist/113-le-groupe.html",
+   "artist": "113 Le groupe",
+   "type": "artist"
+  },
   "2baba": {
    "to": "/artist/2baba.html",
    "artist": "2Baba",
@@ -91,6 +101,16 @@
    "artist": "Ada Ehi",
    "type": "artist"
   },
+  "adam-a-zango": {
+   "to": "/artist/adam-a-zango.html",
+   "artist": "Adam A. Zango",
+   "type": "artist"
+  },
+  "adam-o": {
+   "to": "/artist/adam-o.html",
+   "artist": "Adam O",
+   "type": "artist"
+  },
   "adekunle-gold": {
    "to": "/artist/adekunle-gold.html",
    "artist": "Adekunle Gold",
@@ -109,6 +129,11 @@
   "afara-tsena": {
    "to": "/artist/afara-tsena.html",
    "artist": "Afara Tsena",
+   "type": "artist"
+  },
+  "afro-b": {
+   "to": "/artist/afro-b.html",
+   "artist": "Afro B",
    "type": "artist"
   },
   "ajebo-hustlers": {
@@ -144,6 +169,11 @@
   "alma": {
    "to": "/artist/alma.html",
    "artist": "AlmA",
+   "type": "artist"
+  },
+  "almok": {
+   "to": "/artist/almok.html",
+   "artist": "ALMOK",
    "type": "artist"
   },
   "alpha-blondy": {
@@ -186,9 +216,19 @@
    "artist": "Amy Winehouse",
    "type": "artist"
   },
+  "anatii": {
+   "to": "/artist/anatii.html",
+   "artist": "Anatii",
+   "type": "artist"
+  },
   "andreas-florin": {
    "to": "/artist/andreas-florin.html",
    "artist": "Andreas Florin",
+   "type": "artist"
+  },
+  "angel-atieno": {
+   "to": "/artist/angel-atieno.html",
+   "artist": "Angel Atieno",
    "type": "artist"
   },
   "angel-maxine": {
@@ -201,9 +241,19 @@
    "artist": "Angelique Kidjo",
    "type": "artist"
   },
+  "anko-ozay": {
+   "to": "/artist/anko-ozay.html",
+   "artist": "Anko Ozay",
+   "type": "artist"
+  },
   "anselmo-ralph": {
    "to": "/artist/anselmo-ralph.html",
    "artist": "Anselmo Ralph",
+   "type": "artist"
+  },
+  "anyidons": {
+   "to": "/artist/anyidons.html",
+   "artist": "Anyidons",
    "type": "artist"
   },
   "anzor-alem": {
@@ -236,9 +286,24 @@
    "artist": "Asa",
    "type": "artist"
   },
+  "asaba": {
+   "to": "/artist/asaba.html",
+   "artist": "ASABA",
+   "type": "artist"
+  },
   "asake": {
    "to": "/artist/asake.html",
    "artist": "Asake",
+   "type": "artist"
+  },
+  "asiya-chairlady": {
+   "to": "/artist/asiya-chairlady.html",
+   "artist": "Asiya Chairlady",
+   "type": "artist"
+  },
+  "aslay": {
+   "to": "/artist/aslay.html",
+   "artist": "Aslay",
    "type": "artist"
   },
   "awilo-longomba": {
@@ -271,6 +336,16 @@
    "artist": "Azawi",
    "type": "artist"
   },
+  "baba-harare": {
+   "to": "/artist/baba-harare.html",
+   "artist": "Baba Harare",
+   "type": "artist"
+  },
+  "baba-t-d-jimaranko-kingdom": {
+   "to": "/artist/baba-t-d-jimaranko-kingdom.html",
+   "artist": "Baba T D Jimaranko Kingdom",
+   "type": "artist"
+  },
   "babalwa-m": {
    "to": "/artist/babalwa-m.html",
    "artist": "Babalwa M",
@@ -289,6 +364,11 @@
   "bahati-kenya": {
    "to": "/artist/bahati-kenya.html",
    "artist": "Bahati Kenya",
+   "type": "artist"
+  },
+  "bakitenno": {
+   "to": "/artist/bakitenno.html",
+   "artist": "Bakitenno",
    "type": "artist"
   },
   "balaa-mc": {
@@ -319,6 +399,16 @@
   "bebi-philip": {
    "to": "/artist/bebi-philip.html",
    "artist": "Bebi Philip",
+   "type": "artist"
+  },
+  "becca-africa": {
+   "to": "/artist/becca-africa.html",
+   "artist": "Becca Africa",
+   "type": "artist"
+  },
+  "beenie-man": {
+   "to": "/artist/beenie-man.html",
+   "artist": "Beenie Man",
    "type": "artist"
   },
   "bella-shmurda": {
@@ -361,6 +451,11 @@
    "artist": "Billie Eilish",
    "type": "artist"
   },
+  "bisi-manuel": {
+   "to": "/artist/bisi-manuel.html",
+   "artist": "Bisi Manuel",
+   "type": "artist"
+  },
   "black-coffee": {
    "to": "/artist/black-coffee.html",
    "artist": "Black Coffee",
@@ -381,9 +476,19 @@
    "artist": "BLACKPINK",
    "type": "artist"
   },
+  "blanche-bailly": {
+   "to": "/artist/blanche-bailly.html",
+   "artist": "Blanche Bailly",
+   "type": "artist"
+  },
   "blaqbonez": {
    "to": "/artist/blaqbonez.html",
    "artist": "Blaqbonez",
+   "type": "artist"
+  },
+  "bliss-zimbabwe": {
+   "to": "/artist/bliss-zimbabwe.html",
+   "artist": "Bliss Zimbabwe",
    "type": "artist"
   },
   "bloody-civilian": {
@@ -426,6 +531,11 @@
    "artist": "Boy Spyce",
    "type": "artist"
   },
+  "boyskido": {
+   "to": "/artist/boyskido.html",
+   "artist": "Boyskido",
+   "type": "artist"
+  },
   "brandon-lake": {
    "to": "/artist/brandon-lake.html",
    "artist": "Brandon Lake",
@@ -466,9 +576,19 @@
    "artist": "Bucy Radebe",
    "type": "artist"
   },
+  "buraka": {
+   "to": "/artist/buraka.html",
+   "artist": "BURAKA",
+   "type": "artist"
+  },
   "burna-boy": {
    "to": "/artist/burna-boy.html",
    "artist": "Burna Boy",
+   "type": "artist"
+  },
+  "buruklyn-boyz": {
+   "to": "/artist/buruklyn-boyz.html",
+   "artist": "BURUKLYN BOYZ",
    "type": "artist"
   },
   "busiswa": {
@@ -486,6 +606,11 @@
    "artist": "Butera Jane Knowless",
    "type": "artist"
   },
+  "cairo-cpt": {
+   "to": "/artist/cairo-cpt.html",
+   "artist": "Cairo Cpt",
+   "type": "artist"
+  },
   "calvin-harris": {
    "to": "/artist/calvin-harris.html",
    "artist": "Calvin Harris",
@@ -501,14 +626,29 @@
    "artist": "Camidoh",
    "type": "artist"
   },
+  "candy-bleakz": {
+   "to": "/artist/candy-bleakz.html",
+   "artist": "Candy Bleakz",
+   "type": "artist"
+  },
   "cardi-b": {
    "to": "/artist/cardi-b.html",
    "artist": "Cardi B",
    "type": "artist"
   },
+  "cardinal-x25": {
+   "to": "/artist/cardinal-x25.html",
+   "artist": "Cardinal X25",
+   "type": "artist"
+  },
   "cassper-nyovest": {
    "to": "/artist/cassper-nyovest.html",
    "artist": "Cassper Nyovest",
+   "type": "artist"
+  },
+  "ceaserous": {
+   "to": "/artist/ceaserous.html",
+   "artist": "Ceaserous",
    "type": "artist"
   },
   "cece-winans": {
@@ -541,9 +681,19 @@
    "artist": "Chappell Roan",
    "type": "artist"
   },
+  "charma-gal": {
+   "to": "/artist/charma-gal.html",
+   "artist": "CHARMA GAL",
+   "type": "artist"
+  },
   "cheikh-lo": {
    "to": "/artist/cheikh-lo.html",
    "artist": "Cheikh Lô",
+   "type": "artist"
+  },
+  "chester": {
+   "to": "/artist/chester.html",
+   "artist": "CHESTER",
    "type": "artist"
   },
   "chike": {
@@ -559,6 +709,11 @@
   "chilla": {
    "to": "/artist/chilla.html",
    "artist": "Chilla",
+   "type": "artist"
+  },
+  "chinedu": {
+   "to": "/artist/chinedu.html",
+   "artist": "Chinedu",
    "type": "artist"
   },
   "chita-mnyama": {
@@ -596,6 +751,11 @@
    "artist": "Cina Soul",
    "type": "artist"
   },
+  "ciza": {
+   "to": "/artist/ciza.html",
+   "artist": "CIZA",
+   "type": "artist"
+  },
   "ckay": {
    "to": "/artist/ckay.html",
    "artist": "CKay",
@@ -611,9 +771,19 @@
    "artist": "Colloblue",
    "type": "artist"
   },
+  "conex-et-don": {
+   "to": "/artist/conex-et-don.html",
+   "artist": "Conex et Don",
+   "type": "artist"
+  },
   "costa-titch": {
    "to": "/artist/costa-titch.html",
    "artist": "Costa Titch",
+   "type": "artist"
+  },
+  "coutain": {
+   "to": "/artist/coutain.html",
+   "artist": "Coutain",
    "type": "artist"
   },
   "crayon": {
@@ -621,9 +791,24 @@
    "artist": "Crayon",
    "type": "artist"
   },
+  "creol-fantastik": {
+   "to": "/artist/creol-fantastik.html",
+   "artist": "Creol Fantastik",
+   "type": "artist"
+  },
+  "crispy-malawi": {
+   "to": "/artist/crispy-malawi.html",
+   "artist": "Crispy Malawi",
+   "type": "artist"
+  },
   "crysto-panda": {
    "to": "/artist/crysto-panda.html",
    "artist": "Crysto Panda",
+   "type": "artist"
+  },
+  "cuhdeejah": {
+   "to": "/artist/cuhdeejah.html",
+   "artist": "CUHDEEJAH",
    "type": "artist"
   },
   "d-banj": {
@@ -656,9 +841,34 @@
    "artist": "Damso",
    "type": "artist"
   },
+  "dankie-boi": {
+   "to": "/artist/dankie-boi.html",
+   "artist": "Dankie Boi",
+   "type": "artist"
+  },
+  "danmusa-new-prince": {
+   "to": "/artist/danmusa-new-prince.html",
+   "artist": "Danmusa New Prince",
+   "type": "artist"
+  },
+  "darassa": {
+   "to": "/artist/darassa.html",
+   "artist": "Darassa",
+   "type": "artist"
+  },
+  "darkoo": {
+   "to": "/artist/darkoo.html",
+   "artist": "Darkoo",
+   "type": "artist"
+  },
   "darkovibes": {
    "to": "/artist/darkovibes.html",
    "artist": "Darkovibes",
+   "type": "artist"
+  },
+  "dauda-kahutu-rarara": {
+   "to": "/artist/dauda-kahutu-rarara.html",
+   "artist": "Dauda Kahutu Rarara",
    "type": "artist"
   },
   "dave": {
@@ -691,14 +901,39 @@
    "artist": "Deejay Zebra SA",
    "type": "artist"
   },
+  "deelax228": {
+   "to": "/artist/deelax228.html",
+   "artist": "Deelax228",
+   "type": "artist"
+  },
+  "deetweh": {
+   "to": "/artist/deetweh.html",
+   "artist": "Deetweh",
+   "type": "artist"
+  },
   "delilah-montagu": {
    "to": "/artist/delilah-montagu.html",
    "artist": "Delilah Montagu",
    "type": "artist"
   },
+  "dementos": {
+   "to": "/artist/dementos.html",
+   "artist": "DEMENTOS",
+   "type": "artist"
+  },
+  "deng": {
+   "to": "/artist/deng.html",
+   "artist": "DenG",
+   "type": "artist"
+  },
   "deolinda-kinzimba": {
    "to": "/artist/deolinda-kinzimba.html",
    "artist": "Deolinda Kinzimba",
+   "type": "artist"
+  },
+  "di-pina": {
+   "to": "/artist/di-pina.html",
+   "artist": "Di Pina",
    "type": "artist"
   },
   "diamond-platnumz": {
@@ -721,6 +956,11 @@
    "artist": "Didi B",
    "type": "artist"
   },
+  "dieyla": {
+   "to": "/artist/dieyla.html",
+   "artist": "Dieyla",
+   "type": "artist"
+  },
   "diez-dola": {
    "to": "/artist/diez-dola.html",
    "artist": "Diez Dola",
@@ -731,6 +971,11 @@
    "artist": "Diljit Dosanjh",
    "type": "artist"
   },
+  "dizzy-dee": {
+   "to": "/artist/dizzy-dee.html",
+   "artist": "Dizzy Dee",
+   "type": "artist"
+  },
   "dj-arafat": {
    "to": "/artist/dj-arafat.html",
    "artist": "DJ Arafat",
@@ -739,6 +984,11 @@
   "dj-maphorisa": {
    "to": "/artist/dj-maphorisa.html",
    "artist": "DJ Maphorisa",
+   "type": "artist"
+  },
+  "dj-micsir": {
+   "to": "/artist/dj-micsir.html",
+   "artist": "DJ Micsir",
    "type": "artist"
   },
   "dj-shinski": {
@@ -761,6 +1011,11 @@
    "artist": "DJ Tunez",
    "type": "artist"
   },
+  "dj-vigi": {
+   "to": "/artist/dj-vigi.html",
+   "artist": "Dj Vigi",
+   "type": "artist"
+  },
   "djames": {
    "to": "/artist/djames.html",
    "artist": "DJames",
@@ -769,6 +1024,21 @@
   "djcleo1": {
    "to": "/artist/djcleo1.html",
    "artist": "djcleo1",
+   "type": "artist"
+  },
+  "djsiya-namibia": {
+   "to": "/artist/djsiya-namibia.html",
+   "artist": "Djsiya Namibia",
+   "type": "artist"
+  },
+  "dlala-camie": {
+   "to": "/artist/dlala-camie.html",
+   "artist": "Dlala Camie",
+   "type": "artist"
+  },
+  "dlala-thukzin": {
+   "to": "/artist/dlala-thukzin.html",
+   "artist": "Dlala Thukzin",
    "type": "artist"
   },
   "dmitriy-samoylenko": {
@@ -851,6 +1121,16 @@
    "artist": "EF Moon",
    "type": "artist"
   },
+  "ejima042": {
+   "to": "/artist/ejima042.html",
+   "artist": "Ejima042",
+   "type": "artist"
+  },
+  "ejyk-nwamba": {
+   "to": "/artist/ejyk-nwamba.html",
+   "artist": "Ejyk Nwamba",
+   "type": "artist"
+  },
   "element-eleeeh": {
    "to": "/artist/element-eleeeh.html",
    "artist": "Element Eleéeh",
@@ -859,6 +1139,11 @@
   "elevation-worship": {
    "to": "/artist/elevation-worship.html",
    "artist": "Elevation Worship",
+   "type": "artist"
+  },
+  "eli-njuchi": {
+   "to": "/artist/eli-njuchi.html",
+   "artist": "Eli Njuchi",
    "type": "artist"
   },
   "elijah-daniel": {
@@ -881,9 +1166,19 @@
    "artist": "Eminem",
    "type": "artist"
   },
+  "emmaomg": {
+   "to": "/artist/emmaomg.html",
+   "artist": "EmmaOMG",
+   "type": "artist"
+  },
   "empress-gifty": {
    "to": "/artist/empress-gifty.html",
    "artist": "Empress Gifty",
+   "type": "artist"
+  },
+  "enam": {
+   "to": "/artist/enam.html",
+   "artist": "Enam",
    "type": "artist"
   },
   "enrique-iglesias": {
@@ -891,9 +1186,19 @@
    "artist": "Enrique Iglesias",
    "type": "artist"
   },
+  "eric-geso": {
+   "to": "/artist/eric-geso.html",
+   "artist": "Eric Geso",
+   "type": "artist"
+  },
   "erigga": {
    "to": "/artist/erigga.html",
    "artist": "Erigga",
+   "type": "artist"
+  },
+  "espoir-2000": {
+   "to": "/artist/espoir-2000.html",
+   "artist": "Espoir 2000",
    "type": "artist"
   },
   "esther-smith": {
@@ -904,6 +1209,11 @@
   "esubalew-yitayew-yeshi": {
    "to": "/artist/esubalew-yitayew-yeshi.html",
    "artist": "Esubalew Yitayew Yeshi",
+   "type": "artist"
+  },
+  "eugy": {
+   "to": "/artist/eugy.html",
+   "artist": "Eugy",
    "type": "artist"
   },
   "fally-ipupa": {
@@ -966,6 +1276,11 @@
    "artist": "Fido",
    "type": "artist"
   },
+  "fik-fameica": {
+   "to": "/artist/fik-fameica.html",
+   "artist": "Fik Fameica",
+   "type": "artist"
+  },
   "fireboy-dml": {
    "to": "/artist/fireboy-dml.html",
    "artist": "Fireboy DML",
@@ -986,6 +1301,11 @@
    "artist": "Fola",
    "type": "artist"
   },
+  "ftears": {
+   "to": "/artist/ftears.html",
+   "artist": "Ftears",
+   "type": "artist"
+  },
   "g-boy": {
    "to": "/artist/g-boy.html",
    "artist": "G BOY",
@@ -1004,6 +1324,16 @@
   "gaz-mawete": {
    "to": "/artist/gaz-mawete.html",
    "artist": "Gaz Mawete",
+   "type": "artist"
+  },
+  "gerilson-insrael": {
+   "to": "/artist/gerilson-insrael.html",
+   "artist": "Gerilson Insrael",
+   "type": "artist"
+  },
+  "ghetts": {
+   "to": "/artist/ghetts.html",
+   "artist": "Ghetts",
    "type": "artist"
   },
   "gilad": {
@@ -1036,9 +1366,19 @@
    "artist": "graphite412",
    "type": "artist"
   },
+  "greatman-takit": {
+   "to": "/artist/greatman-takit.html",
+   "artist": "Greatman Takit",
+   "type": "artist"
+  },
   "guchi": {
    "to": "/artist/guchi.html",
    "artist": "Guchi",
+   "type": "artist"
+  },
+  "gwamba": {
+   "to": "/artist/gwamba.html",
+   "artist": "Gwamba",
    "type": "artist"
   },
   "gyakie": {
@@ -1086,6 +1426,11 @@
    "artist": "Harrysong",
    "type": "artist"
   },
+  "hawa-boussim": {
+   "to": "/artist/hawa-boussim.html",
+   "artist": "Hawa Boussim",
+   "type": "artist"
+  },
   "headie-one": {
    "to": "/artist/headie-one.html",
    "artist": "Headie One",
@@ -1099,6 +1444,11 @@
   "helen-meles": {
    "to": "/artist/helen-meles.html",
    "artist": "Helen Meles",
+   "type": "artist"
+  },
+  "henri-dikongue": {
+   "to": "/artist/henri-dikongue.html",
+   "artist": "Henri Dikongué",
    "type": "artist"
   },
   "hillsong-united": {
@@ -1131,9 +1481,34 @@
    "artist": "Humdrm",
    "type": "artist"
   },
+  "hussaini-m-pizzah": {
+   "to": "/artist/hussaini-m-pizzah.html",
+   "artist": "Hussaini M Pizzah",
+   "type": "artist"
+  },
+  "i-octane": {
+   "to": "/artist/i-octane.html",
+   "artist": "I- Octane",
+   "type": "artist"
+  },
   "ibraah": {
    "to": "/artist/ibraah.html",
    "artist": "Ibraah",
+   "type": "artist"
+  },
+  "iindman": {
+   "to": "/artist/iindman.html",
+   "artist": "IIndman",
+   "type": "artist"
+  },
+  "illbliss": {
+   "to": "/artist/illbliss.html",
+   "artist": "Illbliss",
+   "type": "artist"
+  },
+  "imani-ray": {
+   "to": "/artist/imani-ray.html",
+   "artist": "Imani Ray",
    "type": "artist"
   },
   "ini-kamoze": {
@@ -1144,6 +1519,11 @@
   "innoss-b": {
    "to": "/artist/innoss-b.html",
    "artist": "Innoss'B",
+   "type": "artist"
+  },
+  "intence": {
+   "to": "/artist/intence.html",
+   "artist": "Intence",
    "type": "artist"
   },
   "interplanetary-criminal": {
@@ -1181,6 +1561,21 @@
    "artist": "J Hus",
    "type": "artist"
   },
+  "jae-cash": {
+   "to": "/artist/jae-cash.html",
+   "artist": "Jae Cash",
+   "type": "artist"
+  },
+  "jahyanai-king": {
+   "to": "/artist/jahyanai-king.html",
+   "artist": "Jahyanai King",
+   "type": "artist"
+  },
+  "jaivah": {
+   "to": "/artist/jaivah.html",
+   "artist": "JAIVAH",
+   "type": "artist"
+  },
   "janet-manyowa": {
    "to": "/artist/janet-manyowa.html",
    "artist": "Janet Manyowa",
@@ -1196,9 +1591,24 @@
    "artist": "Jay Bling",
    "type": "artist"
   },
+  "jaydee-bombshell": {
+   "to": "/artist/jaydee-bombshell.html",
+   "artist": "Jaydee Bombshell",
+   "type": "artist"
+  },
+  "jennifer-dias": {
+   "to": "/artist/jennifer-dias.html",
+   "artist": "Jennifer Dias",
+   "type": "artist"
+  },
   "jessy-matador": {
    "to": "/artist/jessy-matador.html",
    "artist": "Jessy Matador",
+   "type": "artist"
+  },
+  "jimmy-johnson-jimmy-d-psalmist": {
+   "to": "/artist/jimmy-johnson-jimmy-d-psalmist.html",
+   "artist": "Jimmy Johnson (Jimmy D Psalmist)",
    "type": "artist"
   },
   "joe-mettle": {
@@ -1209,6 +1619,11 @@
   "joeboy": {
    "to": "/artist/joeboy.html",
    "artist": "Joeboy",
+   "type": "artist"
+  },
+  "joepraize": {
+   "to": "/artist/joepraize.html",
+   "artist": "joepraize",
    "type": "artist"
   },
   "johnny-drille": {
@@ -1241,6 +1656,11 @@
    "artist": "Jubin Nautiyal",
    "type": "artist"
   },
+  "juliana-kanyomozi": {
+   "to": "/artist/juliana-kanyomozi.html",
+   "artist": "Juliana Kanyomozi",
+   "type": "artist"
+  },
   "jung-kook": {
    "to": "/artist/jung-kook.html",
    "artist": "Jung Kook",
@@ -1256,9 +1676,19 @@
    "artist": "K1 De Ultimate",
    "type": "artist"
   },
+  "kabudo-ghetto-star": {
+   "to": "/artist/kabudo-ghetto-star.html",
+   "artist": "KABUDO Ghetto Star",
+   "type": "artist"
+  },
   "kabza-de-small": {
    "to": "/artist/kabza-de-small.html",
    "artist": "Kabza De Small",
+   "type": "artist"
+  },
+  "kah-lo": {
+   "to": "/artist/kah-lo.html",
+   "artist": "Kah-Lo",
    "type": "artist"
   },
   "kamo-mphela": {
@@ -1269,6 +1699,16 @@
   "kansas-beach-patrol": {
    "to": "/artist/kansas-beach-patrol.html",
    "artist": "Kansas Beach Patrol",
+   "type": "artist"
+  },
+  "kanvee-adams": {
+   "to": "/artist/kanvee-adams.html",
+   "artist": "Kanvee Adams",
+   "type": "artist"
+  },
+  "kapitani": {
+   "to": "/artist/kapitani.html",
+   "artist": "Kapitani",
    "type": "artist"
   },
   "karan-aujla": {
@@ -1284,6 +1724,11 @@
   "kawabanga": {
    "to": "/artist/kawabanga.html",
    "artist": "Kawabanga",
+   "type": "artist"
+  },
+  "kaysha": {
+   "to": "/artist/kaysha.html",
+   "artist": "Kaysha",
    "type": "artist"
   },
   "kcee": {
@@ -1326,6 +1771,11 @@
    "artist": "Kenny Sol",
    "type": "artist"
   },
+  "kenya-vaun": {
+   "to": "/artist/kenya-vaun.html",
+   "artist": "Kenya Vaun",
+   "type": "artist"
+  },
   "kenza-farah": {
    "to": "/artist/kenza-farah.html",
    "artist": "Kenza Farah",
@@ -1336,14 +1786,29 @@
    "artist": "Keziah Jones",
    "type": "artist"
   },
+  "kfabbz": {
+   "to": "/artist/kfabbz.html",
+   "artist": "Kfabbz",
+   "type": "artist"
+  },
   "khaid": {
    "to": "/artist/khaid.html",
    "artist": "Khaid",
    "type": "artist"
   },
+  "khaligraph-jones": {
+   "to": "/artist/khaligraph-jones.html",
+   "artist": "Khaligraph Jones",
+   "type": "artist"
+  },
   "kidi": {
    "to": "/artist/kidi.html",
    "artist": "KiDi",
+   "type": "artist"
+  },
+  "king-boss-laj": {
+   "to": "/artist/king-boss-laj.html",
+   "artist": "King Boss LAJ",
    "type": "artist"
   },
   "king-paluta": {
@@ -1366,9 +1831,19 @@
    "artist": "Kirk Franklin",
    "type": "artist"
   },
+  "kisa": {
+   "to": "/artist/kisa.html",
+   "artist": "KISA",
+   "type": "artist"
+  },
   "kizz-daniel": {
    "to": "/artist/kizz-daniel.html",
    "artist": "Kizz Daniel",
+   "type": "artist"
+  },
+  "kocee": {
+   "to": "/artist/kocee.html",
+   "artist": "Kocee",
    "type": "artist"
   },
   "koffee": {
@@ -1391,6 +1866,11 @@
    "artist": "KOJO BLAK",
    "type": "artist"
   },
+  "kojo-funds": {
+   "to": "/artist/kojo-funds.html",
+   "artist": "Kojo Funds",
+   "type": "artist"
+  },
   "kolaboy": {
    "to": "/artist/kolaboy.html",
    "artist": "Kolaboy",
@@ -1406,6 +1886,11 @@
    "artist": "Kunmie",
    "type": "artist"
   },
+  "kupa": {
+   "to": "/artist/kupa.html",
+   "artist": "Kupa",
+   "type": "artist"
+  },
   "kweku-smoke": {
    "to": "/artist/kweku-smoke.html",
    "artist": "Kweku Smoke",
@@ -1419,6 +1904,11 @@
   "l-algerino": {
    "to": "/artist/l-algerino.html",
    "artist": "L'Algérino",
+   "type": "artist"
+  },
+  "la-santinelle": {
+   "to": "/artist/la-santinelle.html",
+   "artist": "La Santinelle",
    "type": "artist"
   },
   "ladipoe": {
@@ -1446,6 +1936,16 @@
    "artist": "Lady Gaga",
    "type": "artist"
   },
+  "lamalgame": {
+   "to": "/artist/lamalgame.html",
+   "artist": "LAMALGAME .",
+   "type": "artist"
+  },
+  "larry-gaaga": {
+   "to": "/artist/larry-gaaga.html",
+   "artist": "Larry Gaaga",
+   "type": "artist"
+  },
   "lartiste": {
    "to": "/artist/lartiste.html",
    "artist": "Lartiste",
@@ -1456,9 +1956,19 @@
    "artist": "Lasmid",
    "type": "artist"
   },
+  "lava-lava": {
+   "to": "/artist/lava-lava.html",
+   "artist": "Lava Lava",
+   "type": "artist"
+  },
   "le-sserafim": {
    "to": "/artist/le-sserafim.html",
    "artist": "LE SSERAFIM",
+   "type": "artist"
+  },
+  "legacy-boi": {
+   "to": "/artist/legacy-boi.html",
+   "artist": "Legacy Boi",
    "type": "artist"
   },
   "lena-selyanina": {
@@ -1469,6 +1979,16 @@
   "lencho-gudina-lg": {
    "to": "/artist/lencho-gudina-lg.html",
    "artist": "Lencho Gudina LG",
+   "type": "artist"
+  },
+  "les-boys-de-medeline": {
+   "to": "/artist/les-boys-de-medeline.html",
+   "artist": "Les Boys de Medeline",
+   "type": "artist"
+  },
+  "les-garagistes": {
+   "to": "/artist/les-garagistes.html",
+   "artist": "LES GARAGISTES",
    "type": "artist"
   },
   "letmeknowyouanatole": {
@@ -1489,6 +2009,16 @@
   "lil-nas-x": {
    "to": "/artist/lil-nas-x.html",
    "artist": "Lil Nas X",
+   "type": "artist"
+  },
+  "lilian-nneji": {
+   "to": "/artist/lilian-nneji.html",
+   "artist": "Lilian Nneji",
+   "type": "artist"
+  },
+  "lilin-baba": {
+   "to": "/artist/lilin-baba.html",
+   "artist": "Lilin Baba",
    "type": "artist"
   },
   "lingua-lustra": {
@@ -1521,14 +2051,39 @@
    "artist": "Luis Fonsi",
    "type": "artist"
   },
+  "lundi": {
+   "to": "/artist/lundi.html",
+   "artist": "Lundi",
+   "type": "artist"
+  },
+  "lungelo-hlongwane": {
+   "to": "/artist/lungelo-hlongwane.html",
+   "artist": "Lungelo Hlongwane",
+   "type": "artist"
+  },
   "lyta": {
    "to": "/artist/lyta.html",
    "artist": "Lyta",
    "type": "artist"
   },
+  "m-anifest": {
+   "to": "/artist/m-anifest.html",
+   "artist": "M.anifest",
+   "type": "artist"
+  },
   "m-i-abaga": {
    "to": "/artist/m-i-abaga.html",
    "artist": "M.I Abaga",
+   "type": "artist"
+  },
+  "m-o-r": {
+   "to": "/artist/m-o-r.html",
+   "artist": "M.O.R",
+   "type": "artist"
+  },
+  "machel-montano": {
+   "to": "/artist/machel-montano.html",
+   "artist": "Machel Montano",
    "type": "artist"
   },
   "mafikizolo": {
@@ -1554,6 +2109,11 @@
   "major-league-djz": {
    "to": "/artist/major-league-djz.html",
    "artist": "Major League DJz",
+   "type": "artist"
+  },
+  "mak-phan": {
+   "to": "/artist/mak-phan.html",
+   "artist": "Mak Phan",
    "type": "artist"
   },
   "makhadzi": {
@@ -1616,6 +2176,11 @@
    "artist": "Martha Mwaipaja",
    "type": "artist"
   },
+  "masicka": {
+   "to": "/artist/masicka.html",
+   "artist": "Masicka",
+   "type": "artist"
+  },
   "master-kg": {
    "to": "/artist/master-kg.html",
    "artist": "Master KG",
@@ -1624,6 +2189,16 @@
   "matata": {
    "to": "/artist/matata.html",
    "artist": "MATATA",
+   "type": "artist"
+  },
+  "matias-damasio": {
+   "to": "/artist/matias-damasio.html",
+   "artist": "Matias Damásio",
+   "type": "artist"
+  },
+  "maulana-and-reign-ug": {
+   "to": "/artist/maulana-and-reign-ug.html",
+   "artist": "MAULANA AND REIGN UG",
    "type": "artist"
   },
   "maverick-city-music": {
@@ -1636,6 +2211,11 @@
    "artist": "Mawhoo",
    "type": "artist"
   },
+  "maxy-khoisan": {
+   "to": "/artist/maxy-khoisan.html",
+   "artist": "Maxy Khoisan",
+   "type": "artist"
+  },
   "mayorkun": {
    "to": "/artist/mayorkun.html",
    "artist": "Mayorkun",
@@ -1644,6 +2224,11 @@
   "mbosso": {
    "to": "/artist/mbosso.html",
    "artist": "Mbosso",
+   "type": "artist"
+  },
+  "mcg-empire": {
+   "to": "/artist/mcg-empire.html",
+   "artist": "MCG Empire",
    "type": "artist"
   },
   "meddy": {
@@ -1676,6 +2261,11 @@
    "artist": "Mejja Genge",
    "type": "artist"
   },
+  "mercure": {
+   "to": "/artist/mercure.html",
+   "artist": "Mercure",
+   "type": "artist"
+  },
   "mercy-chinwo": {
    "to": "/artist/mercy-chinwo.html",
    "artist": "Mercy Chinwo",
@@ -1689,6 +2279,11 @@
   "mfr-souls": {
    "to": "/artist/mfr-souls.html",
    "artist": "MFR Souls",
+   "type": "artist"
+  },
+  "mhd": {
+   "to": "/artist/mhd.html",
+   "artist": "Mhd",
    "type": "artist"
   },
   "michael-auren": {
@@ -1711,6 +2306,11 @@
    "artist": "Microfluid",
    "type": "artist"
   },
+  "minister-guc": {
+   "to": "/artist/minister-guc.html",
+   "artist": "Minister GUC",
+   "type": "artist"
+  },
   "miriam-makeba": {
    "to": "/artist/miriam-makeba.html",
    "artist": "Miriam Makeba",
@@ -1719,6 +2319,11 @@
   "mmatema": {
    "to": "/artist/mmatema.html",
    "artist": "Mmatema",
+   "type": "artist"
+  },
+  "mmuta-di-uto": {
+   "to": "/artist/mmuta-di-uto.html",
+   "artist": "Mmuta Di Uto",
    "type": "artist"
   },
   "mohombi": {
@@ -1741,6 +2346,11 @@
    "artist": "Mr_B_Hype",
    "type": "artist"
   },
+  "mr-bow": {
+   "to": "/artist/mr-bow.html",
+   "artist": "Mr. Bow",
+   "type": "artist"
+  },
   "mr-drew": {
    "to": "/artist/mr-drew.html",
    "artist": "Mr Drew",
@@ -1756,9 +2366,29 @@
    "artist": "Mr JazziQ",
    "type": "artist"
   },
+  "mr-leo": {
+   "to": "/artist/mr-leo.html",
+   "artist": "Mr Leo",
+   "type": "artist"
+  },
+  "mr-luu-de-stylist": {
+   "to": "/artist/mr-luu-de-stylist.html",
+   "artist": "Mr-Luu de Stylist",
+   "type": "artist"
+  },
+  "munzwe1-big-shark": {
+   "to": "/artist/munzwe1-big-shark.html",
+   "artist": "Munzwe1 Big Shark",
+   "type": "artist"
+  },
   "musa-keys": {
    "to": "/artist/musa-keys.html",
    "artist": "Musa Keys",
+   "type": "artist"
+  },
+  "muthoni-drummer-queen": {
+   "to": "/artist/muthoni-drummer-queen.html",
+   "artist": "Muthoni Drummer Queen",
    "type": "artist"
   },
   "mzukulu": {
@@ -1776,9 +2406,19 @@
    "artist": "Nacee",
    "type": "artist"
   },
+  "nadia-mukami-africanpopstar": {
+   "to": "/artist/nadia-mukami-africanpopstar.html",
+   "artist": "Nadia Mukami #AfricanPopStar",
+   "type": "artist"
+  },
   "naira-marley": {
    "to": "/artist/naira-marley.html",
    "artist": "Naira Marley",
+   "type": "artist"
+  },
+  "nana-adobea-sikapa": {
+   "to": "/artist/nana-adobea-sikapa.html",
+   "artist": "nana adobea sikapa",
    "type": "artist"
   },
   "nandy": {
@@ -1789,6 +2429,11 @@
   "nasboi": {
    "to": "/artist/nasboi.html",
    "artist": "Nasboi",
+   "type": "artist"
+  },
+  "nashie-zim": {
+   "to": "/artist/nashie-zim.html",
+   "artist": "Nashie Zim",
    "type": "artist"
   },
   "nasty-c": {
@@ -1804,6 +2449,11 @@
   "nato-boss": {
    "to": "/artist/nato-boss.html",
    "artist": "NATO BOSS",
+   "type": "artist"
+  },
+  "nazifi-asnanic": {
+   "to": "/artist/nazifi-asnanic.html",
+   "artist": "Nazifi Asnanic",
    "type": "artist"
   },
   "ndou-advocate": {
@@ -1824,6 +2474,26 @@
   "neyma": {
    "to": "/artist/neyma.html",
    "artist": "Neyma",
+   "type": "artist"
+  },
+  "ngbyoungrich": {
+   "to": "/artist/ngbyoungrich.html",
+   "artist": "Ngbyoungrich",
+   "type": "artist"
+  },
+  "niasony": {
+   "to": "/artist/niasony.html",
+   "artist": "Niasony",
+   "type": "artist"
+  },
+  "nichols": {
+   "to": "/artist/nichols.html",
+   "artist": "NICHOLS",
+   "type": "artist"
+  },
+  "nikanor": {
+   "to": "/artist/nikanor.html",
+   "artist": "NIKANOR",
    "type": "artist"
   },
   "niniola": {
@@ -1851,14 +2521,54 @@
    "artist": "Nneka",
    "type": "artist"
   },
+  "noble-omoniyi": {
+   "to": "/artist/noble-omoniyi.html",
+   "artist": "Noble Omoniyi",
+   "type": "artist"
+  },
+  "nontokozo-mkhize": {
+   "to": "/artist/nontokozo-mkhize.html",
+   "artist": "Nontokozo Mkhize",
+   "type": "artist"
+  },
+  "nura-m-inuwa": {
+   "to": "/artist/nura-m-inuwa.html",
+   "artist": "Nura M Inuwa",
+   "type": "artist"
+  },
   "nviiri-the-storyteller": {
    "to": "/artist/nviiri-the-storyteller.html",
    "artist": "Nviiri the Storyteller",
    "type": "artist"
   },
+  "nz-benks": {
+   "to": "/artist/nz-benks.html",
+   "artist": "NZ Benks",
+   "type": "artist"
+  },
+  "obaapa-christy": {
+   "to": "/artist/obaapa-christy.html",
+   "artist": "Obaapa Christy",
+   "type": "artist"
+  },
+  "obi-yawblakk": {
+   "to": "/artist/obi-yawblakk.html",
+   "artist": "Obi YawBlakk",
+   "type": "artist"
+  },
+  "oboy-mabr3": {
+   "to": "/artist/oboy-mabr3.html",
+   "artist": "Oboy Mabr3",
+   "type": "artist"
+  },
   "ochungulo-family": {
    "to": "/artist/ochungulo-family.html",
    "artist": "Ochungulo Family",
+   "type": "artist"
+  },
+  "odehyieba-priscilla": {
+   "to": "/artist/odehyieba-priscilla.html",
+   "artist": "Odehyieba Priscilla",
    "type": "artist"
   },
   "odumodublvck": {
@@ -1874,6 +2584,16 @@
   "officialayuba": {
    "to": "/artist/officialayuba.html",
    "artist": "OfficialAyuba",
+   "type": "artist"
+  },
+  "officialeben": {
+   "to": "/artist/officialeben.html",
+   "artist": "OfficialEben",
+   "type": "artist"
+  },
+  "ofori-amponsah": {
+   "to": "/artist/ofori-amponsah.html",
+   "artist": "Ofori Amponsah",
    "type": "artist"
   },
   "ohemaa-mercy": {
@@ -1961,6 +2681,11 @@
    "artist": "Patoranking",
    "type": "artist"
   },
+  "patrice-roberts": {
+   "to": "/artist/patrice-roberts.html",
+   "artist": "Patrice Roberts",
+   "type": "artist"
+  },
   "pedro-fernando": {
    "to": "/artist/pedro-fernando.html",
    "artist": "Pedro Fernando",
@@ -2016,6 +2741,11 @@
    "artist": "Pretty Banks",
    "type": "artist"
   },
+  "prince-kaybee": {
+   "to": "/artist/prince-kaybee.html",
+   "artist": "Prince Kaybee",
+   "type": "artist"
+  },
   "protoje": {
    "to": "/artist/protoje.html",
    "artist": "Protoje",
@@ -2036,9 +2766,19 @@
    "artist": "Racine Rwanda",
    "type": "artist"
   },
+  "rafield-g": {
+   "to": "/artist/rafield-g.html",
+   "artist": "Rafield G",
+   "type": "artist"
+  },
   "raja-meziane": {
    "to": "/artist/raja-meziane.html",
    "artist": "Raja Meziane",
+   "type": "artist"
+  },
+  "ralycia": {
+   "to": "/artist/ralycia.html",
+   "artist": "Ralycia",
    "type": "artist"
   },
   "rauw-alejandro": {
@@ -2076,6 +2816,16 @@
    "artist": "Rema",
    "type": "artist"
   },
+  "rema-diop": {
+   "to": "/artist/rema-diop.html",
+   "artist": "Rema Diop",
+   "type": "artist"
+  },
+  "rema-namakula": {
+   "to": "/artist/rema-namakula.html",
+   "artist": "Rema Namakula",
+   "type": "artist"
+  },
   "reminisce": {
    "to": "/artist/reminisce.html",
    "artist": "Reminisce",
@@ -2101,6 +2851,11 @@
    "artist": "ROSÉ",
    "type": "artist"
   },
+  "rozzy-sokota": {
+   "to": "/artist/rozzy-sokota.html",
+   "artist": "Rozzy Sokota",
+   "type": "artist"
+  },
   "rudeboy": {
    "to": "/artist/rudeboy.html",
    "artist": "RudeBoy",
@@ -2121,9 +2876,29 @@
    "artist": "Rybeena",
    "type": "artist"
   },
+  "s-o-yess-oo": {
+   "to": "/artist/s-o-yess-oo.html",
+   "artist": "S.O YESS OO",
+   "type": "artist"
+  },
+  "sabrina": {
+   "to": "/artist/sabrina.html",
+   "artist": "Sabrina",
+   "type": "artist"
+  },
   "sabrina-carpenter": {
    "to": "/artist/sabrina-carpenter.html",
    "artist": "Sabrina Carpenter",
+   "type": "artist"
+  },
+  "sadiq-saleh": {
+   "to": "/artist/sadiq-saleh.html",
+   "artist": "Sadiq Saleh",
+   "type": "artist"
+  },
+  "safarel-obiang": {
+   "to": "/artist/safarel-obiang.html",
+   "artist": "SAFAREL OBIANG",
    "type": "artist"
   },
   "sailors-254": {
@@ -2134,6 +2909,11 @@
   "salatiel": {
    "to": "/artist/salatiel.html",
    "artist": "Salatiel",
+   "type": "artist"
+  },
+  "sam-deep": {
+   "to": "/artist/sam-deep.html",
+   "artist": "Sam Deep",
    "type": "artist"
   },
   "sam-smith": {
@@ -2156,6 +2936,11 @@
    "artist": "Sans Nom",
    "type": "artist"
   },
+  "santrinos-raphael": {
+   "to": "/artist/santrinos-raphael.html",
+   "artist": "Santrinos Raphael",
+   "type": "artist"
+  },
   "sarkodie": {
    "to": "/artist/sarkodie.html",
    "artist": "Sarkodie",
@@ -2171,14 +2956,29 @@
    "artist": "Sauti Sol",
    "type": "artist"
   },
+  "scro-que-cuia": {
+   "to": "/artist/scro-que-cuia.html",
+   "artist": "Scro Que Cuia",
+   "type": "artist"
+  },
   "sean-paul": {
    "to": "/artist/sean-paul.html",
    "artist": "Sean Paul",
    "type": "artist"
   },
+  "segun-johnson": {
+   "to": "/artist/segun-johnson.html",
+   "artist": "Segun Johnson",
+   "type": "artist"
+  },
   "serge-beynaud": {
    "to": "/artist/serge-beynaud.html",
    "artist": "Serge Beynaud",
+   "type": "artist"
+  },
+  "sethlo": {
+   "to": "/artist/sethlo.html",
+   "artist": "Sethlo",
    "type": "artist"
   },
   "settow": {
@@ -2194,6 +2994,11 @@
   "sha-sha": {
    "to": "/artist/sha-sha.html",
    "artist": "Sha Sha",
+   "type": "artist"
+  },
+  "shaba-muzik-inc": {
+   "to": "/artist/shaba-muzik-inc.html",
+   "artist": "Shaba Muzik Inc",
    "type": "artist"
   },
   "shaboozey": {
@@ -2224,6 +3029,11 @@
   "shatta-wale": {
    "to": "/artist/shatta-wale.html",
    "artist": "Shatta Wale",
+   "type": "artist"
+  },
+  "shaunmusiq": {
+   "to": "/artist/shaunmusiq.html",
+   "artist": "ShaunMusiQ",
    "type": "artist"
   },
   "shay-lia": {
@@ -2289,6 +3099,11 @@
   "singuila": {
    "to": "/artist/singuila.html",
    "artist": "Singuila",
+   "type": "artist"
+  },
+  "sio": {
+   "to": "/artist/sio.html",
+   "artist": "SIO",
    "type": "artist"
   },
   "sir-leaks": {
@@ -2406,9 +3221,19 @@
    "artist": "Sun-El Musician",
    "type": "artist"
   },
+  "sunmisola-agbebi": {
+   "to": "/artist/sunmisola-agbebi.html",
+   "artist": "SUNMISOLA AGBEBI",
+   "type": "artist"
+  },
   "swallah-boy": {
    "to": "/artist/swallah-boy.html",
    "artist": "Swallah Boy",
+   "type": "artist"
+  },
+  "syemca": {
+   "to": "/artist/syemca.html",
+   "artist": "Syemca",
    "type": "artist"
   },
   "sza": {
@@ -2419,6 +3244,11 @@
   "t-i-blaze": {
    "to": "/artist/t-i-blaze.html",
    "artist": "T.I Blaze",
+   "type": "artist"
+  },
+  "talakaka": {
+   "to": "/artist/talakaka.html",
+   "artist": "TALAKAKA",
    "type": "artist"
   },
   "tale-twist": {
@@ -2439,6 +3269,11 @@
   "teddy-swims": {
    "to": "/artist/teddy-swims.html",
    "artist": "Teddy Swims",
+   "type": "artist"
+  },
+  "teejay": {
+   "to": "/artist/teejay.html",
+   "artist": "Teejay",
    "type": "artist"
   },
   "tekno": {
@@ -2486,6 +3321,16 @@
    "artist": "The Dubbstyle",
    "type": "artist"
   },
+  "the-man": {
+   "to": "/artist/the-man.html",
+   "artist": "The_Man",
+   "type": "artist"
+  },
+  "the-spirit-bobo-we": {
+   "to": "/artist/the-spirit-bobo-we.html",
+   "artist": "THE SPIRIT BOBO Wê",
+   "type": "artist"
+  },
   "the-weeknd": {
    "to": "/artist/the-weeknd.html",
    "artist": "The Weeknd",
@@ -2494,6 +3339,11 @@
   "theo-taky": {
    "to": "/artist/theo-taky.html",
    "artist": "Theo Taky",
+   "type": "artist"
+  },
+  "thinah-zungu": {
+   "to": "/artist/thinah-zungu.html",
+   "artist": "Thinah Zungu",
    "type": "artist"
   },
   "thomas-park": {
@@ -2506,6 +3356,11 @@
    "artist": "Tiffah Devoice",
    "type": "artist"
   },
+  "tiguida-kante": {
+   "to": "/artist/tiguida-kante.html",
+   "artist": "Tiguida Kante",
+   "type": "artist"
+  },
   "tiken-jah-fakoly": {
    "to": "/artist/tiken-jah-fakoly.html",
    "artist": "Tiken Jah Fakoly",
@@ -2514,6 +3369,16 @@
   "timaya": {
    "to": "/artist/timaya.html",
    "artist": "Timaya",
+   "type": "artist"
+  },
+  "tina-b": {
+   "to": "/artist/tina-b.html",
+   "artist": "Tina B.",
+   "type": "artist"
+  },
+  "tinah-baiby": {
+   "to": "/artist/tinah-baiby.html",
+   "artist": "TINAH BAIBY",
    "type": "artist"
   },
   "tion-wayne": {
@@ -2561,9 +3426,19 @@
    "artist": "Tony Duardo",
    "type": "artist"
   },
+  "tony-x": {
+   "to": "/artist/tony-x.html",
+   "artist": "Tony X",
+   "type": "artist"
+  },
   "toofan": {
    "to": "/artist/toofan.html",
    "artist": "Toofan",
+   "type": "artist"
+  },
+  "tope-alabi": {
+   "to": "/artist/tope-alabi.html",
+   "artist": "Tope Alabi",
    "type": "artist"
   },
   "toxic-lyrikali": {
@@ -2601,6 +3476,11 @@
    "artist": "Tyler ICU",
    "type": "artist"
   },
+  "umu-obiligbo": {
+   "to": "/artist/umu-obiligbo.html",
+   "artist": "Umu Obiligbo",
+   "type": "artist"
+  },
   "umuthi": {
    "to": "/artist/umuthi.html",
    "artist": "UMUTHI",
@@ -2609,6 +3489,11 @@
   "uncle-waffles": {
    "to": "/artist/uncle-waffles.html",
    "artist": "Uncle Waffles",
+   "type": "artist"
+  },
+  "urban-kizz": {
+   "to": "/artist/urban-kizz.html",
+   "artist": "Urban Kizz",
    "type": "artist"
   },
   "usher": {
@@ -2626,14 +3511,39 @@
    "artist": "UTAH NICE",
    "type": "artist"
   },
+  "valiant": {
+   "to": "/artist/valiant.html",
+   "artist": "Valiant",
+   "type": "artist"
+  },
+  "vano-baby": {
+   "to": "/artist/vano-baby.html",
+   "artist": "VANO BABY",
+   "type": "artist"
+  },
+  "vda": {
+   "to": "/artist/vda.html",
+   "artist": "VDA",
+   "type": "artist"
+  },
   "veronica-adane": {
    "to": "/artist/veronica-adane.html",
    "artist": "Veronica Adane",
    "type": "artist"
   },
+  "vic-west": {
+   "to": "/artist/vic-west.html",
+   "artist": "Vic West",
+   "type": "artist"
+  },
   "victony": {
    "to": "/artist/victony.html",
    "artist": "Victony",
+   "type": "artist"
+  },
+  "vinka": {
+   "to": "/artist/vinka.html",
+   "artist": "Vinka",
    "type": "artist"
   },
   "vybz-kartel": {
@@ -2649,6 +3559,11 @@
   "waconzy": {
    "to": "/artist/waconzy.html",
    "artist": "WACONZY",
+   "type": "artist"
+  },
+  "wadaglizke": {
+   "to": "/artist/wadaglizke.html",
+   "artist": "WADAGLIZKE",
    "type": "artist"
   },
   "waje": {
@@ -2671,9 +3586,19 @@
    "artist": "Wasis Diop",
    "type": "artist"
   },
+  "watatesa": {
+   "to": "/artist/watatesa.html",
+   "artist": "Watatesa",
+   "type": "artist"
+  },
   "wegz": {
    "to": "/artist/wegz.html",
    "artist": "Wegz",
+   "type": "artist"
+  },
+  "wendy-shay": {
+   "to": "/artist/wendy-shay.html",
+   "artist": "Wendy Shay",
    "type": "artist"
   },
   "wes": {
@@ -2706,14 +3631,29 @@
    "artist": "WizTheMc",
    "type": "artist"
   },
+  "wonderkd-the-light": {
+   "to": "/artist/wonderkd-the-light.html",
+   "artist": "Wonderkd The Light",
+   "type": "artist"
+  },
   "wurld": {
    "to": "/artist/wurld.html",
    "artist": "Wurld",
    "type": "artist"
   },
+  "xaven": {
+   "to": "/artist/xaven.html",
+   "artist": "XAVEN",
+   "type": "artist"
+  },
   "xolly-mncwango": {
    "to": "/artist/xolly-mncwango.html",
    "artist": "Xolly Mncwango",
+   "type": "artist"
+  },
+  "y-cliff": {
+   "to": "/artist/y-cliff.html",
+   "artist": "Y'CLIFF",
    "type": "artist"
   },
   "yaa-yaa": {
@@ -2741,6 +3681,11 @@
    "artist": "Ykee Benda",
    "type": "artist"
   },
+  "yo-maps-yo": {
+   "to": "/artist/yo-maps-yo.html",
+   "artist": "Yo Maps Yo",
+   "type": "artist"
+  },
   "yola-semedo": {
    "to": "/artist/yola-semedo.html",
    "artist": "Yola Semedo",
@@ -2766,14 +3711,29 @@
    "artist": "Youssou N'Dour",
    "type": "artist"
   },
+  "youssouf-tapo": {
+   "to": "/artist/youssouf-tapo.html",
+   "artist": "YOUSSOUF TAPO",
+   "type": "artist"
+  },
   "youssoupha": {
    "to": "/artist/youssoupha.html",
    "artist": "Youssoupha",
    "type": "artist"
   },
+  "yprince-tz": {
+   "to": "/artist/yprince-tz.html",
+   "artist": "YPrince TZ",
+   "type": "artist"
+  },
   "yuhup": {
    "to": "/artist/yuhup.html",
    "artist": "Yuhup",
+   "type": "artist"
+  },
+  "yung-filly": {
+   "to": "/artist/yung-filly.html",
+   "artist": "Yung Filly",
    "type": "artist"
   },
   "zaho": {
@@ -2816,6 +3776,11 @@
    "artist": "Zinoleesky",
    "type": "artist"
   },
+  "ziqo": {
+   "to": "/artist/ziqo.html",
+   "artist": "Ziqo",
+   "type": "artist"
+  },
   "zlatan": {
    "to": "/artist/zlatan.html",
    "artist": "Zlatan",
@@ -2832,5 +3797,5 @@
    "type": "artist"
   }
  },
- "updated": "2027-01-01T00:20Z"
+ "updated": "2027-01-01T01:33Z"
 }
