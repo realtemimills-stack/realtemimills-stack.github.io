@@ -25,17 +25,19 @@ def lyrics_page(bc):
 <div><label for="lws">Song shape</label><select id="lws"><option value="v-c-v-c-b-c">Verse, Chorus, Verse, Chorus, Bridge, Chorus</option><option value="i-c-v-c-v-c-o">Intro, Chorus, Verse, Chorus, Verse, Chorus, Outro</option><option value="h-v-h-v-h">Hook, Verse, Hook, Verse, Hook</option></select></div></div>
 <p><button class="btn" type="button" id="lwgo">Make my song plan</button> <a class="btn g" href="{AI_URL}" rel="noopener" target="_blank">Ask Olificec AI (Temi only)</a></p>
 </form>
-<label for="lwd">Your lyrics</label><textarea id="lwd" spellcheck="true" placeholder="Your song plan appears here. Replace each prompt with your own words."></textarea>
+<label for="lwd">Your lyrics <small class="lws" id="lwsv"></small></label>
+<div class="lwr" id="lwsec" aria-label="Add a section"><span data-sec="Verse">+ Verse</span><span data-sec="Pre-Chorus">+ Pre-Chorus</span><span data-sec="Chorus">+ Chorus</span><span data-sec="Hook">+ Hook</span><span data-sec="Bridge">+ Bridge</span><span data-sec="Outro">+ Outro</span></div><textarea id="lwd" spellcheck="true" placeholder="Your song plan appears here. Replace each prompt with your own words."></textarea>
 <p class="lws" id="lwc" aria-live="polite"></p>
 <p><button class="btn g" type="button" id="lwsave">⬇ Save as .txt</button> <button class="btn g" type="button" id="lwclr">Clear</button></p>
 <h2>Rhyme helper</h2>
 <div class="row"><div><label for="lwrw">Word to rhyme (English)</label><input id="lwrw" placeholder="e.g. money"></div></div>
-<p><button class="btn g" type="button" id="lwrg">Find rhymes</button></p><div class="lwr" id="lwrr"></div>
+<p><button class="btn g" type="button" id="lwrg">Find rhymes</button> <button class="btn g" type="button" id="lwlast">Rhyme my last line</button></p>
+<p class="lws" style="margin:6px 0 0">Perfect rhymes</p><div class="lwr" id="lwrr"></div><p class="lws" style="margin:6px 0 0">Near / slant rhymes</p><div class="lwr" id="lwrn"></div>
 <p class="lws">Tap a word to add it to your lyrics. Rhymes come from the free Datamuse word service (English). For Yoruba, Igbo, Hausa and Pidgin, the song plan gives sound-alike tips instead.</p>
 <h2>Tips</h2><ul class="lwp"><li>Keep the chorus short and easy to sing back: 2 to 4 lines, one hook phrase.</li><li>Match syllables across paired lines so they ride the same beat.</li><li>Write from your own life: places, names and details only you know.</li><li>Only use your own words. Olificec does not publish other artists' lyrics, and copying them into your song isn't allowed.</li></ul>
 </section>'''
     return bc.page("Lyrics Writer: write your own song lyrics free | Olificec", "Free lyrics writing tool for artists: song plans by theme, language and mood, a rhyme finder and a syllable counter. Write your own lyrics in English, Pidgin, Yoruba, Igbo, Hausa and more.",
-                   "/lyrics-writer.html", "/lyrics-writer.html", main, bc.CSP, extra=LYCSS, js='<script src="/js/lyrics.js?v=1" defer></script>\n')
+                   "/lyrics-writer.html", "/lyrics-writer.html", main, bc.CSP, extra=LYCSS, js='<script src="/js/lyrics.js?v=2" defer></script>\n')
 
 APCSS = """<style>.ap h2{margin-top:18px}.ap ol li{margin:6px 0;line-height:1.5}.ap .big{font-size:17px;padding:12px 18px}.ap .ok{display:none;color:#1b5e20;font-weight:700}.ap .dv{border:1px solid rgba(128,128,128,.25);border-radius:12px;padding:12px 14px;margin:10px 0}</style>
 """
@@ -47,7 +49,7 @@ def app_page(bc):
 <p><button class="btn big" type="button" data-olf-install style="display:none" id="apinst">⬇ Install Olificec now</button>
 <span class="ok" id="apdone">Installed. Look for the Olificec icon.</span></p>
 <p class="mut small" id="apnone">If you don't see an Install button above, use the steps for your device below.</p>
-<div class="dv" id="ios"><h2>iPhone and iPad</h2><ol><li>Open <b>olificec.dpdns.org</b> in <b>Safari</b>.</li><li>Tap the <b>Share</b> button (the square with an arrow).</li><li>Scroll and tap <b>Add to Home Screen</b>, then <b>Add</b>.</li></ol><p class="mut small">On iOS 16.4 and newer, Chrome and Edge also offer Add to Home Screen from their Share menu.</p></div>
+<div class="dv" id="ios"><h2>iPhone and iPad</h2><ol><li>Open <b>olificec.dpdns.org</b> in <b>Safari</b>.</li><li>Tap <b>Share</b> (the square with an arrow). On newer iPhones with the compact tab bar, tap <b>⋯</b> first, then <b>Share</b>.</li><li>Scroll and tap <b>Add to Home Screen</b> (if it's missing, tap <b>Edit Actions</b> to add it). Keep <b>Open as Web App</b> on, then tap <b>Add</b>.</li></ol><p class="mut small">On iOS 16.4 and newer, Chrome and Edge also offer Add to Home Screen from their Share menu.</p></div>
 <div class="dv" id="android"><h2>Android</h2><ol><li>Open the site in <b>Chrome</b> (or Edge, Samsung Internet, Opera).</li><li>Tap <b>Install app</b> when it appears, or open the <b>⋮</b> menu and tap <b>Install app</b> / <b>Add to Home screen</b>.</li><li>Tap <b>Install</b>.</li></ol>
 <p>Prefer a file? <a href="{APK_URL}" rel="noopener">Download the Olificec APK</a> (free, from our GitHub Releases page). Allow "install unknown apps" for your browser when Android asks.</p></div>
 <div class="dv" id="desktop"><h2>Windows, Mac and Linux</h2><ol><li>Open the site in <b>Chrome</b> or <b>Microsoft Edge</b>.</li><li>Click the <b>install icon</b> at the right end of the address bar (a screen with a down arrow), or open the menu and choose <b>Install Olificec</b> (Edge: <b>Apps › Install this site as an app</b>).</li><li>Click <b>Install</b>. Olificec opens in its own window and can be pinned to the taskbar or Dock.</li></ol><p class="mut small">Safari on Mac (Sonoma or newer): <b>File › Add to Dock</b>.</p></div>

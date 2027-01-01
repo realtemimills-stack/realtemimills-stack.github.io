@@ -60,19 +60,32 @@
     }
     $("lwc").innerHTML = out.length ? "Syllables per written line: " + out.join(" · ") : "Start writing: syllables per line show here.";
   }
-  function save() { try { if (LS) LS.setItem("olf_lyrics", ta.value); } catch (e) {} }
-  function rhymes() {
-    var wd = ($("lwrw").value || "").replace(/[^A-Za-z' -]/g, "").trim(), box = $("lwrr");
-    if (!wd || !w.XMLHttpRequest) return;
+  var svT = 0;
+  function save() { try { if (LS) { LS.setItem("olf_lyrics", ta.value); var sv = $("lwsv"); if (sv) { sv.innerHTML = "Saved on this device"; clearTimeout(svT); svT = setTimeout(function () { sv.innerHTML = ""; }, 1800); } } } catch (e) {} }
+  function addSection(name) {
+    var v = ta.value; ta.value = v + (v && !/\n\n$/.test(v) ? (/\n$/.test(v) ? "\n" : "\n\n") : "") + "[" + name + "]\n";
+    count(); save(); try { ta.focus(); ta.selectionStart = ta.selectionEnd = ta.value.length; } catch (e) {}
+  }
+  var secs = $("lwsec");
+  if (secs) secs.onclick = function (e) { var t = e.target || e.srcElement; if (t && t.getAttribute && t.getAttribute("data-sec")) addSection(t.getAttribute("data-sec")); };
+  var lastBtn = $("lwlast");
+  if (lastBtn) lastBtn.onclick = function () {
+    var lines = ta.value.replace(/\s+$/, "").split("\n"), i, m;
+    for (i = lines.length - 1; i >= 0; i--) { if (lines[i] && !/^\s*[\[(]/.test(lines[i])) { m = /([A-Za-z']+)[^A-Za-z']*$/.exec(lines[i]); if (m) { $("lwrw").value = m[1]; rhymes(); } return; } }
+  };
+  function rhymes() { look("rel_rhy", $("lwrr")); look("rel_nry", $("lwrn")); }
+  function look(rel, box) {
+    var wd = ($("lwrw").value || "").replace(/[^A-Za-z' -]/g, "").trim();
+    if (!wd || !w.XMLHttpRequest || !box) return;
     box.innerHTML = "Looking…";
     var x = new XMLHttpRequest();
-    x.open("GET", "https://api.datamuse.com/words?max=40&rel_rhy=" + encodeURIComponent(wd), true);
+    x.open("GET", "https://api.datamuse.com/words?max=30&md=s&" + rel + "=" + encodeURIComponent(wd), true);
     x.onreadystatechange = function () {
       if (x.readyState !== 4) return;
       var r = []; try { r = JSON.parse(x.responseText); } catch (e) {}
       if (!r.length) { box.innerHTML = "No rhymes found. Try a near rhyme or another word."; return; }
       box.innerHTML = "";
-      for (var i = 0; i < r.length; i++) { var s = d.createElement("span"); s.appendChild(d.createTextNode(r[i].word)); s.onclick = (function (t) { return function () { ta.value += (ta.value && !/\s$/.test(ta.value) ? " " : "") + t; count(); save(); }; })(r[i].word); box.appendChild(s); }
+      for (var i = 0; i < r.length; i++) { var s = d.createElement("span"); s.appendChild(d.createTextNode(r[i].word + (r[i].numSyllables ? " \u00B7" + r[i].numSyllables : ""))); s.onclick = (function (t) { return function () { ta.value += (ta.value && !/\s$/.test(ta.value) ? " " : "") + t; count(); save(); }; })(r[i].word); box.appendChild(s); }
     };
     x.send();
   }

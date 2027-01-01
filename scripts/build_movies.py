@@ -92,7 +92,7 @@ def movie_page(f, films, bc):
     lic = (f'<span class="mvl">{esc(f["lic"])}</span>' if free else '<span class="mvl y">Official free stream</span>')
     desc = f.get("desc") or (f"{f['title']} is a full-length film{' from ' + str(f['year']) if f.get('year') else ''}, free to watch on Olificec Movies.")
     if free:
-        act = (f'<a class="btn" href="{esc(dl)}" download rel="nofollow noopener">⬇ Download ({esc(size_txt(f.get("size")) or "MP4")})</a>'
+        act = (f'<a class="btn" id="dl" href="{esc(dl)}" download rel="nofollow noopener">⬇ Download ({esc(size_txt(f.get("size")) or "MP4")})</a>'
                f'<a class="btn g" href="{esc(f["source"])}" rel="noopener" target="_blank">Open on {esc(src_name)}</a>')
         note = (f'Free to watch, download and share: this film is {"in the public domain" if "public domain" in f["lic"].lower() else "under a " + esc(f["lic"]) + " licence"}'
                 f' (<a href="{esc(f.get("lic_url") or f["source"])}" rel="noopener nofollow" target="_blank">licence details</a>), as stated by its source, {esc(src_name)}. '
@@ -127,7 +127,7 @@ def movie_page(f, films, bc):
     main = f'''<nav class="bc" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/movies.html">Movies</a> › <span>{esc(f["title"])}</span></nav>
 <section class="card pad" id="play"><h1>{esc(f["title"])}</h1>
 <div class="mvm">{"".join(f"<span>{esc(x)}</span>" for x in meta)}{lic}</div>
-<div class="mvp"><a href="{esc(f["source"])}" data-embed="{esc(emb)}" data-title="{esc(f["title"])}" rel="noopener" aria-label="Play {esc(f["title"])}"><img src="{f["thumb"]}" alt="{esc(f["title"])} poster" referrerpolicy="no-referrer"><span>▶ Play film</span></a></div>
+<div class="mvp"><a href="{esc(f["source"])}" data-embed="{esc(emb)}" data-title="{esc(f["title"])}" data-slug="{f["slug"]}" data-img="{esc(f["thumb"])}" data-free="{1 if free else 0}" rel="noopener" aria-label="Play {esc(f["title"])}"><img src="{f["thumb"]}" alt="{esc(f["title"])} poster" referrerpolicy="no-referrer"><span>▶ Play film</span></a></div>
 <p>{act}</p>
 {facts}
 <p class="mvd">{esc(desc)}</p>
@@ -139,39 +139,126 @@ def movie_page(f, films, bc):
     return bc.page(f"{f['title']}{' (' + str(f['year']) + ')' if f.get('year') else ''}: watch{' & download' if free else ''} free | Olificec Movies",
                    (f"Watch {f['title']} free online" + (" and download it to watch offline" if free else f" from the official {f.get('channel', '')} channel") + f". {desc}")[:300],
                    f"/movie/{f['slug']}.html", "/movies.html", main, bc.CSP, og=f["thumb"] if f["thumb"].startswith("https://i.ytimg.com") else None,
-                   ld=[{"@context": "https://schema.org", "@graph": [rec, crumbs]}], extra=MVCSS, js=f'<script src="/js/movie.js?v={MV}" defer></script>\n' + (f'<script src="/js/movie-subs.js?v={MV}" defer></script>\n' if subs_html else ""))
+                   ld=[{"@context": "https://schema.org", "@graph": [rec, crumbs]}], extra=MVCSS, js=f'<script src="/js/movie.js?v=2" defer></script>\n' + (f'<script src="/js/movie-subs.js?v={MV}" defer></script>\n' if subs_html else ""))
+
+MXCSS = """<style>
+body.mxp{background:#0d0d10}body.mxp .shell,body.mxp main{background:#0d0d10}body.mxp .foot{background:#0d0d10;color:#8a8d91}
+.mx{color:#f1f1f1;margin:0 -4px;font-family:system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;overflow:hidden}
+.mx a{color:inherit;text-decoration:none}.mx h2{font-size:19px;margin:22px 12px 10px;color:#fff;display:flex;justify-content:space-between;align-items:baseline}
+.mx h2 a{font-size:14px;color:#a0a3a8;font-weight:500}
+.mxs{display:flex;align-items:center;margin:10px 12px;background:#2a2a30;border-radius:12px;padding:0 6px 0 12px;height:46px}
+.mxs input{flex:1;min-width:0;background:transparent;border:0;color:#fff;font-size:16px;height:44px;outline:none}.mxs input::placeholder{color:#a0a3a8}
+.mxs button{background:none;border:0;color:#f5c542;font-weight:700;font-size:16px;padding:0 8px;cursor:pointer}.mxs svg{width:20px;height:20px;stroke:#d0d0d0;fill:none;stroke-width:2;margin-right:8px;flex:none}
+.mxt{display:flex;gap:18px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:4px 12px 10px;scrollbar-width:none;white-space:nowrap}.mxt::-webkit-scrollbar,.mxr::-webkit-scrollbar,.mxh::-webkit-scrollbar{display:none}
+.mxt a{font-size:18px;color:#a0a3a8;flex:none;padding:4px 0}.mxt a.on{color:#fff;font-weight:700}
+.mxh{display:flex;overflow-x:auto;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory;scrollbar-width:none}
+.mxsl{flex:0 0 100%;scroll-snap-align:start;position:relative}
+.mxbg{position:relative;display:block;height:0;padding-top:62%;overflow:hidden;background:#1b1b20}
+.mxbg img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}
+.mxbg:after{content:"";position:absolute;left:0;right:0;bottom:0;height:55%;background:linear-gradient(rgba(13,13,16,0),#0d0d10)}
+.mxc{position:relative;margin:-46px 12px 0;z-index:2;display:flex;align-items:center;gap:10px;background:#1e1e24;border-radius:12px;padding:8px 10px;box-shadow:0 6px 18px rgba(0,0,0,.45)}
+.mxc img{width:54px;height:72px;object-fit:cover;border-radius:6px;flex:none;background:#2a2a30}
+.mxc .tx{flex:1;min-width:0}.mxc b{display:block;font-size:17px;font-weight:600;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.mxc small{color:#a0a3a8;font-size:14px}
+.mxd{flex:none;width:40px;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;background:#20c980;color:#0d0d10}
+.mxd.w{background:#f5c542}.mxd svg{width:20px;height:20px;stroke:#0d0d10;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+.mxdots{display:flex;justify-content:center;gap:6px;margin:10px 0 0}.mxdots i{width:6px;height:6px;border-radius:3px;background:#444}.mxdots i.on{width:16px;background:#f5c542}
+.mxk{display:flex;gap:6px;overflow-x:auto;padding:0 12px 10px;scrollbar-width:none}.mxk::-webkit-scrollbar{display:none}
+.mxk a{flex:none;padding:8px 16px;border-radius:999px;color:#d0d0d0;font-size:15px}.mxk a.on{background:#2a2a30;color:#fff;font-weight:700}
+.mxr{display:flex;gap:10px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:0 12px 4px;scrollbar-width:none}
+.mxp2{flex:0 0 31%;max-width:150px;min-width:96px;font-size:13px;line-height:1.3}.mxp2 .ps{position:relative;display:block;padding-top:146%;border-radius:8px;overflow:hidden;background:#1b1b20}
+.mxp2 img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}.mxp2 b{display:block;margin-top:6px;font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;color:#e8e8e8}
+.mxp2 small{color:#8a8d91}.mxp2 .tg{position:absolute;left:5px;top:5px;font-size:10.5px;font-weight:700;padding:2px 6px;border-radius:5px;background:#20c980;color:#0d0d10}.mxp2 .tg.w{background:#f5c542}
+.mxn{flex:0 0 42%;max-width:190px;min-width:120px}.mxn .nb{position:absolute;right:6px;bottom:-6px;font:italic 900 64px/1 Georgia,serif;color:rgba(255,255,255,.18);-webkit-text-stroke:2px rgba(255,255,255,.55)}
+.mxrk{display:none}.mxrk.on{display:flex}
+.mxall{padding:4px 12px 18px}.mxall .mvg a{background:#2a2a30;color:#e8e8e8}.mxall .mvg a.on{background:#f5c542;color:#141414}.mxall .mvlf{background:#2a2a30;color:#fff;border-color:#3a3a42}
+.mxall .mvs{grid-template-columns:repeat(auto-fill,minmax(96px,1fr));gap:10px}.mxall .mv b{color:#e8e8e8;font-weight:500;font-size:13px}.mxall .mv small{color:#8a8d91}
+.mxnote{color:#8a8d91;font-size:12.5px;padding:0 12px 16px;line-height:1.5}.mxnote a{color:#f5c542}
+@media (max-width:360px){.mxt a{font-size:16px}.mxc b{font-size:15px}.mx h2{font-size:17px}}
+</style>
+"""
+DL_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>'
+PLAY_SVG = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5l11 7-11 7z"/></svg>'
+
+def tile(f, esc, n=None):
+    free = f["sec"] == "free"
+    sub = " · ".join(x for x in [str(f.get("year") or ""), (f.get("genres") or [""])[0]] if x)
+    nb = f'<span class="nb">{n}</span>' if n else ""
+    return (f'<a class="mxp2{" mxn" if n else ""}" href="/movie/{f["slug"]}.html"><span class="ps"><img src="{f["thumb"]}" alt="" loading=lazy decoding="async" referrerpolicy="no-referrer">'
+            f'<span class="tg{"" if free else " w"}">{"FREE ⬇" if free else "▶ WATCH"}</span>{nb}</span><b>{esc(f["title"])}</b><small>{esc(sub)}</small></a>')
 
 def movies_page(films, bc):
     esc, SITE = bc.esc, bc.SITE
     free = [f for f in films if f["sec"] == "free"]
     yt = [f for f in films if f["sec"] == "yt"]
-    order = ["Nollywood", "Yoruba", "Ghana", "African", "Music", "Black cinema", "Comedy", "Drama", "Romance", "Crime & Mystery", "Film Noir",
+    from collections import Counter
+    pop = lambda L: sorted(L, key=lambda f: -(f.get("pop") or 0))
+    has = lambda f, g: g in (f.get("genres") or [])
+    lang = lambda f, l: (f.get("lang") or "") == l
+    rows = [  # (id, tab label, row title, films)
+        ("trending", "Trending", "Trending now", pop(yt)[:12] + pop(free)[:8]),
+        ("nollywood", "Nollywood", "Nollywood: new films", [f for f in pop(yt) if has(f, "Nollywood")][:20]),
+        ("yoruba", "Yoruba", "Yoruba films", [f for f in pop(yt) if has(f, "Yoruba")][:20]),
+        ("bollywood", "Bollywood", "Bollywood & Indian cinema", [f for f in pop(yt) if has(f, "Bollywood") or has(f, "Indian cinema")][:20]),
+        ("korean", "Korean", "Korean classics", [f for f in pop(films) if lang(f, "Korean")][:20]),
+        ("download", "Free download", "Free to download & keep", pop(free)[:20]),
+        ("african", "African", "African stories", [f for f in pop(films) if has(f, "African") and f["sec"] == "free"][:20]),
+        ("music", "Music", "Music films", [f for f in pop(free) if has(f, "Music")][:20]),
+        ("black", "Black cinema", "Black cinema classics", [f for f in pop(free) if has(f, "Black cinema")][:20]),
+        ("world", "World", "World cinema", [f for f in pop(free) if not lang(f, "English") and not lang(f, "Silent")][:20]),
+        ("comedy", "Comedy", "Comedy", [f for f in pop(films) if has(f, "Comedy")][:20]),
+        ("scifi", "Sci-Fi & Horror", "Sci-Fi & Horror", [f for f in pop(free) if has(f, "Sci-Fi & Horror")][:20]),
+        ("noir", "Crime", "Crime, mystery & noir", [f for f in pop(free) if has(f, "Crime & Mystery") or has(f, "Film Noir")][:20]),
+        ("silent", "Silent", "Silent era", [f for f in pop(free) if has(f, "Silent")][:20]),
+        ("docs", "Documentary", "Documentaries", [f for f in pop(free) if has(f, "Documentary")][:20]),
+    ]
+    rows = [r for r in rows if len(r[3]) >= 4]
+    tabs = "".join(f'<a href="#row-{r[0]}"{" class=on" if i == 0 else ""}>{esc(r[1])}</a>' for i, r in enumerate(rows))
+    hero, seen = [], set()
+    for f in pop(yt)[:4] + pop(free)[:3] + [f for f in pop(films) if lang(f, "Korean")][:1]:
+        if f["slug"] not in seen: seen.add(f["slug"]); hero.append(f)
+    def slide(f):
+        free_ = f["sec"] == "free"
+        sub = " · ".join(x for x in [str(f.get("year") or ""), (f.get("genres") or [""])[0]] if x)
+        act = (f'<a class="mxd" href="/movie/{f["slug"]}.html#dl" aria-label="Download {esc(f["title"])} free">{DL_SVG}</a>' if free_ else
+               f'<a class="mxd w" href="/movie/{f["slug"]}.html#play" aria-label="Watch {esc(f["title"])}">{PLAY_SVG}</a>')
+        return (f'<div class="mxsl"><a class="mxbg" href="/movie/{f["slug"]}.html" tabindex="-1" aria-hidden="true"><img src="{f["thumb"]}" alt="" decoding="async" referrerpolicy="no-referrer"></a>'
+                f'<div class="mxc"><img src="{f["thumb"]}" alt="" loading=lazy referrerpolicy="no-referrer"><a class="tx" href="/movie/{f["slug"]}.html"><b>{esc(f["title"])}</b><small>{esc(sub)}</small></a>{act}</div></div>')
+    rk = [("popular", "Popular", pop(films)[:10]), ("top100", "TOP100", pop(films)[:100]),
+          ("rk-nolly", "Nollywood", [f for f in pop(yt) if has(f, "Nollywood")][:10]), ("rk-bolly", "Bollywood", [f for f in pop(yt) if has(f, "Bollywood")][:10]),
+          ("rk-free", "Free download", pop(free)[:10]), ("rk-korean", "Korean", [f for f in pop(films) if lang(f, "Korean")][:10]),
+          ("rk-russian", "Russian", [f for f in pop(free) if lang(f, "Russian")][:10]), ("rk-chinese", "Chinese", [f for f in pop(free) if lang(f, "Chinese")][:10])]
+    rk = [r for r in rk if len(r[2]) >= 3]
+    rk_chips = "".join(f'<a href="#rk-{r[0]}" data-rk="{r[0]}"{" class=on" if i == 0 else ""}>{esc(r[1])}</a>' for i, r in enumerate(rk))
+    rk_rows = "".join(f'<div class="mxr mxrk{" on" if i == 0 else ""}" id="rk-{r[0]}">{"".join(tile(f, esc, n + 1) for n, f in enumerate(r[2]))}</div>' for i, r in enumerate(rk))
+    poster_rows = "".join(f'<section id="row-{r[0]}"><h2>{esc(r[2])} <a href="#all" data-g="{r[0]}">All ›</a></h2><div class="mxr">{"".join(tile(f, esc) for f in r[3])}</div></section>' for r in rows)
+    lc = Counter(f.get("lang") or "English" for f in films)
+    langs = "".join(f'<option value="{gkey(l)}">{esc(l)} ({n})</option>' for l, n in sorted(lc.items(), key=lambda x: (-x[1], x[0])))
+    order = ["Nollywood", "Yoruba", "Ghana", "Bollywood", "Indian cinema", "Korean", "African", "Music", "Black cinema", "Comedy", "Drama", "Romance", "Crime & Mystery", "Film Noir",
              "Sci-Fi & Horror", "Western", "Adventure", "Documentary", "Silent", "Family", "Animation"]
     have = {g for f in films for g in f.get("genres", [])}
     gens = [g for g in order if g in have] + sorted(have - set(order))
-    from collections import Counter
-    lc = Counter(f.get("lang") or "English" for f in films)
-    langs = "".join(f'<option value="{gkey(l)}">{esc(l)} ({n})</option>' for l, n in sorted(lc.items(), key=lambda x: (-x[1], x[0])))
     chips = '<a href="/movies.html" class="on" data-g="">All</a>' + "".join(f'<a href="/movies.html?g={gkey(g)}" data-g="{gkey(g)}">{esc(g)}</a>' for g in gens)
     ld = {"@context": "https://schema.org", "@graph": [
-        {"@type": "CollectionPage", "@id": SITE + "/movies.html", "url": SITE + "/movies.html", "name": "Olificec Movies: free films to watch and download",
-         "isPartOf": {"@id": SITE + "/#site"}},
-        {"@type": "ItemList", "name": "Free films on Olificec", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/movie/{f['slug']}.html", "name": f["title"]} for i, f in enumerate(films[:30])]}]}
-    main = f'''<section class="card pad mvh"><h1>Olificec Movies</h1>
-<p class="mut">Free films for everyone, everywhere. <b>{len(free)}</b> films you can watch and download to keep (public domain and Creative Commons) and <b>{len(yt)}</b> films streaming free from the studios' own official YouTube channels: Nollywood, Yoruba, Ghana, Bollywood, Tamil, Korean classics and more, in {len(lc)} languages.</p>
-<form class="srch" role="search" action="/search.html"><label class="sr" for="mq">Search movies</label><input id="mq" name="q" type="search" placeholder="Search movies, songs, artists" autocomplete="off"></form>
+        {"@type": "CollectionPage", "@id": SITE + "/movies.html", "url": SITE + "/movies.html", "name": "Olificec Movies: free films to watch and download", "isPartOf": {"@id": SITE + "/#site"}},
+        {"@type": "ItemList", "name": "Popular on Olificec Movies", "itemListElement": [{"@type": "ListItem", "position": i + 1, "url": f"{SITE}/movie/{f['slug']}.html", "name": f["title"]} for i, f in enumerate(pop(films)[:30])]}]}
+    main = f'''<div class="mx" id="mx">
+<form class="mxs" role="search" action="/search.html"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-4-4"/></svg><label class="sr" for="mq">Search movies</label><input id="mq" name="q" type="search" placeholder="{esc(hero[0]["title"] if hero else "Search movies")}…" autocomplete="off" data-olf-search><button type="submit">Search</button></form>
+<nav class="mxt" id="mxt" aria-label="Movie categories">{tabs}</nav>
+<div class="mxh" id="mxh" aria-label="Featured films">{"".join(slide(f) for f in hero)}</div>
+<div class="mxdots" id="mxdots" aria-hidden="true">{"".join(f"<i{' class=on' if i == 0 else ''}></i>" for i in range(len(hero)))}</div>
+<h2>Movie Rankings <a href="#all">All ›</a></h2>
+<nav class="mxk" id="mxk" aria-label="Ranking lists">{rk_chips}</nav>
+{rk_rows}
+{poster_rows}
+<section id="all" class="mxall"><h2 style="margin-left:0;margin-right:0">All films <small style="font-size:13px;color:#8a8d91;font-weight:400">{len(films)} · {len(free)} free downloads · {len(yt)} to watch</small></h2>
 <div class="mvg" id="mvg" aria-label="Genres">{chips}</div>
 <label class="sr" for="mvl">Language</label><select id="mvl" class="mvlf"><option value="">All languages ({len(films)})</option>{langs}</select>
-<p class="mut small" id="mvcount" aria-live="polite"></p></section>
-<section class="card pad" id="youtube"><h2>▶ Watch online: from official studio channels <small class="mut">({len(yt)})</small></h2>
-<p class="mut small" style="margin:0 0 10px">Full films posted free by verified official studio and distributor channels. Watch only; downloads aren't allowed for these.</p>
-<div class="mvs">{"".join(card(f, esc) for f in yt)}</div></section>
-<section class="card pad" id="free"><h2>⬇ Watch + Download: free-licence films <small class="mut">({len(free)})</small></h2>
-<p class="mut small" style="margin:0 0 10px">Public-domain and Creative Commons films from the Internet Archive and Wikimedia Commons: classics, music films, Black cinema and African stories. Download and keep them for offline watching.</p>
-<div class="mvs">{"".join(card(f, esc) for f in free)}</div></section>
-<section class="card pad"><p class="mut small" style="margin:0">Olificec only lists films that are free and legal to show: the licence of every download is checked on its source, and streaming films come only from the rights holders' own channels. <a href="/dmca.html">Copyright &amp; takedown</a></p></section>'''
-    return bc.page("Movies: watch free films online & download | Olificec", f"Watch {len(films)} free movies on Olificec: new Nollywood, Yoruba and Ghana films from official channels, plus {len(free)} public-domain and Creative Commons classics, music films and African stories you can download.",
-                   "/movies.html", "/movies.html", main, bc.CSP, ld=[ld], extra=MVCSS, js=f'<script src="/js/movies.js?v={MV}" defer></script>\n')
+<p class="mut small" id="mvcount" aria-live="polite"></p>
+<div class="mvs" id="free">{"".join(card(f, esc) for f in pop(yt) + pop(free))}</div></section>
+<p class="mxnote">Only free and legal films: <b style="color:#20c980">FREE ⬇</b> films are public domain or Creative Commons (licence checked on archive.org / Wikimedia Commons) and you can download them; <b style="color:#f5c542">▶ WATCH</b> films stream from the studios' own official YouTube channels, watch only. <a href="/dmca.html">Copyright &amp; takedown</a></p>
+</div>'''
+    return bc.page("Movies: watch free films online & download | Olificec", f"Watch {len(films)} free movies on Olificec: Nollywood, Yoruba, Bollywood and Korean films from official channels, plus {len(free)} public-domain and Creative Commons films you can download, in {len(lc)} languages.",
+                   "/movies.html", "/movies.html", main, bc.CSP, ld=[ld], extra=MVCSS + MXCSS, js=f'<script src="/js/movies.js?v=2" defer></script>\n', bodycls="mxp")
 
 def build(bc):
     films = load()

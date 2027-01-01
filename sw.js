@@ -10,7 +10,7 @@ const SHELL = "olificec-shell-" + VERSION;
 const MAX_PAGES = 80;
 const PRECACHE = ["/", "/offline.html", "/search.html", "/movies.html", "/app.html", "/charts.html", "/data/search-index.json",
   "/olf.css?v=9", "/mp.css?v=9", "/olf-bar.css?v=2", "/js/olf-bar.js?v=2", "/js/olf-extra.js?v=1", "/js/olf-search.js?v=2", "/js/compat.js?v=1",
-  "/js/sw-reg.js?v=9", "/js/movies.js?v=1", "/js/movie.js?v=1", "/manifest.webmanifest",
+  "/js/sw-reg.js?v=9", "/js/movies.js?v=2", "/js/movie.js?v=2", "/manifest.webmanifest",
   "/icons/olificec-192.png", "/icons/olificec-512.png", "/icons/olificec-maskable-512.png"];
 const keep = [SONGS, PAGES, SHELL];
 
