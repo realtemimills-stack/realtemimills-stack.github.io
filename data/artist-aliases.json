@@ -1,0 +1,3157 @@
+{
+ "_note": "Other names and common misspellings for artist search. Sources: Wikidata aliases and labels (CC0) + common misspellings added by Olificec. Used by the search box (fuzzy matching). Add more by hand: slug -> aliases.",
+ "artists": {
+  "070-shake": {
+   "name": "070 Shake",
+   "aliases": [
+    "Danielle Balbuena",
+    "Shake070"
+   ]
+  },
+  "2baba": {
+   "name": "2Baba",
+   "aliases": [
+    "2face Idibia"
+   ]
+  },
+  "7liwa": {
+   "name": "7Liwa",
+   "aliases": [
+    "Ihab Ikbal",
+    "Ihab Iqbal"
+   ]
+  },
+  "9ice": {
+   "name": "9ice",
+   "aliases": [
+    "Alexander Abodore Adegbola",
+    "Alexander Abolore Adegbola"
+   ]
+  },
+  "a-r-rahman": {
+   "name": "A.R. Rahman",
+   "aliases": [
+    "A. S. Dileep Kumar",
+    "Alla Rakha Rahman",
+    "Allah Rakha Rahman",
+    "Allahrakka Rahman",
+    "Dileep Kumar Rajagopala"
+   ]
+  },
+  "a-reece": {
+   "name": "A-Reece",
+   "aliases": [
+    "Lehlogonolo Ronald Mataboge"
+   ]
+  },
+  "abbah-process": {
+   "name": "ABBAH PROCESS",
+   "aliases": [
+    "Abbah"
+   ]
+  },
+  "ada-ehi": {
+   "name": "Ada Ehi",
+   "aliases": [
+    "Ada",
+    "Ada Ogochukwu Ehi"
+   ]
+  },
+  "adam-a-zango": {
+   "name": "Adam A. Zango",
+   "aliases": [
+    "Adam Abdullahi Zango",
+    "Adam Zango, Adam A Zango",
+    "Prince of Kannyeood"
+   ]
+  },
+  "adekunle-gold": {
+   "name": "Adekunle Gold",
+   "aliases": [
+    "AG Baby",
+    "Adekunle Almoruf Kosoko",
+    "Adekunle Kosoko"
+   ]
+  },
+  "adele": {
+   "name": "Adele",
+   "aliases": [
+    "Adele Adkins",
+    "Adele Laurie Blue Adkins"
+   ]
+  },
+  "afro-b": {
+   "name": "Afro B",
+   "aliases": [
+    "Ross-Emmanuel Bayeto"
+   ]
+  },
+  "aitch": {
+   "name": "Aitch",
+   "aliases": [
+    "Harrison Armstrong",
+    "Harrison James Armstrong"
+   ]
+  },
+  "aka": {
+   "name": "AKA",
+   "aliases": [
+    "Kiernan Jarryd Forbes"
+   ]
+  },
+  "alex-warren": {
+   "name": "Alex Warren",
+   "aliases": [
+    "Alexander Warren Hughes"
+   ]
+  },
+  "alicia-keys": {
+   "name": "Alicia Keys",
+   "aliases": [
+    "Alicia J. Augello-Cook",
+    "Alicia augello cook",
+    "Lellow"
+   ]
+  },
+  "alikiba": {
+   "name": "Alikiba",
+   "aliases": [
+    "Ali Saleh Kiba"
+   ]
+  },
+  "almok": {
+   "name": "ALMOK",
+   "aliases": [
+    "Edem Komla"
+   ]
+  },
+  "alpha-blondy": {
+   "name": "Alpha Blondy",
+   "aliases": [
+    "Alpha Blondie",
+    "Alpha Blondy & The Solar System",
+    "Seydou Koné"
+   ]
+  },
+  "alvaro-soler": {
+   "name": "Alvaro Soler",
+   "aliases": [
+    "Álvaro Tauchert Soler"
+   ]
+  },
+  "amanda-black": {
+   "name": "Amanda Black",
+   "aliases": [
+    "Amanda Benedicta Antony"
+   ]
+  },
+  "amarachi": {
+   "name": "Amarachi",
+   "aliases": [
+    "Amarachi Uyanne"
+   ]
+  },
+  "ami-faku": {
+   "name": "Ami Faku",
+   "aliases": [
+    "Amanda Nomqhutsu Faku"
+   ]
+  },
+  "amine": {
+   "name": "Amine",
+   "aliases": [
+    "Amine Mounder"
+   ]
+  },
+  "amr-diab": {
+   "name": "Amr Diab",
+   "aliases": [
+    "Amr Abdel Basset Abdel Azeez Diab",
+    "Amr Abdel Basset Abdel Aziz Diab",
+    "Amr Abdelbaset Abdelaziz Diab",
+    "El Alem Alah",
+    "Elhadaba"
+   ]
+  },
+  "amy-winehouse": {
+   "name": "Amy Winehouse",
+   "aliases": [
+    "AJW",
+    "Amy J"
+   ]
+  },
+  "anatii": {
+   "name": "Anatii",
+   "aliases": [
+    "Anathi Bhongo Mnyango"
+   ]
+  },
+  "angelique-kidjo": {
+   "name": "Angelique Kidjo",
+   "aliases": [
+    "Angie Kidjo",
+    "Carmen Angélique Kidjo",
+    "Carmen Hebrail Kidjo",
+    "Carmen Kidjo"
+   ]
+  },
+  "angie-stone": {
+   "name": "Angie Stone",
+   "aliases": [
+    "Angela Brown",
+    "Angela Laverne Brown",
+    "Angie B"
+   ]
+  },
+  "anselmo-ralph": {
+   "name": "Anselmo Ralph",
+   "aliases": [
+    "Anselmo Ralf Andrade Cordeiro"
+   ]
+  },
+  "ap-dhillon": {
+   "name": "AP Dhillon",
+   "aliases": [
+    "Amritpal Singh Dhillon"
+   ]
+  },
+  "ariana-grande": {
+   "name": "Ariana Grande",
+   "aliases": [
+    "Ariana Grande-Butera"
+   ]
+  },
+  "arijit-singh": {
+   "name": "Arijit Singh",
+   "aliases": [
+    "King of Playback Singing"
+   ]
+  },
+  "asa": {
+   "name": "Asa",
+   "aliases": [
+    "asha"
+   ]
+  },
+  "asake": {
+   "name": "Asake",
+   "aliases": [
+    "Ahmed Ololade",
+    "asaki",
+    "asakee",
+    "mr money",
+    "asake mr money"
+   ]
+  },
+  "aslay": {
+   "name": "Aslay",
+   "aliases": [
+    "Dogo aslay"
+   ]
+  },
+  "awa-imani": {
+   "name": "Awa Imani",
+   "aliases": [
+    "Awa Soumah"
+   ]
+  },
+  "aya-nakamura": {
+   "name": "Aya Nakamura",
+   "aliases": [
+    "Aya Coco Danioko",
+    "Aya Danioko"
+   ]
+  },
+  "aymos": {
+   "name": "Aymos",
+   "aliases": [
+    "Babili Amos Shili"
+   ]
+  },
+  "ayo-maff": {
+   "name": "Ayo Maff",
+   "aliases": [
+    "Ayomide Mafoluku Ayodele",
+    "ayomaf",
+    "ayo maf",
+    "ayomaff"
+   ]
+  },
+  "ayra-starr": {
+   "name": "Ayra Starr",
+   "aliases": [
+    "Celestial Being",
+    "Oyinkansola Aderibigbe",
+    "Oyinkansola Sarah Aderibigbe",
+    "Sabi girl",
+    "ayra star",
+    "aira starr"
+   ]
+  },
+  "azawi": {
+   "name": "Azawi",
+   "aliases": [
+    "Priscilla Zawedde",
+    "Priscilla Zawedde (Azawi)"
+   ]
+  },
+  "babalwa-m": {
+   "name": "Babalwa M",
+   "aliases": [
+    "Babalwa Mavuso"
+   ]
+  },
+  "badshah": {
+   "name": "Badshah",
+   "aliases": [
+    "Aditya Prateek Singh",
+    "Aditya Prateek Singh Siso",
+    "Aditya Sisodiya"
+   ]
+  },
+  "balti": {
+   "name": "Balti",
+   "aliases": [
+    "Mohamed Salah Balti"
+   ]
+  },
+  "barbara-kanam": {
+   "name": "Barbara Kanam",
+   "aliases": [
+    "Barbara Kanam Mutund"
+   ]
+  },
+  "bebe-zahara-benet": {
+   "name": "BeBe Zahara Benet",
+   "aliases": [
+    "Nea Marshall Kudi Ngwa"
+   ]
+  },
+  "beenie-man": {
+   "name": "Beenie Man",
+   "aliases": [
+    "Anthony Moses Davis",
+    "Moses Davis",
+    "Ras Moses",
+    "The Doctor",
+    "The Girls Dem Sugar"
+   ]
+  },
+  "bella-shmurda": {
+   "name": "Bella Shmurda",
+   "aliases": [
+    "Abiola Ahmed Akinbiyi",
+    "Dangbana",
+    "kinbiyi Abiola Ahmed",
+    "bella shmuda",
+    "bella smurda",
+    "bella shmurder",
+    "bella"
+   ]
+  },
+  "benson-boone": {
+   "name": "Benson Boone",
+   "aliases": [
+    "Benson James Boone"
+   ]
+  },
+  "beny-jr": {
+   "name": "Beny Jr",
+   "aliases": [
+    "Beny Junior",
+    "M.D.L.R",
+    "MDLR",
+    "Mohamed El Rifi"
+   ]
+  },
+  "berita": {
+   "name": "Berita",
+   "aliases": [
+    "Gugulethu Khumalo"
+   ]
+  },
+  "bernard-lavilliers": {
+   "name": "Bernard Lavilliers",
+   "aliases": [
+    "Bernard Oulion",
+    "Lavilliers"
+   ]
+  },
+  "bertrand-cantat": {
+   "name": "Bertrand Cantat",
+   "aliases": [
+    "Bertrand Lucien Bruno Cantat",
+    "Bertrand Lucien Cantat"
+   ]
+  },
+  "beyonce": {
+   "name": "Beyoncé",
+   "aliases": [
+    "Beyoncé Giselle Knowles Carter",
+    "Beyoncé Knowles",
+    "Harmonies by the Hive",
+    "Queen B",
+    "Queen Bey",
+    "Third Ward Trill"
+   ]
+  },
+  "billie-eilish": {
+   "name": "Billie Eilish",
+   "aliases": [
+    "Billie Eillish"
+   ]
+  },
+  "billy-ray-cyrus": {
+   "name": "Billy Ray Cyrus",
+   "aliases": [
+    "William Ray Cyrus"
+   ]
+  },
+  "bisa-kdei": {
+   "name": "Bisa Kdei",
+   "aliases": [
+    "Ronald Kwaku Dei Appiah"
+   ]
+  },
+  "black-coffee": {
+   "name": "Black Coffee",
+   "aliases": [
+    "Nkosinathi Innocent Maphumulo",
+    "Nkosinathi Maphumulo"
+   ]
+  },
+  "black-m": {
+   "name": "Black M",
+   "aliases": [
+    "Alpha Diallo",
+    "Big Black",
+    "Big Black M",
+    "Big Black Shady",
+    "Black Mesrimes",
+    "Black Shady",
+    "Gros Yeux"
+   ]
+  },
+  "black-sherif": {
+   "name": "Black Sherif",
+   "aliases": [
+    "Blacko",
+    "Mohammed Ismail Sherif",
+    "Mohammed Ismail Sherif Kwaku Frimpong"
+   ]
+  },
+  "blackpink": {
+   "name": "BLACKPINK",
+   "aliases": [
+    "South Korean singer"
+   ]
+  },
+  "blaqbonez": {
+   "name": "Blaqbonez",
+   "aliases": [
+    "Emeka Akumefule",
+    "Emeka The Stallion",
+    "Mr. Boombastic"
+   ]
+  },
+  "bloody-civilian": {
+   "name": "Bloody Civilian",
+   "aliases": [
+    "Emoseh Khamofu"
+   ]
+  },
+  "blxckie": {
+   "name": "Blxckie",
+   "aliases": [
+    "Sihle Sithole",
+    "Somnyama"
+   ]
+  },
+  "bnxn": {
+   "name": "BNXN",
+   "aliases": [
+    "Buju",
+    "Bujutoyourear",
+    "Daniel Benson",
+    "buju",
+    "binx",
+    "bnxn fka buju",
+    "benson"
+   ]
+  },
+  "bob-marley-the-wailers": {
+   "name": "Bob Marley & The Wailers",
+   "aliases": [
+    "Bob Marley and the Wailers",
+    "The Teenagers",
+    "The Wailers",
+    "The Wailing Rudeboys",
+    "The Wailing Wailers"
+   ]
+  },
+  "boef": {
+   "name": "Boef",
+   "aliases": [
+    "Souf De Boef"
+   ]
+  },
+  "bombino": {
+   "name": "Bombino",
+   "aliases": [
+    "Goumar Almoctar",
+    "Omara Moctar"
+   ]
+  },
+  "booba": {
+   "name": "Booba",
+   "aliases": [
+    "B.2.O.B.A.",
+    "B2O",
+    "Eli Yaffa",
+    "Le Duc de Boulogne",
+    "The Duke of Boulogne",
+    "Tic-Tac",
+    "Élie Yaffa"
+   ]
+  },
+  "brandon-lake": {
+   "name": "Brandon Lake",
+   "aliases": [
+    "Michael Brandon Lake"
+   ]
+  },
+  "bruce-melodie": {
+   "name": "Bruce Melodie",
+   "aliases": [
+    "Itahiwacu Bruce"
+   ]
+  },
+  "bruno-mars": {
+   "name": "Bruno Mars",
+   "aliases": [
+    "Peter Gene Hernández"
+   ]
+  },
+  "bts": {
+   "name": "BTS",
+   "aliases": [
+    "Beyond The Scene"
+   ]
+  },
+  "bugzy-malone": {
+   "name": "Bugzy Malone",
+   "aliases": [
+    "Aaron Daniel Davies"
+   ]
+  },
+  "buju-banton": {
+   "name": "Buju Banton",
+   "aliases": [
+    "Mark Anthony Myrie",
+    "Mark Myrie"
+   ]
+  },
+  "burna-boy": {
+   "name": "Burna Boy",
+   "aliases": [
+    "African Giant",
+    "Oluwa Burna",
+    "burna",
+    "burnaboy",
+    "bruna boy"
+   ]
+  },
+  "busiswa": {
+   "name": "Busiswa",
+   "aliases": [
+    "Busiswa Gqulu"
+   ]
+  },
+  "butera-jane-knowless": {
+   "name": "Butera Jane Knowless",
+   "aliases": [
+    "Butera Jeanne Darc",
+    "Butera Knowless",
+    "Jeanne d'Arc Butera",
+    "Knowles",
+    "Knowless",
+    "Knowless Butera"
+   ]
+  },
+  "calvin-harris": {
+   "name": "Calvin Harris",
+   "aliases": [
+    "Adam Richard Wiles",
+    "Love Regenerator",
+    "Stouffer"
+   ]
+  },
+  "calypso-rose": {
+   "name": "Calypso Rose",
+   "aliases": [
+    "Linda McArtha Monica Sandy-Lewis",
+    "McArtha Linda Sandy-Lewis"
+   ]
+  },
+  "camidoh": {
+   "name": "Camidoh",
+   "aliases": [
+    "Raphael Camidoh Kofi Attachie"
+   ]
+  },
+  "cardi-b": {
+   "name": "Cardi B",
+   "aliases": [
+    "Belcalis Almánzar",
+    "Belcalis Almánzar-Cephus"
+   ]
+  },
+  "cassper-nyovest": {
+   "name": "Cassper Nyovest",
+   "aliases": [
+    "Refiloe Maele Phoolo"
+   ]
+  },
+  "castro": {
+   "name": "Castro",
+   "aliases": [
+    "Castro de Destroyer",
+    "Theophilus Tagoe"
+   ]
+  },
+  "cece-winans": {
+   "name": "CeCe Winans",
+   "aliases": [
+    "Priscilla Marie Winans",
+    "Priscilla Marie Winans Love"
+   ]
+  },
+  "central-cee": {
+   "name": "Central Cee",
+   "aliases": [
+    "Oakley Neil H T Caesar-Su",
+    "Oakley Neil H. T. Caesar-Su"
+   ]
+  },
+  "cesaria-evora": {
+   "name": "Cesária Évora",
+   "aliases": [
+    "Cesarea Evora",
+    "Cize"
+   ]
+  },
+  "chappell-roan": {
+   "name": "Chappell Roan",
+   "aliases": [
+    "Kayleigh Amstutz",
+    "Kayleigh Rose Amstutz"
+   ]
+  },
+  "charma-gal": {
+   "name": "CHARMA GAL",
+   "aliases": [
+    "Charma Girl",
+    "Kgosi ya mosadi",
+    "Magdeline Lesolebe"
+   ]
+  },
+  "chike": {
+   "name": "Chike",
+   "aliases": [
+    "Chike Ezekpeazu Osebuka",
+    "Chike-Ezekpeazu Osebuka"
+   ]
+  },
+  "childish-gambino": {
+   "name": "Childish Gambino",
+   "aliases": [
+    "Donald Glover"
+   ]
+  },
+  "chilla": {
+   "name": "Chilla",
+   "aliases": [
+    "Mareva Rana",
+    "Maréva Ranarivelo"
+   ]
+  },
+  "chip": {
+   "name": "Chip",
+   "aliases": [
+    "Chip Diddy Chip",
+    "Chipmunk",
+    "Jahmaal Fyffe"
+   ]
+  },
+  "chronixx": {
+   "name": "Chronixx",
+   "aliases": [
+    "Jamar Rolando McNaughton"
+   ]
+  },
+  "cina-soul": {
+   "name": "Cina Soul",
+   "aliases": [
+    "Christie Quincyna Quarcoopome"
+   ]
+  },
+  "ckay": {
+   "name": "CKay",
+   "aliases": [
+    "Chukwuka Chukwuma Ekweani"
+   ]
+  },
+  "coldplay": {
+   "name": "Coldplay",
+   "aliases": [
+    "Big Fat Noises",
+    "Los Unidades",
+    "Starfish"
+   ]
+  },
+  "costa-titch": {
+   "name": "Costa Titch",
+   "aliases": [
+    "Constantinos Tsobanoglou",
+    "Costantinos Tsobanoglou"
+   ]
+  },
+  "cruel-santino": {
+   "name": "Cruel Santino",
+   "aliases": [
+    "Osayaba Andrew Ize-Iyamu"
+   ]
+  },
+  "cysoul": {
+   "name": "CYSOUL",
+   "aliases": [
+    "Cyril Fouda",
+    "Cyril Fouda Etoundi"
+   ]
+  },
+  "d-banj": {
+   "name": "D'banj",
+   "aliases": [
+    "Bangalee",
+    "Kapella",
+    "Kokomaster"
+   ]
+  },
+  "da-l-e-s": {
+   "name": "Da L.E.S",
+   "aliases": [
+    "Leslie Jonathan Mampe Jr."
+   ]
+  },
+  "daddy-yankee": {
+   "name": "Daddy Yankee",
+   "aliases": [
+    "El Cangri",
+    "Ramón Ayala",
+    "Ramón Luis Ayala Rodríguez",
+    "Raymond Ayala",
+    "The Big Boss",
+    "Winchester",
+    "Winchester Yankee"
+   ]
+  },
+  "dadju": {
+   "name": "Dadju",
+   "aliases": [
+    "Dadju Djuna Nsungula",
+    "Prince Dadj'"
+   ]
+  },
+  "daliwonga": {
+   "name": "Daliwonga",
+   "aliases": [
+    "Daliwonga Matiwane"
+   ]
+  },
+  "dama-do-bling": {
+   "name": "Dama Do Bling",
+   "aliases": [
+    "Ivanea da Silva Mudanisse",
+    "Ivânea da Silva Mudanisse"
+   ]
+  },
+  "damian-marley": {
+   "name": "Damian Marley",
+   "aliases": [
+    "Damian Robert Nesta Marley",
+    "Damien Marley",
+    "Jr Góngora",
+    "Jr. Gong",
+    "Jr. coquilla",
+    "Junior Gong"
+   ]
+  },
+  "damso": {
+   "name": "Damso",
+   "aliases": [
+    "Dems",
+    "William Kalubi",
+    "William Kalubi Mwamba"
+   ]
+  },
+  "darkovibes": {
+   "name": "Darkovibes",
+   "aliases": [
+    "Paul Nii Amu Andrew Darko"
+   ]
+  },
+  "david-guetta": {
+   "name": "David Guetta",
+   "aliases": [
+    "Jack Hisbach"
+   ]
+  },
+  "davido": {
+   "name": "Davido",
+   "aliases": [
+    "David Adedeji Adeleke",
+    "David Adeleke",
+    "OBO",
+    "Omo Baba Olowo",
+    "davidoo",
+    "davido obo",
+    "obo"
+   ]
+  },
+  "denzel-curry": {
+   "name": "Denzel Curry",
+   "aliases": [
+    "Aquarius'Killa",
+    "Denzel Rae Don Curry"
+   ]
+  },
+  "descemer-bueno": {
+   "name": "Descemer Bueno",
+   "aliases": [
+    "Descemer Buenos"
+   ]
+  },
+  "diamond-platnumz": {
+   "name": "Diamond Platnumz",
+   "aliases": [
+    "Naseeb Abdul Juma Issack",
+    "Nasibu Abdul Juma Issack"
+   ]
+  },
+  "diana-hamilton": {
+   "name": "Diana Hamilton",
+   "aliases": [
+    "Diana Antwi Hamilton"
+   ]
+  },
+  "dice-ailes": {
+   "name": "Dice Ailes",
+   "aliases": [
+    "Shasha Damilola"
+   ]
+  },
+  "didi-b": {
+   "name": "Didi B",
+   "aliases": [
+    "Bassa Diyilem",
+    "Bassa Zéréhoué Diyilem",
+    "Mojaveli",
+    "shogun"
+   ]
+  },
+  "diljit-dosanjh": {
+   "name": "Diljit Dosanjh",
+   "aliases": [
+    "Diljit Singh Dosanjh"
+   ]
+  },
+  "dizzy-dee": {
+   "name": "Dizzy Dee",
+   "aliases": [
+    "DJ Dizzy Dee",
+    "Desire Sibanda",
+    "Dizzy",
+    "Dizzy D"
+   ]
+  },
+  "dj-ab": {
+   "name": "Dj AB",
+   "aliases": [
+    "Haruna Abdullahi"
+   ]
+  },
+  "dj-arafat": {
+   "name": "DJ Arafat",
+   "aliases": [
+    "Ange Didier Houon",
+    "Daishi",
+    "Viru-sama",
+    "Yorogbo",
+    "commandant zabra",
+    "le zeus d'afrique"
+   ]
+  },
+  "dj-maphorisa": {
+   "name": "DJ Maphorisa",
+   "aliases": [
+    "Themba Sekowe"
+   ]
+  },
+  "dj-snake": {
+   "name": "DJ Snake",
+   "aliases": [
+    "William Sami Étienne Grigahcine"
+   ]
+  },
+  "dj-tunez": {
+   "name": "DJ Tunez",
+   "aliases": [
+    "Michael Babatunde Adeyinka"
+   ]
+  },
+  "doc": {
+   "name": "Doc",
+   "aliases": [
+    "Funk Doc",
+    "Funk Doctor Spock",
+    "Funk Doctor Spot",
+    "Reggie",
+    "Reggie Noble",
+    "Reginald Noble"
+   ]
+  },
+  "doechii": {
+   "name": "Doechii",
+   "aliases": [
+    "Jaylah Ji'mya Hickmon"
+   ]
+  },
+  "dope-saint-jude": {
+   "name": "Dope Saint Jude",
+   "aliases": [
+    "Catherine Saint Jude Pretoriu"
+   ]
+  },
+  "duncan-mighty": {
+   "name": "Duncan Mighty",
+   "aliases": [
+    "Duncan Wene Mighty Okechukwu"
+   ]
+  },
+  "dunsin-oyekan": {
+   "name": "Dunsin Oyekan",
+   "aliases": [
+    "the eagle"
+   ]
+  },
+  "dyckoy": {
+   "name": "DyCkoy",
+   "aliases": [
+    "Oton Mccoy"
+   ]
+  },
+  "eddy-kenzo": {
+   "name": "Eddy Kenzo",
+   "aliases": [
+    "Ediriisa Kenzo Musuuza",
+    "Edrisah Kenzo Musuuza"
+   ]
+  },
+  "element-eleeeh": {
+   "name": "Element Eleéeh",
+   "aliases": [
+    "Fred Robinson Mugisha"
+   ]
+  },
+  "emahoy-tsegue-maryam-guebrou": {
+   "name": "Emahoy Tsegué-Maryam Guèbrou",
+   "aliases": [
+    "Emahoy Tsege Mariam Gebru",
+    "Emahoy Tsege-Mariam Gebru",
+    "Tsege-Mariam Gebru",
+    "Tsegué-Maryam Guèbrou",
+    "Yewubdar Gebru",
+    "Yewubdar Guebrou",
+    "Yèwèbdar Guèbrou"
+   ]
+  },
+  "eminem": {
+   "name": "Eminem",
+   "aliases": [
+    "EMINƎM",
+    "Evil",
+    "M&M",
+    "MC Double M",
+    "Marshall Bruce Mathers",
+    "Marshall Bruce Mathers III",
+    "Marshall Mathers",
+    "Slim Shady"
+   ]
+  },
+  "enrique-iglesias": {
+   "name": "Enrique Iglesias",
+   "aliases": [
+    "Enrique Miguel Iglesias",
+    "Enrique Miguel Iglesias Preysler"
+   ]
+  },
+  "erigga": {
+   "name": "Erigga",
+   "aliases": [
+    "Erhiga Agarivbie",
+    "Erhiga Agarivble",
+    "Erriga"
+   ]
+  },
+  "falz": {
+   "name": "Falz",
+   "aliases": [
+    "Folarin Falana"
+   ]
+  },
+  "fameye": {
+   "name": "Fameye",
+   "aliases": [
+    "Peter Famiyeh Bozah"
+   ]
+  },
+  "famous-pluto": {
+   "name": "Famous Pluto",
+   "aliases": [
+    "pluto",
+    "famous plutoo"
+   ]
+  },
+  "fancy-gadam": {
+   "name": "Fancy Gadam",
+   "aliases": [
+    "Ahmed Mujahid Bello",
+    "Muhajid Ahmed Bello"
+   ]
+  },
+  "fatoumata-diawara": {
+   "name": "Fatoumata Diawara",
+   "aliases": [
+    "Kanou"
+   ]
+  },
+  "faudel": {
+   "name": "Faudel",
+   "aliases": [
+    "Cheb Faudel"
+   ]
+  },
+  "fela-kuti": {
+   "name": "Fela Kuti",
+   "aliases": [
+    "Abami Eda",
+    "Bàbá 70",
+    "Fela",
+    "Fela Anikulapo Kuti",
+    "Fela Anikulapo-Kuti",
+    "Fela Aníkúlápó Kuti",
+    "Fela Kuti & Afrika 70",
+    "Fela Ransome Kuti",
+    "Olufela Olusegun Oludotun Ransome-Kuti"
+   ]
+  },
+  "ferre-gola": {
+   "name": "Ferre Gola",
+   "aliases": [
+    "Ferre Gola le Padre",
+    "Ferre Gola le padre",
+    "Ferré Gola le Padre",
+    "Hervé Gola Bataringe",
+    "Jesus da nuance",
+    "Jesus of nuance",
+    "Jesús de los matices",
+    "Jésus de nuance",
+    "Roi de la rumba congolaise",
+    "roi 24"
+   ]
+  },
+  "fiokee": {
+   "name": "Fiokee",
+   "aliases": [
+    "Ifiok Effanga"
+   ]
+  },
+  "fireboy-dml": {
+   "name": "Fireboy DML",
+   "aliases": [
+    "Adedamola Adefolahan",
+    "fireboy",
+    "fire boy dml"
+   ]
+  },
+  "fivio-foreign": {
+   "name": "Fivio Foreign",
+   "aliases": [
+    "Lite Fivio",
+    "Maxie Lee Ryles III"
+   ]
+  },
+  "fixi": {
+   "name": "Fixi",
+   "aliases": [
+    "François-Xavier Bossard"
+   ]
+  },
+  "flavour": {
+   "name": "Flavour",
+   "aliases": [
+    "Chinedu Okoli",
+    "Flavour N'abania"
+   ]
+  },
+  "focalistic": {
+   "name": "Focalistic",
+   "aliases": [
+    "Lethabo Sebetso"
+   ]
+  },
+  "fola": {
+   "name": "Fola",
+   "aliases": [
+    "folapondis",
+    "fola music"
+   ]
+  },
+  "gaz-mawete": {
+   "name": "Gaz Mawete",
+   "aliases": [
+    "Gael Kapia Mawete",
+    "Gaël kiapa"
+   ]
+  },
+  "gente-de-zona": {
+   "name": "Gente De Zona",
+   "aliases": [
+    "GDZ"
+   ]
+  },
+  "ghettovi": {
+   "name": "Ghettovi",
+   "aliases": [
+    "Bannou",
+    "Kossi Mawuena Koumegnanou"
+   ]
+  },
+  "giggs": {
+   "name": "Giggs",
+   "aliases": [
+    "Hollowman",
+    "Nathaniel Thompson"
+   ]
+  },
+  "gims": {
+   "name": "Gims",
+   "aliases": [
+    "G.I.",
+    "Gandhi Alimasi Djuna",
+    "Gandhi Bilel Djuna",
+    "Gandhi Djuna",
+    "Le Monstre Marin",
+    "Le Woubi Max",
+    "Maitre Gims",
+    "Maître Gims",
+    "Meugiwarano",
+    "Vortex",
+    "Warano"
+   ]
+  },
+  "gradur": {
+   "name": "Gradur",
+   "aliases": [
+    "Wanani Gradi Mariadi"
+   ]
+  },
+  "guchi": {
+   "name": "Guchi",
+   "aliases": [
+    "Ugochi Lydia Onuoha"
+   ]
+  },
+  "gwamba": {
+   "name": "Gwamba",
+   "aliases": [
+    "Duncan Zgambo"
+   ]
+  },
+  "gyakie": {
+   "name": "Gyakie",
+   "aliases": [
+    "Jackline Acheampong",
+    "Song Bird"
+   ]
+  },
+  "harmonize": {
+   "name": "Harmonize",
+   "aliases": [
+    "Rajab Abdul Kahali",
+    "Rajab Kahali",
+    "konde boy"
+   ]
+  },
+  "harrysong": {
+   "name": "Harrysong",
+   "aliases": [
+    "Harrison Tare Okiri"
+   ]
+  },
+  "headie-one": {
+   "name": "Headie One",
+   "aliases": [
+    "Irving Adjei",
+    "Irving Ampofo Adjei"
+   ]
+  },
+  "heuss-l-enfoire": {
+   "name": "Heuss L'enfoiré",
+   "aliases": [
+    "Heuss",
+    "Karim Djeriou"
+   ]
+  },
+  "himra": {
+   "name": "Himra",
+   "aliases": [
+    "1 fois",
+    "Bakayoko Abdoul Rahim",
+    "Bakayoko Abdul Rahim",
+    "Chette",
+    "Le Chetté",
+    "Le Chetté 1 fois",
+    "Le Chetté 1x",
+    "Rahim"
+   ]
+  },
+  "hugh-masekela": {
+   "name": "Hugh Masekela",
+   "aliases": [
+    "Hugh Ramapolo Masekela"
+   ]
+  },
+  "ice-prince": {
+   "name": "Ice Prince",
+   "aliases": [
+    "Ice Prince (musician)",
+    "Ice Prince Zamani",
+    "Panshak Henry Zamani",
+    "zamani"
+   ]
+  },
+  "iindman": {
+   "name": "IIndman",
+   "aliases": [
+    "Phenyo Kgaffe"
+   ]
+  },
+  "illbliss": {
+   "name": "Illbliss",
+   "aliases": [
+    "Oga boss",
+    "Tobechukwu Ejiofor"
+   ]
+  },
+  "innoss-b": {
+   "name": "Innoss'B",
+   "aliases": [
+    "Innocent Didace Balume",
+    "Molodoï leader"
+   ]
+  },
+  "interplanetary-criminal": {
+   "name": "Interplanetary Criminal",
+   "aliases": [
+    "Zachary Bruce"
+   ]
+  },
+  "irma": {
+   "name": "Irma",
+   "aliases": [
+    "Irma Pany"
+   ]
+  },
+  "iyanya": {
+   "name": "Iyanya",
+   "aliases": [
+    "Iyanya Onoyom Mbuk"
+   ]
+  },
+  "j-balvin": {
+   "name": "J Balvin",
+   "aliases": [
+    "José Álvaro Osorio Balvín"
+   ]
+  },
+  "j-martins": {
+   "name": "J Martins",
+   "aliases": [
+    "Martins Okechukwu Justice"
+   ]
+  },
+  "jessy-matador": {
+   "name": "Jessy Matador",
+   "aliases": [
+    "Jessy Kimbangi"
+   ]
+  },
+  "joe-mettle": {
+   "name": "Joe Mettle",
+   "aliases": [
+    "Joseph Oscar Nii Armah Mettle"
+   ]
+  },
+  "joeboy": {
+   "name": "Joeboy",
+   "aliases": [
+    "Joseph Akinfenwa Donus"
+   ]
+  },
+  "johnny-drille": {
+   "name": "Johnny Drille",
+   "aliases": [
+    "John Ighodaro"
+   ]
+  },
+  "jose-chameleone": {
+   "name": "Jose Chameleone",
+   "aliases": [
+    "Camili",
+    "Chameleone",
+    "Dr Jose Chameleone",
+    "Joseph Mayanja"
+   ]
+  },
+  "josey": {
+   "name": "Josey",
+   "aliases": [
+    "L'amazone",
+    "La diva"
+   ]
+  },
+  "jovi": {
+   "name": "Jovi",
+   "aliases": [
+    "Jovi le Monstre",
+    "Le Monstre",
+    "Ndukong Godlove Nfor"
+   ]
+  },
+  "jul": {
+   "name": "Jul",
+   "aliases": [
+    "Juliano",
+    "Juliano 135",
+    "Julien François Alain Mari",
+    "Julien Mari"
+   ]
+  },
+  "jung-kook": {
+   "name": "Jung Kook",
+   "aliases": [
+    "Jeon Jeong-guk",
+    "Jeon Jeongguk",
+    "Jeon Jung Kook",
+    "Jeon Jung-kook",
+    "Jeon Jungkook",
+    "Jeong-guk Jeon",
+    "Jeongguk",
+    "Jeongkuk",
+    "Nochu"
+   ]
+  },
+  "jux": {
+   "name": "Jux",
+   "aliases": [
+    "African Boy",
+    "Juma Mussa Mkambala"
+   ]
+  },
+  "k1-de-ultimate": {
+   "name": "K1 De Ultimate",
+   "aliases": [
+    "Alhaji Wasiu Ayinde Marshall",
+    "KWAM 1",
+    "KWAM1",
+    "King Wasiu Ayinde Marshall",
+    "Olasunkanmi Wasiu Ayinde Marshal"
+   ]
+  },
+  "kabza-de-small": {
+   "name": "Kabza De Small",
+   "aliases": [
+    "Kabelo Petrus Motha"
+   ]
+  },
+  "kah-lo": {
+   "name": "Kah-Lo",
+   "aliases": [
+    "Faridah Seriki",
+    "Kah-Lo (cantora)"
+   ]
+  },
+  "kamo-mphela": {
+   "name": "Kamo Mphela",
+   "aliases": [
+    "Kamogelo Matona",
+    "Kamogelo Mphela"
+   ]
+  },
+  "karan-aujla": {
+   "name": "Karan Aujla",
+   "aliases": [
+    "Jaskaran Singh Aujla"
+   ]
+  },
+  "karol-g": {
+   "name": "Karol G",
+   "aliases": [
+    "Carolina Giraldo Navarro"
+   ]
+  },
+  "kaysha": {
+   "name": "Kaysha",
+   "aliases": [
+    "Edward Mokolo",
+    "Edward Mokolo Jr",
+    "Mr Shada"
+   ]
+  },
+  "kcee": {
+   "name": "Kcee",
+   "aliases": [
+    "Kingsley Chinweike Okonkwo"
+   ]
+  },
+  "keblack": {
+   "name": "KeBlack",
+   "aliases": [
+    "Bolualuta Mateta-Nkomi",
+    "Cédric Matéta Nkomi"
+   ]
+  },
+  "kelly-khumalo": {
+   "name": "Kelly Khumalo",
+   "aliases": [
+    "Kelly Nonhlanhla Khumalo"
+   ]
+  },
+  "kelvyn-boy": {
+   "name": "Kelvyn Boy",
+   "aliases": [
+    "Kelvyn Brown"
+   ]
+  },
+  "kendrick-lamar": {
+   "name": "Kendrick Lamar",
+   "aliases": [
+    "K.Dot",
+    "Kendrick Duckworth",
+    "Kendrick Lamar Duckworth",
+    "Oklama"
+   ]
+  },
+  "kenza-farah": {
+   "name": "Kenza Farah",
+   "aliases": [
+    "Kenza Farah Maouche"
+   ]
+  },
+  "keri-hilson": {
+   "name": "Keri Hilson",
+   "aliases": [
+    "Keri Lynn Hilson",
+    "Kerí"
+   ]
+  },
+  "khaid": {
+   "name": "Khaid",
+   "aliases": [
+    "Shekoni",
+    "Sulaimon Shekoni Solomon"
+   ]
+  },
+  "khaligraph-jones": {
+   "name": "Khaligraph Jones",
+   "aliases": [
+    "Brian Ouko Omollo"
+   ]
+  },
+  "kidi": {
+   "name": "KiDi",
+   "aliases": [
+    "Dennis Nana Dwamena",
+    "Golden Boy",
+    "Gyal dem Sugar",
+    "Sugar Daddy"
+   ]
+  },
+  "king-paluta": {
+   "name": "King Paluta",
+   "aliases": [
+    "Thomas Adjei Wireko"
+   ]
+  },
+  "king-promise": {
+   "name": "King Promise",
+   "aliases": [
+    "Gregory Bortey Newman"
+   ]
+  },
+  "king-wadada": {
+   "name": "King Wadada",
+   "aliases": [
+    "Austin Peter"
+   ]
+  },
+  "kirk-franklin": {
+   "name": "Kirk Franklin",
+   "aliases": [
+    "Kirk Dewayne Franklin",
+    "Kirk Dwayne Franklin"
+   ]
+  },
+  "kizz-daniel": {
+   "name": "Kizz Daniel",
+   "aliases": [
+    "Anidugbe Oluwatobiloba Daniel",
+    "Kiss Daniel",
+    "Vado",
+    "kiss daniel",
+    "kizz danielle"
+   ]
+  },
+  "kocee": {
+   "name": "Kocee",
+   "aliases": [
+    "Ko-c",
+    "Njang Mengu Collins"
+   ]
+  },
+  "koffee": {
+   "name": "Koffee",
+   "aliases": [
+    "Mikayla Simpson",
+    "Mikayla Victoria Simpson"
+   ]
+  },
+  "koffi-olomide": {
+   "name": "Koffi Olomide",
+   "aliases": [
+    "Antoine Christophe Agbepa Mumba",
+    "Mopao mokonzi"
+   ]
+  },
+  "kofi-kinaata": {
+   "name": "Kofi Kinaata",
+   "aliases": [
+    "Fante Rap God",
+    "Martin King Arthur"
+   ]
+  },
+  "kofi-mole": {
+   "name": "Kofi Mole",
+   "aliases": [
+    "Aposo genster",
+    "Edward Kofi Agyemang Amoah"
+   ]
+  },
+  "kojo-funds": {
+   "name": "Kojo Funds",
+   "aliases": [
+    "Errol Kojo Bellot"
+   ]
+  },
+  "kuami-eugene": {
+   "name": "Kuami Eugene",
+   "aliases": [
+    "Eugene Kwame Marfo",
+    "Rock Star"
+   ]
+  },
+  "kwabena-kwabena": {
+   "name": "Kwabena Kwabena",
+   "aliases": [
+    "George Kwabena Adu"
+   ]
+  },
+  "kwesi-arthur": {
+   "name": "Kwesi Arthur",
+   "aliases": [
+    "Emmanuel Kwesi Danso Arthur"
+   ]
+  },
+  "l-algerino": {
+   "name": "L'Algérino",
+   "aliases": [
+    "Algérino",
+    "Samir Djoghlal"
+   ]
+  },
+  "ladipoe": {
+   "name": "Ladipoe",
+   "aliases": [
+    "Ladipo Eso",
+    "Poe"
+   ]
+  },
+  "lady-donli": {
+   "name": "Lady Donli",
+   "aliases": [
+    "Zainab Elizabeth Donli"
+   ]
+  },
+  "lartiste": {
+   "name": "Lartiste",
+   "aliases": [
+    "Youssef Akdim"
+   ]
+  },
+  "lasmid": {
+   "name": "Lasmid",
+   "aliases": [
+    "Charger",
+    "Ladsmid Nathaniel Owusu"
+   ]
+  },
+  "latto": {
+   "name": "Latto",
+   "aliases": [
+    "Alyssa Michelle Stephens",
+    "Alyssa Stephens",
+    "Big Latto",
+    "Latto Hermes",
+    "Mulatto"
+   ]
+  },
+  "le-rat-luciano": {
+   "name": "Le Rat Luciano",
+   "aliases": [
+    "Christophe Carmona"
+   ]
+  },
+  "libianca": {
+   "name": "Libianca",
+   "aliases": [
+    "Libianca Kenzonkinboum Fonji"
+   ]
+  },
+  "lil-kesh": {
+   "name": "Lil Kesh",
+   "aliases": [
+    "Emmanuel Khalid Agyei Acheampong",
+    "Lil Khalid4grace"
+   ]
+  },
+  "lil-nas-x": {
+   "name": "Lil Nas X",
+   "aliases": [
+    "Lil Nas",
+    "Montero Hill",
+    "Montero Lamar Hill",
+    "Nas X"
+   ]
+  },
+  "lil-wayne": {
+   "name": "Lil Wayne",
+   "aliases": [
+    "Baby D",
+    "Birdman Jr.",
+    "President Carter",
+    "Shrimp Daddy",
+    "Tunechi"
+   ]
+  },
+  "limoblaze": {
+   "name": "LIMOBLAZE",
+   "aliases": [
+    "Samuel Onwubiko"
+   ]
+  },
+  "llona": {
+   "name": "Llona",
+   "aliases": [
+    "Michael Ajuma Attah"
+   ]
+  },
+  "lojay": {
+   "name": "Lojay",
+   "aliases": [
+    "Lekan Osifeso Jrlisten"
+   ]
+  },
+  "lu-kala": {
+   "name": "Lu Kala",
+   "aliases": [
+    "Lusamba Vanessa Kalala",
+    "Vanessa Kalala"
+   ]
+  },
+  "ludacris": {
+   "name": "Ludacris",
+   "aliases": [
+    "Bronze Bridges",
+    "Chris Bridges",
+    "Velvet Jones"
+   ]
+  },
+  "luis-fonsi": {
+   "name": "Luis Fonsi",
+   "aliases": [
+    "Luis Alfonso Rodriguez Lopez-Cepero",
+    "Luis Alfonso Rodríguez López-Cepero",
+    "Luis Rodríguez"
+   ]
+  },
+  "lyta": {
+   "name": "Lyta",
+   "aliases": [
+    "Opeyemi Babatunde Rahim"
+   ]
+  },
+  "m-anifest": {
+   "name": "M.anifest",
+   "aliases": [
+    "Kwame Ametepee Tsikata"
+   ]
+  },
+  "m-i-abaga": {
+   "name": "M.I Abaga",
+   "aliases": [
+    "Jude Abaga",
+    "Jude Lemfani Abaga",
+    "Jude Lemifani Abaga",
+    "M. I",
+    "M.I",
+    "Mr Incredible"
+   ]
+  },
+  "machel-montano": {
+   "name": "Machel Montano",
+   "aliases": [
+    "Machel Jesus Montano"
+   ]
+  },
+  "magixx": {
+   "name": "Magixx",
+   "aliases": [
+    "Alexander Adelabu"
+   ]
+  },
+  "mak-phan": {
+   "name": "Mak Phan",
+   "aliases": [
+    "mak phan le general"
+   ]
+  },
+  "makhadzi": {
+   "name": "Makhadzi",
+   "aliases": [
+    "Ndivhudzannyi Ralivhona"
+   ]
+  },
+  "maluma": {
+   "name": "Maluma",
+   "aliases": [
+    "Maluma Londoño"
+   ]
+  },
+  "manal": {
+   "name": "Manal",
+   "aliases": [
+    "Manal Benchlikha"
+   ]
+  },
+  "manu-dibango": {
+   "name": "Manu Dibango",
+   "aliases": [
+    "African Soul - The Very Best Of",
+    "Dibango",
+    "Emmanuel N'Djoke Dibango",
+    "Emmanuel N'Djoké Dibango",
+    "Jr. Dibbs"
+   ]
+  },
+  "marc-anthony": {
+   "name": "Marc Anthony",
+   "aliases": [
+    "Marco Antonio Muñiz",
+    "padrino de Ángela Aguilar"
+   ]
+  },
+  "marioo": {
+   "name": "Marioo",
+   "aliases": [
+    "Omary Mwanga"
+   ]
+  },
+  "mark-ronson": {
+   "name": "Mark Ronson",
+   "aliases": [
+    "DJ Ronson"
+   ]
+  },
+  "master-kg": {
+   "name": "Master KG",
+   "aliases": [
+    "Kgaogelo Moagi"
+   ]
+  },
+  "mavo": {
+   "name": "Mavo",
+   "aliases": [
+    "mavo music"
+   ]
+  },
+  "mawhoo": {
+   "name": "Mawhoo",
+   "aliases": [
+    "Nontobeko Thandeka Ngema"
+   ]
+  },
+  "mayorkun": {
+   "name": "Mayorkun",
+   "aliases": [
+    "Adewale Mayowa Emmanuel.",
+    "Mayor of Lagos"
+   ]
+  },
+  "mbosso": {
+   "name": "Mbosso",
+   "aliases": [
+    "Joseph Kulungi",
+    "Mbwana Yusuf Kilungi"
+   ]
+  },
+  "mc-solaar": {
+   "name": "MC Solaar",
+   "aliases": [
+    "MC Solar",
+    "Solaar"
+   ]
+  },
+  "meddy": {
+   "name": "Meddy",
+   "aliases": [
+    "Ngabo Médard Jobert"
+   ]
+  },
+  "medikal": {
+   "name": "Medikal",
+   "aliases": [
+    "Samuel Adu Frimpong"
+   ]
+  },
+  "meiway": {
+   "name": "Meiway",
+   "aliases": [
+    "13eme apôtre",
+    "Frederic Desire Ehui",
+    "Frederic Ehui",
+    "Le génie de Kpalèzou",
+    "el profesor",
+    "professeur Awolowoh"
+   ]
+  },
+  "mejja": {
+   "name": "MEJJA",
+   "aliases": [
+    "Major Nameye Khadija"
+   ]
+  },
+  "mhd": {
+   "name": "Mhd",
+   "aliases": [
+    "Mohamed Sylla"
+   ]
+  },
+  "mic-burner": {
+   "name": "Mic Burner",
+   "aliases": [
+    "Michael Mandona"
+   ]
+  },
+  "microbit-project": {
+   "name": "Microbit Project",
+   "aliases": [
+    "9 k h e v",
+    "DJ If",
+    "Dya",
+    "Echoes Sounds",
+    "Ethyl Snowman",
+    "EugeneKha",
+    "EugeneKha And West Remi",
+    "Evgenij V. Kharitonov",
+    "Evgeny V. Kharitonov",
+    "Flows",
+    "Laser Visa",
+    "Mikhail Lezin",
+    "Nameless Dancers",
+    "Perelog",
+    "Spacebirds",
+    "SynthyChild",
+    "West Remi",
+    "Yevgeny Kharitonov",
+    "Yevgeny Viktorovich Kharitonov",
+    "Yoko Absorbing"
+   ]
+  },
+  "minister-guc": {
+   "name": "Minister GUC",
+   "aliases": [
+    "Gift Ugochukwu Christopher"
+   ]
+  },
+  "miriam-makeba": {
+   "name": "Miriam Makeba",
+   "aliases": [
+    "Mama África",
+    "Mamá Africa",
+    "Mamá África",
+    "Miriam Zenat Makeba",
+    "Miriam Zenzi Makeba",
+    "Mirjam Makeba",
+    "Myriam Makeba",
+    "Myriame Makéba"
+   ]
+  },
+  "mog": {
+   "name": "MOG",
+   "aliases": [
+    "M.O.G Beatz"
+   ]
+  },
+  "mohombi": {
+   "name": "Mohombi",
+   "aliases": [
+    "Mohombi Nzasi Moupondo"
+   ]
+  },
+  "moozlie": {
+   "name": "Moozlie",
+   "aliases": [
+    "Nomoozlie",
+    "Nomuzi Mabena"
+   ]
+  },
+  "mr-bow": {
+   "name": "Mr. Bow",
+   "aliases": [
+    "Salvador Pedro Maiaze"
+   ]
+  },
+  "mr-eazi": {
+   "name": "Mr Eazi",
+   "aliases": [
+    "Don Eazi",
+    "Oluwatosin Oluwole Ajibade"
+   ]
+  },
+  "mr-leo": {
+   "name": "Mr Leo",
+   "aliases": [
+    "Fonyuy Leonard Nsohburinka",
+    "Mister Leo"
+   ]
+  },
+  "mugeez": {
+   "name": "Mugeez",
+   "aliases": [
+    "Rashid Abdul Mugeez"
+   ]
+  },
+  "musa-keys": {
+   "name": "Musa Keys",
+   "aliases": [
+    "Musa Appreciate Makamu"
+   ]
+  },
+  "muthoni-drummer-queen": {
+   "name": "Muthoni Drummer Queen",
+   "aliases": [
+    "MDQ",
+    "Muthoni \"MDQ\" Ndonga",
+    "Muthoni Ndonga"
+   ]
+  },
+  "muyeez": {
+   "name": "Muyeez",
+   "aliases": [
+    "muyiz",
+    "muyees"
+   ]
+  },
+  "mzvee": {
+   "name": "MzVee",
+   "aliases": [
+    "Vera Hamenoo-Kpeda"
+   ]
+  },
+  "naaman": {
+   "name": "Naâman",
+   "aliases": [
+    "Martin Mussard"
+   ]
+  },
+  "naco": {
+   "name": "NaCo",
+   "aliases": [
+    "NAC Orchestra",
+    "National Arts Centre Orchestra",
+    "OCNA",
+    "Orchestre CNA",
+    "Orchestre du Centre national des arts",
+    "Orquestra Nacional do Centro de Artes",
+    "Orquestra do Centro Nacional de Artes",
+    "Orquestra do Centro de Artes Nacional"
+   ]
+  },
+  "naira-marley": {
+   "name": "Naira Marley",
+   "aliases": [
+    "Azeez Adershina Fashola",
+    "Azeez Fashola",
+    "Marlians"
+   ]
+  },
+  "nandy": {
+   "name": "Nandy",
+   "aliases": [
+    "Faustina Charles Mfinanga",
+    "Faustina Mfinanga"
+   ]
+  },
+  "naps": {
+   "name": "Naps",
+   "aliases": [
+    "Nabil Boukhobza"
+   ]
+  },
+  "nasty-c": {
+   "name": "Nasty C",
+   "aliases": [
+    "Nsikayesizwe David Junior Ngcobo"
+   ]
+  },
+  "ne-yo": {
+   "name": "Ne-Yo",
+   "aliases": [
+    "Gogo",
+    "Shaffer Chimere Smith",
+    "Shaffer chimere smith"
+   ]
+  },
+  "newjeans": {
+   "name": "NewJeans",
+   "aliases": [
+    "NJZ",
+    "NWJNS"
+   ]
+  },
+  "neyma": {
+   "name": "Neyma",
+   "aliases": [
+    "Neyma Julio Alfredo",
+    "Neyma Júlia Alfredo",
+    "Neyma Júlio Alfredo"
+   ]
+  },
+  "niasony": {
+   "name": "Niasony",
+   "aliases": [
+    "Niasony Okomo"
+   ]
+  },
+  "niniola": {
+   "name": "Niniola",
+   "aliases": [
+    "Niniola Apata"
+   ]
+  },
+  "niska": {
+   "name": "Niska",
+   "aliases": [
+    "Charo",
+    "Georges Malif Dinga-Pinto",
+    "Georges Stanislas Dinga Pinto",
+    "Georges Stanislas Dinga-Pinto",
+    "Georges Stanislas Malif Dinga-Pinto",
+    "Stan Pinto",
+    "Stanislas Dinga Pinto"
+   ]
+  },
+  "nkosazana-daughter": {
+   "name": "Nkosazana Daughter",
+   "aliases": [
+    "Nkosazana Nolwazi Kimberly Nzama",
+    "Nolwazi Kimberly",
+    "Nolwazi Kimberly Nzama",
+    "Nolwazi Nzama"
+   ]
+  },
+  "nneka": {
+   "name": "Nneka",
+   "aliases": [
+    "Nneka Egbuna",
+    "Nneka Lucia Egbuna",
+    "Nneka Lucia Egbunna"
+   ]
+  },
+  "nomcebo-zikode": {
+   "name": "Nomcebo Zikode",
+   "aliases": [
+    "Nomcebo Nothule Nkwanyana",
+    "Nomcebo Nothule Zikode"
+   ]
+  },
+  "nosa": {
+   "name": "Nosa",
+   "aliases": [
+    "Nosa (olórin)",
+    "Nosa Omoregie"
+   ]
+  },
+  "nura-m-inuwa": {
+   "name": "Nura M Inuwa",
+   "aliases": [
+    "M Inuwa",
+    "Nura",
+    "Nura Musa Inuwa"
+   ]
+  },
+  "obrafour": {
+   "name": "Obrafour",
+   "aliases": [
+    "Michael Elliot Kwabena Okyere Darko",
+    "Rap Executioner",
+    "Rap Sofo"
+   ]
+  },
+  "ochungulo-family": {
+   "name": "Ochungulo Family",
+   "aliases": [
+    "Ochungulo,Ochungulo Family Kenya"
+   ]
+  },
+  "odumodublvck": {
+   "name": "Odumodublvck",
+   "aliases": [
+    "Big gun",
+    "Big kala",
+    "Onye pumper",
+    "Tochukwu Gbubemi Ojogwu",
+    "Vladimirovich",
+    "odumodu black",
+    "odumodublack",
+    "odumodu",
+    "odumodu blvck",
+    "odumo"
+   ]
+  },
+  "odunsi-the-engine": {
+   "name": "Odunsi The Engine",
+   "aliases": [
+    "Bowofoluwa Olufisayo Odunsi"
+   ]
+  },
+  "ofori-amponsah": {
+   "name": "Ofori Amponsah",
+   "aliases": [
+    "Samuel Ofori Amponsah"
+   ]
+  },
+  "ohemaa-mercy": {
+   "name": "Ohemaa Mercy",
+   "aliases": [
+    "Mercy Amoah"
+   ]
+  },
+  "okyeame-kwame": {
+   "name": "Okyeame Kwame",
+   "aliases": [
+    "Kwame Nsiah-Apau",
+    "Rap Doctor"
+   ]
+  },
+  "olamide": {
+   "name": "Olamide",
+   "aliases": [
+    "Olamide Gbenga Adedeji",
+    "olamidey",
+    "olamide baddo",
+    "baddo",
+    "badoo",
+    "olamidé"
+   ]
+  },
+  "oliver-mtukudzi": {
+   "name": "Oliver Mtukudzi",
+   "aliases": [
+    "Oliver \"Tuku\" Mtukudzi",
+    "Tuku"
+   ]
+  },
+  "olivetheboy": {
+   "name": "Olivetheboy",
+   "aliases": [
+    "Joel Ofori Bonsu"
+   ]
+  },
+  "omah-lay": {
+   "name": "Omah Lay",
+   "aliases": [
+    "DONGARD PHINE Stvile",
+    "D_PHINE",
+    "Stanley Didia",
+    "Stanley Omah Didia",
+    "oma lay",
+    "omahlay"
+   ]
+  },
+  "onejiru": {
+   "name": "Onejiru",
+   "aliases": [
+    "Pielina Wanjiru",
+    "Pielina Wanjiru Schindler"
+   ]
+  },
+  "orezi": {
+   "name": "Orezi",
+   "aliases": [
+    "Esegine Orezi Allen"
+   ]
+  },
+  "oscar-mbo": {
+   "name": "Oscar Mbo",
+   "aliases": [
+    "Oscar Mbongeni Ndlovu"
+   ]
+  },
+  "otile-brown": {
+   "name": "Otile Brown",
+   "aliases": [
+    "Jacob Obunga"
+   ]
+  },
+  "oumou-sangare": {
+   "name": "Oumou Sangaré",
+   "aliases": [
+    "Oumou",
+    "Umu Sangare"
+   ]
+  },
+  "oxlade": {
+   "name": "Oxlade",
+   "aliases": [
+    "Ikuforiji Olaitan Abdulrahman"
+   ]
+  },
+  "ozuna": {
+   "name": "Ozuna",
+   "aliases": [
+    "Juan Carlos Ozuna Rosado"
+   ]
+  },
+  "pa-salieu": {
+   "name": "Pa Salieu",
+   "aliases": [
+    "Pa Salieu Gaye"
+   ]
+  },
+  "pabi-cooper": {
+   "name": "Pabi Cooper",
+   "aliases": [
+    "Paballo Basetsana Mothapo"
+   ]
+  },
+  "pabllo-vittar": {
+   "name": "Pabllo Vittar",
+   "aliases": [
+    "Phabullo Rodrigues da Silva"
+   ]
+  },
+  "pallaso": {
+   "name": "Pallaso",
+   "aliases": [
+    "Lizard",
+    "Pallaso Mayanja",
+    "Pius Mayanja"
+   ]
+  },
+  "papa-wemba": {
+   "name": "Papa Wemba",
+   "aliases": [
+    "Sapologie"
+   ]
+  },
+  "patoranking": {
+   "name": "Patoranking",
+   "aliases": [
+    "Patrick Nnaemeka Okorie"
+   ]
+  },
+  "pedro-fernando": {
+   "name": "Pedro Fernando",
+   "aliases": [
+    "99PedroBoy",
+    "Ferna$",
+    "Fernando Pedro",
+    "Paulo Fernando Fazenda Manuel",
+    "Paulo Fernando Manuel",
+    "Pedrocas"
+   ]
+  },
+  "peruzzi": {
+   "name": "Peruzzi",
+   "aliases": [
+    "Tobechukwu Victor Okoh"
+   ]
+  },
+  "pheelz": {
+   "name": "Pheelz",
+   "aliases": [
+    "Mr. Producer",
+    "Phillip Kayode Moses",
+    "Ridimakulayo"
+   ]
+  },
+  "phyno": {
+   "name": "Phyno",
+   "aliases": [
+    "Alobam",
+    "Chibuzor Nelson Azubuike",
+    "Obiago",
+    "Phyno Fino"
+   ]
+  },
+  "popcaan": {
+   "name": "Popcaan",
+   "aliases": [
+    "Andrae Hugh Sutherland"
+   ]
+  },
+  "protoje": {
+   "name": "Protoje",
+   "aliases": [
+    "Oje Ken Ollivierre"
+   ]
+  },
+  "psy": {
+   "name": "PSY",
+   "aliases": [
+    "Bak Jae-Sang",
+    "Margaret",
+    "Pak Chaesang",
+    "Park Jae-Sang",
+    "Park Jae-sang"
+   ]
+  },
+  "qing-madi": {
+   "name": "Qing Madi",
+   "aliases": [
+    "Chimamanda Pearl Chukwuma"
+   ]
+  },
+  "ralycia": {
+   "name": "Ralycia",
+   "aliases": [
+    "Reine Essognim Tchédré"
+   ]
+  },
+  "rayvanny": {
+   "name": "Rayvanny",
+   "aliases": [
+    "Raymond Shaban Mwakyusa"
+   ]
+  },
+  "redone": {
+   "name": "RedOne",
+   "aliases": [
+    "2101 Records",
+    "Adil Khayat",
+    "Medhi Khayat",
+    "Mehdi Bouamer",
+    "Mehdi Bouamer Khayat",
+    "Nadir Khayat",
+    "Pat Devine"
+   ]
+  },
+  "reekado-banks": {
+   "name": "Reekado Banks",
+   "aliases": [
+    "Ayoleyi Hanniel Solomon"
+   ]
+  },
+  "rema": {
+   "name": "Rema",
+   "aliases": [
+    "Divine Ikubor",
+    "remah"
+   ]
+  },
+  "rema-namakula": {
+   "name": "Rema Namakula",
+   "aliases": [
+    "Rehema Namakula",
+    "Rema"
+   ]
+  },
+  "reminisce": {
+   "name": "Reminisce",
+   "aliases": [
+    "Alaga",
+    "Alaga Ibile",
+    "Remilekun Khalid Safaru",
+    "Remilekun abdulkalid Safaru"
+   ]
+  },
+  "rihanna": {
+   "name": "Rihanna",
+   "aliases": [
+    "Rihanna Fenty",
+    "Robyn Rihanna Fenty",
+    "Robyn rihanna fenty"
+   ]
+  },
+  "rikrok": {
+   "name": "Rikrok",
+   "aliases": [
+    "Ricardo \"Rikrok\" Ducent",
+    "Ricardo Ducent",
+    "Ricardo Rik Rok Ducent",
+    "Ricardo Rikrok Ducent",
+    "Rickardo Ducent",
+    "Rickardo George Ducent"
+   ]
+  },
+  "riky-rick": {
+   "name": "RIKY RICK",
+   "aliases": [
+    "Rikhado Muziwendlovu Makhado"
+   ]
+  },
+  "rokia-traore": {
+   "name": "Rokia Traoré",
+   "aliases": [
+    "Traoré"
+   ]
+  },
+  "roseline-layo": {
+   "name": "Roseline Layo",
+   "aliases": [
+    "Layo Man Roseline"
+   ]
+  },
+  "ruger": {
+   "name": "Ruger",
+   "aliases": [
+    "Michael Adebayo Olayinka"
+   ]
+  },
+  "runtown": {
+   "name": "Runtown",
+   "aliases": [
+    "Douglas",
+    "Douglas Jack Agu"
+   ]
+  },
+  "rybeena": {
+   "name": "Rybeena",
+   "aliases": [
+    "rybena",
+    "ribeena"
+   ]
+  },
+  "sabrina": {
+   "name": "Sabrina",
+   "aliases": [
+    "Sabrina (olórin ará Cameroon)",
+    "Wamba Kuegou Sabrina Ruth"
+   ]
+  },
+  "sabrina-carpenter": {
+   "name": "Sabrina Carpenter",
+   "aliases": [
+    "Brina",
+    "Sabrina Annlynn Carpenter"
+   ]
+  },
+  "sampa-the-great": {
+   "name": "Sampa the Great",
+   "aliases": [
+    "Sampa Tembo"
+   ]
+  },
+  "sanaipei-tande": {
+   "name": "SANAIPEI TANDE",
+   "aliases": [
+    "Natasha Sanaipei Tande"
+   ]
+  },
+  "sandy": {
+   "name": "Sandy",
+   "aliases": [
+    "Sandy Adel Ahmed Hussein"
+   ]
+  },
+  "santrinos-raphael": {
+   "name": "Santrinos Raphael",
+   "aliases": [
+    "Atassé El Pidio Hounou"
+   ]
+  },
+  "sarkodie": {
+   "name": "Sarkodie",
+   "aliases": [
+    "Michael Owusu Addo",
+    "Sarkodie Obidi"
+   ]
+  },
+  "sarz": {
+   "name": "Sarz",
+   "aliases": [
+    "Osabuohien Osaretin"
+   ]
+  },
+  "sefyu": {
+   "name": "Sefyu",
+   "aliases": [
+    "Youssef Soukouna"
+   ]
+  },
+  "selena-gomez": {
+   "name": "Selena Gomez",
+   "aliases": [
+    "Selena Marie Gomez"
+   ]
+  },
+  "serge-beynaud": {
+   "name": "Serge Beynaud",
+   "aliases": [
+    "Guy Serge Beynaud Gnolou"
+   ]
+  },
+  "seyi-vibez": {
+   "name": "Seyi Vibez",
+   "aliases": [
+    "Balogun Afolabi Oluwaloseyi",
+    "seyi vibes",
+    "seyivibez"
+   ]
+  },
+  "sha-sha": {
+   "name": "Sha Sha",
+   "aliases": [
+    "Charmaine Shamiso Mapimbiro"
+   ]
+  },
+  "shaboozey": {
+   "name": "Shaboozey",
+   "aliases": [
+    "Collins Obinna Chibueze"
+   ]
+  },
+  "shakira": {
+   "name": "Shakira",
+   "aliases": [
+    "Shakira Isabel Mebarak Ripoll"
+   ]
+  },
+  "shallipopi": {
+   "name": "Shallipopi",
+   "aliases": [
+    "Crown Uzama",
+    "shalipopi",
+    "shallipopy",
+    "shalli popi",
+    "shallypopi"
+   ]
+  },
+  "shatta-wale": {
+   "name": "Shatta Wale",
+   "aliases": [
+    "Bandana",
+    "Charles Nii Armah Mensah Jr.",
+    "Shata Wale"
+   ]
+  },
+  "shay-lia": {
+   "name": "Shay Lia",
+   "aliases": [
+    "Shanice Abdoulkader Mohamed"
+   ]
+  },
+  "sheebah-karungi": {
+   "name": "Sheebah Karungi",
+   "aliases": [
+    "Queen Karma",
+    "Queen Sheebah",
+    "Sheebah K"
+   ]
+  },
+  "shekhinah": {
+   "name": "Shekhinah",
+   "aliases": [
+    "Shekhinah Thandi Donnell"
+   ]
+  },
+  "shenseea": {
+   "name": "Shenseea",
+   "aliases": [
+    "Chinsea Linda Lee"
+   ]
+  },
+  "shilpa-rao": {
+   "name": "Shilpa Rao",
+   "aliases": [
+    "Apeksha Rao"
+   ]
+  },
+  "shoday": {
+   "name": "Shoday",
+   "aliases": [
+    "shodey",
+    "shoday music"
+   ]
+  },
+  "simi": {
+   "name": "Simi",
+   "aliases": [
+    "Simisola Bolatito Kosoko",
+    "Simisola Bolatito Ogunleye",
+    "Simisola Kosoko"
+   ]
+  },
+  "simmy": {
+   "name": "Simmy",
+   "aliases": [
+    "Simphiwe Nhlangulela"
+   ]
+  },
+  "sinach": {
+   "name": "Sinach",
+   "aliases": [
+    "Osinachi Joseph",
+    "Osinachi Kalu Okoro",
+    "Osinachi Kalu Okoro Egbu"
+   ]
+  },
+  "singuila": {
+   "name": "Singuila",
+   "aliases": [
+    "Bedaya N'Garo Singuila"
+   ]
+  },
+  "sista-afia": {
+   "name": "Sista Afia",
+   "aliases": [
+    "Francisca Gawugah"
+   ]
+  },
+  "sjava": {
+   "name": "Sjava",
+   "aliases": [
+    "Jabulani Hadebe",
+    "Sjava ka Mnisi"
+   ]
+  },
+  "skepta": {
+   "name": "Skepta",
+   "aliases": [
+    "Joseph Adenuga",
+    "Joseph Olaitan Adenuga Jr."
+   ]
+  },
+  "small-doctor": {
+   "name": "Small Doctor",
+   "aliases": [
+    "Adekunle Temitope"
+   ]
+  },
+  "soolking": {
+   "name": "Soolking",
+   "aliases": [
+    "Abderraouf Derradji",
+    "MC Sool"
+   ]
+  },
+  "soum-bill": {
+   "name": "Soum Bill",
+   "aliases": [
+    "Soumahoro Mamadou"
+   ]
+  },
+  "spice": {
+   "name": "Spice",
+   "aliases": [
+    "Grace Hamilton"
+   ]
+  },
+  "spice-diana": {
+   "name": "Spice Diana",
+   "aliases": [
+    "Namukwaya Hajara Diana"
+   ]
+  },
+  "spyro": {
+   "name": "Spyro",
+   "aliases": [
+    "Oludipe Oluwasanmi David"
+   ]
+  },
+  "stonebwoy": {
+   "name": "Stonebwoy",
+   "aliases": [
+    "1GAD",
+    "Livingstone Etse Satekla"
+   ]
+  },
+  "stormzy": {
+   "name": "Stormzy",
+   "aliases": [
+    "Michael Ebenazer Kwadjo Omari Owuo, J",
+    "Michael Ebenazer Kwadjo Omari Owuo, Jr.",
+    "Michael Omari"
+   ]
+  },
+  "sun-el-musician": {
+   "name": "Sun-El Musician",
+   "aliases": [
+    "Sanele",
+    "Sanele Sithole",
+    "Sithole",
+    "Sun El",
+    "Sun-El"
+   ]
+  },
+  "sunmisola-agbebi": {
+   "name": "SUNMISOLA AGBEBI",
+   "aliases": [
+    "Sunmisola Agbebi Elizabeth",
+    "Sunmisola Agbebi Okeleye",
+    "Sunmisola Elizabeth Agbebi Okele",
+    "Sunmisola Elizabeth Agbebi Okeleye"
+   ]
+  },
+  "super-sako": {
+   "name": "Super Sako",
+   "aliases": [
+    "Balasanian, Sargis",
+    "Sarkis Balasanian"
+   ]
+  },
+  "sza": {
+   "name": "SZA",
+   "aliases": [
+    "Solana Imani Rowe",
+    "Solana Rowe",
+    "Solána Rowe"
+   ]
+  },
+  "tay-grin": {
+   "name": "Tay Grin",
+   "aliases": [
+    "Limbani Kalilani"
+   ]
+  },
+  "tay-iwar": {
+   "name": "Tay Iwar",
+   "aliases": [
+    "Austin Iornongu Iwar"
+   ]
+  },
+  "tayc": {
+   "name": "Tayc",
+   "aliases": [
+    "Julien Franck Bouadjie Monono Kamgang"
+   ]
+  },
+  "teddy-swims": {
+   "name": "Teddy Swims",
+   "aliases": [
+    "Jaten Collin Dimsdale"
+   ]
+  },
+  "tekno": {
+   "name": "Tekno",
+   "aliases": [
+    "Augustine Miles Kelechi Okechukwu"
+   ]
+  },
+  "temi-mills": {
+   "name": "Temi Mills",
+   "aliases": [
+    "temimills",
+    "temi mill",
+    "temi milz"
+   ]
+  },
+  "tems": {
+   "name": "Tems",
+   "aliases": [
+    "Temilade Openiyi",
+    "temz"
+   ]
+  },
+  "teni": {
+   "name": "Teni",
+   "aliases": [
+    "Teniola Apata"
+   ]
+  },
+  "the-ben": {
+   "name": "The Ben",
+   "aliases": [
+    "Benjamin Mugisha"
+   ]
+  },
+  "tiken-jah-fakoly": {
+   "name": "Tiken Jah Fakoly",
+   "aliases": [
+    "Doumbia Moussa Fakoly"
+   ]
+  },
+  "timaya": {
+   "name": "Timaya",
+   "aliases": [
+    "Don Dada",
+    "Inetimi Timaya Odon"
+   ]
+  },
+  "tion-wayne": {
+   "name": "Tion Wayne",
+   "aliases": [
+    "Dennis Junior Odunwo",
+    "Dennis Odunwo"
+   ]
+  },
+  "titica": {
+   "name": "Titica",
+   "aliases": [
+    "Reina del kuduro",
+    "Teca Miguel Garcia"
+   ]
+  },
+  "tiwa-savage": {
+   "name": "Tiwa Savage",
+   "aliases": [
+    "Rainha do Afrobeats",
+    "Tiwa",
+    "Tiwatope Omolara Savage",
+    "Tiwatope Savage-Balogun"
+   ]
+  },
+  "tml-vibez": {
+   "name": "Tml Vibez",
+   "aliases": [
+    "Timileyin Sulaimon",
+    "tml vibes",
+    "tml vibe",
+    "tmlvibez"
+   ]
+  },
+  "tony-allen": {
+   "name": "Tony Allen",
+   "aliases": [
+    "Tony Oladipo Allen"
+   ]
+  },
+  "toya-delazy": {
+   "name": "Toya Delazy",
+   "aliases": [
+    "Latoya Nontokozo Buthelezi"
+   ]
+  },
+  "travis-scott": {
+   "name": "Travis Scott",
+   "aliases": [
+    "Jacques Bermon Webster",
+    "Jacques Webster II"
+   ]
+  },
+  "tyla": {
+   "name": "Tyla",
+   "aliases": [
+    "Queen of Popiano",
+    "Tyla Laura Seethal"
+   ]
+  },
+  "tyler-icu": {
+   "name": "Tyler ICU",
+   "aliases": [
+    "Austin Baloyi",
+    "Austin Kulani Baloyi"
+   ]
+  },
+  "uncle-waffles": {
+   "name": "Uncle Waffles",
+   "aliases": [
+    "Lungelihle Zwane",
+    "Princess of Amapiano"
+   ]
+  },
+  "unknown-t": {
+   "name": "Unknown T",
+   "aliases": [
+    "Daniel Richie Lena"
+   ]
+  },
+  "vianney": {
+   "name": "Vianney",
+   "aliases": [
+    "Vianney Bureau"
+   ]
+  },
+  "vinka": {
+   "name": "Vinka",
+   "aliases": [
+    "Nakiyingi Luggya",
+    "Nakiyingi Veronica Luggya, Vinka",
+    "Nakiyingi Veronica Lugya",
+    "Nakiyinji Veronica Lugya"
+   ]
+  },
+  "waconzy": {
+   "name": "WACONZY",
+   "aliases": [
+    "Obinna Kelvin Anyanwu"
+   ]
+  },
+  "waje": {
+   "name": "Waje",
+   "aliases": [
+    "Aituaje Aina Vivian Ebele Iruobe",
+    "Aituaje Iruobe"
+   ]
+  },
+  "wally-seck": {
+   "name": "Wally Seck",
+   "aliases": [
+    "Wally Ballago Seck"
+   ]
+  },
+  "wande-coal": {
+   "name": "Wande Coal",
+   "aliases": [
+    "Oluwatobi Wande Ojosipe"
+   ]
+  },
+  "wanlov-the-kubolor": {
+   "name": "Wanlov the Kubolor",
+   "aliases": [
+    "Emmanuel Owusu-Bonsu"
+   ]
+  },
+  "wendy-shay": {
+   "name": "Wendy Shay",
+   "aliases": [
+    "Wendy Addo",
+    "Wendy Asiama Addo",
+    "Wendy Asiamah Addo"
+   ]
+  },
+  "wes": {
+   "name": "Wes",
+   "aliases": [
+    "Wes Madiko",
+    "Wes Wes"
+   ]
+  },
+  "whitney-houston": {
+   "name": "Whitney Houston",
+   "aliases": [
+    "Whitney Elizabeth Houston"
+   ]
+  },
+  "winning-jah": {
+   "name": "Winning Jah",
+   "aliases": [
+    "Kingsley Eno Osagie",
+    "Nigeria King Of Reggae"
+   ]
+  },
+  "wizkid": {
+   "name": "Wizkid",
+   "aliases": [
+    "Ayodeji Ibrahim Balogun",
+    "Big Wiz",
+    "Lil Prinz",
+    "Machala",
+    "Starboy",
+    "Wizzy",
+    "wiz kid",
+    "wizkidd",
+    "starboy"
+   ]
+  },
+  "wizthemc": {
+   "name": "WizTheMc",
+   "aliases": [
+    "Sanele Sydow"
+   ]
+  },
+  "wurld": {
+   "name": "Wurld",
+   "aliases": [
+    "Sadiq Onifade"
+   ]
+  },
+  "wyclef-jean": {
+   "name": "Wyclef Jean",
+   "aliases": [
+    "Clef",
+    "Nel",
+    "Toussaint St. Jean",
+    "Wyclef",
+    "Wyclef Jeanelle Jean"
+   ]
+  },
+  "yaa-yaa": {
+   "name": "Yaa Yaa",
+   "aliases": [
+    "Bertha Bridget Kankam"
+   ]
+  },
+  "ycee": {
+   "name": "Ycee",
+   "aliases": [
+    "Oludemilade Martin Alejo"
+   ]
+  },
+  "yemi-alade": {
+   "name": "Yemi Alade",
+   "aliases": [
+    "Yemi Eberechi Alade"
+   ]
+  },
+  "yo-maps": {
+   "name": "Yo Maps",
+   "aliases": [
+    "Elton Mulenga"
+   ]
+  },
+  "young-jonn": {
+   "name": "Young Jonn",
+   "aliases": [
+    "John Saviours Udomboso",
+    "The wicked producer",
+    "Young John",
+    "young john",
+    "youngjonn",
+    "young jon"
+   ]
+  },
+  "youssou-n-dour": {
+   "name": "Youssou N'Dour",
+   "aliases": [
+    "Yuusu Nduur"
+   ]
+  },
+  "youssoupha": {
+   "name": "Youssoupha",
+   "aliases": [
+    "Youssoupha Mabiki",
+    "Youssoupha Olito Mabiki"
+   ]
+  },
+  "yung-filly": {
+   "name": "Yung Filly",
+   "aliases": [
+    "Andres Barrientos",
+    "Andres Felipé Barrientos"
+   ]
+  },
+  "zaho": {
+   "name": "Zaho",
+   "aliases": [
+    "Zahera Darabid"
+   ]
+  },
+  "zaiko-langa-langa": {
+   "name": "Zaïko Langa Langa",
+   "aliases": [
+    "Zaiko L.L.",
+    "Zaiko LL",
+    "Zaiko Nkolo Mboka",
+    "Zaïko L.L.",
+    "Zaïko LL"
+   ]
+  },
+  "zak-abel": {
+   "name": "Zak Abel",
+   "aliases": [
+    "Zak David Zilesnick",
+    "Zak Zilesnick"
+   ]
+  },
+  "zakwe": {
+   "name": "Zakwe",
+   "aliases": [
+    "Ntokozo Zakwe"
+   ]
+  },
+  "zayn-africa": {
+   "name": "Zayn Africa",
+   "aliases": [
+    "Abdulmajid Aliyu",
+    "Abdulmajid Aliyu Zubair"
+   ]
+  },
+  "zee-nxumalo": {
+   "name": "Zee Nxumalo",
+   "aliases": [
+    "Zandile Nxumalo"
+   ]
+  },
+  "zerrydl": {
+   "name": "Zerrydl",
+   "aliases": [
+    "zerry dl",
+    "zery dl",
+    "zerrydeel"
+   ]
+  },
+  "zeynab-habib": {
+   "name": "Zeynab Habib",
+   "aliases": [
+    "Oloukèmi Zeynab Abibou"
+   ]
+  },
+  "zinoleesky": {
+   "name": "Zinoleesky",
+   "aliases": [
+    "Oniyide Azeez",
+    "https://gospelbaze.com.ng/music",
+    "zinolesky",
+    "zino",
+    "zinoleski",
+    "zino leesky",
+    "zinolisky"
+   ]
+  },
+  "zlatan": {
+   "name": "Zlatan",
+   "aliases": [
+    "zlatan ibile",
+    "zlatan ibrahimovic music",
+    "zlatan ibilee"
+   ]
+  },
+  "zoro": {
+   "name": "Zoro",
+   "aliases": [
+    "Owoh Chimaobi Chrismathner",
+    "Zoro Swagbag"
+   ]
+  },
+  "zuchu": {
+   "name": "Zuchu",
+   "aliases": [
+    "Zuhura Othman",
+    "Zuhura Othman Soud"
+   ]
+  }
+ }
+}

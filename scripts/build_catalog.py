@@ -43,11 +43,16 @@ def region_tags(r):
     if r.startswith("Francophone"): t.append("Francophone")
     return "|".join(t)
 
+_AO = {}
 def artists_of(s):
-    """Split 'A & B, C' into separate artists so each gets a profile page."""
-    a = s["artist"].strip()
-    if a in NO_SPLIT: return [a]
-    return [x.strip() for x in re.split(r"\s*(?:&|,)\s*", a) if x.strip()]
+    """Split 'A & B, C' into separate artists so each gets a profile page (memoised: called millions of times at 5,000+ songs)."""
+    key = s["artist"]
+    r = _AO.get(key)
+    if r is None:
+        a = key.strip()
+        r = [a] if a in NO_SPLIT else [x.strip() for x in re.split(r"\s*(?:&|,)\s*", a) if x.strip()]
+        _AO[key] = r
+    return list(r)
 P = lambda *a: os.path.join(ROOT, *a)
 esc = lambda s: html.escape(str(s or ""), quote=True)
 log = lambda *a: print(*a, file=sys.stderr)
@@ -616,6 +621,7 @@ def song_page(s, songs):
 </article>
 {f'<section class="card pad"><h2>More from {esc(s["artist"])}</h2><div class="sl">{"".join(card(x) for x in same)}</div></section>' if same else ""}
 {(lambda fa: f'<section class="card pad"><h2>More {esc(s["genre"])}</h2><div class="sl">{"".join(card(x) for x in fa)}</div><p class="mut small"><a href="/charts.html">See what is trending</a></p></section>' if fa else "")(fans_also(s, songs))}
+<section class="card pad yml"><h2>You might like</h2><div class="sl">{"".join(card(x) for x in might_like(s, [slugify(a) for a in artists_of(s) + s.get("feat", [])]))}</div></section>
 <section class="card pad"><h2>Artist profile</h2><p>{" ".join(f'<a class="btn g" href="/artist/{slugify(a)}.html">{esc(a)} – all songs &amp; bio</a>' for a in artists_of(s) + s.get("feat", []))}</p></section>
 <div class="card pad pa-slot" data-partner-ads data-placement="songs" hidden></div>
 <section class="card pad"><h2>Picks on Olificec</h2><div class="sl">{"".join(card(x) for x in more)}</div><p><a class="btn g" href="/charts.html">Trending charts</a> <a class="btn g" href="/artists.html">All artists &amp; songs</a></p></section>
@@ -624,6 +630,75 @@ def song_page(s, songs):
                 extra=CHCSS + (AUCSS if s.get("audio") else ""), js=f'<script src="/js/song.js?v={V}" defer></script>\n<script src="/js/partner-ads.js?v={V}" defer></script>\n<script src="/js/plays.js?v={AV}" defer></script>\n')
 
 ALL_MAX = 600
+# ---------------- search index (fuzzy search + live suggestions in /js/olf-search.js) ----------------
+def skey(t):
+    """Search key, same as okey() in /js/olf-search.js: no accents, lowercase, letters and digits only (so 'zino leesky' = 'zinoleesky')."""
+    return re.sub(r"[^a-z0-9]+", "", unicodedata.normalize("NFKD", str(t or "")).encode("ascii", "ignore").decode().lower())
+
+def sphon(k):
+    """Sound-alike key, same as ophon() in /js/olf-search.js: tion/shun, ph/f, ck/k, oo/u, z/s, y/i, double letters once."""
+    for x, y in (("tion", "shun"), ("ph", "f"), ("ck", "k"), ("oo", "u"), ("z", "s"), ("y", "i")): k = k.replace(x, y)
+    return re.sub(r"(.)\1+", r"\1", k)
+
+def write_search_index(songs):
+    """data/search-index.json: artists and songs with precomputed keys, so phones never normalise 5,000+ titles while typing."""
+    try: al = json.load(open(P("data", "artist-aliases.json"), encoding="utf-8")).get("artists", {})
+    except Exception: al = {}
+    plays = {}
+    for s in songs:
+        for a in artists_of(s): plays[slugify(a)] = plays.get(slugify(a), 0) + s.get("plays", 0)
+    arts = []
+    for a in sorted(ARTISTS.values(), key=lambda a: (-plays.get(a["slug"], 0), -len(a["songs"]), a["name"].lower())):
+        if not (a["songs"] or a.get("feat") or a["videos"]): continue
+        names = list(dict.fromkeys((al.get(a["slug"], {}).get("aliases") or []) + ((WD.get(a["slug"]) or {}).get("aliases") or [])))
+        keys = sorted({skey(x) for x in names if len(skey(x)) >= 3} - {skey(a["name"])})
+        ph = a.get("photo") or ""
+        if ph.startswith("https://thumb.wikimedia.org/") or ph.startswith("https://upload.wikimedia.org/"):
+            ph = re.sub(r"/(\d{3,4})px-", "/120px-", ph) if "/thumb/" in ph else ph
+        arts.append([a["slug"], a["name"], skey(a["name"]), sphon(skey(a["name"])), ph, len(a["songs"]) + len(a.get("feat", [])), keys])
+    sl = []
+    for s in TRENDING:
+        t = FEAT_RX.sub("", s["title"]).strip() or s["title"]
+        sl.append([s["slug"], s["title"], s["artist"], skey(t), skey(s["artist"]), " ".join(slugify(x) for x in artists_of(s) + s.get("feat", []))])
+    trend = []
+    for a in arts[:6]: trend.append(a[1])
+    for s in TRENDING[:4]: trend.append(FEAT_RX.sub("", s["title"]).strip())
+    body = json.dumps({"v": 1, "a": arts, "s": sl, "t": trend[:10]}, ensure_ascii=False, separators=(",", ":")) + "\n"
+    fp = P("data", "search-index.json")
+    if not os.path.exists(fp) or open(fp, encoding="utf-8").read() != body: open(fp, "w", encoding="utf-8").write(body)
+
+ML = {}
+def _ml_maps():
+    if ML: return ML
+    ba, bg = {}, {}
+    for x in TRENDING:
+        x["_as"] = {slugify(a) for a in artists_of(x) + x.get("feat", [])}
+        for a in x["_as"]: ba.setdefault(a, []).append(x)
+        g = bg.setdefault(x["genre"], [])
+        if len(g) < 150: g.append(x)
+    ML["a"], ML["g"] = ba, bg
+    return ML
+
+def might_like(cur, pool_artists, n=8, excl=()):
+    """'You might like': same artist, featured artists, genre and region, most played first. Built into the page (no tracking)."""
+    m = _ml_maps(); mine = set(pool_artists); ex = set(excl)
+    cand, seen_c = [], set()
+    for a in list(mine)[:12]:
+        for x in m["a"].get(a, [])[:30]:
+            if x["slug"] not in seen_c: seen_c.add(x["slug"]); cand.append(x)
+    for x in m["g"].get(cur.get("genre"), []):
+        if x["slug"] not in seen_c: seen_c.add(x["slug"]); cand.append(x)
+    cand = [x for x in cand if x["slug"] != cur.get("slug") and not ({slugify(a) for a in artists_of(x)} & ex)]
+    def sc(x):
+        return (3 * bool(x["_as"] & mine) + 2 * (x["genre"] == cur.get("genre")) + (1 if x.get("region") and x.get("region") == cur.get("region") else 0), x.get("plays", 0), -x.get("trend", 0))
+    res, seen = [], {}
+    for x in sorted(cand, key=sc, reverse=True):
+        k = artists_of(x)[0]
+        if seen.get(k, 0) >= 2: continue
+        seen[k] = seen.get(k, 0) + 1; res.append(x)
+        if len(res) >= n: break
+    return res
+
 def load_street_pop():
     try: return json.load(open(P("data", "street-pop.json"), encoding="utf-8"))
     except Exception as e: log("street-pop", e); return {"sections": []}
@@ -1237,7 +1312,8 @@ def wd_lookup(name, regions):
             u = fmt.format(v[0].strip())
             if u.startswith("https://"): links[k] = u
     out = {"name": name, "status": "match", "checked": now, "qid": qid, "label": e.get("labels", {}).get("en", {}).get("value", name),
-           "desc": e.get("descriptions", {}).get("en", {}).get("value", ""), "facts": facts, "links": links}
+           "desc": e.get("descriptions", {}).get("en", {}).get("value", ""), "facts": facts, "links": links,
+           "aliases": sorted({x["value"] for x in e.get("aliases", {}).get("en", []) if 2 < len(x["value"]) <= 40})[:8]}
     img = _claims(e, "P18")
     if img and isinstance(img[0], str):
         set_photo(out, img[0])
@@ -1492,6 +1568,7 @@ def artist_page(a, arts):
 {f'<div class="ap-links">{chans}</div>' if chans else ""}</section>
 <section class="ap-sec ap-claim"><h2>Are you {esc(a["name"])} or their team?</h2><p>Claim this page to add your photo, bio and links, and put new songs in front of fans worldwide. It is free for every artist.</p>
 <a class="ap-btn" href="/upload.html?claim={a["slug"]}">Claim this page &amp; upload free</a></section>
+{(lambda ym: f'<section class="ap-sec"><h2>You might like</h2><ol class="ap-list ap-yml">{"".join(ap_row(i + 1, x) for i, x in enumerate(ym))}</ol></section>' if ym else "")(might_like({"slug": "", "genre": (songs or feat or [{}])[0].get("genre"), "region": (songs or feat or [{}])[0].get("region")}, [slugify(x) for s0 in songs[:10] for x in s0.get("feat", [])] + [slugify(x) for s0 in feat[:10] for x in artists_of(s0)], 6, excl=(a["slug"],)) if (songs or feat) else [])}
 {f'<section class="ap-sec"><h2>Fans also like</h2><div class="ap-rel">{"".join(f"""<a href="/artist/{x['slug']}.html"><span class="ap-in s">{esc(initials(x['name']))}</span><b>{esc(x['name'])}</b></a>""" for x in rel)}</div></section>' if rel else ""}
 </article>
 <div class="mp" id="mp" hidden><div class="mp-v" id="mpv"></div><div class="mp-b"><span class="mp-c" id="mpc"></span><span class="mp-tx"><b id="mpt"></b><small id="mpa"></small></span><a id="mpl" href="#" class="mp-l">Song page</a><button type="button" id="mpx" aria-label="Close player">✕</button></div></div>'''
@@ -1579,6 +1656,7 @@ def main():
         if f.rsplit(".", 1)[0] not in {s["slug"] for s in songs}: os.remove(P("images", "og", f))
     open(P("artists.html"), "w", encoding="utf-8").write(artists_page(songs))
     write_artists(ARTISTS)
+    write_search_index(songs)
     write_videos(VIDEOS)
     open(P("charts.html"), "w", encoding="utf-8").write(charts_page(songs))
     open(P("street-pop.html"), "w", encoding="utf-8").write(street_pop_page())
