@@ -127029,6 +127029,84 @@
    "seed": "youtube-verified",
    "rank": 5128,
    "audio_checked": "2027-01-01"
+  },
+  {
+   "artist": "HouseVector",
+   "title": "One More Minute",
+   "genre": "Afro-House",
+   "region": "South Africa",
+   "year": 2026,
+   "kind": "youtube",
+   "src": "BlJdO6Vw0E4",
+   "channel": "HouseVector",
+   "channel_url": "https://www.youtube.com/@HouseVector",
+   "cover": "https://i.ytimg.com/vi/BlJdO6Vw0E4/hqdefault.jpg",
+   "desc": "",
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=BlJdO6Vw0E4"
+   },
+   "origin": "curated",
+   "promote": false,
+   "featured": false,
+   "download": "",
+   "rank": 5129,
+   "auto": true,
+   "found": "2027-01-01",
+   "audio_checked": "2027-01-01"
+  },
+  {
+   "artist": "Ndou Advocate",
+   "title": "Nkosazana Buhle - Baba Uzobuya Nini (feat. Master K New Song 2026)",
+   "genre": "Amapiano",
+   "region": "South Africa",
+   "year": 2026,
+   "kind": "youtube",
+   "src": "KQrnTKvaZF4",
+   "channel": "Ndou Advocate",
+   "channel_url": "https://www.youtube.com/@NdouAdvocate-v6s",
+   "cover": "https://i.ytimg.com/vi/KQrnTKvaZF4/hqdefault.jpg",
+   "desc": "",
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=KQrnTKvaZF4"
+   },
+   "origin": "curated",
+   "promote": false,
+   "featured": false,
+   "download": "",
+   "rank": 5130,
+   "auto": true,
+   "found": "2027-01-01",
+   "audio_checked": "2027-01-01"
+  },
+  {
+   "artist": "Odumodublvck",
+   "title": "NATURAL VIBER II",
+   "genre": "Hip-Hop",
+   "region": "Naija",
+   "year": 2026,
+   "kind": "youtube",
+   "src": "9-RSo0KqND0",
+   "channel": "ODUMODUBLVCK",
+   "channel_url": "https://www.youtube.com/@odumodublvck",
+   "cover": "https://i.ytimg.com/vi/9-RSo0KqND0/hqdefault.jpg",
+   "desc": "",
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=9-RSo0KqND0"
+   },
+   "origin": "curated",
+   "promote": false,
+   "featured": false,
+   "download": "",
+   "rank": 5131,
+   "auto": true,
+   "found": "2027-01-01",
+   "audio": {
+    "kind": "audiomack",
+    "src": "odumodublvck/natural-viber-ii-3080328",
+    "url": "https://audiomack.com/odumodublvck/song/natural-viber-ii-3080328",
+    "cover": "https://i.audiomack.com/odumodublvck/e7406fbf60.webp",
+    "via": "Audiomack (official artist page)"
+   }
   }
  ]
 }
