@@ -11447,7 +11447,8 @@
     "license_url": "https://creativecommons.org/licenses/by/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:Anatii.jpg",
     "via": "Wikimedia Commons"
-   }
+   },
+   "audiomack_slug": ""
   },
   {
    "name": "Azana",
@@ -11769,7 +11770,8 @@
    "spotify": "58LlB4r5sajL2lYbt8E7Ea",
    "musicbrainz": "589dc92e-6124-4415-83fe-fca672dbf4fe",
    "facts_checked": "2026-12-31",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Henri Dikongué",
@@ -12060,7 +12062,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
     "source": "https://commons.wikimedia.org/wiki/File:Khaligraph_Jones.jpg",
     "via": "Wikimedia Commons"
-   }
+   },
+   "audiomack_slug": "khaligraphjones"
   },
   {
    "name": "M.anifest",
@@ -12101,7 +12104,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
     "source": "https://commons.wikimedia.org/wiki/File:M.anifest_spotted_in_a_restaurant_in_Accra.jpg",
     "via": "Wikimedia Commons"
-   }
+   },
+   "audiomack_slug": ""
   },
   {
    "name": "Mai Farouk",
@@ -12223,7 +12227,8 @@
     "license_url": "https://creativecommons.org/licenses/by/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Matias_Dam%C3%A1sio_(53723950970)_(cropped).jpg",
     "via": "Wikimedia Commons"
-   }
+   },
+   "audiomack_slug": ""
   },
   {
    "name": "Michael Tellinger",
@@ -12353,7 +12358,8 @@
     "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
     "source": "https://commons.wikimedia.org/wiki/File:Niasony_Live_02.jpg",
     "via": "Wikimedia Commons"
-   }
+   },
+   "audiomack_slug": ""
   },
   {
    "name": "Psyco-M",
@@ -12487,7 +12493,8 @@
     "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
     "source": "https://commons.wikimedia.org/wiki/File:Sabrina_Love.jpg",
     "via": "Wikimedia Commons"
-   }
+   },
+   "audiomack_slug": "sabrina"
   },
   {
    "name": "Samini",
@@ -18097,7 +18104,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Addi Self",
@@ -18172,7 +18180,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "AFRO HOUSE GALAXY",
@@ -18458,7 +18467,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "AP Dhillon",
@@ -18958,7 +18968,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "beenie-man"
   },
   {
    "name": "Bella Shmurda",
@@ -19469,7 +19480,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "candybleakz"
   },
   {
    "name": "Cardi B",
@@ -19794,7 +19806,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Chita Mnyama",
@@ -19973,7 +19986,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "CowBoii",
@@ -20268,7 +20282,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "darkoo"
   },
   {
    "name": "Darkovibes",
@@ -21123,7 +21138,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Ejyk Nwamba",
@@ -21261,7 +21277,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "emmaomg"
   },
   {
    "name": "Empress Gifty",
@@ -21393,7 +21410,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Falz",
@@ -22071,7 +22089,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "i-octane"
   },
   {
    "name": "Ibraah",
@@ -22102,7 +22121,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Intence",
@@ -22117,7 +22137,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "intence"
   },
   {
    "name": "iShan Ril Baaad",
@@ -22263,7 +22284,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "JAIVAH",
@@ -22885,7 +22907,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Khaid",
@@ -23057,7 +23080,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Koffee",
@@ -23095,7 +23119,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "kojofunds"
   },
   {
    "name": "Kolaboy",
@@ -23353,7 +23378,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "larry-gaaga"
   },
   {
    "name": "Larson Angok Garang",
@@ -23595,7 +23621,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Lilin Baba",
@@ -23887,7 +23914,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "machel-montano"
   },
   {
    "name": "Machiir",
@@ -24057,7 +24085,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "masicka"
   },
   {
    "name": "Massamba Amadeus",
@@ -24207,7 +24236,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Medikal",
@@ -25189,7 +25219,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Nobuhle",
@@ -25665,7 +25696,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "patrice-roberts"
   },
   {
    "name": "Peruzzi",
@@ -26451,7 +26483,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Sethlo",
@@ -26582,6 +26615,10 @@
    "found_by": "YouTube verified artist channel",
    "cap": 10,
    "skip": true
+  },
+  {
+   "name": "ShaunMusiQ",
+   "source": "catalogue"
   },
   {
    "name": "ShaunMusiQ & Ftears",
@@ -27141,7 +27178,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "sunmisola-agbebi"
   },
   {
    "name": "Swallah Boy",
@@ -27172,7 +27210,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "syemca"
   },
   {
    "name": "SZA",
@@ -27283,7 +27322,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Tems",
@@ -27701,7 +27741,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "topealabi"
   },
   {
    "name": "TOTO",
@@ -27806,7 +27847,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "UMUTHI",
@@ -27894,7 +27936,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Vanessa Mdee",
@@ -28554,7 +28597,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "yungfilly"
   },
   {
    "name": "Yvan Muziki",
