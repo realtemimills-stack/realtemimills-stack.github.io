@@ -1,0 +1,193 @@
+{
+ "note": "Official, VERIFIED YouTube channels of Nollywood/Ghana studios, distributors and producers that post free full films. find_movies.py re-checks the verified badge every run and skips a channel that loses it. Set \"skip\": true to stop using one. Watch-only on Olificec (no downloads).",
+ "channels": [
+  {
+   "id": "UCm6NRZvIcYwpj79CIa1Lj9g",
+   "name": "IBAKATV",
+   "genre": "Nollywood",
+   "kind": "movie",
+   "lang": "English",
+   "skip_init": true
+  },
+  {
+   "id": "UC83tx3zGcvQ_rXzsZigTnEA",
+   "name": "APATATV+",
+   "genre": "Yoruba",
+   "kind": "movie",
+   "lang": "Yoruba",
+   "skip_init": true
+  },
+  {
+   "id": "UCeAH89bVuCLxp7MPOBZFZNQ",
+   "name": "Yorubaplus",
+   "genre": "Yoruba",
+   "kind": "movie",
+   "lang": "Yoruba",
+   "skip_init": true
+  },
+  {
+   "id": "UCpQPhnpGXkfSTBuJkhK21Fw",
+   "name": "YORUBAPREMIUM+",
+   "genre": "Yoruba",
+   "kind": "movie",
+   "lang": "Yoruba",
+   "skip_init": true
+  },
+  {
+   "id": "UCqxprLDy_2hMQ7aQp_4NNuA",
+   "name": "BOLAJI OGUNMOLA TV",
+   "genre": "Nollywood",
+   "kind": "movie",
+   "lang": "English",
+   "skip_init": true
+  },
+  {
+   "id": "UCGRC6hm8mD8WqeY0auwrCrQ",
+   "name": "Uche Montana TV",
+   "genre": "Nollywood",
+   "kind": "movie",
+   "lang": "English",
+   "skip_init": true
+  },
+  {
+   "id": "UCjcFNZE51DmSrGYBqixs0Ug",
+   "name": "RuthKadiri247",
+   "genre": "Nollywood",
+   "kind": "movie",
+   "lang": "English",
+   "skip_init": true
+  },
+  {
+   "id": "UCThviXLHvH8VwqxQEa4vZaw",
+   "name": "Maurice Sam TV",
+   "genre": "Nollywood",
+   "kind": "movie",
+   "lang": "English",
+   "skip_init": true
+  },
+  {
+   "id": "UCzKrLr1ZD1uds-7c7vaSjVA",
+   "name": "Uche Nancy tv",
+   "genre": "Nollywood",
+   "kind": "movie",
+   "lang": "English",
+   "skip_init": true
+  },
+  {
+   "id": "UCLgjn9SPLG7BxyuFB_uNfXQ",
+   "name": "BIODUNSTEPHEN TV",
+   "genre": "Nollywood",
+   "kind": "movie",
+   "lang": "English",
+   "skip_init": true
+  },
+  {
+   "id": "UCqePXuC7OuaB4dueOgn3QHg",
+   "name": "Ik Ogbonna tv",
+   "genre": "Nollywood",
+   "kind": "movie",
+   "lang": "English",
+   "skip_init": true
+  },
+  {
+   "id": "UCHY9J0IWIWht6GqIBiLidBA",
+   "name": "Sonia Uche Tv",
+   "genre": "Nollywood",
+   "kind": "movie",
+   "lang": "English",
+   "skip_init": true
+  },
+  {
+   "id": "UCCtYbqwGBCsPE7G8Z3M4V5g",
+   "name": "Kenomatv",
+   "genre": "Nollywood",
+   "kind": "movie",
+   "lang": "English",
+   "skip_init": true
+  },
+  {
+   "id": "UCRtzbn4RuSK-GXGPr4H17IA",
+   "name": "Movie City HQ",
+   "genre": "Nollywood",
+   "kind": "movie",
+   "lang": "English",
+   "skip_init": true
+  },
+  {
+   "id": "UCoMmHHH65XqnS-nFcGjjbIg",
+   "name": "NollywoodTVNOLLY",
+   "genre": "Nollywood",
+   "kind": "movie",
+   "lang": "English",
+   "skip_init": true
+  },
+  {
+   "id": "UCC-Tbo72nhEaokJPE1ZQNig",
+   "name": "AfricanMovies Box",
+   "genre": "Nollywood",
+   "kind": "movie",
+   "lang": "English",
+   "skip_init": true
+  },
+  {
+   "id": "UCMpLBGCSdFrElhtvqYFgXvg",
+   "name": "BDANIELS TV",
+   "genre": "Nollywood",
+   "kind": "movie",
+   "lang": "English",
+   "skip_init": true
+  },
+  {
+   "id": "UCje1dkVKFlW3zpunsMi7qTQ",
+   "name": "Venus Films Gh",
+   "genre": "Ghana",
+   "kind": "movie",
+   "lang": "English",
+   "skip_init": true
+  },
+  {
+   "id": "UCEKWXRsfUHkan-D_ljU8Asw",
+   "name": "Rajshri",
+   "genre": "Bollywood",
+   "lang": "Hindi",
+   "kind": "movie"
+  },
+  {
+   "id": "UCyoXW-Dse7fURq30EWl_CUA",
+   "name": "Goldmines",
+   "genre": "Bollywood",
+   "lang": "Hindi",
+   "kind": "movie"
+  },
+  {
+   "id": "UCF1JIbMUs6uqoZEY1Haw0GQ",
+   "name": "Shemaroo",
+   "genre": "Bollywood",
+   "lang": "Hindi",
+   "kind": "movie"
+  },
+  {
+   "id": "UCCo9xACnSNwW1m6zjJkzSgQ",
+   "name": "Eros Universe Big Picture",
+   "genre": "Bollywood",
+   "lang": "Hindi",
+   "kind": "movie"
+  },
+  {
+   "id": "UCM5Mdndebnhub-s4zCpZJgw",
+   "name": "Divo Movies",
+   "genre": "Indian cinema",
+   "lang": "Tamil",
+   "kind": "movie"
+  },
+  {
+   "id": "UCvH6u_Qzn5RQdz9W198umDw",
+   "name": "Korean Classic Film (Korean Film Archive)",
+   "genre": "Korean",
+   "lang": "Korean",
+   "kind": "movie",
+   "all_long": true,
+   "official_note": "Official channel of the Korean Film Archive (KOFA, koreafilm.or.kr), which posts restored classic Korean films free; no YouTube badge, officialness documented by KOFA."
+  }
+ ]
+}

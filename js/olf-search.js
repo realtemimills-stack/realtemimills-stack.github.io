@@ -118,6 +118,8 @@
       var i, a;
       for (i = 0; i < j.a.length; i++) { a = j.a[i]; a.push(ophon(a[2])); a.push([]); for (var k = 0; k < a[6].length; k++) a[8].push(ophon(a[6][k])); }
       for (i = 0; i < j.s.length; i++) j.s[i].push(ophon(j.s[i][3]));
+      j.m = j.m || [];
+      for (i = 0; i < j.m.length; i++) j.m[i].push(ophon(j.m[i][3]));  /* movies: [slug, title, year, key, f|y, genre, language, phon] */
       IDX = j;
       var f = WAIT; WAIT = [];
       for (i = 0; i < f.length; i++) f[i](IDX);
@@ -125,9 +127,9 @@
     x.send();
   }
 
-  /* search: returns {artists:[[score,row]], songs:[[score,row]], exact:bool, guess:row|null} */
-  function search(qs, na, ns) {
-    var q = okey(qs), qp = ophon(q), h = hist(), out = { artists: [], songs: [], exact: false, guess: null };
+  /* search: returns {artists:[[score,row]], songs:[[score,row]], movies:[[score,row]], exact:bool, guess:row|null} */
+  function search(qs, na, ns, nm) {
+    var q = okey(qs), qp = ophon(q), h = hist(), out = { artists: [], songs: [], movies: [], exact: false, guess: null };
     if (!IDX || q.length < 2) return out;
     var A = IDX.a, S = IDX.s, i, j, r, sc, best, bestD = 99, lim = q.length <= 3;
     for (i = 0; i < A.length; i++) {
@@ -156,8 +158,16 @@
       if (sc >= 70) out.exact = true;
       out.songs.push([sc + bonus * 0.5 - i / 2000 + (h.s[r[0]] ? 15 + Math.min(10, h.s[r[0]] * 2) : 0), r]);
     }
+    var M = IDX.m || [];
+    for (i = 0; i < M.length; i++) {
+      r = M[i]; sc = match(q, qp, r[3], r[7]);
+      if (!sc && q.length >= 4 && okey(r[5]) === q) sc = 50;  /* genre name, e.g. "nollywood" */
+      if (!sc || (lim && sc < 90)) continue;
+      if (sc >= 70) out.exact = true;
+      out.movies.push([sc - i / 5000, r]);
+    }
     var by = function (x, y) { return y[0] - x[0]; };
-    out.artists.sort(by); out.songs.sort(by);
+    out.artists.sort(by); out.songs.sort(by); out.movies.sort(by); out.movies = out.movies.slice(0, nm || 4);
     out.artists = out.artists.slice(0, na || 4); out.songs = out.songs.slice(0, ns || 8);
     if (!out.exact) out.guess = out.artists.length && out.artists[0][0] >= 55 ? out.artists[0][1] : (bestD <= Math.max(1, allowed(q)) ? best : null);
     return out;
@@ -215,6 +225,7 @@
         if (r.artists.length) { html += '<div class="os-h">Artists</div>'; for (i = 0; i < r.artists.length; i++) { a = r.artists[i][1]; n++; html += '<a class="os-i" role="option" href="/artist/' + a[0] + '.html" data-q="' + esc(a[1]) + '">' + artistImg(a) + "<span><b>" + esc(a[1]) + "</b><small>" + a[5] + " song" + (a[5] === 1 ? "" : "s") + "</small></span></a>"; } }
         var room = Math.max(3, 8 - n);
         if (r.songs.length) { html += '<div class="os-h">Songs</div>'; for (i = 0; i < r.songs.length && i < room; i++) { s = r.songs[i][1]; html += '<a class="os-i os-s" role="option" href="/song/' + s[0] + '.html" data-q="' + esc(s[1]) + '"><span class="os-in">♪</span><span><b>' + esc(s[1]) + "</b><small>" + esc(s[2]) + "</small></span></a>"; } }
+        if (r.movies.length) { html += '<div class="os-h">Movies</div>'; for (i = 0; i < r.movies.length && i < 4; i++) { s = r.movies[i][1]; html += '<a class="os-i os-s" role="option" href="/movie/' + s[0] + '.html" data-q="' + esc(s[1]) + '"><span class="os-in">&#127916;</span><span><b>' + esc(s[1]) + "</b><small>Movie" + (s[2] ? " · " + s[2] : "") + (s[6] && s[6] !== "English" ? " · " + s[6] : "") + (s[4] === "f" ? " · free download" : " · watch free") + "</small></span></a>"; } }
         if (!r.exact && r.guess) html = '<div class="os-dym">Did you mean <a class="os-i" style="display:inline;padding:0;color:#f5c542" href="/artist/' + r.guess[0] + '.html" data-q="' + esc(r.guess[1]) + '"><b>' + esc(r.guess[1]) + "</b></a>?</div>" + html;
         render(html ? html + foot() : '<div class="os-dym">No match yet. Keep typing or press Enter.</div>');
       });

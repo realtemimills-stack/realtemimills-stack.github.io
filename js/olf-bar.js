@@ -39,6 +39,6 @@
 /* Olificec search (typo-tolerant suggestions + private on-device history): loaded on every page that has the back bar. */
 (function (d) {
   if (!d.createElement || /\/(embed|widget)\.html$/.test(location.pathname) || d.getElementById("olf-search-js")) return;
-  var s = d.createElement("script"); s.id = "olf-search-js"; s.src = "/js/olf-search.js?v=1"; s.defer = true;
+  var s = d.createElement("script"); s.id = "olf-search-js"; s.src = "/js/olf-search.js?v=2"; s.defer = true;
   (d.head || d.documentElement).appendChild(s);
 })(document);

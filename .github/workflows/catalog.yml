@@ -8,7 +8,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["data/catalog.json", "data/artist-info.json", "data/olf-videos.json", "data/ad-prices.json", "data/street-pop.json", "data/audio-previews.json", "data/artist-aliases.json", "scripts/build_catalog.py", "scripts/olf_bar.py", "media/videos/**"]
+    paths: ["data/catalog.json", "data/artist-info.json", "data/olf-videos.json", "data/ad-prices.json", "data/street-pop.json", "data/audio-previews.json", "data/artist-aliases.json", "scripts/build_catalog.py", "scripts/olf_bar.py", "scripts/build_movies.py", "scripts/build_tools.py", "data/movies.json", "data/movie-titles.json", "media/videos/**"]
 
 permissions:
   contents: write
@@ -40,7 +40,7 @@ jobs:
         run: |
           git config user.name "Olificec Auto-Pilot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A song artist video p ai *.html sitemap.xml data images music
+          git add -A song artist video movie p ai *.html sitemap.xml data images music
           if git diff --cached --quiet; then
             echo "Nothing changed."
           else

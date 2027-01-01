@@ -18,11 +18,12 @@
 <meta name="twitter:description" content="Olificec Search: find Temi Mills songs, Olificec Music News stories, skits and label links in one place.">
 <meta name="twitter:image" content="https://olificec.dpdns.org/images/og-olificec.jpg">
 <style>@media(max-width:600px){header{flex-wrap:wrap;gap:6px}header nav{display:flex;flex-wrap:wrap;gap:4px 14px}header nav a{margin-left:0}.search input{min-width:0;width:100%}}.dym{color:#f5c542}.dym a{color:#f5c542}.result h3,#out h3{margin:16px 0 6px}</style>
-<link rel="stylesheet" href="/olf-bar.css?v=1">
-<script src="/js/olf-bar.js?v=1" defer></script>
+<link rel="stylesheet" href="/olf-bar.css?v=2">
+<script src="/js/olf-bar.js?v=2" defer></script>
+<script src="/js/olf-extra.js?v=1" defer></script>
 </head><body>
 <div class="olf-ld" id="olf-ld" aria-hidden="true"></div>
-<nav class="olf-bb" aria-label="Back"><a class="olf-bk" href="/" data-olf-back>&larr; Back</a><a class="olf-hm" href="/">Olificec</a></nav>
+<nav class="olf-bb" aria-label="Back"><a class="olf-bk" href="/" data-olf-back>&larr; Back</a><a class="olf-mv" href="/movies.html">Movies</a><a class="olf-hm" href="/">Olificec</a></nav>
 <header><a class="logo" href="./" style="color:#f3f1ea">OLIFI<span>CEC</span></a><nav><a href="./#music">Music</a><a href="https://olificecmusic.blogspot.com/">News</a><a href="search.html">Search</a></nav></header>
 <section><h2>Olificec Search</h2>
 <form class="search" action="/search.html" onsubmit="go();return false"><input id="q" name="q" type="search" placeholder="Search artists, songs, news..." autofocus><button>Search</button></form>
@@ -49,11 +50,12 @@ function paint(m){var h="";
 if(m&&!m.exact&&m.guess)h+='<p class="dym">Did you mean <a href="/artist/'+m.guess[0]+'.html"><strong>'+esc(m.guess[1])+'</strong></a>? <a href="?q='+encodeURIComponent(m.guess[1])+'" onclick="document.getElementById(\'q\').value=this.textContent.replace(/^Search /,\'\');go();return false">Search '+esc(m.guess[1])+'</a></p>';
 if(m&&m.artists.length){h+='<h3>Artists</h3>';m.artists.forEach(function(a){a=a[1];h+='<div class="result"><a href="/artist/'+a[0]+'.html"><strong>'+esc(a[1])+'</strong></a><br><small>Artist · '+a[5]+' song'+(a[5]==1?'':'s')+' on Olificec</small></div>'})}
 if(m&&m.songs.length){h+='<h3>Songs</h3>';m.songs.forEach(function(s){s=s[1];h+='<div class="result"><a href="/song/'+s[0]+'.html"><strong>'+esc(s[1])+'</strong></a><br><small>Song · '+esc(s[2])+'</small></div>'})}
+if(m&&m.movies&&m.movies.length){h+='<h3>Movies</h3>';m.movies.forEach(function(v){v=v[1];h+='<div class="result"><a href="/movie/'+v[0]+'.html"><strong>'+esc(v[1])+'</strong></a><br><small>Movie'+(v[2]?' · '+v[2]:'')+(v[4]=='f'?' · watch &amp; download free':' · watch free')+'</small></div>'})}
 if(r.length){h+='<h3>News &amp; links</h3>'+r.slice(0,20).map(function(a){var i=a[1];return '<div class="result"><a href="'+i.u+'"><strong>'+i.t+'</strong></a><br><small>'+i.d+'</small></div>'}).join("")}
 o.innerHTML=h||'<p>No results for "'+esc(qv)+'". Try another spelling: small typos are fine.</p>';
 o.innerHTML+='<p class="hist"><small>Recent searches stay on this device only. <a href="#" onclick="if(window.OlfSearch)OlfSearch.clear();this.parentNode.innerHTML=\'History cleared.\';return false">Clear my history</a></small></p>';}
 paint(null);
-function withIdx(){OlfSearch.load(function(){if(document.getElementById('q').value.trim()===qv)paint(OlfSearch.search(qv,10,25))})}
+function withIdx(){OlfSearch.load(function(){if(document.getElementById('q').value.trim()===qv)paint(OlfSearch.search(qv,10,25,12))})}
 if(window.OlfSearch)withIdx();else{var t=0,iv=setInterval(function(){if(window.OlfSearch||++t>40){clearInterval(iv);if(window.OlfSearch)withIdx()}},100)}}
 var p=(location.search.match(/[?&]q=([^&]*)/)||[])[1];p=p?decodeURIComponent(p.replace(/\+/g," ")):"";if(p){document.getElementById('q').value=p;go();}
 </script>

@@ -16,6 +16,8 @@ Runs on GitHub Actions (free) and locally. Never copies audio the artist did not
 import json, os, re, html, hashlib, unicodedata, urllib.request, urllib.parse, base64, io, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import olf_bar
+import build_movies
+import build_tools
 from datetime import datetime, timezone, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -377,8 +379,33 @@ def with_domains_link(h):
         h = h[:i] + blk[:k] + link + blk[k:] + h[j:]
     return h
 
+MOVIES_SIDE = '<a href="/movies.html"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2"/><path d="M7 4v16M17 4v16M3 9h4M3 15h4M17 9h4M17 15h4"/></svg></span>Movies</a>'
+
+LYRICS_SIDE = '<a href="/lyrics-writer.html"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/><path d="M13 7l4 4"/></svg></span>Lyrics Writer</a>'
+APP_SIDE = '<a href="/app.html"><span class="ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="7" y="2" width="10" height="20" rx="2"/><path d="M12 8v7M9 12l3 3 3-3"/></svg></span>Get the app</a>'
+
+def with_movies_link(h):
+    """Olificec Movies: one 'Movies' link in the main top nav, the side menu and the footer (index.html is only touched here, nav blocks only)."""
+    for start, end, after, link in (('<nav class="tb-links" aria-label="Main">', "</nav>", '<a href="/artists.html"', '<a href="/movies.html">Movies</a>'),
+                                    ('<nav class="left menu"', "</nav>", '<a href="/music-hub.html#videos">', MOVIES_SIDE),
+                                    ('<footer class="foot">', "</footer>", '<a href="/artists.html">', '<a href="/movies.html">Movies</a>'),
+                                    ('<nav class="left menu"', "</nav>", '<a href="/upload.html">', LYRICS_SIDE),
+                                    ('<nav class="left menu"', "</nav>", '<a href="/links.html">', APP_SIDE),
+                                    ('<footer class="foot">', "</footer>", '<a href="/upload.html">', '<a href="/lyrics-writer.html">Lyrics Writer</a>'),
+                                    ('<footer class="foot">', "</footer>", '<a href="/links.html">', '<a href="/app.html">Get the app</a>')):
+        i = h.find(start)
+        if i < 0: continue
+        j = h.find(end, i)
+        blk = h[i:j]
+        href = re.search(r'href="([^"]+)"', link).group(1)
+        if href in blk: continue
+        k = blk.find(after)
+        k = blk.find("</a>", k) + 4 if k >= 0 else len(blk)
+        h = h[:i] + blk[:k] + link + blk[k:] + h[j:]
+    return h
+
 def chrome():
-    h = with_domains_link(open(P("index.html"), encoding="utf-8").read())
+    h = olf_bar.add_tab(with_movies_link(with_domains_link(open(P("index.html"), encoding="utf-8").read())))
     cut = lambda a, b: h[h.index(a): h.index(b, h.index(a)) + len(b)]
     top = cut('<a class="skip"', "</header>")
     menu = cut('<nav class="left menu"', "</nav>")
@@ -541,9 +568,10 @@ def preview_player(s):
 def csp_extend(csp):
     """Allow the preview sources on generated pages (index.html, where the base policy lives, is left as it is)."""
     add = {"script-src": " https://api.deezer.com https://itunes.apple.com", "connect-src": " https://proxy.cors.dev https://api.deezer.com https://itunes.apple.com",
-           "frame-src": " https://audius.co"}
+           "frame-src": " https://audius.co https://commons.wikimedia.org"}
     for k, v in add.items():
-        if k in csp and v.strip().split()[0] not in csp: csp = re.sub(k + r" ([^;]*)", lambda m: k + " " + m.group(1) + v, csp, count=1)
+        v = " " + " ".join(x for x in v.split() if x not in csp)
+        if k in csp and v.strip(): csp = re.sub(k + r" ([^;]*)", lambda m: k + " " + m.group(1) + v, csp, count=1)
     return csp
 
 def player(s, eager=True):
@@ -696,10 +724,12 @@ def write_search_index(songs):
     trend = []
     for a in arts[:6]: trend.append(a[1])
     for s in TRENDING[:4]: trend.append(FEAT_RX.sub("", s["title"]).strip())
-    body = json.dumps({"v": 1, "a": arts, "s": sl, "t": trend[:10]}, ensure_ascii=False, separators=(",", ":")) + "\n"
+    mv = build_movies.search_rows(MOVIES, skey, sphon) if MOVIES else []
+    body = json.dumps({"v": 1, "a": arts, "s": sl, "t": trend[:10], "m": mv}, ensure_ascii=False, separators=(",", ":")) + "\n"
     fp = P("data", "search-index.json")
     if not os.path.exists(fp) or open(fp, encoding="utf-8").read() != body: open(fp, "w", encoding="utf-8").write(body)
 
+MOVIES = []
 ML = {}
 def _ml_maps():
     if ML: return ML
@@ -1650,7 +1680,7 @@ def thumb_url(s):
 
 
 def main():
-    global CH, CSP, TRENDING, ARTISTS, VIDEOS
+    global CH, CSP, TRENDING, ARTISTS, VIDEOS, MOVIES
     CH = chrome(); CSP = csp_extend(CH[4])
     songs, fs_ok = load_all()
     assign_feats(songs)
@@ -1692,6 +1722,11 @@ def main():
         if f.rsplit(".", 1)[0] not in {s["slug"] for s in songs}: os.remove(P("images", "og", f))
     open(P("artists.html"), "w", encoding="utf-8").write(artists_page(songs))
     write_artists(ARTISTS)
+    global MOVIES
+    try: MOVIES = build_movies.build(sys.modules[__name__])  # /movies.html + /movie/<slug>.html from data/movies.json
+    except Exception as e: log("movies", e); MOVIES = []
+    try: build_tools.build(sys.modules[__name__])  # /lyrics-writer.html + /app.html
+    except Exception as e: log("tools", e)
     write_search_index(songs)
     write_videos(VIDEOS)
     open(P("charts.html"), "w", encoding="utf-8").write(charts_page(songs))
@@ -1701,7 +1736,7 @@ def main():
         open(P(name), "w", encoding="utf-8").write(fn())
     live_ads()
     ix = open(P("index.html"), encoding="utf-8").read()
-    ix2 = with_domains_link(re.sub(r"<!--PROMO-->.*?<!--/PROMO-->", lambda m: promo_block(songs), ix, flags=re.S))
+    ix2 = olf_bar.add_tab(with_movies_link(with_domains_link(re.sub(r"<!--PROMO-->.*?<!--/PROMO-->", lambda m: promo_block(songs), ix, flags=re.S))))
     if ix2 != ix: open(P("index.html"), "w", encoding="utf-8").write(ix2)
     try: olf_bar.stamp_static(ROOT)  # back bar on hand-made pages too (incl. new /p/ pages); home gets the loading line only
     except Exception as e: log("olf_bar", e)

@@ -16,7 +16,7 @@ US_FEEDS = [["Billboard", "https://www.billboard.com/feed/"], ["Variety", "https
 MAX_ITEMS = 30
 STATIC = [("/", "1.0"), ("/music-hub.html", "0.9"), ("/news.html", "0.9"), ("/links.html", "0.9"), ("/search.html", "0.8"), ("/advertise.html", "0.8"),
           ("/community.html", "0.7"), ("/map.html", "0.6"), ("/embed.html", "0.5"), ("/artists.html", "0.9"), ("/upload.html", "0.7"), ("/dmca.html", "0.5"),
-          ("/videos.html", "0.8"), ("/upload-video.html", "0.6"), ("/charts.html", "0.8"), ("/street-pop.html", "0.8")]
+          ("/videos.html", "0.8"), ("/upload-video.html", "0.6"), ("/charts.html", "0.8"), ("/street-pop.html", "0.8"), ("/movies.html", "0.9"), ("/lyrics-writer.html", "0.7"), ("/app.html", "0.7")]
 UA = {"User-Agent": "Mozilla/5.0 (compatible; OlificecBot/1.0; +https://olificec.dpdns.org)"}
 NS = {"a": "http://www.w3.org/2005/Atom", "yt": "http://www.youtube.com/xml/schemas/2015",
       "media": "http://search.yahoo.com/mrss/", "content": "http://purl.org/rss/1.0/modules/content/"}
@@ -155,6 +155,11 @@ def sitemap(posts):
         try:  # Olificec-hosted videos (artist uploads only)
             for v in json.load(open(os.path.join(DATA, "olf-videos.json"), encoding="utf-8")).get("videos", []):
                 if v.get("slug"): rows.append(f"<url><loc>{SITE}/video/{v['slug']}.html</loc><lastmod>{v.get('date', day)[:10]}</lastmod><priority>0.6</priority></url>")
+        except Exception:
+            pass
+        try:  # free movies (built by scripts/build_movies.py)
+            for mv in json.load(open(os.path.join(DATA, "movies.json"), encoding="utf-8")).get("films", []):
+                if mv.get("slug"): rows.append(f"<url><loc>{SITE}/movie/{mv['slug']}.html</loc><lastmod>{mv.get('added', day)[:10]}</lastmod><priority>0.6</priority></url>")
         except Exception:
             pass
         try:  # one profile page per artist (built by scripts/build_catalog.py)
