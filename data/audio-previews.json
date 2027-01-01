@@ -1,0 +1,157 @@
+{
+"_note": "Song previews for songs without an official Audiomack/SoundCloud player (scripts/find_previews.py). Audius = full track from the artist's verified account; Deezer = track id only (fresh 30 s preview fetched at play time); iTunes = 30 s preview link shown with the Listen on Apple Music badge. Ids and links only; no audio is stored.",
+"songs": {
+"adele-hello": {
+"checked": "2027-01-01",
+"id": 1544494392,
+"kind": "itunes",
+"preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/10/7e/9d/107e9dc0-c13b-eace-2486-84a3c694b075/mzaf_6267923862748965591.plus.aac.p.m4a",
+"url": "https://music.apple.com/us/album/hello/1544494115?i=1544494392"
+},
+"adele-rolling-in-the-deep": {
+"checked": "2027-01-01",
+"id": 1544491233,
+"kind": "itunes",
+"preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4c/4f/03/4c4f032a-3d2b-853d-da81-996602355b42/mzaf_11625850023134180491.plus.aac.p.m4a",
+"url": "https://music.apple.com/us/album/rolling-in-the-deep/1544491232?i=1544491233"
+},
+"arijit-singh-jhoome-jo-pathaan": {
+"checked": "2027-01-01",
+"id": 1719609902,
+"kind": "itunes",
+"preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/cb/8c/57/cb8c57fb-7ac2-c1fb-afaa-65dd76fc4ed2/mzaf_8988891150181231991.plus.aac.p.m4a",
+"url": "https://music.apple.com/us/album/jhoome-jo-pathaan/1719609901?i=1719609902"
+},
+"arijit-singh-kesariya": {
+"checked": "2027-01-01"
+},
+"arijit-singh-tum-hi-ho": {
+"checked": "2027-01-01"
+},
+"blackpink-ddu-du-ddu-du": {
+"checked": "2027-01-01",
+"id": 1551479993,
+"kind": "itunes",
+"preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/55/1e/1a/551e1aca-9847-6730-9c3f-3297ae3605b8/mzaf_5850823266050053080.plus.aac.p.m4a",
+"url": "https://music.apple.com/us/album/ddu-du-ddu-du/1551479990?i=1551479993"
+},
+"brandon-lake-gratitude-live": {
+"checked": "2027-01-01",
+"id": 1748141442,
+"kind": "itunes",
+"preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/3a/65/613a657c-f005-4134-b1e5-fba3ed13ed30/mzaf_5420584361833371707.plus.aac.p.m4a",
+"url": "https://music.apple.com/us/album/gratitude-live/1748141436?i=1748141442"
+},
+"burna-boy-higher": {
+"checked": "2027-01-01",
+"id": 1753788904,
+"kind": "itunes",
+"preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b2/11/56/b211560c-debf-3d3b-56be-0c974470dece/mzaf_8026745117172023812.plus.aac.p.m4a",
+"url": "https://music.apple.com/us/album/higher/1753788894?i=1753788904"
+},
+"cece-winans-goodness-of-god": {
+"checked": "2027-01-01",
+"id": 6846139173,
+"kind": "itunes",
+"preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/44/2c/4f/442c4f22-940f-d9a1-2681-c5002c008c79/mzaf_13283862250190593895.plus.aac.p.m4a",
+"url": "https://music.apple.com/us/album/goodness-of-god/6846139172?i=6846139173"
+},
+"diamond-platnumz-jeje": {
+"checked": "2027-01-01"
+},
+"diamond-platnumz-waah-feat-koffi-olomide": {
+"checked": "2027-01-01"
+},
+"elevation-worship-graves-into-gardens-feat-brandon-lake-live": {
+"checked": "2027-01-01",
+"id": 1509359411,
+"kind": "itunes",
+"preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/8d/fe/44/8dfe440d-f323-ed2e-0578-4d2a1a13e564/mzaf_15592126868845445221.plus.aac.p.m4a",
+"url": "https://music.apple.com/us/album/graves-into-gardens-live/1509359406?i=1509359411"
+},
+"elevation-worship-maverick-city-music-jireh": {
+"checked": "2027-01-01",
+"id": 1557087898,
+"kind": "itunes",
+"preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/59/26/a15926e5-8fc0-8e24-a0d4-d8c03cb08881/mzaf_8716776369045991795.plus.aac.p.m4a",
+"url": "https://music.apple.com/us/album/jireh-feat-chandler-moore-naomi-raine/1557087895?i=1557087898"
+},
+"fally-ipupa-eloko-oyo": {
+"checked": "2027-01-01"
+},
+"fido-joy-is-coming": {
+"checked": "2027-01-01",
+"id": 1795505206,
+"kind": "itunes",
+"preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/2e/de/ef/2edeefda-54d1-7605-a93d-23a343b7db1a/mzaf_6999008838435074075.plus.aac.p.m4a",
+"url": "https://music.apple.com/us/album/joy-is-coming/1795505204?i=1795505206"
+},
+"gims-sapes-comme-jamais-feat-niska": {
+"checked": "2027-01-01"
+},
+"kirk-franklin-love-theory": {
+"checked": "2027-01-01",
+"id": 1458810524,
+"kind": "itunes",
+"preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3a/01/25/3a01251a-e467-ddef-d0c2-3c750b9137a5/mzaf_1839646623088449191.plus.aac.p.m4a",
+"url": "https://music.apple.com/us/album/love-theory/1458810507?i=1458810524"
+},
+"master-kg-jerusalema-feat-nomcebo-zikode": {
+"checked": "2027-01-01",
+"id": 1522732266,
+"kind": "itunes",
+"preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/bd/ac/52bdac0a-dd68-6ade-c2d8-ea81b482842e/mzaf_10357091084264007319.plus.aac.p.m4a",
+"url": "https://music.apple.com/us/album/jerusalema-feat-nomcebo-zikode/1522731935?i=1522732266"
+},
+"omah-lay-moving": {
+"checked": "2027-01-01",
+"id": 1760873911,
+"kind": "itunes",
+"preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/61/98/f5/6198f53f-7a1d-ec80-591d-e4f7d037f014/mzaf_2935318933308624058.plus.aac.p.m4a",
+"url": "https://music.apple.com/us/album/moving/1760873908?i=1760873911"
+},
+"shatta-wale-my-level": {
+"checked": "2027-01-01",
+"id": 1437406861,
+"kind": "itunes",
+"preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/5e/d8/40/5ed840ce-60ec-325b-724a-8f3c8bcc57bf/mzaf_3767291142192629991.plus.aac.p.m4a",
+"url": "https://music.apple.com/us/album/my-level/1437406852?i=1437406861"
+},
+"stonebwoy-putuu-freestyle-pray": {
+"checked": "2027-01-01",
+"id": 1852947639,
+"kind": "itunes",
+"preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/a1/4e/ed/a14eedd8-6862-6022-1e37-65682265e345/mzaf_5881689228792499975.plus.aac.p.m4a",
+"url": "https://music.apple.com/us/album/putuu-freestyle-pray/1852947634?i=1852947639"
+},
+"stromae-alors-on-danse": {
+"checked": "2027-01-01",
+"id": 1444872841,
+"kind": "itunes",
+"preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/87/84/ae/8784ae2b-8e39-0053-23ad-940bf2f69d87/mzaf_16356168226426243495.plus.aac.p.m4a",
+"url": "https://music.apple.com/us/album/alors-on-danse/1444872839?i=1444872841"
+},
+"tems-love-me-jeje": {
+"checked": "2027-01-01",
+"id": 1742653722,
+"kind": "itunes",
+"preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/55/4f/20/554f2016-6777-8127-b1fa-30dfedec1926/mzaf_15674655937579037012.plus.aac.p.m4a",
+"url": "https://music.apple.com/us/album/love-me-jeje/1742653717?i=1742653722"
+},
+"uncle-waffles-tony-duardo-tanzania-feat-sino-msolo-boibizza": {
+"checked": "2027-01-01",
+"id": 1639130924,
+"kind": "itunes",
+"preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/fd/25/abfd2533-3a55-ede0-8564-840ffb3806b4/mzaf_6356538675244338564.plus.aac.p.m4a",
+"url": "https://music.apple.com/us/album/tanzania-feat-sino-msolo-and-boibizza/1639130921?i=1639130924"
+},
+"wizkid-joro": {
+"checked": "2027-01-01",
+"id": 1471034860,
+"kind": "itunes",
+"preview": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7b/c8/3f/7bc83f1e-1db6-3021-3d39-732506847512/mzaf_9362524914201890749.plus.aac.p.m4a",
+"url": "https://music.apple.com/us/album/joro/1471034859?i=1471034860"
+}
+},
+"updated": "2027-01-01"
+}

@@ -513,6 +513,39 @@ def audio_player(s, eager=True):
             f'<div class="ofr-b">{body}</div>'
             f'<div class="ofr-f"><a href="/">{HOST}</a><span>{who}</span></div></figure>')
 
+PVCSS = ('<style>.pv{margin:12px 0;padding:12px;border-radius:12px;background:#141414;color:#f1f1f1}.pv h2{font-size:16px;margin:0 0 8px;color:#f5c542}'
+         '.pv audio{width:100%;max-width:520px;display:block}.pv iframe{width:100%;max-width:520px;height:120px;border:0;border-radius:8px;display:block}'
+         '.pv-l{margin:8px 0 0;font-size:13px;color:#c9cbcf}.pv-l a{color:#f5c542}.pv-row{display:flex;flex-wrap:wrap;align-items:center;gap:10px}'
+         '.pv-badge img{display:block;height:40px;width:auto}.pv-b{background:#f5c542;color:#141414;border:0;border-radius:999px;padding:10px 18px;font-weight:700;font-size:15px;cursor:pointer}</style>\n')
+
+def load_previews():
+    try: return json.load(open(P("data", "audio-previews.json"), encoding="utf-8")).get("songs", {})
+    except Exception: return {}
+
+def preview_player(s):
+    """Audio for songs without an official Audiomack/SoundCloud player: Audius full track, Deezer or Apple Music 30 s preview. Ids and links only."""
+    v = s.get("pv") or {}; k = v.get("kind"); t = esc(s["title"]); url = esc(v.get("url", ""))
+    if k == "audius":
+        return (f'<section class="pv pv-au"><h2>Listen: full track</h2><iframe src="https://audius.co/embed/track/{esc(v["id"])}?flavor=compact" title="{t} on Audius" loading="lazy" allow="encrypted-media; autoplay"></iframe>'
+                f'<p class="pv-l">Full track from {esc(v.get("by") or s["artist"])}&#39;s verified Audius account · <a href="{url}" target="_blank" rel="noopener">Open on Audius</a></p></section>')
+    if k == "deezer":
+        return (f'<section class="pv pv-dz" data-dz="{esc(v["id"])}" data-url="{url}"><h2>Listen: 30s preview</h2><div class="pv-row"><button type="button" class="pv-b">▶ Play 30s preview</button>'
+                f'<audio preload="none" controls hidden></audio></div><p class="pv-l">30s preview · <a href="{url}" target="_blank" rel="noopener">Listen on Deezer</a></p></section>')
+    if k == "itunes":
+        return (f'<section class="pv pv-it" data-it="{esc(v["id"])}"><h2>Listen: 30s preview</h2><div class="pv-row"><audio controls preload="none" src="{esc(v["preview"])}">'
+                f'<a href="{url}">Listen on Apple Music</a></audio><a class="pv-badge" href="{url}" target="_blank" rel="noopener">'
+                f'<img src="/images/brand/listen-on-apple-music.svg" alt="Listen on Apple Music" width="120" height="40"></a></div>'
+                f'<p class="pv-l">30s preview from Apple Music. Full song on the official video below.</p></section>')
+    return ""
+
+def csp_extend(csp):
+    """Allow the preview sources on generated pages (index.html, where the base policy lives, is left as it is)."""
+    add = {"script-src": " https://api.deezer.com https://itunes.apple.com", "connect-src": " https://proxy.cors.dev https://api.deezer.com https://itunes.apple.com",
+           "frame-src": " https://audius.co"}
+    for k, v in add.items():
+        if k in csp and v.strip().split()[0] not in csp: csp = re.sub(k + r" ([^;]*)", lambda m: k + " " + m.group(1) + v, csp, count=1)
+    return csp
+
 def player(s, eager=True):
     """Official player, unchanged, inside an Olificec-branded frame. Loads on tap so pages stay light on cheap phones."""
     k = s["kind"]
@@ -613,7 +646,7 @@ def song_page(s, songs):
 <p class="byl">By {byline(s)}{f' · {s["year"]}' if s.get("year") else ""}</p>
 <p class="meta">{badge(s)}<span class="bdg g">{esc(s["genre"])}</span>{f'<span class="bdg g">{esc(s.get("region"))}</span>' if s.get("region") else ""}</p>
 <p class="plc" data-plays="{s["slug"]}">{fmt_plays(s.get("plays", 0)) if s.get("plays", 0) >= 10 or not s.get("found") else "New on Olificec"}</p>
-{(audio_player(s) + f'<div class="vid2"><h2>Watch the official video</h2>{player(s, eager=False)}</div>') if s.get("audio") else player(s)}
+{(audio_player(s) + f'<div class="vid2"><h2>Watch the official video</h2>{player(s, eager=False)}</div>') if s.get("audio") else (preview_player(s) + player(s)) if s.get("pv") else player(s)}
 <p class="desc">{esc(desc)}</p>
 <div class="acts2">{btns}</div>
 {share(s)}
@@ -627,7 +660,7 @@ def song_page(s, songs):
 <section class="card pad"><h2>Picks on Olificec</h2><div class="sl">{"".join(card(x) for x in more)}</div><p><a class="btn g" href="/charts.html">Trending charts</a> <a class="btn g" href="/artists.html">All artists &amp; songs</a></p></section>
 <section class="card pad cta"><h2>Are you an artist?</h2>{FREE_LINE}<a class="btn" href="/upload.html">Upload your song free</a></section>'''
     return page(f"{title} | Olificec", meta_desc, path, "/artists.html", main, CSP, og=og_abs(s), ld=[{"@context": "https://schema.org", "@graph": [rec, crumbs]}],
-                extra=CHCSS + (AUCSS if s.get("audio") else ""), js=f'<script src="/js/song.js?v={V}" defer></script>\n<script src="/js/partner-ads.js?v={V}" defer></script>\n<script src="/js/plays.js?v={AV}" defer></script>\n')
+                extra=CHCSS + (AUCSS if s.get("audio") else "") + (PVCSS if s.get("pv") and not s.get("audio") else ""), js=(f'<script src="/js/preview.js?v=1" defer></script>\n' if s.get("pv") and not s.get("audio") else "") + f'<script src="/js/song.js?v={V}" defer></script>\n<script src="/js/partner-ads.js?v={V}" defer></script>\n<script src="/js/plays.js?v={AV}" defer></script>\n')
 
 ALL_MAX = 600
 # ---------------- search index (fuzzy search + live suggestions in /js/olf-search.js) ----------------
@@ -1618,9 +1651,12 @@ def thumb_url(s):
 
 def main():
     global CH, CSP, TRENDING, ARTISTS, VIDEOS
-    CH = chrome(); CSP = CH[4]
+    CH = chrome(); CSP = csp_extend(CH[4])
     songs, fs_ok = load_all()
     assign_feats(songs)
+    pvs = load_previews()
+    for s in songs:
+        if not s.get("audio") and s.get("kind") != "audio" and pvs.get(s["slug"], {}).get("kind"): s["pv"] = pvs[s["slug"]]
     for s in songs:
         if s.get("origin") == "olificec" and s.get("download"):
             cp = P(s["cover_local"].lstrip("/")) if s.get("cover_local") else None

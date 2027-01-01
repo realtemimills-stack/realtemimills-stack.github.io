@@ -8,7 +8,7 @@ on:
   workflow_dispatch: {}
   push:
     branches: [main]
-    paths: ["data/catalog.json", "data/artist-info.json", "data/olf-videos.json", "data/ad-prices.json", "data/street-pop.json", "scripts/build_catalog.py", "scripts/olf_bar.py", "media/videos/**"]
+    paths: ["data/catalog.json", "data/artist-info.json", "data/olf-videos.json", "data/ad-prices.json", "data/street-pop.json", "data/audio-previews.json", "data/artist-aliases.json", "scripts/build_catalog.py", "scripts/olf_bar.py", "media/videos/**"]
 
 permissions:
   contents: write

@@ -1,0 +1,43 @@
+name: Olificec Song Previews
+
+# Daily: finds a player for songs that have no official Audiomack/SoundCloud audio (scripts/find_previews.py):
+# Audius full track (verified exact match) -> Deezer 30 s preview (id only) -> iTunes 30 s preview (with the Apple Music badge).
+# Stores ids and links in data/audio-previews.json. Never downloads or commits audio. Keeps to the APIs' rate limits.
+on:
+  schedule:
+    - cron: "23 7 * * *"   # 08:23 Lagos time, every day
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: previews
+  cancel-in-progress: false
+
+env:
+  PYTHONDONTWRITEBYTECODE: "1"
+  OLF_PV_BUDGET: "5100"    # 85 minutes of lookups (iTunes ~19 a minute)
+
+jobs:
+  previews:
+    runs-on: ubuntu-latest
+    timeout-minutes: 100
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - name: Find previews
+        run: python scripts/find_previews.py
+      - name: Commit only if something changed
+        run: |
+          git config user.name "Olificec Auto-Pilot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/audio-previews.json
+          if git diff --cached --quiet; then
+            echo "Nothing new."
+          else
+            git commit -m "Previews: song players for songs without official audio"
+            for i in 1 2 3; do git pull --rebase --autostash origin main && git push && break; sleep 10; done
+          fi
