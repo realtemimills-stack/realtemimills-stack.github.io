@@ -1,0 +1,27 @@
+{
+ "_note": "Olificec street-pop focus list. Taglines are Olificec's own words (Temi Mills, 2027-01-01). Songs come only from each artist's official or label YouTube channel (scripts/street_pop.py), up to 'cap' per artist.",
+ "cap": 25,
+ "sections": [
+  {"title": "Leading Street-Pop", "artists": [
+   {"name": "Zinoleesky", "tagline": "Soulful, Fuji-tinged street melodies and relatable Lagos storytelling."},
+   {"name": "Asake", "tagline": "High-energy Fuji-pop hooks and heavy choir and groove textures."},
+   {"name": "Bella Shmurda", "tagline": "Raw, reflective street-hop vocals and anthemic choruses."},
+   {"name": "FOLA", "tagline": "Melodic, moodier street-leaning R&B/Afro crossover."},
+   {"name": "Tml Vibez", "tagline": "Young street-pop energy."}]},
+  {"title": "Newer & Rising Street-Pop Voices", "artists": [
+   {"name": "Ayo Maff", "tagline": "Gritty, direct street narratives with strong hooks."},
+   {"name": "Shoday", "tagline": "Catchy street-pop cadence and collaborative crossover appeal."},
+   {"name": "Mavo", "tagline": "Bounce-heavy street cuts."},
+   {"name": "Rybeena", "tagline": "Modern Lagos street-hop phrasing."},
+   {"name": "Muyeez", "tagline": "Melodic street-leaning records."},
+   {"name": "Famous Pluto", "tagline": "Rowdy, high-adrenaline street-pop."},
+   {"name": "Zerrydl", "tagline": "Punchy, bass-forward street records."}]},
+  {"title": "Veterans & Adjacent Afro-Fusion", "artists": [
+   {"name": "Olamide", "tagline": "The blueprint for Yoruba street-hop and indigenous cadence."},
+   {"name": "Zlatan", "tagline": "High-voltage street-pop and party-ready groove energy."},
+   {"name": "BNXN", "tagline": "Smooth Afro-fusion vocals."},
+   {"name": "Young Jonn", "tagline": "Clean, hook-heavy Afro-pop."},
+   {"name": "Shallipopi", "tagline": "Slapstick, slang-heavy Benin/Lagos street appeal."},
+   {"name": "Odumodublvck", "tagline": "Harder rap-street energy with big attitude."}]}
+ ]
+}

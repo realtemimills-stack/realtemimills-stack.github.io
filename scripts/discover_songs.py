@@ -447,7 +447,7 @@ def backfill(cat, seeds, max_new):
     now = datetime.now(timezone.utc)
     for a in order:
         if len(added) >= max_new or over(): break
-        room = min(int(a.get("cap") or PER_ARTIST), 20) - count.get(norm(a["name"]), 0)  # cap: 15-20 for big artists, 10 for small (seed-artists.json)
+        room = min(int(a.get("cap") or PER_ARTIST), 25) - count.get(norm(a["name"]), 0)  # cap: 15-20 for big artists, 25 for street-pop focus artists, 10 for small (seed-artists.json)
         if room <= 0: continue
         ents, seen = [], set()
         for cid in a["yt"][:2]:

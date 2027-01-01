@@ -3898,7 +3898,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Asake_performing_in_a_Toronto_concert_(2024)_(cropped).png",
     "via": "Wikimedia Commons"
    },
-   "cap": 20
+   "cap": 25,
+   "street_pop": true
   },
   {
    "name": "Black M",
@@ -4850,7 +4851,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Olamide_Live_In_Concert_(cropped).jpg",
     "via": "Wikimedia Commons"
    },
-   "cap": 15
+   "cap": 25,
+   "street_pop": true
   },
   {
    "name": "Patoranking",
@@ -7866,7 +7868,8 @@
     "source": "https://commons.wikimedia.org/wiki/File:Shallipopi.jpg",
     "via": "Wikimedia Commons"
    },
-   "cap": 15
+   "cap": 25,
+   "street_pop": true
   },
   {
    "name": "Shayma Helali",
@@ -8646,7 +8649,8 @@
    "facts_checked": "2026-12-31",
    "priority": 1,
    "audiomack_slug": "odumodublvck",
-   "cap": 15
+   "cap": 25,
+   "street_pop": true
   },
   {
    "name": "Onejiru",
@@ -12666,7 +12670,8 @@
   {
    "name": "Zinoleesky",
    "yt": [
-    "UChIrS2dMwWHj3cWAUv8Tl8Q"
+    "UChIrS2dMwWHj3cWAUv8Tl8Q",
+    "UCWDxpk9c_1Ab82wDnhEiuGQ"
    ],
    "genre": "Street-hop",
    "region": "Naija",
@@ -12691,7 +12696,8 @@
    "facts_checked": "2026-12-31",
    "priority": 1,
    "audiomack_slug": "zinoleesky",
-   "cap": 10
+   "cap": 25,
+   "street_pop": true
   },
   {
    "name": "Zonke",
@@ -12814,7 +12820,8 @@
   {
    "name": "Ayo Maff",
    "yt": [
-    "UC2CrgoWc_SqvWugv_lD1FTg"
+    "UC2CrgoWc_SqvWugv_lD1FTg",
+    "UCNxj36DUsfd6FkFxpCF1bVA"
    ],
    "genre": "Street-hop",
    "region": "Naija",
@@ -12838,7 +12845,8 @@
    "facts_checked": "2026-12-31",
    "priority": 1,
    "audiomack_slug": "ayomaff",
-   "cap": 10
+   "cap": 25,
+   "street_pop": true
   },
   {
    "name": "Bassma Boussel",
@@ -18989,7 +18997,8 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "bella-shmurda",
-   "cap": 10
+   "cap": 25,
+   "street_pop": true
   },
   {
    "name": "Benson Boone",
@@ -19158,7 +19167,8 @@
   {
    "name": "BNXN",
    "yt": [
-    "UCGCmhbMffOb80CIF8ACTfBA"
+    "UCGCmhbMffOb80CIF8ACTfBA",
+    "UCkj15Vlce-5oMbrZIXcELqA"
    ],
    "genre": "Afrobeats",
    "region": "Naija",
@@ -19167,7 +19177,8 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "bnxn",
-   "cap": 10
+   "cap": 25,
+   "street_pop": true
   },
   {
    "name": "Bob Marley",
@@ -21638,7 +21649,8 @@
   {
    "name": "Fola",
    "yt": [
-    "UCv2Af9Bj3qYvyWBHzLBrCnQ"
+    "UCv2Af9Bj3qYvyWBHzLBrCnQ",
+    "UC_EhfGF8RtZH9vhCzepwL8g"
    ],
    "genre": "Afrobeats",
    "region": "Naija",
@@ -21647,7 +21659,8 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "",
-   "cap": 10
+   "cap": 25,
+   "street_pop": true
   },
   {
    "name": "Fred Mw",
@@ -26272,7 +26285,8 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "",
-   "cap": 10
+   "cap": 25,
+   "street_pop": true
   },
   {
    "name": "S.O YESS OO",
@@ -26733,7 +26747,8 @@
   {
    "name": "Shoday",
    "yt": [
-    "UCK-8x3596zTbHUyb07R2oOA"
+    "UCK-8x3596zTbHUyb07R2oOA",
+    "UCh1wiWDc0kBC1kwOwez5f3w"
    ],
    "genre": "Afrobeats",
    "region": "Naija",
@@ -26742,7 +26757,8 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "officialshoday",
-   "cap": 10
+   "cap": 25,
+   "street_pop": true
   },
   {
    "name": "Sidiki Diabate",
@@ -27725,8 +27741,9 @@
    "emerging": true,
    "qid": "",
    "sitelinks": 0,
-   "cap": 10,
-   "audiomack_slug": ""
+   "cap": 25,
+   "audiomack_slug": "",
+   "street_pop": true
   },
   {
    "name": "Togo Boi",
@@ -28593,7 +28610,8 @@
   {
    "name": "Young Jonn",
    "yt": [
-    "UCyz9HsyG9uh1vio0KZhcrnQ"
+    "UCyz9HsyG9uh1vio0KZhcrnQ",
+    "UCoTAqk396kBXVytQ3s1iavg"
    ],
    "genre": "Street-hop",
    "region": "Naija",
@@ -28602,7 +28620,8 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "youngjonn",
-   "cap": 10
+   "cap": 25,
+   "street_pop": true
   },
   {
    "name": "Young Stunna",
@@ -28745,7 +28764,8 @@
   {
    "name": "Zlatan",
    "yt": [
-    "UCKnwBvLOEePfYPT4KaaUCLw"
+    "UCKnwBvLOEePfYPT4KaaUCLw",
+    "UCv0FrWZxCC47IKYkeZZW6xw"
    ],
    "genre": "Street-hop",
    "region": "Naija",
@@ -28754,7 +28774,8 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "",
-   "cap": 10
+   "cap": 25,
+   "street_pop": true
   },
   {
    "name": "Zuba Ray",
@@ -28770,6 +28791,30 @@
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
    "cap": 10
+  },
+  {
+   "name": "Mavo",
+   "yt": [
+    "UCiR-EDBpE0T6HfU2OM5zuEQ"
+   ],
+   "genre": "Street-hop",
+   "region": "Naija",
+   "source": "youtube-verified",
+   "emerging": true,
+   "cap": 25,
+   "street_pop": true
+  },
+  {
+   "name": "Famous Pluto",
+   "yt": [
+    "UCCYMxzTUTpJ0Tpx5_iKfvuA"
+   ],
+   "genre": "Street-hop",
+   "region": "Naija",
+   "source": "youtube-verified",
+   "emerging": true,
+   "cap": 25,
+   "street_pop": true
   }
  ],
  "_note": "Seed artists for the catalogue auto-pilot. Sources: Wikidata (CC0; official YouTube channel ids P2397, Audiomack P13527, SoundCloud P3040, Spotify, Instagram, website, MusicBrainz) and emerging acts with an official artist channel on YouTube. Songs are only taken from these official channels.",

@@ -42,6 +42,11 @@ jobs:
         run: pip install --quiet pillow mutagen
       - name: Find new official releases
         run: python scripts/discover_songs.py
+      - name: Street-pop focus artists (up to 25 official songs each, data/street-pop.json)
+        continue-on-error: true
+        env:
+          OLF_SP_BUDGET: "240"
+        run: python scripts/street_pop.py
       - name: Build catalogue
         run: python scripts/build_catalog.py
       - name: Tell search engines (IndexNow, free)
@@ -51,7 +56,7 @@ jobs:
         run: |
           git config user.name "Olificec Auto-Pilot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A song artist video artists.html videos.html charts.html upload.html upload-video.html advertise.html dmca.html play.html index.html sitemap.xml data images music
+          git add -A song artist video artists.html videos.html charts.html street-pop.html upload.html upload-video.html advertise.html dmca.html play.html index.html sitemap.xml data images music
           if git diff --cached --quiet; then
             echo "No new songs today."
           else

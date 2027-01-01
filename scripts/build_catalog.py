@@ -624,6 +624,46 @@ def song_page(s, songs):
                 extra=CHCSS + (AUCSS if s.get("audio") else ""), js=f'<script src="/js/song.js?v={V}" defer></script>\n<script src="/js/partner-ads.js?v={V}" defer></script>\n<script src="/js/plays.js?v={AV}" defer></script>\n')
 
 ALL_MAX = 600
+def load_street_pop():
+    try: return json.load(open(P("data", "street-pop.json"), encoding="utf-8"))
+    except Exception as e: log("street-pop", e); return {"sections": []}
+
+def sp_tagline(slug):
+    for sec in STREETPOP.get("sections", []):
+        for x in sec["artists"]:
+            if slugify(x["name"]) == slug: return x.get("tagline", "")
+    return ""
+
+SPCSS = ('<style>.ap-says{margin:8px 0 0;font-size:15px;color:#f1f1f1}.ap-says b{color:#f5c542}.sp-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}'
+         '.sp-a{display:flex;flex-direction:column;gap:4px;padding:10px;border-radius:12px;background:rgba(128,128,128,.08);text-decoration:none;color:inherit}'
+         '.sp-a img,.sp-a .ap-in{width:96px;height:96px;border-radius:50%;object-fit:cover;display:flex;align-items:center;justify-content:center;font-size:32px;font-weight:700;background:#222;color:#f5c542}'
+         '.sp-a b{font-size:16px}.sp-a small{color:#8a8d91}.sp-a i{font-style:normal;font-size:13px;line-height:1.35}</style>\n')
+
+def street_pop_page():
+    """/street-pop.html: Olificec's street-pop focus artists in three groups, with Olificec's own one-line take on each."""
+    secs = ""; items = []
+    for sec in STREETPOP.get("sections", []):
+        cards = ""
+        for x in sec["artists"]:
+            sl = slugify(x["name"]); a = ARTISTS.get(sl)
+            n = len(a["songs"]) if a else 0; nf = len(a.get("feat", [])) if a else 0
+            ph = a.get("photo") if a else ""
+            img = (f'<img src="{esc(ph)}" alt="{esc(x["name"])}" width="96" height="96" loading="lazy" decoding="async">' if ph else
+                   f'<span class="ap-in" role="img" aria-label="{esc(x["name"])}">{esc(initials(x["name"]))}</span>')
+            cnt = f"{n} official song{'s' if n != 1 else ''}" if n else (f"Featured on {nf} song{'s' if nf != 1 else ''}" if nf else "Songs coming soon")
+            inner = f'{img}<b>{esc(x["name"])}</b><small>{cnt}</small><i>{esc(x.get("tagline", ""))}</i>'
+            cards += (f'<a class="sp-a" href="/artist/{sl}.html">{inner}</a>' if a and (n or nf) else f'<div class="sp-a">{inner}</div>')
+            if a and (n or nf): items.append({"@type": "ListItem", "position": len(items) + 1, "url": f"{SITE}/artist/{sl}.html", "name": x["name"]})
+        secs += f'<section class="card pad"><h2>{esc(sec["title"])}</h2><div class="sp-grid">{cards}</div></section>\n'
+    ld = {"@context": "https://schema.org", "@graph": [{"@type": "CollectionPage", "@id": SITE + "/street-pop.html", "url": SITE + "/street-pop.html",
+          "name": "Naija Street-Pop on Olificec", "isPartOf": {"@id": SITE + "/#site"}}, {"@type": "ItemList", "name": "Street-pop artists", "itemListElement": items}]}
+    main = f'''<nav class="bc" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/artists.html">Artists</a> › <span>Street-Pop</span></nav>
+<section class="card pad"><h1>Naija Street-Pop</h1><p class="mut" style="margin:0">The voices of Lagos street-hop and street-pop, from the leaders to the new wave and the veterans who built the sound. Every song plays from the artist&#39;s own official or label YouTube channel. The one-liners are Olificec&#39;s own take.</p></section>
+{secs}<section class="card pad"><p><a class="btn g" href="/charts.html">Olificec Charts</a> <a class="btn g" href="/artists.html">All artists &amp; songs</a></p></section>'''
+    return page("Naija Street-Pop: Zinoleesky, Asake, Bella Shmurda, Olamide & more | Olificec",
+                "Olificec's street-pop guide: Zinoleesky, Asake, Bella Shmurda, FOLA, Ayo Maff, Shallipopi, Olamide, Zlatan, BNXN and more, with official songs from their own channels.",
+                "/street-pop.html", "/artists.html", main, CSP, ld=[ld], extra=SPCSS)
+
 def artists_page(songs):
     temi = [s for s in songs if s.get("featured")]
     promo = [s for s in songs if s.get("promote") and not s.get("featured")]
@@ -644,6 +684,7 @@ def artists_page(songs):
 <label class="sr" for="ag">Genre</label><select id="ag"><option value="">All genres</option>{"".join(f'<option>{esc(g)}</option>' for g in genres)}</select></form>
 <div class="chips" id="ar" aria-label="Region">{"".join(f'<button type="button" class="chip{" on" if not r else ""}" data-r="{esc(r)}">{esc(l)}</button>' for r, l in REGION_CHIPS if not r or any(r in region_tags(s.get("region", "")).split("|") for s in songs))}</div>
 <p class="mut small" id="acount" aria-live="polite"></p>
+<p style="margin:6px 0 0"><a class="btn g" href="/street-pop.html">🔥 Naija Street-Pop: Zinoleesky, Asake, Olamide &amp; more</a></p>
 </section>
 <section class="card pad" id="featured"><h2>Featured: Temi Mills <span class="bdg o">Olificec</span></h2>{feat}</section>
 <section class="card pad" id="trending"><h2>Trending Now <small class="mut">(Olificec plays, last 24 h)</small> <a href="/charts.html" style="font-size:14px">Charts</a></h2><ol class="tr">{tl}</ol></section>
@@ -871,6 +912,7 @@ def charts_page(songs):
     main = f'''<section class="card pad"><h1>Olificec Charts</h1><p class="mut" style="margin:0">Ranked by plays on Olificec only: each time someone presses play here, counted anonymously. These are Olificec plays, not YouTube views or sales.</p>{FREE_LINE}</section>
 <section class="card pad" id="trending-now"><h2>Trending Now <small class="mut">(last 24 hours)</small></h2>{f'<ol class="tr ch">{chart_rows(tn, "plays24")}</ol>' if tn else '<p class="mut">Plays from the last 24 hours show here within the hour. Press play on any song to move it up.</p>'}</section>
 <section class="card pad" id="top-played"><h2>Top Played <small class="mut">(all time, top 20)</small></h2>{f'<ol class="tr ch">{chart_rows(tp, "plays")}</ol>' if tp else '<p class="mut">No plays counted yet.</p>'}</section>
+<section class="card pad"><h2>Naija Street-Pop</h2><p class="mut small" style="margin:0 0 8px">Leading, rising and veteran street-pop voices, with official songs from their own channels.</p><a class="btn g" href="/street-pop.html">Open the Street-Pop guide</a></section>
 <section class="card pad cta"><h2>Get your song on the chart</h2>{FREE_LINE}<a class="btn" href="/upload.html">Upload your music free</a></section>'''
     return page("Olificec Charts: Top Played & Trending Now | Olificec", "The most-played songs on Olificec: all-time Top 20 and what is trending in the last 24 hours, counted from real plays on Olificec.",
                 "/charts.html", "/artists.html", main, CSP, ld=[ld], extra=CHCSS, js=f'<script src="/js/plays.js?v={AV}" defer></script>\n')
@@ -1433,6 +1475,7 @@ def artist_page(a, arts):
 <header class="ap-hero"><div class="ap-ph">{ph}</div>
 <h1>{esc(a["name"])}</h1>
 {'<p class="ap-aka">Temi Mills (TemiMills) · Olificec Music Entertainment, Ikorodu, Lagos</p>' if a["slug"] == "temi-mills" else ""}
+{f'<p class="ap-says"><b>Olificec says:</b> {esc(sp_tagline(a["slug"]))} <a href="/street-pop.html" style="color:#f5c542">Street-Pop guide</a></p>' if sp_tagline(a["slug"]) else ""}
 <p class="ap-sub">{f'{n} song{"s" if n != 1 else ""} on Olificec' if n else f'Featured on {nf} song{"s" if nf != 1 else ""}'}{f' · featured on {nf}' if n and nf else ""} · {esc(" / ".join(a["genres"]))}{(" · " + esc(", ".join(a["regions"]))) if a["regions"] else ""}</p>
 <div class="ap-row"><button type="button" class="ap-fl" data-slug="{a["slug"]}" aria-pressed="false">Follow</button>
 <button type="button" class="ap-sh" data-url="{url}" data-title="{esc(a["name"])} on Olificec" aria-label="Share {esc(a["name"])}"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
@@ -1453,7 +1496,7 @@ def artist_page(a, arts):
 </article>
 <div class="mp" id="mp" hidden><div class="mp-v" id="mpv"></div><div class="mp-b"><span class="mp-c" id="mpc"></span><span class="mp-tx"><b id="mpt"></b><small id="mpa"></small></span><a id="mpl" href="#" class="mp-l">Song page</a><button type="button" id="mpx" aria-label="Close player">✕</button></div></div>'''
     return page(title, meta, path, "/artists.html", main, CSP, ld=ld, bodycls="dk",
-                extra=f'<link rel="stylesheet" href="/artist.css?v={AV}">\n' + (VCSS if a["videos"] else "") + NCSS + "\n" + FCSS,
+                extra=f'<link rel="stylesheet" href="/artist.css?v={AV}">\n' + (VCSS if a["videos"] else "") + NCSS + "\n" + FCSS + (SPCSS if sp_tagline(a["slug"]) else ""),
                 js=f'<script src="/js/artist.js?v={AV}" defer></script>\n<script src="/js/news-strip.js?v={AV}" defer></script>\n')
 
 def write_artists(arts):
@@ -1515,6 +1558,8 @@ def main():
     global SOCIALS
     try: SOCIALS = json.load(open(P("data", "socials.json"), encoding="utf-8")).get("artists", {})
     except Exception: SOCIALS = {}
+    global STREETPOP
+    STREETPOP = load_street_pop()
     VIDEOS = load_videos()
     ARTISTS = build_artists(songs)
     os.makedirs(P("song"), exist_ok=True)
@@ -1536,6 +1581,7 @@ def main():
     write_artists(ARTISTS)
     write_videos(VIDEOS)
     open(P("charts.html"), "w", encoding="utf-8").write(charts_page(songs))
+    open(P("street-pop.html"), "w", encoding="utf-8").write(street_pop_page())
     world_charts(songs)
     for name, fn in (("upload.html", upload_page), ("advertise.html", advertise_page), ("dmca.html", dmca_page), ("play.html", play_page)):
         open(P(name), "w", encoding="utf-8").write(fn())
