@@ -5922,6 +5922,21 @@
    }
   },
   {
+   "name": "Mhd",
+   "qid": "Q23820256",
+   "sitelinks": 12,
+   "yt": [
+    "UCvebOuGWNvuUpZBzpV_Bc9Q"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 15
+  },
+  {
    "name": "MzVee",
    "qid": "Q19958003",
    "sitelinks": 12,
@@ -17767,6 +17782,36 @@
    "cap": 10
   },
   {
+   "name": "3 Finer",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCkKp43GXUTAbG4TROZUWvGQ"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "450",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCHFhYoAVZPPFRV_bZ8K3uUw"
+   ],
+   "region": "Caribbean",
+   "genre": "Dancehall",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "50 Cent",
    "source": "catalogue",
    "audiomack_slug": "50-cent",
@@ -17788,6 +17833,21 @@
    "found_by": "YouTube verified artist channel",
    "cap": 10,
    "audiomack_slug": ""
+  },
+  {
+   "name": "6TH MW",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC0R3dfmrxUgVYLaUWTFIMxA"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
   },
   {
    "name": "6UFF",
@@ -17820,10 +17880,40 @@
    "cap": 10
   },
   {
+   "name": "@Miedjia",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCTErv3Yhuyt7Kc7eNZ0aYhw"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Coupé-Décalé",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "A.R. Rahman",
    "source": "catalogue",
    "audiomack_slug": "a-r-rahman",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "A2 Di Fulani",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCGovCLvnPyLlJ1NwmQcfUJg"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -17839,7 +17929,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Ada Ehi",
@@ -17858,6 +17949,21 @@
    "audiomack_slug": "adaehi"
   },
   {
+   "name": "Adam A. Zango",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCkWoGsrakGzBhS6dozcbYhA"
+   ],
+   "region": "Naija",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Adam O",
    "qid": "",
    "sitelinks": 0,
@@ -17873,10 +17979,40 @@
    "cap": 10
   },
   {
+   "name": "Addi Self",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCNYlde1ptavu1PtoEUqAV5w"
+   ],
+   "region": "Ghana",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Adele",
    "source": "catalogue",
    "audiomack_slug": "adele",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "Adrien Misigaro",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCSKDTbiq3VZhK2X_0hzUL0A"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -17899,7 +18035,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Afro B",
@@ -17947,6 +18084,21 @@
    "found_by": "YouTube verified artist channel",
    "cap": 10,
    "skip": true
+  },
+  {
+   "name": "Ajay Asika",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCn5TiJUXT-fSgjiZVCsZd7w"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
   },
   {
    "name": "Ajebo Hustlers",
@@ -18008,6 +18160,21 @@
    "cap": 10
   },
   {
+   "name": "Alnuu",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCFIWNKEqajV6ISzdvEtYCvg"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Alx Veliz",
    "qid": "",
    "sitelinks": 0,
@@ -18041,6 +18208,22 @@
    "name": "Amadou",
    "source": "catalogue",
    "audiomack_slug": "",
+   "cap": 10,
+   "yt": []
+  },
+  {
+   "name": "Amagaba BURUNDI",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCu2LoQVBrFD6jBjOr9Ff8Kw"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -18080,6 +18263,51 @@
    "cap": 10
   },
   {
+   "name": "AMZY",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCe3dFlBNm0wnEJEZBlHkA7g"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Angel Atieno",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC1UFjyTyO4E6Ey3FELmlpiA"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Anita Macuacua",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCMhA2ouhoyg58Q8hwV4tVlA"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Anko Ozay",
    "qid": "",
    "sitelinks": 0,
@@ -18088,6 +18316,21 @@
    ],
    "region": "Francophone Africa",
    "genre": "Rumba",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Anyidons",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCQSFFdgqo5VxbNc47loZB9g"
+   ],
+   "region": "Naija",
+   "genre": "Highlife",
    "source": "youtube-verified",
    "emerging": true,
    "added": "2026-12-31",
@@ -18116,6 +18359,21 @@
    "cap": 10
   },
   {
+   "name": "Armany KG",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC8z2pMNdLojDx605uri9IEQ"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Asa",
    "yt": [
     "UCROf-FwSDPDXA6NyL2tlDPw"
@@ -18137,6 +18395,111 @@
     "UCqVz5TJCz9Nac35v6ZLTtMA"
    ],
    "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Asidik",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCexmnd3pYegb3p4FGPnahsA"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Asiya Chairlady",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCgJeUewgso6um73PiGYneiQ"
+   ],
+   "region": "Naija",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Aslay",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC6jcUzSgU5iiPVOb_zjiCkA"
+   ],
+   "region": "East Africa",
+   "genre": "Bongo Flava",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Assan Ty",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCU5Wjbnsn7dlXC1Q7OOE88Q"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Attack",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCRIQuPm_QABp-mdezaW39Kg"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Awa Gambia",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCZFCOM5m4w2ensaqJwSn5Uw"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Awet Okbay",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCmvaeX0KgEyp00WEXQDdv0w"
+   ],
+   "region": "East Africa",
    "genre": "Afropop",
    "source": "youtube-verified",
    "emerging": true,
@@ -18173,6 +18536,36 @@
    "cap": 10
   },
   {
+   "name": "B-Face",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCAHRby1-eD2Zxzp0ltrxjsw"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Ba Bethe Gashoazen",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC56d996Ue_6N7nRz59ZiBQw"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Baba Harare",
    "qid": "",
    "sitelinks": 0,
@@ -18181,6 +18574,21 @@
    ],
    "region": "Africa",
    "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Baba T D Jimaranko Kingdom",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCwlZoEIX4A5Dg7O6JYQhdvw"
+   ],
+   "region": "Ghana",
+   "genre": "Afrobeats",
    "source": "youtube-verified",
    "emerging": true,
    "added": "2026-12-31",
@@ -18199,6 +18607,36 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "",
+   "cap": 10
+  },
+  {
+   "name": "Baby S.O.N",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC0NSNvZ0BWAyDz7otV6JUSA"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "BABYDAIZ",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCTxr659nJWk82Wyp3PJX_xQ"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Coupé-Décalé",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -18228,7 +18666,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Bakitenno",
@@ -18246,6 +18685,21 @@
    "cap": 10
   },
   {
+   "name": "Baky Popile",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCtt8SU1FhzvZGPnBbVvlAyQ"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Balaa Mc",
    "qid": "",
    "sitelinks": 0,
@@ -18254,6 +18708,22 @@
    ],
    "region": "East Africa",
    "genre": "Bongo Flava",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10,
+   "audiomack_slug": ""
+  },
+  {
+   "name": "Baladji Kwata",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCnxvHhv5IbhxjjvrmpEUQhg"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Coupé-Décalé",
    "source": "youtube-verified",
    "emerging": true,
    "added": "2026-12-31",
@@ -18275,6 +18745,21 @@
    "cap": 10
   },
   {
+   "name": "BARNELY UGANDA",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCLJZ0giOcKvD_o5rOaPKJHg"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Bayanni",
    "yt": [
     "UCcanjluzHE7FA1nxCU__CJg"
@@ -18289,6 +18774,21 @@
    "cap": 10
   },
   {
+   "name": "BebeCool",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC07yH5hF8K-kNn30YOl220A"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Bebi Philip",
    "qid": "",
    "sitelinks": 0,
@@ -18297,6 +18797,22 @@
    ],
    "region": "Francophone Africa",
    "genre": "Coupé-Décalé",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10,
+   "audiomack_slug": ""
+  },
+  {
+   "name": "Becca Africa",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UClVcBRBx5l4PwbE8RlcGQVQ"
+   ],
+   "region": "Ghana",
+   "genre": "Highlife",
    "source": "youtube-verified",
    "emerging": true,
    "added": "2026-12-31",
@@ -18377,6 +18893,21 @@
    "cap": 10
   },
   {
+   "name": "Big Fizzo",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCqFJ9aC_2uHG6c9YRnAW5zA"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Billie Eilish",
    "source": "catalogue",
    "audiomack_slug": "billieeilish",
@@ -18384,10 +18915,40 @@
    "cap": 10
   },
   {
+   "name": "Bisi Manuel",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCDOnyWM81mpbNOrqdmfXN9Q"
+   ],
+   "region": "Naija",
+   "genre": "Gospel",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "BLACKPINK",
    "source": "catalogue",
    "audiomack_slug": "blackpink",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "Blackt Igwe",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCEhmKMDTZhnbQofxPLd3nWA"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -18470,6 +19031,51 @@
    "cap": 10
   },
   {
+   "name": "Bobby Tootact",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCGb9gncxP5Az1JkPPTNhCPA"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Bongza",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC_CSWRQK36CS0DTeuJlZnFg"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Boohle",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC_xoRLY_WZGsaNKLRJT52zQ"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "BOONDOCKS GANG",
    "qid": "",
    "sitelinks": 0,
@@ -18482,7 +19088,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Boy Spyce",
@@ -18499,10 +19106,40 @@
    "cap": 10
   },
   {
+   "name": "Boyskido",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCYl7C3fOK38sCXJVenj-UIQ"
+   ],
+   "region": "Naija",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Brandon Lake",
    "source": "catalogue",
    "audiomack_slug": "",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "Brenny Jones",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC0Pp3DMlWFa7n0Xu7v4_ckw"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -18520,6 +19157,36 @@
    "found_by": "YouTube verified artist channel",
    "cap": 10,
    "audiomack_slug": ""
+  },
+  {
+   "name": "bro destiny",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC2GJ6cTLqoJhNffMWxH_8Vg"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Brown Joel",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCwA4SfX0PKMu6-7KDy7Y9ag"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
   },
   {
    "name": "Bruce Melodie",
@@ -18562,7 +19229,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "BURAKA",
@@ -18572,6 +19240,21 @@
     "UCdBKmuwv57si0c3lfMcpdSg"
    ],
    "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "BURUKLYN BOYZ",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCoJ0b8z-FS_tuissbov-UUA"
+   ],
+   "region": "East Africa",
    "genre": "Afropop",
    "source": "youtube-verified",
    "emerging": true,
@@ -18591,6 +19274,36 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "busta929",
+   "cap": 10
+  },
+  {
+   "name": "Busy Signal",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UClNCIJZI3zfnuL7MD_q75Fg"
+   ],
+   "region": "Caribbean",
+   "genre": "Dancehall",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Cairo Cpt",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCUisEWJ9o0O9pthjBtklm0w"
+   ],
+   "region": "South Africa",
+   "genre": "Afro-House",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -18615,12 +19328,87 @@
    "cap": 10
   },
   {
+   "name": "Candy Bleakz",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UClGtBnfiv587WHj-YhxNvKg"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Cardi B",
    "source": "catalogue",
    "audiomack_slug": "cardi-b",
    "yt": [
     "UCxMAbVFmxKUVGAll0WVGpFw"
    ],
+   "cap": 10
+  },
+  {
+   "name": "Cardinal X25",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCTa4CCWjCO-RPkZ8pnFhOsA"
+   ],
+   "region": "South Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Castro",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCuZgWjL9OasxNGX2YqTSjcg"
+   ],
+   "region": "Ghana",
+   "genre": "Hip-Hop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Cayo Banks",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCbs8XKDurOoLm-Fu4HOeLlQ"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Ceaserous",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCfZFS5VoRg0Z-OwBKqf8rUQ"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -18631,12 +19419,42 @@
    "cap": 10
   },
   {
+   "name": "Ceeka RSA",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCruJVpBM3gFll6tmxurcaRw"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Central Cee",
    "source": "catalogue",
    "audiomack_slug": "centralcee",
    "yt": [
     "UCV_CsAy5CNBX_uwDQ7RMe1Q"
    ],
+   "cap": 10
+  },
+  {
+   "name": "Cess Ngom",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCtwW2DgFumPinmUBabPl8vw"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -18662,6 +19480,51 @@
    "cap": 10
   },
   {
+   "name": "Check B Magic",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCmU6Vl94egm7wsb_uiLS1pg"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Cheka Katenen Dioubate",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCwjoJaubBBW2W74T1xeLg1A"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Cheque",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCnnT5AexB2mZoHym_jpq9lQ"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "CHESTER",
    "qid": "",
    "sitelinks": 0,
@@ -18669,6 +19532,51 @@
     "UChr1Eo1FGhoeLnAuEEPRtfw"
    ],
    "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Chiboo",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCqRrj-8A5MaqZETESlwFyKw"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Chidinma Ekile",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCqKLLizvLLomNBwB9fRzqJQ"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Coupé-Décalé",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Chief One",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCKGFmDrVLdRCD_GAGZLwimg"
+   ],
+   "region": "Francophone Africa",
    "genre": "Afropop",
    "source": "youtube-verified",
    "emerging": true,
@@ -18691,10 +19599,70 @@
    "cap": 10
   },
   {
+   "name": "Chiksy",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCQnaj4JKGG4ghZEl4E4l-qA"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Childish Gambino",
    "source": "catalogue",
    "audiomack_slug": "childish-gambino",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "Chile 84 Normal Cheee",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCdBZT_eUfkSIwQtfeuDCxow"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Chily",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC7CDNcW5DoZe3t0XpKFWUlQ"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Rumba",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Chinedu",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCt94HT3ZmBNyshcNse20yxQ"
+   ],
+   "region": "Naija",
+   "genre": "Highlife",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -18706,6 +19674,22 @@
    ],
    "region": "East Africa",
    "genre": "Bongo Flava",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10,
+   "audiomack_slug": ""
+  },
+  {
+   "name": "Chizie",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCtDjmiSRH_YTtfzsHZEBdrg"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
    "source": "youtube-verified",
    "emerging": true,
    "added": "2026-12-31",
@@ -18734,7 +19718,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Christopher Mwahangila",
@@ -18749,7 +19734,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Chronixx",
@@ -18775,10 +19761,40 @@
    "audiomack_slug": ""
   },
   {
+   "name": "CIZA",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC73PP9j19LxoWc-tml8NE3A"
+   ],
+   "region": "South Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Coldplay",
    "source": "catalogue",
    "audiomack_slug": "coldplay",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "Coll Snasher",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCl66Hyl4VDN8sxjvZH7WwGQ"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -18794,7 +19810,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Conex et Don",
@@ -18820,6 +19837,21 @@
    ],
    "region": "Caribbean",
    "genre": "Dancehall",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "CowBoii",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCcDj4cPcaDts-0RonAFHo_A"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
    "source": "youtube-verified",
    "emerging": true,
    "added": "2026-12-31",
@@ -18871,6 +19903,21 @@
    "cap": 10
   },
   {
+   "name": "Cruel Santino",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCgb5U8LJjWrgxEsnwYKmEog"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Crysto Panda",
    "qid": "",
    "sitelinks": 0,
@@ -18883,7 +19930,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "CUHDEEJAH",
@@ -18901,10 +19949,55 @@
    "cap": 10
   },
   {
+   "name": "CYSOUL",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCty1sTy-C1wx8wKholQalow"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "D'banj",
    "source": "catalogue",
    "audiomack_slug": "",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "D-ONE",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC5RZCpNS9GY1M9_4vABle4w"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Daaraj Family",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCzUSwIuz1O3R8VcCB_x_d2Q"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -18968,6 +20061,66 @@
    "skip": true
   },
   {
+   "name": "Dankie Boi",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCxYW4MwGRSLNYIDhP-i-8GQ"
+   ],
+   "region": "South Africa",
+   "genre": "Afro-House",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Danmusa New Prince",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC8eKS_lqouqwRuQcdkgAlow"
+   ],
+   "region": "Naija",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Daphne",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCfw4etBu0dIYD8XOUzidDKw"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Darassa",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCkCagVUuqUEIquMvHCqka1Q"
+   ],
+   "region": "East Africa",
+   "genre": "Bongo Flava",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Darkoo",
    "qid": "",
    "sitelinks": 0,
@@ -18994,6 +20147,21 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "darkovibes",
+   "cap": 10
+  },
+  {
+   "name": "Dauda Kahutu Rarara",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC-MK0W08QFLkReXKyPEHK4w"
+   ],
+   "region": "Naija",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -19073,6 +20241,21 @@
    "cap": 10
   },
   {
+   "name": "DELERO KING",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCjAO3Pez5XiHTtVL3eREJEg"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "DEMENTOS",
    "qid": "",
    "sitelinks": 0,
@@ -19118,6 +20301,21 @@
    "cap": 10
   },
   {
+   "name": "Dialébène",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCN0IGrdratl0hqM5d-CVu_Q"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Diana Hamilton",
    "qid": "",
    "sitelinks": 0,
@@ -19132,6 +20330,21 @@
    "found_by": "YouTube verified artist channel",
    "cap": 10,
    "audiomack_slug": ""
+  },
+  {
+   "name": "Dice Ailes",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC5EDhL0AJnsxt_4_fHvplZg"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
   },
   {
    "name": "Dieyla",
@@ -19161,7 +20374,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Diljit Dosanjh",
@@ -19201,6 +20415,81 @@
    "cap": 10
   },
   {
+   "name": "DJ DADAMAN",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC9v4tbuFHVpmRyrnwnVuU7g"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "DJ DEE ONE",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCQvWekE9ZAjYRdIQzRKmvhw"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Dj Givy Baby",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC9GiK29SjgRRAvxinTsLy1A"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Dj Gun Do",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCMZAERkpUlSRXZolUuhvnSQ"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "DJ Micsir",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCXN3HbSJLg6hpfi2gQhtgEw"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "DJ mytymike",
    "qid": "",
    "sitelinks": 0,
@@ -19209,6 +20498,21 @@
    ],
    "region": "Naija",
    "genre": "Fuji",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Dj Nast",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCOgoJPjF7VQ5O0-T60CYH7g"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
    "source": "youtube-verified",
    "emerging": true,
    "added": "2026-12-31",
@@ -19239,6 +20543,36 @@
    "cap": 10
   },
   {
+   "name": "DJ Stokie",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCb-Lu4rNoqflimIEF297dsQ"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "DJ Tarico",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCm6PCTdKndc91kZk4fLKCVg"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Dj Tease",
    "qid": "",
    "sitelinks": 0,
@@ -19253,6 +20587,21 @@
    "found_by": "YouTube verified artist channel",
    "cap": 10,
    "audiomack_slug": ""
+  },
+  {
+   "name": "Dj Vigi",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC2VWjkpayVKewGgmb0ROYpg"
+   ],
+   "region": "South Africa",
+   "genre": "Afro-House",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
   },
   {
    "name": "DJames",
@@ -19302,6 +20651,36 @@
    "cap": 10
   },
   {
+   "name": "Djy Vino",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCwoF9EWuR5Dcj_4EciHyHdQ"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Dlala Camie",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCGDfjILMomJd7Mh1Ajq8fAQ"
+   ],
+   "region": "South Africa",
+   "genre": "Afro-House",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Dlala Thukzin",
    "qid": "",
    "sitelinks": 0,
@@ -19336,13 +20715,29 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Doja Cat",
    "source": "catalogue",
    "audiomack_slug": "doja-cat",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "Don Deeya",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCDay9qhVbXDxXajHT9nAIGQ"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -19362,10 +20757,115 @@
    "skip": true
   },
   {
+   "name": "Don Vs De Stage Killer",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCJLIUr6bAwVdgCsJwTYjwDA"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "DonJay",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCczsc475j9hkFgkM-odBxZw"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Rumba",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Dorty",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCh0owNfIPipOpc50gaKMMsQ"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Coupé-Décalé",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Double Jay OnceAgain",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCalraCaqhTtBXpAgzDNbqTw"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Drake",
    "source": "catalogue",
    "audiomack_slug": "drake",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "Drama T",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCz43BLa4tq0JvitUi6yAUNA"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "DRE-A",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC0hHx81t1IZgC03Ka_tS8KA"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Coupé-Décalé",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Drifta Trek",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCNRgpuS7iiD503tCbeuRXLg"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -19388,7 +20888,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Dully Sykes",
@@ -19403,7 +20904,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "dullysykes"
   },
   {
    "name": "Dunsin Oyekan",
@@ -19417,6 +20919,21 @@
    "source": "catalogue",
    "audiomack_slug": "ed-sheeran",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "Eddie King",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCFC7psO7bkrMpI3S7UMFgXw"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -19436,6 +20953,51 @@
    "audiomack_slug": ""
   },
   {
+   "name": "Efya",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCojlZGfRwah15hinY6f-FNw"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Ejima042",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCuo8XpFNhy40DzZri_x-uRA"
+   ],
+   "region": "Naija",
+   "genre": "Highlife",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Ejyk Nwamba",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCgFSUQxQlS162mp60OmsK2A"
+   ],
+   "region": "Naija",
+   "genre": "Highlife",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Element Eleéeh",
    "qid": "",
    "sitelinks": 0,
@@ -19448,7 +21010,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Elevation Worship",
@@ -19489,6 +21052,36 @@
    "audiomack_slug": ""
   },
   {
+   "name": "ElJay x Swizz",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCCXGxe_ywnB4FEWlynHjkLA"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "ELMAH",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCtXV1a-9j70G1SriRNiIxMQ"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Ema Onyx",
    "qid": "",
    "sitelinks": 0,
@@ -19509,6 +21102,21 @@
    "source": "catalogue",
    "audiomack_slug": "eminem",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "EmmaOMG",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCj_IY06T93dst_kvD7UmKcw"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -19622,7 +21230,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Eugy",
@@ -19666,7 +21275,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "fathermoh"
   },
   {
    "name": "Fave",
@@ -19680,6 +21290,36 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "fave",
+   "cap": 10
+  },
+  {
+   "name": "FelixWazekwa",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC9DFthGWW5GKTM_xAZtsRtg"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Rumba",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Felo le Tee",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCQ1qJ99oI0qbnHz4oFViVKg"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -19709,13 +21349,59 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Fido",
    "source": "catalogue",
    "audiomack_slug": "",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "Fik Fameica",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCELuUleawzWkeScOLRiqM-Q"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Fikeraddis Nekatibeb",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCNxCXR6lL5hpZU_a6OIA0VA"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Fiokee",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC1532SybJNQ3LoKro0F40YA"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -19733,6 +21419,36 @@
    "cap": 10
   },
   {
+   "name": "Flexy Joe",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCb0VWkDkShQ6ndLAH_sLSjA"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "FLOBY",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCngSrQijTyY5hYEr47qOWHg"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Fola",
    "yt": [
     "UCv2Af9Bj3qYvyWBHzLBrCnQ"
@@ -19744,6 +21460,51 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "",
+   "cap": 10
+  },
+  {
+   "name": "Fred Mw",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCZOxqJuaD2MUFrzR4eU4DAA"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Freeman HKD",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC6S9xzUG8jp4w6KPzoW4unw"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Freetown Collective",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC19kzFvvEeLLSpcdU0yY89A"
+   ],
+   "region": "Caribbean",
+   "genre": "Dancehall",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -19759,7 +21520,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "G4 Boyz",
@@ -19836,6 +21598,22 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
+   "cap": 10,
+   "audiomack_slug": "gilad"
+  },
+  {
+   "name": "Giveness Ngao",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCmOMBTTS6EodzeWMp8-CYVg"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -19871,6 +21649,21 @@
    "audiomack_slug": "goyamenor"
   },
   {
+   "name": "Greatman Takit",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCiXb9-vEAGIvihK5EWA4-Fw"
+   ],
+   "region": "Naija",
+   "genre": "Gospel",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Guchi",
    "yt": [
     "UCvE8j8JVoJ9OlrbXUjgNIbQ"
@@ -19892,6 +21685,21 @@
     "UCrrUit2tPfsCb5yrVMF1gFw"
    ],
    "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "HAA Q SEE MALI",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCoKjWyyT4pbZ4uonRd2WTFQ"
+   ],
+   "region": "Francophone Africa",
    "genre": "Afropop",
    "source": "youtube-verified",
    "emerging": true,
@@ -19928,7 +21736,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Hamadai",
@@ -19943,13 +21752,29 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "hamadai"
   },
   {
    "name": "Harry Styles",
    "source": "catalogue",
    "audiomack_slug": "harrystyles",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "Haziska",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCmKkPxEj8tSG5ThcG9mXgBA"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -19961,6 +21786,22 @@
    ],
    "region": "East Africa",
    "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10,
+   "audiomack_slug": ""
+  },
+  {
+   "name": "Hi Levelz",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC7RYxCASDpXgXK3r2RYzSMw"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
    "source": "youtube-verified",
    "emerging": true,
    "added": "2026-12-31",
@@ -19987,7 +21828,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Hotkid",
@@ -20036,6 +21878,21 @@
    "skip": true
   },
   {
+   "name": "Hussaini M Pizzah",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCbf1sk0IfLCzVHVe-dmkLGQ"
+   ],
+   "region": "Naija",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "I'M LOISO",
    "qid": "",
    "sitelinks": 0,
@@ -20079,7 +21936,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Imani Ray",
@@ -20105,6 +21963,21 @@
    ],
    "region": "Caribbean",
    "genre": "Dancehall",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "iShan Ril Baaad",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCXGAzgF-9Xf0gOl90X6tHtg"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
    "source": "youtube-verified",
    "emerging": true,
    "added": "2026-12-31",
@@ -20147,6 +22020,37 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
+   "cap": 10,
+   "audiomack_slug": "iyanii"
+  },
+  {
+   "name": "IZERE",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC-MjLjaTTT26X7GvDAfEmuw"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Izrael & Nalu",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCmRgI6aSTyBm6Xp-pwqspuA"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -20181,6 +22085,21 @@
    "cap": 10
   },
   {
+   "name": "JAHCI KOLE",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC7RsNHsBXjibi4wpevC3iow"
+   ],
+   "region": "Caribbean",
+   "genre": "Dancehall",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Jahyanai King",
    "qid": "",
    "sitelinks": 0,
@@ -20189,6 +22108,36 @@
    ],
    "region": "Caribbean",
    "genre": "Dancehall",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "JAIVAH",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCkn6aLn19XhmIA4uYbfNGnQ"
+   ],
+   "region": "East Africa",
+   "genre": "Bongo Flava",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Jally Naya",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCrw4W0jaAhmzPiX6rdCpv2g"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
    "source": "youtube-verified",
    "emerging": true,
    "added": "2026-12-31",
@@ -20228,6 +22177,36 @@
    "audiomack_slug": ""
   },
   {
+   "name": "Jaydee Bombshell",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCQmR7kLmYTsKIcuwwBSMh4w"
+   ],
+   "region": "Naija",
+   "genre": "Highlife",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "JAZZWRLD",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCbK_Kq2NAyBCblzWWGc6hmw"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Jennifer Dias",
    "qid": "",
    "sitelinks": 0,
@@ -20243,10 +22222,85 @@
    "cap": 10
   },
   {
+   "name": "Jennifer Eliogu",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCxzHoxyFxucypvxMig5w7HA"
+   ],
+   "region": "Naija",
+   "genre": "Highlife",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Jimmy Johnson (Jimmy D Psalmist)",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC9Khfjm3AVAd9pc72R52ITA"
+   ],
+   "region": "Naija",
+   "genre": "Gospel",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Jizzle",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCVIt-C74SpORkd-Pxh4N1sg"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Jnr Spragga",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCnd7uA3XSqpyC2NgzmP4K1g"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Joe Mettle",
    "source": "catalogue",
    "audiomack_slug": "joemettle",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "joepraize",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC7VcakvLzpcnCINLzSVRPbQ"
+   ],
+   "region": "Naija",
+   "genre": "Gospel",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -20276,7 +22330,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Joyce Blessing",
@@ -20302,10 +22357,40 @@
    "cap": 10
   },
   {
+   "name": "Juliana Kanyomozi",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCcUGS4MnZPfq1NBwgBKNlbQ"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Jung Kook",
    "source": "catalogue",
    "audiomack_slug": "",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "JZyNO",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCAlQRO-j5UYvl6Tfl5Iz0eg"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -20330,6 +22415,21 @@
    "sitelinks": 0,
    "yt": [
     "UCcWfuyG2dx6h_MhrjIjTmdg"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Kaley Bag",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC5gxRjdHwMzTucqpp4X8n9g"
    ],
    "region": "Africa",
    "genre": "Afropop",
@@ -20371,6 +22471,36 @@
    "skip": true
   },
   {
+   "name": "KAPEKE",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCHBV1p__N2LPEdpXhLa0x9Q"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Kapitani",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCiGVvOqjO1rm0BBc5jtjVJA"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Karan Aujla",
    "source": "catalogue",
    "audiomack_slug": "karanaujla",
@@ -20384,6 +22514,36 @@
    "source": "catalogue",
    "audiomack_slug": "karolg",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "Kataleya & Kandle",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCTRcVOSJYCvbZ3uZLvc1kAA"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Kativui Mweene",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC1tKM2PyiWtn4-VDV8jYJuQ"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -20401,6 +22561,21 @@
    "found_by": "YouTube verified artist channel",
    "cap": 10,
    "audiomack_slug": ""
+  },
+  {
+   "name": "KAYAWOTO KAYAWOTO",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC_W_vEW1j7brbHWtwTaXINA"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
   },
   {
    "name": "Kaysha",
@@ -20426,6 +22601,22 @@
    ],
    "region": "Francophone Africa",
    "genre": "Coupé-Décalé",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10,
+   "audiomack_slug": "kedjevara"
+  },
+  {
+   "name": "kell kay",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCeCTy9tGhtc0vFmyQIXBQIQ"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
    "source": "youtube-verified",
    "emerging": true,
    "added": "2026-12-31",
@@ -20482,6 +22673,66 @@
    "cap": 10
   },
   {
+   "name": "Kenya Vaun",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCeJ1ko4o-xOlbTtxHq8vKHg"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Kes The Band",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCcrD4bSGlvWGm1Bu1YFiLFQ"
+   ],
+   "region": "Caribbean",
+   "genre": "Dancehall",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Keturah",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC92VJ8c_z4weDw6ETyUSbkg"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Kfabbz",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCq_f0aw_8eaw3F7ktq67L8w"
+   ],
+   "region": "Naija",
+   "genre": "Street-hop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Khaid",
    "yt": [
     "UCMf0Pbiqx_igxy0xQXvtBhg"
@@ -20493,6 +22744,21 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "khaid",
+   "cap": 10
+  },
+  {
+   "name": "kid Dj",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCD4oORMAotvEie8O-f7lk_A"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -20510,6 +22776,21 @@
    "cap": 10
   },
   {
+   "name": "Kidum Kibido",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCKSfpukXUZy8qsQlBdU-8pg"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "King Boss LAJ",
    "qid": "",
    "sitelinks": 0,
@@ -20517,6 +22798,21 @@
     "UC2HK_Z-yzRPiWfAl9DByxkQ"
    ],
    "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "King Juba",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCvjMIxQt9Qo4i3eA-816xRQ"
+   ],
+   "region": "East Africa",
    "genre": "Afropop",
    "source": "youtube-verified",
    "emerging": true,
@@ -20563,6 +22859,21 @@
    "cap": 10
   },
   {
+   "name": "KISA",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCBaW4LYkrdMBdWuwdgCyJAw"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Kizz Daniel",
    "yt": [
     "UC1NnPocepJaxebLAcSm0dVw",
@@ -20575,6 +22886,21 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "kizzdaniel",
+   "cap": 10
+  },
+  {
+   "name": "Kocee",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCdLFfbaP_-pIgr_dGmne1-A"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -20630,6 +22956,51 @@
    "cap": 10
   },
   {
+   "name": "KONSHENS",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCTK7bxUEGzyxDB23qfkQSbA"
+   ],
+   "region": "Caribbean",
+   "genre": "Dancehall",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Korchach",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCc5xaGD7CkOcALAR5tPKygQ"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Kraff",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCccBmDb2c0CQH5i-YEgdvgQ"
+   ],
+   "region": "Caribbean",
+   "genre": "Dancehall",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Kuami Eugene",
    "yt": [
     "UCX3YsgO93ZVeMeJ2FTA-l2g"
@@ -20655,6 +23026,21 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "",
+   "cap": 10
+  },
+  {
+   "name": "Kupa",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCqSuqXs2hCTMjzY-NCj2VBQ"
+   ],
+   "region": "South Africa",
+   "genre": "Afro-House",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -20700,6 +23086,21 @@
    "cap": 10
   },
   {
+   "name": "LaCabra",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCJTVlb0r4Y8KVPu6zs8E8YA"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "LaDirectrice",
    "qid": "",
    "sitelinks": 0,
@@ -20737,6 +23138,21 @@
    "cap": 10
   },
   {
+   "name": "Lady Kola",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCBWhIT90-JXl6sL4cixzVDA"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "LAMALGAME .",
    "qid": "",
    "sitelinks": 0,
@@ -20744,6 +23160,51 @@
     "UCpbuQw7opEos3fa9pbEzG5A"
    ],
    "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Larry G",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCY1mQuHC6zAeOJ0xL4a_-3g"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Larry Gaaga",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCrJOf2HeKFVbV2isobqCXTg"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Larson Angok Garang",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCW6lWc4SQXPNdCdWNvWlaMA"
+   ],
+   "region": "East Africa",
    "genre": "Afropop",
    "source": "youtube-verified",
    "emerging": true,
@@ -20782,10 +23243,40 @@
    "skip": true
   },
   {
+   "name": "Lava Lava",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCJDZyIgX6-eA80GWNiajXBw"
+   ],
+   "region": "East Africa",
+   "genre": "Bongo Flava",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "LE SSERAFIM",
    "source": "catalogue",
    "audiomack_slug": "le-sserafim",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "Leemckrazy",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCCmsSRNCwsGtYRetheHZMUQ"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -20816,7 +23307,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Les Boys de Medeline",
@@ -20849,6 +23341,51 @@
    "cap": 10
   },
   {
+   "name": "Lidiop",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCiVuuj3QeMRwlOXOe6Fs-cg"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Lil Diamond South Sudan",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCdPz4lgK6UFLwVhbV2dBJbA"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "LIL FLEX",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCEhH1-GuinNmOjsO6JhCY1A"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Coupé-Décalé",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Lil Kesh",
    "yt": [
     "UCvH7lZhSsuzxyxK-tAKZdNw"
@@ -20863,10 +23400,70 @@
    "cap": 10
   },
   {
+   "name": "Lil More",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC2pzvphDfJBpQHcvenjzLJQ"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Lil Nas X",
    "source": "catalogue",
    "audiomack_slug": "lilnasx",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "Lilian Nneji",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCeohNzClfdJcfDs38SGIghQ"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Lilin Baba",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UClU5QkUqFL4a7AdxScHa2Vg"
+   ],
+   "region": "Naija",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Liloca",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCSDDAjDZ8QU0iGtKTPj29Kw"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -20898,6 +23495,21 @@
    "cap": 10
   },
   {
+   "name": "Loic Sumfor",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCCekY-D5U72DF95RVq62Y5w"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Lojay",
    "yt": [
     "UCoF1punou11zNGDLDx4cdGw"
@@ -20909,6 +23521,66 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "lojay",
+   "cap": 10
+  },
+  {
+   "name": "Lolilo Simba",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCt3QIFL1Wcph-RbIBF1YEdQ"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Lowfeye",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCIwhRWvrvqLXcrozlFJwL7A"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "LSD",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCu13HsbxhO3-v6uKgtsz6Uw"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "LUCASRAP$",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCHhg6vnj9X4aq9NnHcEo_gg"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -20926,6 +23598,21 @@
    "found_by": "YouTube verified artist channel",
    "cap": 10,
    "skip": true
+  },
+  {
+   "name": "Luigi Maclean",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC-34GAofe8rSgMyplA2MQMA"
+   ],
+   "region": "Ghana",
+   "genre": "Gospel",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
   },
   {
    "name": "Luis Fonsi",
@@ -20951,6 +23638,51 @@
    "skip": true
   },
   {
+   "name": "Lul Simon",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCbi-n8MhLW-hD6f0S7rMILw"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Lundi",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCjVOa_vWoUIdnwkIQtr5TCQ"
+   ],
+   "region": "South Africa",
+   "genre": "Gospel",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Lungelo Hlongwane",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCdsKpHxdiBF7xZdxbvd9IaA"
+   ],
+   "region": "South Africa",
+   "genre": "Gospel",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "M.O.R",
    "qid": "",
    "sitelinks": 0,
@@ -20958,6 +23690,21 @@
     "UCyQgAQwCVqsA82TkT3e0yGw"
    ],
    "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Macco Bwoy",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCzcLDZqC9am3ZcXptHHhNrQ"
+   ],
+   "region": "East Africa",
    "genre": "Afropop",
    "source": "youtube-verified",
    "emerging": true,
@@ -20981,10 +23728,27 @@
    "cap": 10
   },
   {
+   "name": "Machiir",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCSr1IPnUFEERBYYU8Ziny0A"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Mafikizolo",
    "source": "catalogue",
    "audiomack_slug": "",
-   "yt": [],
+   "yt": [
+    "UCqyuB-Y1zGRwO8wRNYGW92A"
+   ],
    "cap": 10
   },
   {
@@ -20999,6 +23763,21 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "magixx",
+   "cap": 10
+  },
+  {
+   "name": "Magwe ZA",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCv0PEsBAT53RunfkPYC1oQQ"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -21049,7 +23828,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Marc Anthony",
@@ -21099,7 +23879,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Masicka",
@@ -21117,11 +23898,72 @@
    "cap": 10
   },
   {
+   "name": "Massamba Amadeus",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC60gTANyZNMy9HDKJiyl38A"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Massiive98",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC6TTAREu-cNgejjL7EATXhQ"
+   ],
+   "region": "South Africa",
+   "genre": "Afro-House",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "MATATA",
    "qid": "",
    "sitelinks": 0,
    "yt": [
     "UCJ2XnwRKT0ksT9E1lri1wlg"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10,
+   "audiomack_slug": ""
+  },
+  {
+   "name": "Mathuch Baak Deng",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCFZth6yskEEIpCnsLFAxiEw"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "MAULANA AND REIGN UG",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCX6cJ5e9PZojUy7rB77iGsA"
    ],
    "region": "East Africa",
    "genre": "Afropop",
@@ -21175,6 +24017,36 @@
    "cap": 10
   },
   {
+   "name": "MBUZI",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCfjLW8g4QCmD5YiD4WkxGBQ"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "MCG Empire",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCP0ZGME9iecaMpyOqz51-SQ"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Medikal",
    "yt": [
     "UC71G4bTa62VAykgkMUSaY5w"
@@ -21201,6 +24073,37 @@
    "sitelinks": 0,
    "yt": [
     "UCuRGQqKKdPOSPB0XG5VNk5g"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10,
+   "audiomack_slug": ""
+  },
+  {
+   "name": "Mellow",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCckY25-tk7JgwPCs3L-pFqQ"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Melody Uganda",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCczc67vV1W0ll_tjOT9Boig"
    ],
    "region": "East Africa",
    "genre": "Afropop",
@@ -21252,7 +24155,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "MFR Souls",
@@ -21271,11 +24175,11 @@
    "audiomack_slug": "mfrsouls"
   },
   {
-   "name": "Mhd",
+   "name": "Mia Guisse",
    "qid": "",
    "sitelinks": 0,
    "yt": [
-    "UCvebOuGWNvuUpZBzpV_Bc9Q"
+    "UC-F37PsWVJVCzmsK9H48Csw"
    ],
    "region": "Francophone Africa",
    "genre": "Afropop",
@@ -21307,6 +24211,81 @@
    "cap": 10
   },
   {
+   "name": "Milkolm",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCxfeygn_RFqTAdUZlsc5vOw"
+   ],
+   "region": "UK",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "MIMIE",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCmbQrPOKhngahMd9u4ro7wA"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Minister GUC",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCAdAODvRZIWoY2RtdxdGyPA"
+   ],
+   "region": "Naija",
+   "genre": "Gospel",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "MINZ",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCxUq5I9bQ7m07a9I4u8MtOA"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Coupé-Décalé",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Mlaka Maliro",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCQZaEjwcI32NpRzA0OFZiUw"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Mmatema",
    "qid": "",
    "sitelinks": 0,
@@ -21315,6 +24294,97 @@
    ],
    "region": "South Africa",
    "genre": "Gospel",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10,
+   "audiomack_slug": ""
+  },
+  {
+   "name": "Mmuta Di Uto",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCsYsgOrQUbmbP5RRRZ3Btjg"
+   ],
+   "region": "Naija",
+   "genre": "Highlife",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Molaré Molare",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCY_k10XB3KYRUQzE6vEXw-A"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Coupé-Décalé",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Molze",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCdUSruH9dPJH7oDTY6Vywkg"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Moonlight Gambia",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCckmzJcXVhvHNoHmJfAPU0w"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Mophty",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCzbTI958UiQX3poBHXPoANw"
+   ],
+   "region": "Ghana",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Morgan Nero",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCNIxYCThlaLztiIfI5oRuAA"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
    "source": "youtube-verified",
    "emerging": true,
    "added": "2026-12-31",
@@ -21392,6 +24462,21 @@
    "cap": 10
   },
   {
+   "name": "Mr-Luu de Stylist",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCN-3_6cnu8F3RyPTeweyLeA"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Mr. Bow",
    "qid": "",
    "sitelinks": 0,
@@ -21423,6 +24508,36 @@
    "audiomack_slug": ""
   },
   {
+   "name": "Mthunzi",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCdy6KXs9n_nYPSk5wOFVaiQ"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Mufaro Manetsa",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCnwD2S4lz72pY8GVNklzMEw"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Munzwe1 Big Shark",
    "qid": "",
    "sitelinks": 0,
@@ -21438,6 +24553,21 @@
    "cap": 10
   },
   {
+   "name": "Mzu M",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCi-IT4eBAMxETsRYJ3I7Caw"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Mzukulu",
    "qid": "",
    "sitelinks": 0,
@@ -21446,6 +24576,22 @@
    ],
    "region": "South Africa",
    "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10,
+   "audiomack_slug": "mzukulu"
+  },
+  {
+   "name": "N.J.G.B Band",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC79rdPbzVr1fDhQ_zFLNi3g"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Rumba",
    "source": "youtube-verified",
    "emerging": true,
    "added": "2026-12-31",
@@ -21469,6 +24615,36 @@
    "audiomack_slug": "naceemusic"
   },
   {
+   "name": "Nadia Mukami #AfricanPopStar",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCjXVvJqLERkvsGTB-TKLx6Q"
+   ],
+   "region": "East Africa",
+   "genre": "Bongo Flava",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Nailah Blackman",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCdJRBh8ieyjH4UWWzpCC-hQ"
+   ],
+   "region": "Caribbean",
+   "genre": "Dancehall",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Naira Marley",
    "yt": [
     "UCNWtzYVo1PYlV3ZsLRwe3Pw"
@@ -21480,6 +24656,51 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "naira-marley",
+   "cap": 10
+  },
+  {
+   "name": "Nally",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCyjm3xUZQOyDsMDxIbgXOAg"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "nana adobea sikapa",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCLqgRLGsuVbh6jub6GhXG6A"
+   ],
+   "region": "Ghana",
+   "genre": "Gospel",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Nandipha808",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC0QWUhX0eXy-Z-xcasUhd-A"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -21512,6 +24733,21 @@
    "cap": 10
   },
   {
+   "name": "Natacha Burundi",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCkKTwGg9aVGJw-Y21hFG5Qg"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Nathaniel Bassey",
    "source": "catalogue",
    "audiomack_slug": "nathaniel-bassey",
@@ -21526,6 +24762,22 @@
     "UCx5nRzw6GnFnaoibNFIAQzQ"
    ],
    "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10,
+   "audiomack_slug": ""
+  },
+  {
+   "name": "Nazifi Asnanic",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC2_NcNiAYpZL9_07mk3ZDig"
+   ],
+   "region": "Naija",
    "genre": "Afropop",
    "source": "youtube-verified",
    "emerging": true,
@@ -21566,6 +24818,21 @@
    "audiomack_slug": ""
   },
   {
+   "name": "Neeja",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCc9ljJpX-h5yM-3sBjprNpw"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Neema Gospel Choir",
    "qid": "",
    "sitelinks": 0,
@@ -21578,6 +24845,37 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
+   "cap": 10,
+   "audiomack_slug": ""
+  },
+  {
+   "name": "Nelson Tivane",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCG_fSJxskFmyOofoZMbqCsQ"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Newie",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCNay-5FcK8Vy9UQE45-mA8w"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -21585,6 +24883,36 @@
    "source": "catalogue",
    "audiomack_slug": "newjeans-music",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "Ngbyoungrich",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCH1K8SY-sbNjl4fKubPuFRw"
+   ],
+   "region": "Ghana",
+   "genre": "Drill",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Nia Pearl",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCvT2IYkRNt6VrJLzS11ySvA"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -21618,6 +24946,21 @@
    "cap": 10
   },
   {
+   "name": "Niska",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCtHtVptJ7tDRvbZrTFDrf7A"
+   ],
+   "region": "Francophone Europe",
+   "genre": "Pop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Njerae",
    "qid": "",
    "sitelinks": 0,
@@ -21630,7 +24973,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Nkosazana Daughter",
@@ -21663,6 +25007,81 @@
    "audiomack_slug": ""
   },
   {
+   "name": "Noble Omoniyi",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC0fZ-tXb1Pxz1inrd52QTGw"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Nobuhle",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCVzwd58nqmHsw8-RvGBmB4w"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Nomcebo Zikode",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCRUCFZTw9F8n678MBBJXLBg"
+   ],
+   "region": "South Africa",
+   "genre": "Afro-House",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Nontokozo Mkhize",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC8Ne8v8V5GARvMp32zf080Q"
+   ],
+   "region": "South Africa",
+   "genre": "Gospel",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Nura M Inuwa",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UChJQuMGiaktTvgqnpibErcw"
+   ],
+   "region": "Naija",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Nviiri the Storyteller",
    "yt": [
     "UCEly_O1P_iUpOV-QjsDXccw"
@@ -21674,6 +25093,36 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "nviirithestoryteller",
+   "cap": 10
+  },
+  {
+   "name": "Nyancho aka Apachaky",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCxziQyBIPEg5BCIbJDuFb1A"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Nyewuo Family",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC6kkO0rE12r5oSKTosW13Mw"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -21692,6 +25141,51 @@
    "cap": 10
   },
   {
+   "name": "Obaapa Christy",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCexePTWoEC19D3NDdVRlS8w"
+   ],
+   "region": "Ghana",
+   "genre": "Gospel",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Obi YawBlakk",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC1ZKZ8o-_c1yR3TZtZ-xXqg"
+   ],
+   "region": "Ghana",
+   "genre": "Drill",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Oboy Mabr3",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCzuSb_BAx5xyFxwH-UGtong"
+   ],
+   "region": "Ghana",
+   "genre": "Drill",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Ochungulo Family",
    "qid": "",
    "sitelinks": 0,
@@ -21700,6 +25194,22 @@
    ],
    "region": "East Africa",
    "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10,
+   "audiomack_slug": ""
+  },
+  {
+   "name": "Odehyieba Priscilla",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC1f3kgJPXf5UK3zqZsjwiOA"
+   ],
+   "region": "Ghana",
+   "genre": "Gospel",
    "source": "youtube-verified",
    "emerging": true,
    "added": "2026-12-31",
@@ -21737,6 +25247,51 @@
    "found_by": "YouTube verified artist channel",
    "cap": 10,
    "audiomack_slug": ""
+  },
+  {
+   "name": "OfficialEben",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCuhIZxVdLucf3HUViYc0QZw"
+   ],
+   "region": "Naija",
+   "genre": "Gospel",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "OfficialProdthina",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCpW4ewhxGOYuEi2t7e5x5BQ"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Ofori Amponsah",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCHg0_PnaFGxWQLKITvPe17Q"
+   ],
+   "region": "Ghana",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
   },
   {
    "name": "Okazera Production",
@@ -21788,7 +25343,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "One Peace Dance Wrew 237",
@@ -21881,6 +25437,21 @@
    "cap": 10
   },
   {
+   "name": "Pa Ebou",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCpYetQE92SHMnKLk1fl5UPg"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Pabi Cooper",
    "yt": [
     "UC_NUytgKZYIm3QWgIcNV5hQ"
@@ -21907,7 +25478,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "pallasomusic"
   },
   {
    "name": "Patrice Roberts",
@@ -21997,6 +25569,21 @@
    "cap": 10
   },
   {
+   "name": "Pop Young",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC4MCNpeXFaXw7xD4DHUJb6Q"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Post Malone",
    "source": "catalogue",
    "audiomack_slug": "post-malone",
@@ -22011,6 +25598,37 @@
     "UCGgYEpmpNT9eS_urOpspbzw"
    ],
    "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10,
+   "audiomack_slug": ""
+  },
+  {
+   "name": "Prince Kaybee",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCR7jIlutgJoNfcqq4GDoH2w"
+   ],
+   "region": "South Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Princess Peters",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCBRLU5X6XKvuh7_RRkFkIwg"
+   ],
+   "region": "Francophone Africa",
    "genre": "Afropop",
    "source": "youtube-verified",
    "emerging": true,
@@ -22049,6 +25667,21 @@
    "cap": 10
   },
   {
+   "name": "R KING FIRE",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCGY4Jtun6R-DdxIqnA47CzQ"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Racine Rwanda",
    "qid": "",
    "sitelinks": 0,
@@ -22061,7 +25694,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Rafield G",
@@ -22108,11 +25742,71 @@
    "cap": 10
   },
   {
+   "name": "Real Emmy",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UChKNvikQ0Grb9Jm5S-slGhQ"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Reece Madlisa",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCTWXlnUTiIVtId-VjRhAy8Q"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Rema Diop",
    "qid": "",
    "sitelinks": 0,
    "yt": [
     "UCNgFygmWK_5emuVrEQlxcgQ"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Rema Namakula",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCmnuC2jgsyGso0hS5HPtCEw"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Reman",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCHDR-ejnw-tf3NcHxXGAdtQ"
    ],
    "region": "Francophone Africa",
    "genre": "Afropop",
@@ -22154,10 +25848,85 @@
    "cap": 10
   },
   {
+   "name": "Rich Daimo",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCSzFx_cSyNcp97PvNp1F6lA"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Rumba",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Robinio Mundibu",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC5PMkEoGBPPDsUOiB2picfw"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Rumba",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "RONALD ALIMPA",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCF8U_KxJDsrHHZx_7gaunFg"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Rophnan",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC2s9j9EMXMFklxGqDPJp-qQ"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Rosalía",
    "source": "catalogue",
    "audiomack_slug": "rosalia",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "Ross Kana",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCdsYvbzMTXyJTsy-EhhrFLA"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -22266,6 +26035,21 @@
    "cap": 10
   },
   {
+   "name": "Sadiq Saleh",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCzuIBQ0zFe58nuKmwnq11hQ"
+   ],
+   "region": "Naija",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "SAFAREL OBIANG",
    "qid": "",
    "sitelinks": 0,
@@ -22293,6 +26077,22 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
+   "cap": 10,
+   "audiomack_slug": ""
+  },
+  {
+   "name": "SaintFloew",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCASJzkiQgCV4hsKAs6QY9Vg"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -22310,10 +26110,40 @@
    "cap": 10
   },
   {
+   "name": "Sam Deep",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCAjFmLBLsgX_nC0vmDOn6gw"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Sam Smith",
    "source": "catalogue",
    "audiomack_slug": "samsmith",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "Sane Wav",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCppm4Aqa3gXtTKZu-vnsmkA"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -22362,6 +26192,21 @@
    "cap": 10
   },
   {
+   "name": "Sastii",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCSiaJ2Gav0UnP1GhnICT7JQ"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Savanna Pulse",
    "qid": "",
    "sitelinks": 0,
@@ -22400,6 +26245,36 @@
    "cap": 10
   },
   {
+   "name": "Sefa",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC83VJpNkHfjcDrNCzLynOoA"
+   ],
+   "region": "Ghana",
+   "genre": "Highlife",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Segun Johnson",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCYhVqZUC8W3w3yZdeC0EVkw"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Sethlo",
    "qid": "",
    "sitelinks": 0,
@@ -22429,6 +26304,21 @@
    "found_by": "YouTube verified artist channel",
    "cap": 10,
    "audiomack_slug": ""
+  },
+  {
+   "name": "Seun1401",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCdWjMBNG8JMy1Ac8x-bUp3g"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
   },
   {
    "name": "Shaba Muzik Inc",
@@ -22467,6 +26357,36 @@
    "cap": 10
   },
   {
+   "name": "Shakira Shakiraa",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCsHCW5-dEiSrcR3U49kMxsA"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Shaneil Muir",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC6CunA9hH9h-AGtr-TOTntg"
+   ],
+   "region": "Caribbean",
+   "genre": "Dancehall",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Shatta Storm - AI",
    "qid": "",
    "sitelinks": 0,
@@ -22483,6 +26403,21 @@
    "skip": true
   },
   {
+   "name": "ShaunMusiQ & Ftears",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCHUyZPOB9GzprL1fhIQpqHA"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Sheebah",
    "yt": [
     "UCURlXQyzG15s9i7_nMdRE5Q"
@@ -22494,6 +26429,21 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "",
+   "cap": 10
+  },
+  {
+   "name": "Shenky Shugah",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC2AgAiyRrH0_ozzCDUYT0hg"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -22544,6 +26494,22 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
+   "cap": 10,
+   "audiomack_slug": ""
+  },
+  {
+   "name": "SIJI.",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC6IOr6E_qNjY53NzcN7DaTw"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -22572,6 +26538,21 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "singuila",
+   "cap": 10
+  },
+  {
+   "name": "Sino Msolo",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCuXbCmQ27vGVftCU3lWDIUA"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -22618,6 +26599,21 @@
    "cap": 10
   },
   {
+   "name": "Skeffa Chimoto",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCVs0JYgisxNU6DsK04H4WUA"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Skeng",
    "qid": "",
    "sitelinks": 0,
@@ -22651,7 +26647,9 @@
    "name": "Skillibeng",
    "source": "catalogue",
    "audiomack_slug": "skillibeng",
-   "yt": [],
+   "yt": [
+    "UCefBhh70GxGOi89otNmji_Q"
+   ],
    "cap": 10
   },
   {
@@ -22671,6 +26669,21 @@
    "audiomack_slug": "skyfacesdw"
   },
   {
+   "name": "Sleazy",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCHgXbi503DqRtnPvIJpOG3Q"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Small Doctor",
    "yt": [
     "UCafSDcVLSUBZQnJI93Sdsbw"
@@ -22682,6 +26695,66 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "small-doctor",
+   "cap": 10
+  },
+  {
+   "name": "Sminofu",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCIstU_sEApzWLcWr6Ictusg"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Soa Mattrix",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UChlQkrfz9uWW3ClGI0XEfEA"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Sofiane",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCqZsLxSCpQ2g-0CAT-cxuqg"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Hip-Hop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Soul Bang's",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC0-UQGi-UJZHi2hRetz3Mew"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -22729,6 +26802,22 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
+   "cap": 10,
+   "audiomack_slug": "spiritofpraise"
+  },
+  {
+   "name": "Spize",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCvl7nMwM42tGQJPkI799Ulg"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -22746,6 +26835,81 @@
    "cap": 10
   },
   {
+   "name": "ST Da Gambian Dream",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCztzP_m4bgGt-rBXAPZTuVg"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Stakes Boy",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCkLRSwi1ngqaPFHF4C8q1XA"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Stanley Enow",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC6I-cBR59M9vAZ0enigz37Q"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Star Alifanti",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCHp9rZhPtwYNnUxjuBeTbUQ"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Steel Banglez",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC5Wk0ADuEQme85_KcJa0u2g"
+   ],
+   "region": "UK",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Stizo",
    "qid": "",
    "sitelinks": 0,
@@ -22758,7 +26922,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Stormzy",
@@ -22782,6 +26947,21 @@
    "cap": 10
   },
   {
+   "name": "SUNMISOLA AGBEBI",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCySzzBJLlLcw8RCdSwQGZZw"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Swallah Boy",
    "qid": "",
    "sitelinks": 0,
@@ -22790,6 +26970,22 @@
    ],
    "region": "East Africa",
    "genre": "Bongo Flava",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10,
+   "audiomack_slug": ""
+  },
+  {
+   "name": "Syemca",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC7w2M3Db4dRHzYp1jgU-mNA"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
    "source": "youtube-verified",
    "emerging": true,
    "added": "2026-12-31",
@@ -22818,6 +27014,21 @@
    "cap": 10
   },
   {
+   "name": "Takana Zion",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC06LclayPezJInVoJl64Isg"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "TALAKAKA",
    "qid": "",
    "sitelinks": 0,
@@ -22826,6 +27037,21 @@
    ],
    "region": "Francophone Africa",
    "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Tam Sir",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC4g9batq8iCswj-6H3wJ79Q"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Coupé-Décalé",
    "source": "youtube-verified",
    "emerging": true,
    "added": "2026-12-31",
@@ -22844,6 +27070,21 @@
    "source": "catalogue",
    "audiomack_slug": "teddyswims",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "Teddyride_Official TR",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCEgP-KGD5npH7__Djf75_RQ"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -22891,6 +27132,36 @@
    "cap": 10
   },
   {
+   "name": "TFLOW",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCyXIJavUj8PxxOyz6zASgFw"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Thatohatsi",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCoMrQzVdmHsKp5eQEmG2VNQ"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "The Band FRA!",
    "qid": "",
    "sitelinks": 0,
@@ -22921,11 +27192,41 @@
    "cap": 10
   },
   {
+   "name": "The Lion Twinz",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCHW9criPwfEu9tdj30UVZrw"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "THE SPIRIT BOBO Wê",
    "qid": "",
    "sitelinks": 0,
    "yt": [
     "UCKSAOowu-L3X24CHm_pF90g"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "THE SPIRITOFHYPE CFR",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCrpJgHM_PGsCrtx_hBtQpPA"
    ],
    "region": "Francophone Africa",
    "genre": "Afropop",
@@ -22974,6 +27275,36 @@
    "audiomack_slug": ""
   },
   {
+   "name": "Thinah Zungu",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCcgAIzh4i9n8GJjKCJyzJ_A"
+   ],
+   "region": "South Africa",
+   "genre": "Gospel",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "TIAKOLA",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC5M-zwNtSM_M2-J-wyRgl4g"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Tiffah Devoice",
    "qid": "",
    "sitelinks": 0,
@@ -22986,7 +27317,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Tiguida Kante",
@@ -23025,6 +27357,36 @@
     "UC8IS9ZUIIEXooK__K2lqCEA"
    ],
    "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "TINAH BAIBY",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCiDmQHfIWw6YuIzQJEenXvQ"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Tio Nason",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCuLHLLpnhpfJ9JE6p9Td1ug"
+   ],
+   "region": "Africa",
    "genre": "Afropop",
    "source": "youtube-verified",
    "emerging": true,
@@ -23079,6 +27441,21 @@
    "audiomack_slug": ""
   },
   {
+   "name": "Togo Boi",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCH8qSjsVRRYl2EoVnjFrocQ"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "TOLUWANISINGS 🎤",
    "qid": "",
    "sitelinks": 0,
@@ -23124,6 +27501,36 @@
    "cap": 10
   },
   {
+   "name": "Tope Alabi",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCSso6ynLza_BKtcqMDzK-MQ"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "TOTO",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCo0VtmTVw5B1nMlzOX8KW1A"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Toxic Lyrikali",
    "qid": "",
    "sitelinks": 0,
@@ -23136,7 +27543,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "toxic-lyrikali"
   },
   {
    "name": "Travis Scott",
@@ -23146,10 +27554,70 @@
    "cap": 10
   },
   {
+   "name": "Tumza D'Kota",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCLqo43k2akso9i17T038-IQ"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "TWICE",
    "source": "catalogue",
    "audiomack_slug": "",
    "yt": [],
+   "cap": 10
+  },
+  {
+   "name": "Tzy Panchak",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCLCc0V19yyxNWXXenpqEHHw"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Ulanda",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCHLAb0kUORj6_NSnGtjAQTg"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Umu Obiligbo",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCfW6JBMEzT_5z3uYzrNWLmA"
+   ],
+   "region": "Naija",
+   "genre": "Highlife",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -23165,7 +27633,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "Urban Kizz",
@@ -23204,7 +27673,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": ""
   },
   {
    "name": "UTAH NICE",
@@ -23219,7 +27689,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "utah-nice"
   },
   {
    "name": "Valiant",
@@ -23230,6 +27701,21 @@
    ],
    "region": "Caribbean",
    "genre": "Dancehall",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Vanessa Mdee",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCLSqbQuWS_vJrE8fhizL2rQ"
+   ],
+   "region": "Naija",
+   "genre": "Afrobeats",
    "source": "youtube-verified",
    "emerging": true,
    "added": "2026-12-31",
@@ -23267,6 +27753,21 @@
    "cap": 10
   },
   {
+   "name": "Vernyuy Tina",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCm5-5uOpv9tif85_QLlDZJQ"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Veronica Adane",
    "qid": "",
    "sitelinks": 0,
@@ -23274,6 +27775,37 @@
     "UCfpttsgc_FkvxZrI8_wuuCA"
    ],
    "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10,
+   "audiomack_slug": ""
+  },
+  {
+   "name": "Vic West",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC1HZDA7Y95e3P9hx3-X7abw"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "vicsula",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC9_7fZtNhsyYCyvIggUvWQg"
+   ],
+   "region": "Francophone Africa",
    "genre": "Afropop",
    "source": "youtube-verified",
    "emerging": true,
@@ -23296,6 +27828,66 @@
    "cap": 10
   },
   {
+   "name": "Vigro Deep",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCVsxn0PcmzaeH0KWItCww7w"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Vinchenzo M'bale",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCy1ENiMyKyQFsyVuV0BRmww"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Vinka",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC9MLTviaQT2s9CQlO7Sn81A"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Visca",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCSOc1YBp2NeRIbtZHIa8OJQ"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Viviane Chidid",
    "yt": [
     "UCYsdOXVmOjhT-LB2r9U35Mg"
@@ -23306,6 +27898,21 @@
    "qid": "",
    "sitelinks": 0,
    "priority": 1,
+   "cap": 10
+  },
+  {
+   "name": "Voice The Artiste",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCRzXREN2_9aB_IJH5yhbLDQ"
+   ],
+   "region": "Caribbean",
+   "genre": "Dancehall",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   },
   {
@@ -23321,7 +27928,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "vyroota"
   },
   {
    "name": "WACONZY",
@@ -23340,6 +27948,21 @@
    "audiomack_slug": ""
   },
   {
+   "name": "WADAGLIZKE",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCcnXMqs2yS3z1Fe1lvlx3Pw"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Wally Seck",
    "yt": [
     "UCn35kQ-UglSExf-q1nrvqRw"
@@ -23354,6 +27977,21 @@
    "cap": 10
   },
   {
+   "name": "Wan Shey",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UC7WAV7DpvbRykoRjv3oC2yw"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Watatesa",
    "qid": "",
    "sitelinks": 0,
@@ -23362,6 +28000,36 @@
    ],
    "region": "Africa",
    "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "WELDAICHA",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCKY-8lkokmSdGg47jpDli9Q"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Wendy Shay",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCOXLxIYBBeRfWzBhbV-2iyw"
+   ],
+   "region": "Ghana",
+   "genre": "Afrobeats",
    "source": "youtube-verified",
    "emerging": true,
    "added": "2026-12-31",
@@ -23381,6 +28049,22 @@
    "sitelinks": 0,
    "yt": [
     "UCemeTqnloq9GfyIEGokKYNQ"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10,
+   "audiomack_slug": ""
+  },
+  {
+   "name": "Wiz Brown LG",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCbHdeDC5vvX1_1aBD0-5eng"
    ],
    "region": "East Africa",
    "genre": "Afropop",
@@ -23420,6 +28104,21 @@
    "cap": 10
   },
   {
+   "name": "Wyclef Jean",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCzM7gneOyCYpSMGxtCaxQ9A"
+   ],
+   "region": "Caribbean",
+   "genre": "Hip-Hop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "XAVEN",
    "qid": "",
    "sitelinks": 0,
@@ -23428,6 +28127,21 @@
    ],
    "region": "Africa",
    "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Xduppy",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCTxL9K2QPwqCIdv8_Pv3yug"
+   ],
+   "region": "South Africa",
+   "genre": "Amapiano",
    "source": "youtube-verified",
    "emerging": true,
    "added": "2026-12-31",
@@ -23523,7 +28237,8 @@
    "emerging": true,
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
-   "cap": 10
+   "cap": 10,
+   "audiomack_slug": "ykee-benda"
   },
   {
    "name": "Yo Maps Yo",
@@ -23555,6 +28270,21 @@
    "found_by": "YouTube verified artist channel",
    "cap": 10,
    "audiomack_slug": ""
+  },
+  {
+   "name": "Youka",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCAs-k7o0riyQ5ZGta65pyZw"
+   ],
+   "region": "Francophone Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
   },
   {
    "name": "Young Jonn",
@@ -23600,6 +28330,21 @@
    "cap": 10
   },
   {
+   "name": "YPrince TZ",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCdwQdkfcnNmWawVFw7SAzeA"
+   ],
+   "region": "East Africa",
+   "genre": "Bongo Flava",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Yung Filly",
    "qid": "",
    "sitelinks": 0,
@@ -23608,6 +28353,21 @@
    ],
    "region": "UK",
    "genre": "Afrobeats",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
+   "name": "Yvan Muziki",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCGkrw7HH12SbfDWx5d8443A"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
    "source": "youtube-verified",
    "emerging": true,
    "added": "2026-12-31",
@@ -23660,6 +28420,21 @@
    "cap": 10
   },
   {
+   "name": "Zito Mambone_",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCgAXAGfFuajDyAQGCwNfayA"
+   ],
+   "region": "Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
+   "cap": 10
+  },
+  {
    "name": "Zlatan",
    "yt": [
     "UCKnwBvLOEePfYPT4KaaUCLw"
@@ -23671,6 +28446,21 @@
    "sitelinks": 0,
    "priority": 1,
    "audiomack_slug": "",
+   "cap": 10
+  },
+  {
+   "name": "Zuba Ray",
+   "qid": "",
+   "sitelinks": 0,
+   "yt": [
+    "UCSxXcKehAFjiwgQFLNtU8dw"
+   ],
+   "region": "East Africa",
+   "genre": "Afropop",
+   "source": "youtube-verified",
+   "emerging": true,
+   "added": "2026-12-31",
+   "found_by": "YouTube verified artist channel",
    "cap": 10
   }
  ],
