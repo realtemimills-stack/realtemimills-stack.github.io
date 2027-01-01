@@ -151,7 +151,7 @@ body.mxp{background:#0d0d10}body.mxp .shell,body.mxp main{background:#0d0d10}bod
 .mxs button{background:none;border:0;color:#f5c542;font-weight:700;font-size:16px;padding:0 8px;cursor:pointer}.mxs svg{width:20px;height:20px;stroke:#d0d0d0;fill:none;stroke-width:2;margin-right:8px;flex:none}
 .mxt{display:flex;gap:18px;overflow-x:auto;-webkit-overflow-scrolling:touch;padding:4px 12px 10px;scrollbar-width:none;white-space:nowrap}.mxt::-webkit-scrollbar,.mxr::-webkit-scrollbar,.mxh::-webkit-scrollbar{display:none}
 .mxt a{font-size:18px;color:#a0a3a8;flex:none;padding:4px 0}.mxt a.on{color:#fff;font-weight:700}
-.mxh{display:flex;overflow-x:auto;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory;scrollbar-width:none}
+.mxh{display:flex;align-items:flex-start;overflow-x:auto;overflow-y:hidden;-webkit-overflow-scrolling:touch;scroll-snap-type:x mandatory;scrollbar-width:none}
 .mxsl{flex:0 0 100%;scroll-snap-align:start;position:relative}
 .mxbg{position:relative;display:block;height:0;padding-top:62%;overflow:hidden;background:#1b1b20}
 .mxbg img{position:absolute;top:0;left:0;width:100%;height:100%;object-fit:cover}
