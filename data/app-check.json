@@ -1,0 +1,322 @@
+{
+ "checked": "2027-01-01T16:29:22.552Z",
+ "pages": {
+  "/": {
+   "scrollWidth": 320,
+   "innerWidth": 320,
+   "sideways": false,
+   "tabs": [
+    {
+     "t": "Home",
+     "on": true,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Artists",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Music",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Movies",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "News",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Fans",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    }
+   ],
+   "manifest": true,
+   "sw": true
+  },
+  "/movies.html": {
+   "scrollWidth": 320,
+   "innerWidth": 320,
+   "sideways": false,
+   "tabs": [
+    {
+     "t": "Home",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Artists",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Music",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Movies",
+     "on": true,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "News",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Fans",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    }
+   ],
+   "manifest": true,
+   "sw": true
+  },
+  "/app.html": {
+   "scrollWidth": 320,
+   "innerWidth": 320,
+   "sideways": false,
+   "tabs": [
+    {
+     "t": "Home",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Artists",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Music",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Movies",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "News",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Fans",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    }
+   ],
+   "manifest": true,
+   "sw": true
+  },
+  "/lyrics-writer.html": {
+   "scrollWidth": 320,
+   "innerWidth": 320,
+   "sideways": false,
+   "tabs": [
+    {
+     "t": "Home",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Artists",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Music",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Movies",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "News",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Fans",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    }
+   ],
+   "manifest": true,
+   "sw": true
+  },
+  "/movie/africa-screams-1949.html": {
+   "scrollWidth": 320,
+   "innerWidth": 320,
+   "sideways": false,
+   "tabs": [
+    {
+     "t": "Home",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Artists",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Music",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Movies",
+     "on": true,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "News",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Fans",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    }
+   ],
+   "manifest": true,
+   "sw": true
+  },
+  "/news.html": {
+   "scrollWidth": 320,
+   "innerWidth": 320,
+   "sideways": false,
+   "tabs": [
+    {
+     "t": "Home",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Artists",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Music",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Movies",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "News",
+     "on": true,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Fans",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    }
+   ],
+   "manifest": true,
+   "sw": true
+  },
+  "/artists.html": {
+   "scrollWidth": 320,
+   "innerWidth": 320,
+   "sideways": false,
+   "tabs": [
+    {
+     "t": "Home",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Artists",
+     "on": true,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Music",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Movies",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "News",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    },
+    {
+     "t": "Fans",
+     "on": false,
+     "w": 53,
+     "clipped": false
+    }
+   ],
+   "manifest": true,
+   "sw": true
+  }
+ },
+ "manifest": 200,
+ "swControlled": true
+}
