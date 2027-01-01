@@ -13,7 +13,7 @@
   .sub{color:var(--mut);margin:0 0 24px;font-size:.9rem}
   form{width:100%;max-width:560px}
   .box{display:flex;gap:8px;background:var(--card);border:1px solid #27272e;border-radius:14px;padding:8px}
-  input{flex:1;background:transparent;border:0;color:var(--txt);font-size:1.05rem;padding:12px;outline:none}
+  input{flex:1;min-width:0;background:transparent;border:0;color:var(--txt);font-size:1.05rem;padding:12px;outline:none}
   button{background:var(--acc);color:#1a1a1a;border:0;border-radius:10px;padding:0 18px;font-weight:700;cursor:pointer;font-size:1rem}
   .engines{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 0;justify-content:center}
   .engines label{background:var(--card);border:1px solid #27272e;border-radius:999px;padding:7px 14px;font-size:.85rem;color:var(--mut);cursor:pointer}
@@ -41,8 +41,13 @@
 <meta name="twitter:title" content="Search · Olificec Music">
 <meta name="twitter:description" content="Search the web, YouTube, music and more from Olificec Music / Temi Mills.">
 <meta name="twitter:image" content="https://olificec.dpdns.org/images/og-olificec.jpg">
+<link rel="stylesheet" href="/olf-bar.css?v=1">
+<script src="/js/olf-bar.js?v=1" defer></script>
 </head>
 <body>
+<div class="olf-ld" id="olf-ld" aria-hidden="true"></div>
+<nav class="olf-bb fx" aria-label="Back"><a class="olf-bk" href="/" data-olf-back>&larr; Back</a><a class="olf-hm" href="/">Olificec</a></nav>
+<style>body{padding-top:68px!important}</style>
   <h1>Olificec Search</h1>
   <p class="sub">Afrobeats news & the web, in one place.</p>
   <form onsubmit="return go(event)">

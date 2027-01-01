@@ -1,0 +1,25 @@
+/* Olificec back bar + loading line (all pages; home gets the line only). Works without JS: the line runs once on load, then fades. */
+.olf-ld{position:fixed;top:0;left:0;right:0;height:3px;z-index:2147483000;pointer-events:none;opacity:0;background:#f5c542;background:-webkit-linear-gradient(left,#c9961a,#f5c542,#ffe9a3);background:linear-gradient(90deg,#c9961a,#f5c542,#ffe9a3);box-shadow:0 0 6px rgba(245,197,66,.7);-webkit-transform-origin:0 50%;transform-origin:0 50%;-webkit-transform:scaleX(0);transform:scaleX(0);
+-webkit-animation:olfld 7s cubic-bezier(.08,.6,.25,1) forwards,olfout .4s ease 7s forwards;animation:olfld 7s cubic-bezier(.08,.6,.25,1) forwards,olfout .4s ease 7s forwards}
+.olf-ld.go{-webkit-animation:olfld 9s cubic-bezier(.08,.6,.25,1) forwards,olfout .4s ease 12s forwards;animation:olfld 9s cubic-bezier(.08,.6,.25,1) forwards,olfout .4s ease 12s forwards}
+.olf-ld.done{-webkit-animation:olfdone .5s ease forwards;animation:olfdone .5s ease forwards}
+.olf-ld.off{-webkit-animation:none;animation:none;opacity:0}
+@-webkit-keyframes olfld{0%{opacity:1;-webkit-transform:scaleX(0)}100%{opacity:1;-webkit-transform:scaleX(.92)}}
+@keyframes olfld{0%{opacity:1;transform:scaleX(0)}100%{opacity:1;transform:scaleX(.92)}}
+@-webkit-keyframes olfout{0%{opacity:1;-webkit-transform:scaleX(.92)}100%{opacity:0;-webkit-transform:scaleX(1)}}
+@keyframes olfout{0%{opacity:1;transform:scaleX(.92)}100%{opacity:0;transform:scaleX(1)}}
+@-webkit-keyframes olfdone{0%{opacity:1;-webkit-transform:scaleX(1)}60%{opacity:1;-webkit-transform:scaleX(1)}100%{opacity:0;-webkit-transform:scaleX(1)}}
+@keyframes olfdone{0%{opacity:1;transform:scaleX(1)}60%{opacity:1;transform:scaleX(1)}100%{opacity:0;transform:scaleX(1)}}
+@media (prefers-reduced-motion:reduce){.olf-ld,.olf-ld.go{-webkit-animation-duration:.01s,.4s;animation-duration:.01s,.4s}}
+.olf-bb{position:relative;position:-webkit-sticky;position:sticky;top:0;z-index:1000;display:block;display:-webkit-box;display:-webkit-flex;display:flex;-webkit-box-align:center;-webkit-align-items:center;align-items:center;-webkit-box-pack:justify;-webkit-justify-content:space-between;justify-content:space-between;
+box-sizing:border-box;width:100%;max-width:100%;height:44px;margin:0;padding:0 6px;overflow:hidden;background:#0b0b0d;border-bottom:1px solid rgba(245,197,66,.35);font:600 15px/1 system-ui,-apple-system,"Segoe UI",Roboto,Arial,sans-serif;text-align:left}
+.olf-bb a{display:inline-block;display:-webkit-inline-box;display:-webkit-inline-flex;display:inline-flex;-webkit-box-align:center;-webkit-align-items:center;align-items:center;box-sizing:border-box;min-width:44px;min-height:44px;height:44px;padding:0 12px;color:#f5c542;text-decoration:none;line-height:44px;white-space:nowrap;-webkit-tap-highlight-color:rgba(245,197,66,.25)}
+.olf-bb a:hover,.olf-bb a:focus{color:#ffe9a3;background:rgba(245,197,66,.1);outline:none}
+.olf-bb a:focus-visible{outline:2px solid #f5c542;outline-offset:-3px}
+.olf-bb .olf-bk{font-size:16px;min-width:88px}
+.olf-bb .olf-hm{font-weight:500;font-size:13px;color:#c9b98a;letter-spacing:.02em}
+.olf-bb.fx{position:fixed;left:0;right:0}
+/* sticky headers that follow the bar sit just under it */
+.olf-bb~.tb,.olf-bb~header,.olf-bb~header.h{top:44px}
+.olf-bb~.shell .left,.olf-bb~.shell .right{top:116px;max-height:calc(100vh - 124px)}
+@media print{.olf-bb,.olf-ld{display:none}}

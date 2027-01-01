@@ -1,0 +1,38 @@
+/* Olificec back bar + loading line. ES5 only (old phones): no let/const, no arrow functions. */
+(function (w, d) {
+  var ld = d.getElementById("olf-ld"), tmr = 0, backT = 0;
+  function restart(cls) {
+    if (!ld) return;
+    ld.className = "olf-ld off";
+    void ld.offsetWidth; /* reflow so the animation starts again */
+    ld.className = "olf-ld " + cls;
+  }
+  function done() { clearTimeout(tmr); if (ld && ld.className.indexOf("done") < 0) restart("done"); }
+  function start() { restart("go"); clearTimeout(tmr); tmr = setTimeout(done, 12000); }
+  if (d.readyState === "complete") done();
+  else if (w.addEventListener) w.addEventListener("load", done, false);
+  if (!w.addEventListener) return;
+  w.addEventListener("pageshow", function (e) { clearTimeout(backT); if (e && e.persisted) done(); }, false);
+  w.addEventListener("pagehide", function () { clearTimeout(backT); }, false);
+  d.addEventListener("click", function (e) {
+    var a = e.target;
+    while (a && a.nodeName !== "A") a = a.parentNode;
+    if (!a || !a.getAttribute) return;
+    if (a.getAttribute("data-olf-back") !== null) {
+      e.preventDefault();
+      start();
+      if (w.history && history.length > 1) {
+        history.back();
+        backT = setTimeout(function () { w.location.href = "/"; }, 900); /* nothing to go back to */
+      } else { w.location.href = "/"; }
+      return;
+    }
+    if (e.defaultPrevented || e.button > 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var t = a.getAttribute("target"), href = a.getAttribute("href") || "";
+    if ((t && t !== "_self") || a.getAttribute("download") !== null || !href || href.charAt(0) === "#") return;
+    if (a.protocol && a.protocol !== "http:" && a.protocol !== "https:") return;
+    if (a.hostname && a.hostname !== w.location.hostname) return;
+    if (a.pathname === w.location.pathname && a.search === w.location.search && a.hash) return; /* same page jump */
+    start();
+  }, false);
+})(window, document);

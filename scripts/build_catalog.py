@@ -14,6 +14,8 @@ Merges data/catalog.json (hand-picked songs) with songs published from the priva
 Runs on GitHub Actions (free) and locally. Never copies audio the artist did not upload with download allowed.
 """
 import json, os, re, html, hashlib, unicodedata, urllib.request, urllib.parse, base64, io, sys
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import olf_bar
 from datetime import datetime, timezone, timedelta
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -427,6 +429,9 @@ def head(title, desc, path, csp, og=None, ld=None, noindex=False, extra=""):
 '''
 
 def page(title, desc, path, active, main, csp, aside="", og=None, ld=None, noindex=False, js="", extra="", bodycls=""):
+    return olf_bar.apply(_page(title, desc, path, active, main, csp, aside, og, ld, noindex, js, extra, bodycls))  # back bar + loading line
+
+def _page(title, desc, path, active, main, csp, aside="", og=None, ld=None, noindex=False, js="", extra="", bodycls=""):
     top, menu, foot, tabs, _ = CH
     shell = '<div class="shell">' if aside else '<div class="shell two">'
     return head(title, desc, path, csp, og, ld, noindex, extra) + f'''<body{f' class="{bodycls}"' if bodycls else ''}>
@@ -1235,6 +1240,8 @@ def main():
     ix = open(P("index.html"), encoding="utf-8").read()
     ix2 = with_domains_link(re.sub(r"<!--PROMO-->.*?<!--/PROMO-->", lambda m: promo_block(songs), ix, flags=re.S))
     if ix2 != ix: open(P("index.html"), "w", encoding="utf-8").write(ix2)
+    try: olf_bar.stamp_static(ROOT)  # back bar on hand-made pages too (incl. new /p/ pages); home gets the loading line only
+    except Exception as e: log("olf_bar", e)
     for s in songs:
         if s.get("origin") == "curated" and s["kind"] in OEMBED: s["oe"] = [open_url(s), s.get("cover", "")]
     pub = [{k: s.get(k) for k in ("slug", "artist", "title", "genre", "region", "year", "kind", "src", "cover", "og", "desc", "origin", "promote", "featured", "download", "plays", "trend", "added", "updated", "channel", "links", "fs_id", "oe", "audio")} for s in TRENDING]
