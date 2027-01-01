@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "org.dpdns.olificec.twa",
+        "sha256_cert_fingerprints": ["73:7C:45:EA:96:BC:52:ED:50:BD:68:BC:62:0A:FE:A2:7A:71:A9:42:7A:9F:99:95:C5:ED:49:4D:30:14:98:60"]
+      }
+    }]
