@@ -15,6 +15,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 P = lambda *a: os.path.join(ROOT, *a)
 UA = {"User-Agent": "Mozilla/5.0 (compatible; OlificecBot/1.0; +https://olificec.dpdns.org)"}
 BATCH = int(os.environ.get("OLF_NEWS_BATCH", "60"))  # every catalogue artist refreshed about every 6 h at 350 artists
+BUDGET = int(os.environ.get("OLF_NEWS_BUDGET", "360"))  # seconds of per-artist fetching (job limit is 10 min)
 KEEP, MAX_AGE = 8, 45  # headlines per artist, days
 BLOG_FEEDS = [  # music blogs' public RSS: headline, date, source and link only
     ("NotJustOk", "https://notjustok.com/feed/"),
@@ -159,6 +160,9 @@ def socials(arts, chans):
 def main():
     os.makedirs(P("data", "news"), exist_ok=True)
     arts = json.load(open(P("data", "artists.json"), encoding="utf-8")).get("artists", [])
+    # at ~1,400 artists: headlines only for main catalogue artists and featured artists with a Wikidata profile
+    # (short unknown feature names like "St" or "Ego" would only pull in unrelated headlines)
+    arts = [a for a in arts if a.get("songs") or a.get("wd")]
     state = {}
     for a in arts:
         fp = P("data", "news", a["slug"] + ".json")
@@ -173,7 +177,9 @@ def main():
     for src, u in BLOG_FEEDS:
         try: blog += items(fetch(u), src)
         except Exception as e: log("blog feed", src, e)
+    t0 = time.time()
     for a in order:
+        if time.time() - t0 > BUDGET: log("time budget used, rest next run"); break
         name = a["name"]; key = norm(name)
         q = f'"{name}"' + (" music" if len(name) <= 4 or name.isupper() else "")
         u = "https://news.google.com/rss/search?q=" + urllib.parse.quote(q + " when:30d") + "&hl=en&gl=US&ceid=US:en"
@@ -194,8 +200,9 @@ def main():
             except Exception as e: log("yt rss", name, e)
         changed += write(P("data", "news", a["slug"] + ".json"), st)
         time.sleep(1.2)
+    in_order = {a["slug"] for a in order}
     for a in arts:  # blog headlines reach every matching artist each run, not only this batch
-        if a in order: continue
+        if a["slug"] in in_order: continue
         hit = [x for x in blog if mentions(x["t"], a["name"])]
         if hit:
             st = state[a["slug"]]; st["items"] = fresh(hit + st.get("items", []), KEEP); st["artist"] = a["name"]

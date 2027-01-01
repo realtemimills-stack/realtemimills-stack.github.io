@@ -562,7 +562,7 @@ def song_page(s, songs):
     rec = {"@type": "MusicRecording", "@id": url + "#song", "name": s["title"], "url": url, "genre": s["genre"],
            "byArtist": {"@type": "MusicGroup", "name": s["artist"]}, "image": (SITE + s["cover"]) if s.get("cover", "").startswith("/") else s.get("cover") or og_abs(s),
            "description": desc, "isFamilyFriendly": True}
-    rec["byArtist"] = [{"@type": "MusicGroup", "name": a, "url": f"{SITE}/artist/{slugify(a)}.html", "@id": f"{SITE}/artist/{slugify(a)}.html#artist"} for a in artists_of(s)]
+    rec["byArtist"] = [{"@type": "MusicGroup", "name": a, "url": f"{SITE}/artist/{slugify(a)}.html", "@id": f"{SITE}/artist/{slugify(a)}.html#artist"} for a in artists_of(s) + s.get("feat", [])]
     if len(rec["byArtist"]) == 1: rec["byArtist"] = rec["byArtist"][0]
     if s.get("year"): rec["datePublished"] = str(s["year"])
     if s.get("audio"):
@@ -605,7 +605,7 @@ def song_page(s, songs):
     main = f'''<nav class="bc" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/artists.html">Artists</a> › <a href="/artist/{slugify(artists_of(s)[0])}.html">{esc(artists_of(s)[0])}</a> › <span>{esc(s["title"])}</span></nav>
 <article class="card pad song-pg">
 <h1>{esc(s["artist"])} – {esc(s["title"])}</h1>
-<p class="byl">By {", ".join(f'<a href="/artist/{slugify(a)}.html">{esc(a)}</a>' for a in artists_of(s))}{f' · {s["year"]}' if s.get("year") else ""}</p>
+<p class="byl">By {byline(s)}{f' · {s["year"]}' if s.get("year") else ""}</p>
 <p class="meta">{badge(s)}<span class="bdg g">{esc(s["genre"])}</span>{f'<span class="bdg g">{esc(s.get("region"))}</span>' if s.get("region") else ""}</p>
 <p class="plc" data-plays="{s["slug"]}">{fmt_plays(s.get("plays", 0)) if s.get("plays", 0) >= 10 or not s.get("found") else "New on Olificec"}</p>
 {(audio_player(s) + f'<div class="vid2"><h2>Watch the official video</h2>{player(s, eager=False)}</div>') if s.get("audio") else player(s)}
@@ -616,7 +616,7 @@ def song_page(s, songs):
 </article>
 {f'<section class="card pad"><h2>More from {esc(s["artist"])}</h2><div class="sl">{"".join(card(x) for x in same)}</div></section>' if same else ""}
 {(lambda fa: f'<section class="card pad"><h2>More {esc(s["genre"])}</h2><div class="sl">{"".join(card(x) for x in fa)}</div><p class="mut small"><a href="/charts.html">See what is trending</a></p></section>' if fa else "")(fans_also(s, songs))}
-<section class="card pad"><h2>Artist profile</h2><p>{" ".join(f'<a class="btn g" href="/artist/{slugify(a)}.html">{esc(a)} – all songs &amp; bio</a>' for a in artists_of(s))}</p></section>
+<section class="card pad"><h2>Artist profile</h2><p>{" ".join(f'<a class="btn g" href="/artist/{slugify(a)}.html">{esc(a)} – all songs &amp; bio</a>' for a in artists_of(s) + s.get("feat", []))}</p></section>
 <div class="card pad pa-slot" data-partner-ads data-placement="songs" hidden></div>
 <section class="card pad"><h2>Picks on Olificec</h2><div class="sl">{"".join(card(x) for x in more)}</div><p><a class="btn g" href="/charts.html">Trending charts</a> <a class="btn g" href="/artists.html">All artists &amp; songs</a></p></section>
 <section class="card pad cta"><h2>Are you an artist?</h2>{FREE_LINE}<a class="btn" href="/upload.html">Upload your song free</a></section>'''
@@ -993,6 +993,283 @@ def write_videos(vids):
     open(P("upload-video.html"), "w", encoding="utf-8").write(upload_video_page())
 
 
+# ---------------- featured artists: "(feat. X)" credits in song titles ----------------
+FEAT_RX = re.compile(r"[\(\[\{]\s*(?:feat\.?|ft\.?|featuring|with)\s+([^\)\]\}]+)[\)\]\}]", re.I)
+EMOJI_RX = re.compile("[\U0001F000-\U0001FFFF\u2600-\u27BF\u2B00-\u2BFF\uFE0F\u200D\u20E3\U000E0000-\U000E007F]+")
+FKA_RX = re.compile(r"\s*[\{\(\[]?\s*\b(?:fka|f\.k\.a\.?|aka|a\.k\.a\.?|formerly)\b\s*[\}\)\]]?.*$", re.I)
+FEAT_JUNK_RX = re.compile(r"\b(song|songs|video|vid[eé]o|official|officiel|oficial|clip|audio|lyrics?|visuali[sz]er|remix|version|live|prod|produced|mix|edit|instrumental|"
+                          r"cover|medley|album|ep|mp3|download|new|latest|hd|4k|deluxe|edition|dance|skiza|\d{4})\b", re.I)
+# names that are another act's old name, a channel name, or a song title stuck to a name
+FEAT_ALIAS = {"bnxn": "BNXN", "buju": "BNXN", "blacksherifmusic": "Black Sherif", "sarkodie-balance": "Sarkodie", "yemi-alade-dance": "Yemi Alade",
+              "mant": "Man T", "tony-x": "Tony X", "x-fanicko-dessiguimanzanbera": "Fanicko"}
+FEAT_DROP = {"jemax-goddy-zambia", "k-roll-belle-oh", "markmuday-life-goes-on", "jah-prayzah-haubvire", "nyasha-david-kunge-ngirozi", "air-force-one",
+             "david-sing-follow-you", "ulrich-jordan-youroukou", "nkosazana-daughter", "auwal-deluxe-edition"}
+FEAT_KEEP = {"mellow-and-sleazy", "major-league-djz", "gente-de-zona", "adunni-and-nefretiti"}  # acts whose name has "&"/"and" in it
+
+def clean_feat(n):
+    n = EMOJI_RX.sub(" ", n); n = FKA_RX.sub("", n)
+    n = re.sub(r"[\u2018\u2019]", "'", n).replace("\u2026", "...")
+    return re.sub(r"\s+", " ", n).strip(" .,-_|/:;*'\"")
+
+def feat_junk(n):
+    s = slugify(n)
+    if s in FEAT_DROP or len(s) < 2 or len(n) > 32 or len(n.split()) > 4: return True
+    if FEAT_JUNK_RX.search(n) or re.search(r"[!?#@\"“”|_…]|\.\.\.|\s[-‐]\s", n): return True
+    return not re.search(r"[A-Za-z\u00C0-\u024F]", n)
+
+def split_feat(raw):
+    parts = re.split(r"\s*(?:,|&|\band\b|\s[xX]\s|\+|/|\bet\b)\s*", EMOJI_RX.sub(" ", raw))
+    out, i = [], 0
+    while i < len(parts):
+        p = parts[i]
+        if i + 1 < len(parts) and slugify(f"{p} and {parts[i + 1]}") in FEAT_KEEP:
+            p = f"{p} & {parts[i + 1]}"; i += 1
+        out.append(p); i += 1
+    return out
+
+def assign_feats(songs):
+    """s['feat'] = cleaned display names of the featured artists, merged with main artists of the same name (compact slug)."""
+    main = {}
+    for s in songs:
+        for a in artists_of(s): main.setdefault(slugify(a).replace("-", ""), a)
+    raw = {}
+    for s in songs:
+        s["feat"] = []
+        m = FEAT_RX.search(s.get("title", ""))
+        if not m: continue
+        names = []
+        for p in split_feat(m.group(1)):
+            c = clean_feat(p)
+            if not c: continue
+            c = FEAT_ALIAS.get(slugify(c), c)
+            if feat_junk(c): continue
+            names.append(c)
+        s["_feat_raw"] = names
+        for c in names: raw.setdefault(slugify(c).replace("-", ""), []).append(c)
+    best = {}
+    for k, vs in raw.items():
+        if k in main: best[k] = main[k]; continue
+        cnt = {}
+        for v in vs: cnt[v] = cnt.get(v, 0) + 1
+        best[k] = sorted(cnt, key=lambda v: (v.isupper(), -cnt[v], v))[0]  # mixed case before ALL CAPS, then most used
+    for s in songs:
+        mine = {slugify(a).replace("-", "") for a in artists_of(s)}
+        seen = set()
+        for c in s.pop("_feat_raw", []):
+            k = slugify(c).replace("-", "")
+            if k in mine or k in seen: continue
+            seen.add(k); s["feat"].append(best[k])
+    return songs
+
+def byline(s):
+    h = ", ".join(f'<a href="/artist/{slugify(a)}.html">{esc(a)}</a>' for a in artists_of(s))
+    if s.get("feat"): h += " feat. " + ", ".join(f'<a href="/artist/{slugify(a)}.html">{esc(a)}</a>' for a in s["feat"])
+    return h
+
+
+# ---------------- Wikidata profiles (CC0), cached in data/artist-wikidata.json ----------------
+WD_UA = {"User-Agent": "OlificecCatalog/1.1 (https://olificec.dpdns.org; ogmakeway@gmail.com)"}
+WD_API = "https://www.wikidata.org/w/api.php"
+WD_MAX = int(os.environ.get("OLF_WD_MAX", "40"))          # new lookups per rebuild (keeps the 10-minute job short)
+WD_BUDGET = float(os.environ.get("OLF_WD_BUDGET", "150"))  # seconds of lookups per rebuild
+WD_THREADS = int(os.environ.get("OLF_WD_THREADS", "2"))
+WD_RETRY_DAYS = 60                                          # names with no/ambiguous match are checked again after this
+MUSIC_OCC = {"Q177220", "Q639669", "Q2252262", "Q130857", "Q183945", "Q753110", "Q488205", "Q36834", "Q855091", "Q386854", "Q1259917", "Q158852",
+             "Q1198887", "Q2865819", "Q584301", "Q1415090", "Q806349", "Q1075651", "Q3089940", "Q12800682", "Q15981151", "Q55960555", "Q1643514"}
+MUSIC_GROUP = {"Q215380", "Q5741069", "Q9212979", "Q2088357", "Q281643", "Q641066", "Q216337", "Q56816954", "Q105815710", "Q1400264", "Q4438121", "Q1062300"}
+WD_LINKS = [("Website", "P856", "{}"), ("Spotify", "P1902", "https://open.spotify.com/artist/{}"), ("Instagram", "P2003", "https://www.instagram.com/{}/"),
+            ("Audiomack", "P13527", "https://audiomack.com/{}"), ("SoundCloud", "P3040", "https://soundcloud.com/{}"),
+            ("MusicBrainz", "P434", "https://musicbrainz.org/artist/{}"), ("YouTube", "P2397", "https://www.youtube.com/channel/{}")]
+_EA = ["Q114", "Q924", "Q1036", "Q1037", "Q115", "Q967", "Q958", "Q1045", "Q974", "Q1049"]
+_FR = ["Q1008", "Q1009", "Q974", "Q971", "Q1041", "Q912", "Q962", "Q945", "Q1000", "Q965", "Q1006", "Q142", "Q31", "Q1032", "Q657", "Q1019", "Q262", "Q1028", "Q948", "Q929"]
+_AF = _EA + _FR + ["Q1033", "Q117", "Q258", "Q953", "Q954", "Q1020", "Q916", "Q1029", "Q1044", "Q1014", "Q963", "Q1030", "Q1039", "Q1005", "Q1025", "Q79", "Q1016"]
+REGION_QIDS = {"Naija": {"Q1033"}, "Ghana": {"Q117"}, "South Africa": {"Q258"}, "East Africa": set(_EA), "Francophone Africa": set(_FR),
+               "Africa": set(_AF), "USA": {"Q30"}, "UK": {"Q145"}}
+LIC_OK = re.compile(r"^(CC0|CC[ -]?zero|Public domain|PD\b|PD-|CC BY(-SA)?( [0-9.]+)?( [a-z-]+)?$)", re.I)
+
+WD_DEADLINE = [0.0]  # wall-clock end of this rebuild's lookups (0 = none)
+def wd_get(params, timeout=15):
+    import time as _t, urllib.error
+    u = WD_API + "?" + urllib.parse.urlencode(dict(params, format="json", maxlag="20"))  # read-only: tolerate the query-service lag
+    for i in range(3):
+        if WD_DEADLINE[0] and _t.time() > WD_DEADLINE[0]: raise RuntimeError("lookup time budget used")
+        try:
+            with urllib.request.urlopen(urllib.request.Request(u, headers=WD_UA), timeout=timeout) as r:
+                d = json.loads(r.read())
+        except urllib.error.HTTPError as e:
+            if e.code not in (429, 503) or i == 2: raise
+            _t.sleep(min(int(e.headers.get("Retry-After") or 5), 15) + 2 * i); continue
+        if "error" in d and d["error"].get("code") == "maxlag" and i < 2:  # Wikidata servers busy: wait as asked
+            _t.sleep(5 + 3 * i); continue
+        break
+    if "error" in d: raise RuntimeError(d["error"].get("code", "wd error"))
+    return d
+
+def _claims(e, p):
+    out = []
+    for c in e.get("claims", {}).get(p, []):
+        if c.get("rank") == "deprecated": continue
+        v = c.get("mainsnak", {}).get("datavalue", {}).get("value")
+        if isinstance(v, dict): v = v.get("id") or v.get("time")
+        if v: out.append(v)
+    return out
+
+def _norm_name(s):
+    return slugify(s).replace("-", "")
+
+def is_music_act(e):
+    """A clearly musical act: Spotify or MusicBrainz artist ID, or a genre on a musician/music group."""
+    if _claims(e, "P1902") or _claims(e, "P434"): return True
+    if not _claims(e, "P136"): return False
+    return bool(set(_claims(e, "P106")) & MUSIC_OCC or set(_claims(e, "P31")) & MUSIC_GROUP)
+
+def commons_ok(file_name):
+    """Commons photo with CC0, CC BY, CC BY-SA or public-domain licence only: (thumb url, credit) or (None, None)."""
+    u = ("https://commons.wikimedia.org/w/api.php?action=query&format=json&prop=imageinfo&iiprop=url|extmetadata&iiurlwidth=440&titles="
+         + urllib.parse.quote("File:" + file_name))
+    try:
+        if WD_DEADLINE[0] and __import__("time").time() > WD_DEADLINE[0]: raise RuntimeError("lookup time budget used")
+        d = json.loads(urllib.request.urlopen(urllib.request.Request(u, headers=WD_UA), timeout=15).read())
+        ii = next(iter(d["query"]["pages"].values()))["imageinfo"][0]; md = ii.get("extmetadata", {})
+        lic = re.sub(r"<[^>]+>", "", md.get("LicenseShortName", {}).get("value") or "").strip()
+        if not photo_licence_ok(lic): return None, None
+        author = re.sub(r"<[^>]+>", "", md.get("Artist", {}).get("value") or "Unknown").strip()[:120] or "Unknown"
+        return (ii.get("thumburl") or ii["url"]).split("?")[0], {"author": author, "license": lic, "license_url": md.get("LicenseUrl", {}).get("value", ""),
+                                                             "source": ii.get("descriptionurl", ""), "via": "Wikimedia Commons"}
+    except Exception as e:
+        log("commons", file_name, e); return "ERR", None
+
+def photo_licence_ok(lic):
+    lic = (lic or "").strip()
+    return bool(LIC_OK.match(lic)) and not re.search(r"\bNC\b|\bND\b|fair use|non-free", lic, re.I)
+
+def photo_ok(url, credit):
+    if not url: return False
+    if url.startswith("/images/"): return True  # Olificec's own photos (Temi Mills)
+    if not re.match(r"https://(upload|thumb)\.wikimedia\.org/", url): return False
+    return photo_licence_ok((credit or {}).get("license"))
+
+def start_year(v):
+    """'2011-01-01T00:00:00Z', '+2011-00-00T00:00:00Z' or the older 'Fri 2010-12-31 7:00 PM EST (UTC-05:00)' -> 2011."""
+    v = str(v or "")
+    m = re.search(r"(\d{4})-(\d{2})-(\d{2})", v)
+    if not m: return ""
+    y = int(m.group(1))
+    if "PM" in v and m.group(2) == "12" and m.group(3) == "31": y += 1  # UTC midnight shown in US time
+    return str(y)
+
+def wd_lookup(name, regions):
+    """One name -> cache entry. Accepts only a single clearly musical exact-name match."""
+    now = TODAY
+    d = wd_get({"action": "wbsearchentities", "search": name, "language": "en", "uselang": "en", "type": "item", "limit": "50"})
+    key = _norm_name(name)
+    cands = [x["id"] for x in d.get("search", []) if _norm_name(x.get("match", {}).get("text", "")) == key or _norm_name(x.get("label", "")) == key]
+    if not cands: return {"name": name, "status": "none", "checked": now}
+    ents = wd_get({"action": "wbgetentities", "ids": "|".join(cands[:50]), "props": "claims|labels|descriptions|aliases|sitelinks", "languages": "en"})["entities"]
+    acts = [e for e in ents.values() if is_music_act(e)]
+    if len(acts) > 1: return {"name": name, "status": "ambiguous", "checked": now, "candidates": [e["id"] for e in acts][:6]}
+    if not acts: return {"name": name, "status": "none", "checked": now}
+    e = acts[0]; qid = e["id"]
+    countries = _claims(e, "P27") + _claims(e, "P495")
+    allowed = set().union(*[REGION_QIDS.get(r, set()) for r in regions]) if regions else set()
+    famous = len(e.get("sitelinks", {})) >= 15
+    if allowed and countries and not (set(countries) & allowed) and not (set(regions) - set(REGION_QIDS)) and not famous:
+        return {"name": name, "status": "mismatch", "checked": now, "qid": qid}  # lesser-known namesake from another country
+    ended = [str(v)[1:5] for v in _claims(e, "P570") + _claims(e, "P576")]
+    if any(y.isdigit() and int(y) < 1990 for y in ended) and not famous:
+        return {"name": name, "status": "mismatch", "checked": now, "qid": qid}  # died or split up long before these songs
+    refs = list(dict.fromkeys(_claims(e, "P19")[:1] + countries[:3] + _claims(e, "P136")[:4] + _claims(e, "P264")[:3]))
+    lab = {}
+    if refs:
+        for k, v in wd_get({"action": "wbgetentities", "ids": "|".join(refs), "props": "labels", "languages": "en"})["entities"].items():
+            lab[k] = v.get("labels", {}).get("en", {}).get("value", "")
+    L = lambda ids: [lab[i] for i in ids if lab.get(i)]
+    bn = _claims(e, "P1477"); bn = bn[0].get("text") if bn and isinstance(bn[0], dict) else ""
+    facts = {"birth_name": bn, "birthplace": (L(_claims(e, "P19")[:1]) or [""])[0], "countries": L(list(dict.fromkeys(countries))[:3]),
+             "start": start_year((_claims(e, "P2031") + _claims(e, "P571") + [""])[0]), "genres": L(_claims(e, "P136")[:4]), "labels": L(_claims(e, "P264")[:3])}
+    facts = {k: v for k, v in facts.items() if v}
+    links = {}
+    for k, p, fmt in WD_LINKS:
+        v = _claims(e, p)
+        if v and isinstance(v[0], str):
+            u = fmt.format(v[0].strip())
+            if u.startswith("https://"): links[k] = u
+    out = {"name": name, "status": "match", "checked": now, "qid": qid, "label": e.get("labels", {}).get("en", {}).get("value", name),
+           "desc": e.get("descriptions", {}).get("en", {}).get("value", ""), "facts": facts, "links": links}
+    img = _claims(e, "P18")
+    if img and isinstance(img[0], str):
+        set_photo(out, img[0])
+    return out
+
+def set_photo(entry, file_name):
+    ph, cr = commons_ok(file_name)
+    entry.pop("photo_pending", None)
+    if ph == "ERR": entry["photo_pending"] = file_name  # Commons busy: try again next rebuild
+    elif ph: entry["photo"], entry["photo_credit"] = ph, cr; entry.pop("photo_rejected", None)
+    else: entry["photo_rejected"] = file_name[:120]  # not CC0 / CC BY / CC BY-SA / public domain
+
+def load_wd():
+    try: return json.load(open(P("data", "artist-wikidata.json"), encoding="utf-8"))
+    except Exception: return {}
+
+def save_wd(cache):
+    body = json.dumps(cache, ensure_ascii=False, indent=0, sort_keys=True) + "\n"
+    fp = P("data", "artist-wikidata.json")
+    if not os.path.exists(fp) or open(fp, encoding="utf-8").read() != body: open(fp, "w", encoding="utf-8").write(body)
+
+def wd_refresh(arts, info, cache, max_n=None, budget=None):
+    """Look up a limited batch of artists that have no Wikidata profile yet (featured artists first)."""
+    import time as _t
+    from concurrent.futures import ThreadPoolExecutor
+    max_n = WD_MAX if max_n is None else max_n; budget = WD_BUDGET if budget is None else budget
+    retry = (datetime.now(timezone.utc) - timedelta(days=WD_RETRY_DAYS)).strftime("%Y-%m-%d")
+    todo = []
+    for sl, a in arts.items():
+        meta = info.get(a["name"]) or info.get(sl) or {}
+        if meta.get("wikidata") or sl == "temi-mills": continue
+        c = cache.get(sl)
+        if c and (c.get("status") == "match" or (c.get("status") in ("none", "ambiguous", "mismatch") and c.get("checked", "") > retry)): continue
+        todo.append(a)
+    todo.sort(key=lambda a: (bool(a["songs"]), -len(a["songs"]) - len(a.get("feat", [])), a["name"]))
+    todo = todo[:max_n]
+    t0 = _t.time(); done = 0; WD_DEADLINE[0] = t0 + budget
+    def one(a):
+        if _t.time() - t0 > budget: return None
+        regs = sorted({s.get("region", "") for s in a["songs"] + a.get("feat", []) if s.get("region")})
+        try: return a["slug"], wd_lookup(a["name"], regs)
+        except Exception as e:
+            log("wikidata", a["name"], e); return None
+    with ThreadPoolExecutor(max_workers=max(1, WD_THREADS)) as ex:
+        for r in ex.map(one, todo):
+            if r: cache[r[0]] = r[1]; done += 1
+    for sl, c in list(cache.items()):  # photos Commons could not answer last time
+        if c.get("photo_pending") and _t.time() - t0 < budget: set_photo(c, c["photo_pending"])
+    WD_DEADLINE[0] = 0.0
+    log(f"wikidata lookups: {done} of {len(todo)} queued")
+    return done
+
+def wd_bio(a, wd):
+    """Bio from Wikidata facts (CC0) plus the artist's songs on Olificec. No text is copied from anywhere else."""
+    f = wd.get("facts") or {}; name = a["name"]
+    who = re.sub(r"\s*\([^)]*\)", "", wd.get("desc") or "").strip().rstrip(".")
+    s = name + (f" (born {f['birth_name']})" if f.get("birth_name") and _norm_name(f["birth_name"]) != _norm_name(name) else "")
+    s += f" is {('an ' if who[:1].lower() in 'aeiou' else 'a ') + who}" if who else (" is a musician" if not f.get("countries") else f" is a musician from {f['countries'][0]}")
+    if f.get("birthplace") and f["birthplace"].lower() not in who.lower(): s += f", born in {f['birthplace']}"
+    s += "."
+    if f.get("start"): s += f" Active since {f['start']}."
+    gs = [g for g in f.get("genres", []) if len(g) < 30][:3]
+    if gs: s += " Genres: " + ", ".join(gs) + "."
+    if f.get("labels"): s += " Labels: " + ", ".join(f["labels"][:3]) + "."
+    return (s + " " + songs_line(a)).strip()[:700]
+
+def songs_line(a):
+    parts = []
+    if a["songs"]: parts.append("Songs on Olificec: " + ", ".join(s["title"] for s in a["songs"][:3]) + ".")
+    if a.get("feat"):
+        parts.append(f"Featured on " + ", ".join(f'{FEAT_RX.sub("", s["title"]).strip()} ({artists_of(s)[0]})' for s in a["feat"][:3]) + ".")
+    return " ".join(parts)
+
+
 # ---------------- artist profile pages ----------------
 AV = "2"
 def load_info():
@@ -1005,24 +1282,41 @@ def own_channel(name, ch):
 
 def build_artists(songs):
     info = load_info(); arts = {}
+    new = lambda sl, a: {"slug": sl, "name": a, "songs": [], "feat": [], "links": {}, "channels": {}}
     for s in TRENDING:  # already in chart order, so each artist's list is "Popular" order
         for a in artists_of(s):
             sl = slugify(a)
-            x = arts.setdefault(sl, {"slug": sl, "name": a, "songs": [], "links": {}, "channels": {}})
-            x["songs"].append(s)
+            arts.setdefault(sl, new(sl, a))["songs"].append(s)
+    for s in TRENDING:  # featured credits from "(feat. X)" in titles
+        for a in s.get("feat", []):
+            sl = slugify(a)
+            if not sl: continue
+            x = arts.setdefault(sl, new(sl, a))
+            if s not in x["feat"] and s not in x["songs"]: x["feat"].append(s)
     for v in VIDEOS:
         for a in artists_of(v):
             sl = slugify(a)
-            arts.setdefault(sl, {"slug": sl, "name": a, "songs": [], "links": {}, "channels": {}}).setdefault("videos", []).append(v)
+            arts.setdefault(sl, new(sl, a)).setdefault("videos", []).append(v)
+    global WD
+    WD = load_wd()
+    try: wd_refresh(arts, info, WD)
+    except Exception as e: log("wikidata refresh", e)
+    save_wd(WD)
     for sl, x in arts.items():
         x.setdefault("videos", [])
         meta = info.get(x["name"]) or info.get(sl) or {}
+        wd = WD.get(sl) if (WD.get(sl) or {}).get("status") == "match" else {}
         x["bio"] = meta.get("bio", "")
-        x["photo"] = meta.get("photo", "")
-        x["photo_credit"] = meta.get("photo_credit") or {}
-        x["facts"] = meta.get("facts") or {}
-        x["wikidata"] = meta.get("wikidata", "")
+        x["bio_src"] = "wikidata" if meta.get("auto") and meta.get("wikidata") else ("hand" if x["bio"] and not meta.get("auto") else "")
+        if meta.get("auto") and not meta.get("wikidata"): x["bio"] = ""
+        x["photo"] = meta.get("photo", ""); x["photo_credit"] = meta.get("photo_credit") or {}
+        if not photo_ok(x["photo"], x["photo_credit"]) : x["photo"], x["photo_credit"] = "", {}
+        if not x["photo"] and wd.get("photo") and photo_ok(wd["photo"], wd.get("photo_credit")):
+            x["photo"], x["photo_credit"] = wd["photo"], wd["photo_credit"]
+        x["facts"] = meta.get("facts") or wd.get("facts") or {}
+        x["wikidata"] = meta.get("wikidata", "") or (("https://www.wikidata.org/wiki/" + wd["qid"]) if wd else "")
         x["links"].update(meta.get("links") or {})
+        for k, u in (wd.get("links") or {}).items(): x["links"].setdefault(k, u)
         for s in x["songs"]:
             if s.get("origin") == "olificec":
                 for k, v in (s.get("links") or {}).items(): x["links"].setdefault(k, v)
@@ -1031,16 +1325,20 @@ def build_artists(songs):
                 x["channels"][cu] = (ch, own_channel(x["name"], ch))
         own = [u for u, (ch, o) in x["channels"].items() if o]
         if own: x["links"].setdefault("YouTube", own[0])
-        x["genres"] = sorted({s["genre"] for s in x["songs"]} | {v.get("genre", "") for v in x["videos"] if v.get("genre")}) or ["Music"]
+        x["genres"] = sorted({s["genre"] for s in x["songs"]} | {v.get("genre", "") for v in x["videos"] if v.get("genre")}) or sorted({s["genre"] for s in x["feat"]}) or ["Music"]
         x["regions"] = sorted({s.get("region", "") for s in x["songs"] if s.get("region")})
-        if not x["bio"]:
-            top = ", ".join(s["title"] for s in x["songs"][:3])
+        if not x["bio"] and wd:
+            x["bio"] = wd_bio(x, wd); x["bio_src"] = "wikidata"
+        elif x["bio"] and x["feat"] and "Featured on" not in x["bio"] and x["bio_src"] == "wikidata":
+            x["bio"] = (x["bio"] + " " + songs_line({"songs": [], "feat": x["feat"]})).strip()
+        if not x["bio"]:  # no Wikidata profile: only what Olificec itself shows (no guessed country or background)
             if any(s.get("origin") == "open" for s in x["songs"]):
                 lic = sorted({s.get("license", "") for s in x["songs"] if s.get("license")})
-                x["bio"] = f"{x['name']} is an independent {'/'.join(x['genres'])} artist who shares music under an open licence ({', '.join(lic)}). Free to play and download on Olificec: {top}."
+                x["bio"] = f"{x['name']} shares music under an open licence ({', '.join(lic)}). Free to play and download on Olificec. " + songs_line(x)
             else:
-                x["bio"] = f"{x['name']} is a {'/'.join(x['genres'])} artist{(' from ' + x['regions'][0]) if x['regions'] else ''}. Songs on Olificec: {top}."
-        x["updated"] = max([(s.get("updated") or TODAY) for s in x["songs"]] + [v.get("date", TODAY) for v in x["videos"]])
+                x["bio"] = songs_line(x) or f"{x['name']} on Olificec."
+            x["bio_src"] = "songs"
+        x["updated"] = max([(s.get("updated") or TODAY) for s in x["songs"] + x["feat"]] + [v.get("date", TODAY) for v in x["videos"]] or [TODAY])
     return arts
 
 def initials(n):
@@ -1071,7 +1369,7 @@ def facts_html(a):
     f = a.get("facts") or {}; rows = []
     if f.get("birth_name") and slugify(f["birth_name"]) != a["slug"]: rows.append(("Real name", f["birth_name"]))
     if f.get("birthplace") or f.get("countries"): rows.append(("From", ", ".join(x for x in [f.get("birthplace")] + (f.get("countries") or [])[:1] if x)))
-    if str(f.get("start", ""))[:4].isdigit(): rows.append(("Active since", str(f["start"])[:4]))
+    if start_year(f.get("start")) or str(f.get("start", ""))[:4].isdigit(): rows.append(("Active since", start_year(f.get("start")) or str(f["start"])[:4]))
     if f.get("genres"): rows.append(("Genres", ", ".join(f["genres"][:4])))
     if f.get("labels"): rows.append(("Labels", ", ".join(f["labels"][:4])))
     out = ""
@@ -1090,13 +1388,14 @@ FCSS = '<style>.ap-facts{display:grid;grid-template-columns:auto 1fr;gap:4px 12p
 
 def artist_page(a, arts):
     path = f"/artist/{a['slug']}.html"; url = SITE + path
-    songs = a["songs"]; n = len(songs)
-    if not songs and not a["videos"]: return ""
-    titles = ", ".join(s["title"] for s in songs[:3])
+    songs = a["songs"]; n = len(songs); feat = a.get("feat", []); nf = len(feat)
+    if not songs and not a["videos"] and not feat: return ""
+    titles = ", ".join(FEAT_RX.sub("", s["title"]).strip() for s in (songs or feat)[:3])
     title = f"{a['name']} – Songs, Videos & Bio | Olificec"
     if a["slug"] == "temi-mills": title = "Temi Mills (TemiMills) – Songs, Videos & Bio | Olificec Music"
-    meta = f"{a['name']}: play {n} official song{'s' if n != 1 else ''} free on Olificec – {titles}. {a['bio']}"[:300]
-    photo = a.get("photo")
+    meta = (f"{a['name']}: play {n} official song{'s' if n != 1 else ''} free on Olificec – {titles}. {a['bio']}" if n else
+            f"{a['name']}: featured on {nf} song{'s' if nf != 1 else ''} on Olificec – {titles}. {a['bio']}")[:300]
+    photo = a.get("photo") or ""
     if photo:
         ph = f'<img src="{esc(photo)}" alt="{esc(a["name"])}" width="220" height="220" decoding="async" fetchpriority="high">'
     else:
@@ -1112,7 +1411,7 @@ def artist_page(a, arts):
     rel = sorted(rel, key=lambda x: (-len(x["songs"]), x["name"]))[:10]
     img = (SITE + photo) if photo.startswith("/") else (photo or SITE + "/images/og-olificec.jpg")
     group = {"@type": "MusicGroup", "@id": url + "#artist", "name": a["name"], "url": url, "description": a["bio"], "genre": a["genres"], "image": img,
-             "track": [{"@type": "MusicRecording", "name": s["title"], "url": f"{SITE}/song/{s['slug']}.html", **({"datePublished": str(s["year"])} if s.get("year") else {})} for s in songs[:50]]}
+             "track": [{"@type": "MusicRecording", "name": s["title"], "url": f"{SITE}/song/{s['slug']}.html", **({"datePublished": str(s["year"])} if s.get("year") else {})} for s in (songs + feat)[:50]]}
     same = [u for k, u in a["links"].items() if u.startswith("https://")]
     if same: group["sameAs"] = same
     if a["videos"]:
@@ -1128,18 +1427,19 @@ def artist_page(a, arts):
         group,
         {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": SITE + "/"},
             {"@type": "ListItem", "position": 2, "name": "Artists", "item": SITE + "/artists.html"}, {"@type": "ListItem", "position": 3, "name": a["name"], "item": url}]}]}]
-    has_dl = any(s.get("download") for s in songs)
+    has_dl = any(s.get("download") for s in songs + feat)
     main = f'''<nav class="bc" aria-label="Breadcrumb"><a href="/">Home</a> › <a href="/artists.html">Artists</a> › <span>{esc(a["name"])}</span></nav>
 <article class="ap" data-artist="{a["slug"]}">
 <header class="ap-hero"><div class="ap-ph">{ph}</div>
 <h1>{esc(a["name"])}</h1>
 {'<p class="ap-aka">Temi Mills (TemiMills) · Olificec Music Entertainment, Ikorodu, Lagos</p>' if a["slug"] == "temi-mills" else ""}
-<p class="ap-sub">{n} song{"s" if n != 1 else ""} on Olificec · {esc(" / ".join(a["genres"]))}{(" · " + esc(", ".join(a["regions"]))) if a["regions"] else ""}</p>
+<p class="ap-sub">{f'{n} song{"s" if n != 1 else ""} on Olificec' if n else f'Featured on {nf} song{"s" if nf != 1 else ""}'}{f' · featured on {nf}' if n and nf else ""} · {esc(" / ".join(a["genres"]))}{(" · " + esc(", ".join(a["regions"]))) if a["regions"] else ""}</p>
 <div class="ap-row"><button type="button" class="ap-fl" data-slug="{a["slug"]}" aria-pressed="false">Follow</button>
 <button type="button" class="ap-sh" data-url="{url}" data-title="{esc(a["name"])} on Olificec" aria-label="Share {esc(a["name"])}"><svg viewBox="0 0 24 24" width="24" height="24" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 13v7h14v-7" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
 <details class="ap-m ap-more"><summary aria-label="More">⋯</summary><div class="ap-md"><a href="/upload.html?claim={a["slug"]}">Claim this page</a><a href="/artists.html">All artists</a><a href="/dmca.html">Report a problem</a></div></details>
 <button type="button" class="ap-play" aria-label="Play {esc(a["name"])}"><svg viewBox="0 0 24 24" width="30" height="30" aria-hidden="true"><path d="M8 5v14l11-7z" fill="currentColor"/></svg></button></div></header>
-<section class="ap-pop" aria-labelledby="pop-h"><h2 id="pop-h">Popular</h2><ol class="ap-list">{"".join(ap_row(i + 1, s) for i, s in enumerate(songs))}</ol>
+<section class="ap-pop" aria-labelledby="pop-h">{f'<h2 id="pop-h">Popular</h2><ol class="ap-list">{"".join(ap_row(i + 1, s) for i, s in enumerate(songs))}</ol>' if songs else ""}
+{f'<h2 id="{"feat-h" if songs else "pop-h"}">Featured on</h2><ol class="ap-list ap-feat">{"".join(ap_row(i + 1, s) for i, s in enumerate(feat))}</ol>' if feat else ""}
 {f'<h2 id="vid-h">Videos</h2><div class="vrow ap-vr">{"".join(vid_card(v) for v in a["videos"])}</div><p class="ap-note">Hosted by Olificec. Uploaded by the artist. <a href="/upload-video.html" style="color:#f5c542">Upload your video free</a></p>' if a["videos"] else ""}
 <p class="ap-note">{"Free downloads: songs the artist uploaded to Olificec, or openly licensed tracks credited with their licence and source." if has_dl else "Played from the official YouTube player. Olificec does not host or copy these recordings: stream or download them on the official sites."}</p></section>
 {f'<section class="ap-sec"><h2>Socials</h2><div class="ap-links">{links}</div><p class="ap-note">Official accounts from the artist&#39;s official sources (Wikidata, matched by their verified YouTube channel).</p></section>' if links else ""}
@@ -1166,7 +1466,9 @@ def write_artists(arts):
             open(fp, "w", encoding="utf-8").write(h)
     for f in os.listdir(P("artist")):
         if f.endswith(".html") and f not in keep: os.remove(P("artist", f)); log("removed artist", f)
-    pub = [{"slug": a["slug"], "name": a["name"], "songs": len(a["songs"]), "updated": a["updated"], "regions": a["regions"]} for a in sorted(arts.values(), key=lambda a: a["name"].lower())]
+    pub = [{"slug": a["slug"], "name": a["name"], "songs": len(a["songs"]), "updated": a["updated"], "regions": a["regions"],
+            **({"feat": len(a["feat"])} if a.get("feat") else {}), **({"wd": 1} if a.get("wikidata") else {})}
+           for a in sorted(arts.values(), key=lambda a: a["name"].lower()) if a["songs"] or a["videos"] or a.get("feat")]
     body = json.dumps({"artists": pub}, ensure_ascii=False, indent=0, sort_keys=True) + "\n"
     fp = P("data", "artists.json")
     if not os.path.exists(fp) or open(fp, encoding="utf-8").read() != body: open(fp, "w", encoding="utf-8").write(body)
@@ -1198,6 +1500,7 @@ def main():
     global CH, CSP, TRENDING, ARTISTS, VIDEOS
     CH = chrome(); CSP = CH[4]
     songs, fs_ok = load_all()
+    assign_feats(songs)
     for s in songs:
         if s.get("origin") == "olificec" and s.get("download"):
             cp = P(s["cover_local"].lstrip("/")) if s.get("cover_local") else None
