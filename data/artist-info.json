@@ -273,6 +273,32 @@
  "Amy Winehouse": {
   "bio": "English soul singer from London. Rehab won three Grammys."
  },
+ "Anatii": {
+  "auto": true,
+  "bio": "Anatii is a South African singer, rapper and record producer from Bhisho. Active since 2006. On Olificec: 10 Fingers, The Saga (Explicit Version) (feat. AKA), Jump (feat. Nasty C).",
+  "facts": {
+   "birthplace": "Bhisho",
+   "countries": [
+    "South Africa"
+   ],
+   "start": "2006-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Instagram": "https://www.instagram.com/anatii/",
+   "MusicBrainz": "https://musicbrainz.org/artist/ff7a88fa-ac5f-4781-84f8-fd1cf13328d6",
+   "Spotify": "https://open.spotify.com/artist/6dX1EJC9XFlM8Ql1wGHC55"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Anatii.jpg/500px-Anatii.jpg",
+  "photo_credit": {
+   "author": "Touch HD",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Anatii.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q22695308"
+ },
  "Angel Maxine": {
   "auto": true,
   "bio": "Angel Maxine is a First openly transgender Ghanaian musician from Accra. On Olificec: SORGOOR (feat. Araase Mary), Arm The Dolls, Speak Up.",
@@ -1506,6 +1532,42 @@
  "Diljit Dosanjh": {
   "bio": "Indian Punjabi singer and actor. G.O.A.T. came out in 2020."
  },
+ "Dizzy Dee": {
+  "auto": true,
+  "bio": "Dizzy Dee (born Desire Sibanda) is a Zimbabwean reggae singer, songwriter, musical artist and record producer from Triangle. Active since 2004. Music: dancehall, world music, reggae. Labels: VP Records. On Olificec: Time Shall Tell, Stay Focused (feat. Saralène), Never See We Fading (feat. Torch).",
+  "facts": {
+   "birth_name": "Desire Sibanda",
+   "birthplace": "Triangle",
+   "countries": [
+    "Zimbabwe",
+    "Australia"
+   ],
+   "genres": [
+    "dancehall",
+    "world music",
+    "reggae"
+   ],
+   "labels": [
+    "VP Records"
+   ],
+   "start": "2004-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Instagram": "https://www.instagram.com/dizzydeemusic/",
+   "MusicBrainz": "https://musicbrainz.org/artist/4fa729c9-babb-4f11-828b-ecad8a2bcfec",
+   "Spotify": "https://open.spotify.com/artist/3uqTi0ZLrYpkIzDPE14YqH"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/26/Desire_Sibanda_sitting_in_studio.jpg/500px-Desire_Sibanda_sitting_in_studio.jpg",
+  "photo_credit": {
+   "author": "Desire Sibanda",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Desire_Sibanda_sitting_in_studio.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q28555400"
+ },
  "Doechii": {
   "bio": "American rapper from Tampa, Florida. She won the Grammy for Best Rap Album in 2025."
  },
@@ -2089,6 +2151,23 @@
   },
   "wikidata": "https://www.wikidata.org/wiki/Q21127453"
  },
+ "Hawa Boussim": {
+  "auto": true,
+  "bio": "Hawa Boussim is a Burkinabé singer born 1971 from Burkina Faso. Active since 1985. On Olificec: Koregore, Hme ye (Remix), Dolada.",
+  "facts": {
+   "birthplace": "Burkina Faso",
+   "countries": [
+    "Burkina Faso"
+   ],
+   "start": "1985-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "MusicBrainz": "https://musicbrainz.org/artist/589dc92e-6124-4415-83fe-fca672dbf4fe",
+   "Spotify": "https://open.spotify.com/artist/58LlB4r5sajL2lYbt8E7Ea"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q55403675"
+ },
  "Headie One": {
   "auto": true,
   "bio": "Headie One (born Irving Ampofo Adjei) is a British rapper from Tottenham. Active since 2010. Music: Afrobeats, UK drill, drill. On Olificec: Martin's Sofa, Cry No More, Link In The Ends 🇫🇷.",
@@ -2150,6 +2229,24 @@
   },
   "wikidata": "https://www.wikidata.org/wiki/Q3375159"
  },
+ "Henri Dikongué": {
+  "auto": true,
+  "bio": "Henri Dikongué is a Cameroonian musician from Douala. On Olificec: C'est la vie, Diaspora, Bulu Bo Windi Tenge.",
+  "facts": {
+   "birthplace": "Douala",
+   "countries": [
+    "Cameroon",
+    "France"
+   ]
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Instagram": "https://www.instagram.com/henridikongue/",
+   "MusicBrainz": "https://musicbrainz.org/artist/0c81881c-9fa6-4f08-8fd7-26b92e959bb1",
+   "Spotify": "https://open.spotify.com/artist/63ffeIekjoCQR8xwxvV9Ee"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q1605812"
+ },
  "Hillsong UNITED": {
   "bio": "Australian worship band from Hillsong Church in Sydney. Oceans (Where Feet May Fail) is a modern worship classic."
  },
@@ -2181,8 +2278,73 @@
   },
   "wikidata": "https://www.wikidata.org/wiki/Q131464985"
  },
+ "IIndman": {
+  "auto": true,
+  "bio": "IIndman (born Phenyo Kgaffe) is a South African electronica producer and visual artist from Mahikeng. Active since 2009. Music: electronic music. On Olificec: La Bella Vita, BARS, Lemonade.",
+  "facts": {
+   "birth_name": "Phenyo Kgaffe",
+   "birthplace": "Mahikeng",
+   "countries": [
+    "South Africa"
+   ],
+   "genres": [
+    "electronic music"
+   ],
+   "start": "2009-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Instagram": "https://www.instagram.com/iindman/",
+   "MusicBrainz": "https://musicbrainz.org/artist/7dc68424-c00f-400a-be1a-46b4dcc34f6b",
+   "Official site": "https://earthsunandmoon.wordpress.com/",
+   "Spotify": "https://open.spotify.com/artist/3osBCMXqYBpM4Jz5sNZ7Cc"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/IIndMan_01.jpg/500px-IIndMan_01.jpg",
+  "photo_credit": {
+   "author": "Barry Bondz",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:IIndMan_01.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q25999443"
+ },
  "IVE": {
   "bio": "South Korean girl group under Starship Entertainment. LOVE DIVE was a 2022 hit."
+ },
+ "Illbliss": {
+  "auto": true,
+  "bio": "Illbliss (born Tobechukwu Ejiofor) is a Nigerian rapper from Enugu. Active since 2000. Music: hip-hop. Labels: Capital Hill music label, The Goretti company. On Olificec: Upper Iweka (feat. Phyno), ILLBLISS IT IS GOD, Fever (feat. Yemi Alade).",
+  "facts": {
+   "birth_name": "Tobechukwu Ejiofor",
+   "birthplace": "Enugu",
+   "countries": [
+    "Nigeria"
+   ],
+   "genres": [
+    "hip-hop"
+   ],
+   "labels": [
+    "Capital Hill music label",
+    "The Goretti company"
+   ],
+   "start": "2000-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Instagram": "https://www.instagram.com/illblissgoretti/",
+   "MusicBrainz": "https://musicbrainz.org/artist/9673d72a-93a7-4d76-8c28-a81443b5413f",
+   "Spotify": "https://open.spotify.com/artist/0aunKsCBtJ67KiUJ2gIwsq"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/Illbliss.jpg/500px-Illbliss.jpg",
+  "photo_credit": {
+   "author": "NigezieXtreme",
+   "license": "CC BY 3.0",
+   "license_url": "https://creativecommons.org/licenses/by/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Illbliss.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q17541321"
  },
  "Ini Kamoze": {
   "auto": true,
@@ -2500,6 +2662,27 @@
   },
   "wikidata": "https://www.wikidata.org/wiki/Q77297835"
  },
+ "Kah-Lo": {
+  "auto": true,
+  "bio": "Kah-Lo is a Nigerian singer-songwriter from Lagos. Active since 2016. Music: house music. On Olificec: Drag Me Out, fund$, Fire.",
+  "facts": {
+   "birthplace": "Lagos",
+   "countries": [
+    "Nigeria"
+   ],
+   "genres": [
+    "house music"
+   ],
+   "start": "2016-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Instagram": "https://www.instagram.com/thatkahlo/",
+   "MusicBrainz": "https://musicbrainz.org/artist/297188d1-2644-4ec3-968c-590e103e50ba",
+   "Spotify": "https://open.spotify.com/artist/59iOp415oyqGlBHyAhu4z3"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q23541014"
+ },
  "Kamo Mphela": {
   "bio": "South African dancer and amapiano singer. Nkulunkulu came out in 2021.",
   "facts": {
@@ -2678,6 +2861,31 @@
    "via": "Wikimedia Commons"
   },
   "wikidata": "https://www.wikidata.org/wiki/Q427884"
+ },
+ "Khaligraph Jones": {
+  "auto": true,
+  "bio": "Khaligraph Jones is a Kenyan rapper from Mbooni. Active since 2013. On Olificec: YES BANA (feat. BIEN), KHALI CARTEL 3 (feat. Bey T, Breeder Lw, Silverstone Barz, Rekles, Chiwawa), MBONA?.",
+  "facts": {
+   "birthplace": "Mbooni",
+   "countries": [
+    "Kenya"
+   ],
+   "start": "2013-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "MusicBrainz": "https://musicbrainz.org/artist/97bb9513-4c15-4ff9-89db-3c828225ba92",
+   "Spotify": "https://open.spotify.com/artist/1xxXRVpuEm3X3p1QEm61Az"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Khaligraph_Jones.jpg/500px-Khaligraph_Jones.jpg",
+  "photo_credit": {
+   "author": "Safari jpk",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Khaligraph_Jones.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q106572559"
  },
  "King Promise": {
   "bio": "Ghanaian singer known for smooth Afrobeats. Terminator with Young Jonn came out in 2023."
@@ -3077,6 +3285,36 @@
   },
   "wikidata": "https://www.wikidata.org/wiki/Q6712192"
  },
+ "M.anifest": {
+  "auto": true,
+  "bio": "M.anifest is a Ghanaian musician and rapper from Accra. Active since 2005. Music: hip-hop. On Olificec: No Shortcut to Heaven (feat. Obrafour), Forget Dem, Someway Bi.",
+  "facts": {
+   "birthplace": "Accra",
+   "countries": [
+    "Ghana"
+   ],
+   "genres": [
+    "hip-hop"
+   ],
+   "start": "2005-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Instagram": "https://www.instagram.com/manifestive/",
+   "MusicBrainz": "https://musicbrainz.org/artist/c68b0d91-26ad-4945-bfea-b16ce3bbfbc0",
+   "Official site": "https://www.manifestmc.com",
+   "Spotify": "https://open.spotify.com/artist/1DHw3LmhwuCZUaHtMhMpGX"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1c/M.anifest_spotted_in_a_restaurant_in_Accra.jpg/500px-M.anifest_spotted_in_a_restaurant_in_Accra.jpg",
+  "photo_credit": {
+   "author": "Leotya",
+   "license": "CC BY-SA 3.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+   "source": "https://commons.wikimedia.org/wiki/File:M.anifest_spotted_in_a_restaurant_in_Accra.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q6713451"
+ },
  "Mafikizolo": {
   "bio": "South African Afropop duo Nhlanhla Nciza and Theo Kgosinkwe. Khona was a 2013 hit."
  },
@@ -3104,6 +3342,29 @@
    "via": "Wikimedia Commons"
   },
   "wikidata": "https://www.wikidata.org/wiki/Q1663028"
+ },
+ "Mak Phan": {
+  "auto": true,
+  "bio": "Mak Phan (born Stéphane Richy Makouangou Mbimi) is a Congolese rapper from Brazzaville. Active since 2007. Music: hip-hop, rapping. On Olificec: Na yé, Demander Demander, La Chaleur.",
+  "facts": {
+   "birth_name": "Stéphane Richy Makouangou Mbimi",
+   "birthplace": "Brazzaville",
+   "countries": [
+    "Republic of the Congo"
+   ],
+   "genres": [
+    "hip-hop",
+    "rapping"
+   ],
+   "start": "2007-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Instagram": "https://www.instagram.com/mak_phan.officiel/",
+   "MusicBrainz": "https://musicbrainz.org/artist/7c92abde-7cd4-4a5d-a995-81efb13dc025",
+   "Spotify": "https://open.spotify.com/artist/3PoGLTpmfMx5lddrNsjVs3"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q61067692"
  },
  "Makhadzi": {
   "bio": "South African singer and dancer from Limpopo who sings in Tshivenda.",
@@ -3248,6 +3509,32 @@
   },
   "facts_source": "Wikidata (CC0)",
   "wikidata": "https://www.wikidata.org/wiki/Q87368609"
+ },
+ "Matias Damásio": {
+  "auto": true,
+  "bio": "Matias Damásio is an Angolan singer from Benguela. Active since 2000. On Olificec: Loucos (feat. Héber Marques), Como Antes, Teu Olhar.",
+  "facts": {
+   "birthplace": "Benguela",
+   "countries": [
+    "Angola"
+   ],
+   "start": "2000-01-01T00:00:00Z"
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Instagram": "https://www.instagram.com/matias_damasio_oficial/",
+   "MusicBrainz": "https://musicbrainz.org/artist/a828a2dd-2f6e-45b7-8219-557f29258b24",
+   "Spotify": "https://open.spotify.com/artist/0E0XPqa6BzxSkhmhvzA3k2"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Matias_Dam%C3%A1sio_%2853723950970%29_%28cropped%29.jpg/500px-Matias_Dam%C3%A1sio_%2853723950970%29_%28cropped%29.jpg",
+  "photo_credit": {
+   "author": "José Prego from Moura, Portugal",
+   "license": "CC BY 2.0",
+   "license_url": "https://creativecommons.org/licenses/by/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Matias_Dam%C3%A1sio_(53723950970)_(cropped).jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q30931149"
  },
  "Maverick City Music": {
   "bio": "American worship collective from Atlanta. Jireh with Elevation Worship is one of their best-known songs."
@@ -3546,6 +3833,36 @@
   },
   "wikidata": "https://www.wikidata.org/wiki/Q120758695"
  },
+ "Muthoni Drummer Queen": {
+  "auto": true,
+  "bio": "Muthoni Drummer Queen is a Kenyan musician from Nairobi. Music: electro hip-hop, hip-hop. On Olificec: Suzie Noma, African Fever, Vile Inafaa.",
+  "facts": {
+   "birthplace": "Nairobi",
+   "countries": [
+    "Kenya"
+   ],
+   "genres": [
+    "electro hip-hop",
+    "hip-hop"
+   ]
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "Instagram": "https://www.instagram.com/muthonidrummerqueen/",
+   "MusicBrainz": "https://musicbrainz.org/artist/249f3780-1a08-4d31-bbde-f524d1cf9ce3",
+   "Official site": "https://www.mdqmusic.com/",
+   "Spotify": "https://open.spotify.com/artist/2FzYw9fn2ZtQ7sZma5BxuB"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Festival_des_Vieilles_Charrues_2019_-_Muthoni_Drummer_Queen_-_039.jpg/500px-Festival_des_Vieilles_Charrues_2019_-_Muthoni_Drummer_Queen_-_039.jpg",
+  "photo_credit": {
+   "author": "Thesupermat",
+   "license": "CC BY-SA 4.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Festival_des_Vieilles_Charrues_2019_-_Muthoni_Drummer_Queen_-_039.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q60836183"
+ },
  "MzVee": {
   "auto": true,
   "bio": "MzVee (born Vera Hamenoo-Kpeda) is a Ghanaian singer from Accra. Active since 2005. Music: hiplife, African popular music, dancehall. On Olificec: Coming Home, Balance, Baby.",
@@ -3655,6 +3972,38 @@
    "Instagram": "https://www.instagram.com/neymamusic/"
   },
   "wikidata": "https://www.wikidata.org/wiki/Q3298001"
+ },
+ "Niasony": {
+  "auto": true,
+  "bio": "Niasony (born Alexandrine Severine Niasony Okomo) is a Congolese singer from Brazzaville. Music: soukous, electronic dance music, Afrobeat. On Olificec: Ponanini (Alien Café).",
+  "facts": {
+   "birth_name": "Alexandrine Severine Niasony Okomo",
+   "birthplace": "Brazzaville",
+   "countries": [
+    "Republic of the Congo"
+   ],
+   "genres": [
+    "soukous",
+    "electronic dance music",
+    "Afrobeat",
+    "cosmic disco",
+    "reggae"
+   ]
+  },
+  "facts_source": "Wikidata (CC0)",
+  "links": {
+   "MusicBrainz": "https://musicbrainz.org/artist/b97c2e1b-ee74-42e0-90dd-fdcd5858dc0e",
+   "Spotify": "https://open.spotify.com/artist/4brUVfMISa3SrBmGtbD8AQ"
+  },
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Niasony_Live_02.jpg/500px-Niasony_Live_02.jpg",
+  "photo_credit": {
+   "author": "Tom Vitz",
+   "license": "CC BY-SA 2.0",
+   "license_url": "https://creativecommons.org/licenses/by-sa/2.0",
+   "source": "https://commons.wikimedia.org/wiki/File:Niasony_Live_02.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q17353134"
  },
  "Niniola": {
   "auto": true,
@@ -4039,7 +4388,7 @@
  },
  "Qing Madi": {
   "auto": true,
-  "bio": "Qing Madi is a Nigerian singer, songwriter and dancer from Benin City. Labels: Sony Music. On Olificec: See Finish, Akanchawa.",
+  "bio": "Qing Madi is a Nigerian singer, songwriter and dancer from Benin City. Labels: Sony Music. On Olificec: See Finish, Akanchawa, American Love.",
   "facts": {
    "birthplace": "Benin City",
    "countries": [
@@ -4296,6 +4645,32 @@
  },
  "SZA": {
   "bio": "American R&B singer from New Jersey. Kill Bill and Snooze come from her album SOS."
+ },
+ "Sabrina": {
+  "auto": true,
+  "bio": "Sabrina is a Cameroonian Afropop Afrobeat singer and songwriter from Yaoundé. Music: African popular music, Afrobeat, electropop. On Olificec: Faraway, Sabrigang, No Time.",
+  "facts": {
+   "birthplace": "Yaoundé",
+   "countries": [
+    "Cameroon"
+   ],
+   "genres": [
+    "African popular music",
+    "Afrobeat",
+    "electropop",
+    "pop music"
+   ]
+  },
+  "facts_source": "Wikidata (CC0)",
+  "photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a5/Sabrina_Love.jpg/500px-Sabrina_Love.jpg",
+  "photo_credit": {
+   "author": "Henrilelabel",
+   "license": "CC0",
+   "license_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "source": "https://commons.wikimedia.org/wiki/File:Sabrina_Love.jpg",
+   "via": "Wikimedia Commons"
+  },
+  "wikidata": "https://www.wikidata.org/wiki/Q117325000"
  },
  "Sabrina Carpenter": {
   "bio": "American pop singer from Pennsylvania known for witty pop songs."
