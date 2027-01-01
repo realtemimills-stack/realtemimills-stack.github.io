@@ -5076,6 +5076,24 @@
 "qid": "Q21535528",
 "status": "match"
 },
+"famous-pluto": {
+"aliases": [],
+"checked": "2027-01-01",
+"desc": "Nigerian singer",
+"facts": {
+"birthplace": "Benin City",
+"genres": [
+"Afrobeat"
+]
+},
+"label": "Famous Pluto",
+"links": {
+"MusicBrainz": "https://musicbrainz.org/artist/c4f7d143-d3a6-42e4-b64c-7ba7e14ee343"
+},
+"name": "Famous Pluto",
+"qid": "Q135010620",
+"status": "match"
+},
 "fanaticalb3ing": {
 "checked": "2027-01-01",
 "name": "FanaticalB3ing",
@@ -5436,6 +5454,11 @@
 "g4-boyz": {
 "checked": "2027-01-01",
 "name": "G4 Boyz",
+"status": "none"
+},
+"gabzy": {
+"checked": "2027-01-01",
+"name": "Gabzy",
 "status": "none"
 },
 "gachago": {
@@ -13106,6 +13129,11 @@
 "name": "Tapa",
 "status": "none"
 },
+"taves": {
+"checked": "2027-01-01",
+"name": "taves",
+"status": "none"
+},
 "tay-grin": {
 "checked": "2027-01-01",
 "desc": "Malawian musician",
@@ -13781,6 +13809,11 @@
 "name": "Trig Triga",
 "status": "none"
 },
+"trod": {
+"checked": "2027-01-01",
+"name": "Trod",
+"status": "none"
+},
 "tsunami": {
 "candidates": [
 "Q7850148",
@@ -14145,6 +14178,12 @@
 "name": "Voltz JT",
 "status": "none"
 },
+"vory": {
+"checked": "2027-01-01",
+"name": "Vory",
+"qid": "Q65029294",
+"status": "mismatch"
+},
 "vyroota": {
 "checked": "2027-01-01",
 "name": "Vyroota",
@@ -14260,6 +14299,11 @@
 "watatesa": {
 "checked": "2027-01-01",
 "name": "Watatesa",
+"status": "none"
+},
+"wave-tar": {
+"checked": "2027-01-01",
+"name": "Wave$tar",
 "status": "none"
 },
 "weathrd": {
@@ -14598,6 +14642,43 @@
 "name": "Yorùbá Gods",
 "status": "none"
 },
+"young-john": {
+"aliases": [
+"John Saviours Udomboso",
+"The wicked producer"
+],
+"checked": "2027-01-01",
+"desc": "Nigerian singer, songwriter and record producer",
+"facts": {
+"birthplace": "Ibadan",
+"countries": [
+"Nigeria"
+],
+"genres": [
+"Afrobeat"
+],
+"labels": [
+"YBNL Nation"
+],
+"start": "2010"
+},
+"label": "Young Jonn",
+"links": {
+"MusicBrainz": "https://musicbrainz.org/artist/8e1450a4-1d77-4452-b51c-e2f9ed848170",
+"Spotify": "https://open.spotify.com/artist/4JM1zsVj1pt38Q8mhv5teI"
+},
+"name": "Young John",
+"photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/YOUNG_JOHN5213.jpg/500px-YOUNG_JOHN5213.jpg",
+"photo_credit": {
+"author": "Chidera D.O.",
+"license": "CC BY-SA 4.0",
+"license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+"source": "https://commons.wikimedia.org/wiki/File:YOUNG_JOHN5213.jpg",
+"via": "Wikimedia Commons"
+},
+"qid": "Q21574887",
+"status": "match"
+},
 "young-jonn": {
 "checked": "2027-01-01",
 "desc": "Nigerian singer, songwriter and record producer",
@@ -14634,6 +14715,11 @@
 "young-stunna": {
 "checked": "2027-01-01",
 "name": "Young Stunna",
+"status": "none"
+},
+"young-t": {
+"checked": "2027-01-01",
+"name": "Young T",
 "status": "none"
 },
 "younglouie58": {
@@ -14712,6 +14798,26 @@
 },
 "name": "Zakwe",
 "qid": "Q85010369",
+"status": "match"
+},
+"zaylevelten": {
+"aliases": [],
+"checked": "2027-01-01",
+"desc": "Nigerian singer (born 2003)",
+"facts": {
+"birthplace": "Ikorodu",
+"countries": [
+"Nigeria"
+],
+"genres": [
+"Afrobeat",
+"African popular music"
+]
+},
+"label": "Zaylevelten",
+"links": {},
+"name": "Zaylevelten",
+"qid": "Q141626166",
 "status": "match"
 },
 "zee-nxumalo": {
