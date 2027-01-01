@@ -132,5 +132,28 @@
    ]
   }
  ],
- "prefer_related_applications": false
+ "prefer_related_applications": false,
+ "screenshots": [
+  {
+   "src": "/images/app/screen-phone-home.png",
+   "sizes": "540x1170",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Olificec home"
+  },
+  {
+   "src": "/images/app/screen-phone-movies.png",
+   "sizes": "540x1170",
+   "type": "image/png",
+   "form_factor": "narrow",
+   "label": "Olificec Movies"
+  },
+  {
+   "src": "/images/app/screen-wide-home.png",
+   "sizes": "1280x800",
+   "type": "image/png",
+   "form_factor": "wide",
+   "label": "Olificec on a computer"
+  }
+ ]
 }
