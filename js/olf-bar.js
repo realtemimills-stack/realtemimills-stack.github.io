@@ -42,3 +42,10 @@
   var s = d.createElement("script"); s.id = "olf-search-js"; s.src = "/js/olf-search.js?v=2"; s.defer = true;
   (d.head || d.documentElement).appendChild(s);
 })(document);
+/* Olificec presenter pop-up ("Watch: What is Olificec?") + footer link: site-wide, never in embeds, widgets, ad frames or admin pages. */
+(function (w, d) {
+  if (!d.createElement || /\/(embed|widget|admin)\.html$/.test(location.pathname) || /^\/(ads|go)\//.test(location.pathname) || d.getElementById("olf-presenter-js")) return;
+  try { if (w.self !== w.top) return; } catch (e) { return; }
+  var s = d.createElement("script"); s.id = "olf-presenter-js"; s.src = "/js/olf-presenter.js?v=1"; s.defer = true;
+  (d.head || d.documentElement).appendChild(s);
+})(window, document);
