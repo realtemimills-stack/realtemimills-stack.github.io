@@ -1834,6 +1834,11 @@
 "qid": "Q29564107",
 "status": "match"
 },
+"billionboi": {
+"checked": "2027-01-01",
+"name": "BillionBoi",
+"status": "none"
+},
 "billy-ray-cyrus": {
 "checked": "2027-01-01",
 "desc": "American country singer and actor",
@@ -2311,6 +2316,26 @@
 "name": "Brazilian Dub System",
 "status": "none"
 },
+"brazy": {
+"checked": "2027-01-01",
+"desc": "alloy of copper and tin",
+"facts": {},
+"label": "bronze",
+"links": {
+"MusicBrainz": "https://musicbrainz.org/artist/2c3abb68-c372-4b63-b395-6262ac1692ef"
+},
+"name": "Brazy",
+"photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Assorted_bronze_castings.JPG/500px-Assorted_bronze_castings.JPG",
+"photo_credit": {
+"author": "No machine-readable author provided. Gaius Cornelius assumed (based on copyright claims).",
+"license": "Public domain",
+"license_url": "",
+"source": "https://commons.wikimedia.org/wiki/File:Assorted_bronze_castings.JPG",
+"via": "Wikimedia Commons"
+},
+"qid": "Q34095",
+"status": "match"
+},
 "breeder-lw": {
 "checked": "2027-01-01",
 "desc": "musical artist",
@@ -2472,6 +2497,11 @@
 "bucy-radebe": {
 "checked": "2027-01-01",
 "name": "Bucy Radebe",
+"status": "none"
+},
+"bugsey": {
+"checked": "2027-01-01",
+"name": "Bugsey",
 "status": "none"
 },
 "bugzy-malone": {
@@ -2720,6 +2750,12 @@
 "checked": "2027-01-01",
 "name": "Carter IV",
 "status": "none"
+},
+"cash-cobain": {
+"checked": "2027-01-01",
+"name": "CASH COBAIN",
+"qid": "Q125989634",
+"status": "mismatch"
 },
 "castro": {
 "checked": "2027-01-01",
@@ -3599,6 +3635,11 @@
 "qid": "Q272069",
 "status": "match"
 },
+"dangbana-republik": {
+"checked": "2027-01-01",
+"name": "Dangbana Republik",
+"status": "none"
+},
 "danger-de-boor": {
 "checked": "2027-01-01",
 "name": "DANGER DE BOOR",
@@ -4098,6 +4139,11 @@
 "name": "DJ Khao",
 "status": "none"
 },
+"dj-manuel": {
+"checked": "2027-01-01",
+"name": "DJ Manuel",
+"status": "none"
+},
 "dj-marina": {
 "checked": "2027-01-01",
 "name": "Dj Marina",
@@ -4191,6 +4237,12 @@
 "checked": "2027-01-01",
 "name": "Dj Vigi",
 "status": "none"
+},
+"dj-xclusive": {
+"checked": "2027-01-01",
+"name": "Dj Xclusive",
+"qid": "Q7370543",
+"status": "mismatch"
 },
 "djames": {
 "checked": "2027-01-01",
@@ -4410,6 +4462,46 @@
 "name": "Dope G",
 "status": "none"
 },
+"dr-dre": {
+"checked": "2027-01-01",
+"desc": "American rapper, record producer, record executive, and actor",
+"facts": {
+"birthplace": "Compton",
+"countries": [
+"United States"
+],
+"genres": [
+"gangsta rap",
+"G-funk",
+"West Coast hip-hop"
+],
+"labels": [
+"Interscope Records",
+"Aftermath Entertainment",
+"Death Row Records"
+],
+"start": "1984"
+},
+"label": "Dr. Dre",
+"links": {
+"Instagram": "https://www.instagram.com/drdre/",
+"MusicBrainz": "https://musicbrainz.org/artist/5f6ab597-f57a-40da-be9e-adad48708203",
+"Spotify": "https://open.spotify.com/artist/6DPYiyq5kWVQS4RGwxzPC7",
+"Website": "https://drdre.com",
+"YouTube": "https://www.youtube.com/channel/UCx4Lxn5CzeG99X01__YsJpw"
+},
+"name": "Dr. Dre",
+"photo": "https://upload.wikimedia.org/wikipedia/commons/d/de/Dr._Dre_in_2011.jpg",
+"photo_credit": {
+"author": "Commondr3ads",
+"license": "CC BY-SA 3.0",
+"license_url": "https://creativecommons.org/licenses/by-sa/3.0",
+"source": "https://commons.wikimedia.org/wiki/File:Dr._Dre_in_2011.jpg",
+"via": "Wikimedia Commons"
+},
+"qid": "Q6078",
+"status": "match"
+},
 "dr-tawanda": {
 "checked": "2027-01-01",
 "name": "Dr Tawanda",
@@ -4588,6 +4680,23 @@
 "name": "E.M.B.",
 "status": "none"
 },
+"ecko-miles": {
+"checked": "2027-01-01",
+"desc": "Nigerian musician",
+"facts": {
+"birthplace": "Port Harcourt",
+"countries": [
+"Nigeria"
+]
+},
+"label": "Ecko Miles",
+"links": {
+"MusicBrainz": "https://musicbrainz.org/artist/ca523e77-3eb8-4306-b5eb-e2010f789441"
+},
+"name": "Ecko Miles",
+"qid": "Q124658615",
+"status": "match"
+},
 "ed-sheeran": {
 "checked": "2027-01-01",
 "desc": "English singer-songwriter (born 1991)",
@@ -4638,6 +4747,11 @@
 "ef-moon": {
 "checked": "2027-01-01",
 "name": "EF Moon",
+"status": "none"
+},
+"efosa": {
+"checked": "2027-01-01",
+"name": "Efosa",
 "status": "none"
 },
 "efya": {
@@ -4927,6 +5041,11 @@
 "extra-musica-nouvel-horizon": {
 "checked": "2027-01-01",
 "name": "Extra Musica Nouvel Horizon",
+"status": "none"
+},
+"fadi": {
+"checked": "2027-01-01",
+"name": "FADÍ",
 "status": "none"
 },
 "falz": {
@@ -5269,6 +5388,11 @@
 "qid": "Q1455261",
 "status": "match"
 },
+"frescool": {
+"checked": "2027-01-01",
+"name": "Frescool",
+"status": "none"
+},
 "frisco": {
 "checked": "2027-01-01",
 "desc": "British grime MC and member of Boy Better Know",
@@ -5538,6 +5662,47 @@
 "qid": "Q109927917",
 "status": "match"
 },
+"gunna": {
+"checked": "2027-01-01",
+"desc": "American rapper (born 1993)",
+"facts": {
+"birthplace": "College Park",
+"countries": [
+"United States"
+],
+"genres": [
+"hip-hop",
+"trap music",
+"Southern hip-hop",
+"contemporary R&B"
+],
+"labels": [
+"300 Entertainment",
+"YSL Records"
+],
+"start": "2016"
+},
+"label": "Gunna",
+"links": {
+"Instagram": "https://www.instagram.com/gunna/",
+"MusicBrainz": "https://musicbrainz.org/artist/100b8734-f4f0-4536-9960-47f7c59d1b4c",
+"SoundCloud": "https://soundcloud.com/gunna",
+"Spotify": "https://open.spotify.com/artist/2hlmm7s2ICUX0LVIhVFlZQ",
+"Website": "https://only1gunna.com/",
+"YouTube": "https://www.youtube.com/channel/UCAkIMkEaa9sZmjcy7mfd5lQ"
+},
+"name": "Gunna",
+"photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Gunna_in_2021.png/500px-Gunna_in_2021.png",
+"photo_credit": {
+"author": "HOTSPOTATL",
+"license": "CC BY 3.0",
+"license_url": "https://creativecommons.org/licenses/by/3.0",
+"source": "https://commons.wikimedia.org/wiki/File:Gunna_in_2021.png",
+"via": "Wikimedia Commons"
+},
+"qid": "Q55613105",
+"status": "match"
+},
 "gwamba": {
 "checked": "2027-01-01",
 "desc": "Malawi-born rapper, singer and philanthropist",
@@ -5622,6 +5787,12 @@
 },
 "qid": "Q3626966",
 "status": "match"
+},
+"haruna-ishola": {
+"checked": "2027-01-01",
+"name": "Haruna Ishola",
+"qid": "Q3511609",
+"status": "mismatch"
 },
 "hash-beats": {
 "checked": "2027-01-01",
@@ -6088,6 +6259,11 @@
 "name": "JAIVAH",
 "status": "none"
 },
+"jamo-pyper": {
+"checked": "2027-01-01",
+"name": "Jamo Pyper",
+"status": "none"
+},
 "jaredo": {
 "checked": "2027-01-01",
 "name": "Jaredo",
@@ -6228,6 +6404,27 @@
 "name": "Jepedoh",
 "status": "none"
 },
+"jeriq": {
+"checked": "2027-01-01",
+"desc": "Nigerian rapper",
+"facts": {
+"birthplace": "Nkpor",
+"countries": [
+"Nigeria"
+],
+"genres": [
+"hip-hop"
+]
+},
+"label": "Jeriq",
+"links": {
+"MusicBrainz": "https://musicbrainz.org/artist/b140dadc-6d54-4172-83ef-7cfebc02fbb2",
+"Spotify": "https://open.spotify.com/artist/7MJaBrtUNMCVWliXOa7mwk"
+},
+"name": "Jeriq",
+"qid": "Q117455373",
+"status": "match"
+},
 "jesse-jagz": {
 "checked": "2027-01-01",
 "desc": "Nigerian rapper and record producer",
@@ -6361,6 +6558,12 @@
 "checked": "2027-01-01",
 "name": "Josh Guitar",
 "status": "none"
+},
+"joshua-baraka": {
+"checked": "2027-01-01",
+"name": "Joshua Baraka",
+"qid": "Q126165407",
+"status": "mismatch"
 },
 "jovi": {
 "checked": "2027-01-01",
@@ -6636,6 +6839,11 @@
 "qid": "Q24260530",
 "status": "match"
 },
+"kabex": {
+"checked": "2027-01-01",
+"name": "Kabex",
+"status": "none"
+},
 "kabudo-ghetto-star": {
 "checked": "2027-01-01",
 "name": "KABUDO Ghetto Star",
@@ -6748,6 +6956,11 @@
 },
 "qid": "Q22001324",
 "status": "match"
+},
+"kashcoming": {
+"checked": "2027-01-01",
+"name": "Kashcoming",
+"status": "none"
 },
 "katapilla": {
 "checked": "2027-01-01",
@@ -7048,6 +7261,11 @@
 "king-dennis": {
 "checked": "2027-01-01",
 "name": "King Dennis",
+"status": "none"
+},
+"king-dr-saheed-osupa": {
+"checked": "2027-01-01",
+"name": "King Dr Saheed Osupa",
 "status": "none"
 },
 "king-monada": {
@@ -8994,6 +9212,46 @@
 "name": "MFR Souls",
 "status": "none"
 },
+"mgk": {
+"checked": "2027-01-01",
+"desc": "American musician (born 1990)",
+"facts": {
+"birthplace": "Houston",
+"countries": [
+"United States"
+],
+"genres": [
+"hip-hop",
+"pop rap",
+"rap rock",
+"pop-punk"
+],
+"labels": [
+"Bad Boy Records",
+"Interscope Records"
+],
+"start": "2006"
+},
+"label": "Machine Gun Kelly",
+"links": {
+"Instagram": "https://www.instagram.com/machinegunkelly/",
+"MusicBrainz": "https://musicbrainz.org/artist/f6af669a-56ea-448a-a044-de76181ada33",
+"SoundCloud": "https://soundcloud.com/machinegunkelly",
+"Spotify": "https://open.spotify.com/artist/6TIYQ3jFPwQSRmorSezPxX",
+"YouTube": "https://www.youtube.com/channel/UCUs8sGiP4avNaYNVO22INhQ"
+},
+"name": "MGK",
+"photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Machine_Gun_Kelly_%28rapper%29_03.jpg/500px-Machine_Gun_Kelly_%28rapper%29_03.jpg",
+"photo_credit": {
+"author": "Paulien Zomer",
+"license": "CC BY-SA 4.0",
+"license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+"source": "https://commons.wikimedia.org/wiki/File:Machine_Gun_Kelly_(rapper)_03.jpg",
+"via": "Wikimedia Commons"
+},
+"qid": "Q1354843",
+"status": "match"
+},
 "miano": {
 "checked": "2027-01-01",
 "name": "Miano",
@@ -9125,6 +9383,15 @@
 "name": "Milli",
 "qid": "Q97222820",
 "status": "mismatch"
+},
+"mina": {
+"candidates": [
+"Q231156",
+"Q24663999"
+],
+"checked": "2027-01-01",
+"name": "Mina",
+"status": "ambiguous"
 },
 "minister-guc": {
 "checked": "2027-01-01",
@@ -9374,6 +9641,12 @@
 "name": "Mr-Luu de Stylist",
 "status": "none"
 },
+"ms-banks": {
+"checked": "2027-01-01",
+"name": "Ms Banks",
+"qid": "Q83615394",
+"status": "mismatch"
+},
 "msaki": {
 "checked": "2027-01-01",
 "desc": "South African singer and songwriter",
@@ -9437,6 +9710,11 @@
 "murumba-pitch": {
 "checked": "2027-01-01",
 "name": "Murumba Pitch",
+"status": "none"
+},
+"muyeez": {
+"checked": "2027-01-01",
+"name": "Muyeez",
 "status": "none"
 },
 "mzu-m": {
@@ -9874,6 +10152,11 @@
 "qid": "Q41789930",
 "status": "match"
 },
+"niphkeys": {
+"checked": "2027-01-01",
+"name": "Niphkeys",
+"status": "none"
+},
 "niska": {
 "checked": "2027-01-01",
 "desc": "French rapper",
@@ -10146,6 +10429,11 @@
 "name": "Obaapa Christy",
 "status": "none"
 },
+"oberz": {
+"checked": "2027-01-01",
+"name": "Oberz",
+"status": "none"
+},
 "obi-yawblakk": {
 "checked": "2027-01-01",
 "name": "Obi YawBlakk",
@@ -10281,6 +10569,11 @@
 "ojadiliigbo": {
 "checked": "2027-01-01",
 "name": "Ojadiliigbo",
+"status": "none"
+},
+"oladips": {
+"checked": "2027-01-01",
+"name": "Oladips",
 "status": "none"
 },
 "oliver-mtukudzi": {
@@ -10606,6 +10899,26 @@
 "via": "Wikimedia Commons"
 },
 "qid": "Q28739901",
+"status": "match"
+},
+"p-priime": {
+"checked": "2027-01-01",
+"desc": "Nigerian record producer and songwriter",
+"facts": {},
+"label": "P.Priime",
+"links": {
+"MusicBrainz": "https://musicbrainz.org/artist/7c8b363e-d027-4d6b-b033-1dd50e5578cd"
+},
+"name": "P.Priime",
+"photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5b/P.Priime_BW.jpg/500px-P.Priime_BW.jpg",
+"photo_credit": {
+"author": "Yemsquare",
+"license": "CC BY-SA 4.0",
+"license_url": "https://creativecommons.org/licenses/by-sa/4.0",
+"source": "https://commons.wikimedia.org/wiki/File:P.Priime_BW.jpg",
+"via": "Wikimedia Commons"
+},
+"qid": "Q114775024",
 "status": "match"
 },
 "p-square": {
@@ -10994,6 +11307,12 @@
 "name": "Pound Star",
 "status": "none"
 },
+"pozer": {
+"checked": "2027-01-01",
+"name": "Pozer",
+"qid": "Q127584459",
+"status": "mismatch"
+},
 "praise-umali": {
 "checked": "2027-01-01",
 "name": "Praise Umali",
@@ -11126,6 +11445,11 @@
 "qid": "Q11833631",
 "status": "mismatch"
 },
+"rahman-jago": {
+"checked": "2027-01-01",
+"name": "Rahman jago",
+"status": "none"
+},
 "ralycia": {
 "checked": "2027-01-01",
 "desc": "Togolese song artist",
@@ -11246,6 +11570,11 @@
 "reece-madlisa": {
 "checked": "2027-01-01",
 "name": "Reece Madlisa",
+"status": "none"
+},
+"reehaa": {
+"checked": "2027-01-01",
+"name": "Reehaa",
 "status": "none"
 },
 "reggie": {
@@ -12325,6 +12654,11 @@
 "qid": "Q63107626",
 "status": "match"
 },
+"smur-lee": {
+"checked": "2027-01-01",
+"name": "Smur Lee",
+"status": "none"
+},
 "soa-mattrix": {
 "checked": "2027-01-01",
 "name": "Soa Mattrix",
@@ -12394,10 +12728,60 @@
 "qid": "Q3491728",
 "status": "match"
 },
+"soundz": {
+"candidates": [
+"Q117751593",
+"Q3491792"
+],
+"checked": "2027-01-01",
+"name": "Soundz",
+"status": "ambiguous"
+},
+"soweto-gospel-choir": {
+"checked": "2027-01-01",
+"name": "Soweto Gospel Choir",
+"qid": "Q2304945",
+"status": "mismatch"
+},
 "spacepose": {
 "checked": "2027-01-01",
 "name": "SpacePose",
 "status": "none"
+},
+"spinall": {
+"checked": "2027-01-01",
+"desc": "Nigerian disc jockey, record producer, songwriter, label executive, and media personality",
+"facts": {
+"birthplace": "Lagos State",
+"countries": [
+"Nigeria"
+],
+"genres": [
+"hip-hop",
+"African popular music",
+"electronic dance music"
+],
+"labels": [
+"Atlantic Records UK"
+],
+"start": "2003"
+},
+"label": "DJ Spinall",
+"links": {
+"MusicBrainz": "https://musicbrainz.org/artist/cbbd8643-19cf-4a01-b258-d21f2d1b2461",
+"Spotify": "https://open.spotify.com/artist/2NtQA3PY9chI8l65ejZLTP"
+},
+"name": "SPINALL",
+"photo": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5f/DJ_Spinall.jpg/500px-DJ_Spinall.jpg",
+"photo_credit": {
+"author": "DJ Spinall",
+"license": "CC BY 3.0",
+"license_url": "https://creativecommons.org/licenses/by/3.0",
+"source": "https://commons.wikimedia.org/wiki/File:DJ_Spinall.jpg",
+"via": "Wikimedia Commons"
+},
+"qid": "Q21063945",
+"status": "match"
 },
 "spirit-of-praise": {
 "checked": "2027-01-01",
@@ -12421,6 +12805,11 @@
 "name": "Spyro",
 "qid": "Q108273396",
 "status": "match"
+},
+"sssoundgawd": {
+"checked": "2027-01-01",
+"name": "SSSoundGawd",
+"status": "none"
 },
 "st": {
 "checked": "2027-01-01",
@@ -12850,9 +13239,33 @@
 "qid": "Q105542333",
 "status": "match"
 },
+"teee-dollar": {
+"checked": "2027-01-01",
+"desc": "Nigerian dancer, singer, and content creator",
+"facts": {
+"birthplace": "Bariga",
+"countries": [
+"Nigeria"
+],
+"start": "2020"
+},
+"label": "Teee Dollar",
+"links": {
+"Instagram": "https://www.instagram.com/teee.dollar/",
+"Spotify": "https://open.spotify.com/artist/5oOifbswnej7XvdPuZ9ktd"
+},
+"name": "Teee Dollar",
+"qid": "Q142106376",
+"status": "match"
+},
 "teejay": {
 "checked": "2027-01-01",
 "name": "Teejay",
+"status": "none"
+},
+"tega-boi-dc": {
+"checked": "2027-01-01",
+"name": "Tega boi dc",
 "status": "none"
 },
 "tela-robinson": {
@@ -14332,6 +14745,24 @@
 "checked": "2027-01-01",
 "name": "Zero V",
 "status": "none"
+},
+"zerrydl": {
+"checked": "2027-01-01",
+"desc": "Nigerian singer and rapper",
+"facts": {
+"birthplace": "Benin City",
+"countries": [
+"Nigeria"
+]
+},
+"label": "Zerrydl",
+"links": {
+"MusicBrainz": "https://musicbrainz.org/artist/d2072887-4750-408f-8c62-d82a67f1fd0c",
+"Spotify": "https://open.spotify.com/artist/3sHq8pB8IoGvnatMuoixwd"
+},
+"name": "Zerrydl",
+"qid": "Q125689741",
+"status": "match"
 },
 "ziqo": {
 "checked": "2027-01-01",
