@@ -127129,7 +127129,14 @@
    "rank": 5132,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "zinoleesky/banku-riddim-0519711",
+    "url": "https://audiomack.com/zinoleesky/song/banku-riddim-0519711",
+    "cover": "https://i.audiomack.com/zinoleesky/abe2e40699.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Zinoleesky",
@@ -127152,7 +127159,14 @@
    "rank": 5133,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "zinoleesky/omo-ologo-4553079",
+    "url": "https://audiomack.com/zinoleesky/song/omo-ologo-4553079",
+    "cover": "https://i.audiomack.com/zinoleesky/63ed43aad5.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Zinoleesky",
@@ -127175,7 +127189,14 @@
    "rank": 5134,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "zinoleesky/dantata-6378205",
+    "url": "https://audiomack.com/zinoleesky/song/dantata-6378205",
+    "cover": "https://i.audiomack.com/zinoleesky/54b39328e2.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Zinoleesky",
@@ -127198,7 +127219,14 @@
    "rank": 5135,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "zinoleesky/nostalgia",
+    "url": "https://audiomack.com/zinoleesky/song/nostalgia",
+    "cover": "https://i.audiomack.com/zinoleesky/5e7d546a00.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Zinoleesky",
@@ -127221,7 +127249,14 @@
    "rank": 5136,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "zinoleesky/mandela-1",
+    "url": "https://audiomack.com/zinoleesky/song/mandela-1",
+    "cover": "https://i.audiomack.com/zinoleesky/8127092b54.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Zinoleesky",
@@ -127244,7 +127279,14 @@
    "rank": 5137,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "zinoleesky/ayamase-1",
+    "url": "https://audiomack.com/zinoleesky/song/ayamase-1",
+    "cover": "https://i.audiomack.com/zinoleesky/8127092b54.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Zinoleesky",
@@ -127267,7 +127309,14 @@
    "rank": 5138,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "zinoleesky/on-go-1",
+    "url": "https://audiomack.com/zinoleesky/song/on-go-1",
+    "cover": "https://i.audiomack.com/zinoleesky/8127092b54.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Zinoleesky",
@@ -127290,7 +127339,14 @@
    "rank": 5139,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "zinoleesky/most-wanted",
+    "url": "https://audiomack.com/zinoleesky/song/most-wanted",
+    "cover": "https://i.audiomack.com/zinoleesky/30c14a4919.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Zinoleesky",
@@ -127313,7 +127369,8 @@
    "rank": 5140,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zinoleesky",
@@ -127336,7 +127393,8 @@
    "rank": 5141,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zinoleesky",
@@ -127359,7 +127417,8 @@
    "rank": 5142,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zinoleesky",
@@ -127382,7 +127441,14 @@
    "rank": 5143,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "zinoleesky/zinoleesky-yan-yan-yan-master",
+    "url": "https://audiomack.com/zinoleesky/song/zinoleesky-yan-yan-yan-master",
+    "cover": "https://i.audiomack.com/zinoleesky/67643cd38c.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Zinoleesky",
@@ -127405,7 +127471,14 @@
    "rank": 5144,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "zinoleesky/personal",
+    "url": "https://audiomack.com/zinoleesky/song/personal",
+    "cover": "https://i.audiomack.com/zinoleesky/5bce883b7a.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Asake",
@@ -127428,7 +127501,14 @@
    "rank": 5145,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "asakemusic/forgiveness-8979915",
+    "url": "https://audiomack.com/asakemusic/song/forgiveness-8979915",
+    "cover": "https://i.audiomack.com/asakemusic/0ca3459fab.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Bella Shmurda",
@@ -127451,7 +127531,14 @@
    "rank": 5146,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bella-shmurda/shonba",
+    "url": "https://audiomack.com/bella-shmurda/song/shonba",
+    "cover": "https://i.audiomack.com/bella-shmurda/9feaad9c92.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Bella Shmurda",
@@ -127474,7 +127561,14 @@
    "rank": 5147,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bella-shmurda/appraisal",
+    "url": "https://audiomack.com/bella-shmurda/song/appraisal",
+    "cover": "https://i.audiomack.com/bella-shmurda/92e0203f25.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Bella Shmurda",
@@ -127497,7 +127591,14 @@
    "rank": 5148,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bella-shmurda/ara-600m",
+    "url": "https://audiomack.com/bella-shmurda/song/ara-600m",
+    "cover": "https://i.audiomack.com/bella-shmurda/92e0203f25.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Bella Shmurda",
@@ -127520,7 +127621,14 @@
    "rank": 5149,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bella-shmurda/bounce",
+    "url": "https://audiomack.com/bella-shmurda/song/bounce",
+    "cover": "https://i.audiomack.com/bella-shmurda/2656b92dbe.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Bella Shmurda",
@@ -127543,7 +127651,14 @@
    "rank": 5150,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bella-shmurda/pain",
+    "url": "https://audiomack.com/bella-shmurda/song/pain",
+    "cover": "https://i.audiomack.com/bella-shmurda/2656b92dbe.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Bella Shmurda",
@@ -127566,7 +127681,14 @@
    "rank": 5151,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bella-shmurda/bygone",
+    "url": "https://audiomack.com/bella-shmurda/song/bygone",
+    "cover": "https://i.audiomack.com/bella-shmurda/2656b92dbe.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Bella Shmurda",
@@ -127589,7 +127711,14 @@
    "rank": 5152,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bella-shmurda/my-g",
+    "url": "https://audiomack.com/bella-shmurda/song/my-g",
+    "cover": "https://i.audiomack.com/bella-shmurda/2656b92dbe.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Bella Shmurda",
@@ -127612,7 +127741,14 @@
    "rank": 5153,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bella-shmurda/run-from-god",
+    "url": "https://audiomack.com/bella-shmurda/song/run-from-god",
+    "cover": "https://i.audiomack.com/bella-shmurda/2656b92dbe.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Bella Shmurda",
@@ -127635,7 +127771,14 @@
    "rank": 5154,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bella-shmurda/family",
+    "url": "https://audiomack.com/bella-shmurda/song/family",
+    "cover": "https://i.audiomack.com/bella-shmurda/2656b92dbe.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Bella Shmurda",
@@ -127658,7 +127801,14 @@
    "rank": 5155,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bella-shmurda/pretty-girl",
+    "url": "https://audiomack.com/bella-shmurda/song/pretty-girl",
+    "cover": "https://i.audiomack.com/bella-shmurda/2656b92dbe.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Bella Shmurda",
@@ -127681,7 +127831,14 @@
    "rank": 5156,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bella-shmurda/turn-me-on",
+    "url": "https://audiomack.com/bella-shmurda/song/turn-me-on",
+    "cover": "https://i.audiomack.com/bella-shmurda/2656b92dbe.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Bella Shmurda",
@@ -127704,7 +127861,14 @@
    "rank": 5157,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bella-shmurda/mandalene",
+    "url": "https://audiomack.com/bella-shmurda/song/mandalene",
+    "cover": "https://i.audiomack.com/bella-shmurda/2656b92dbe.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Bella Shmurda",
@@ -127727,7 +127891,14 @@
    "rank": 5158,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bella-shmurda/apala-fusion",
+    "url": "https://audiomack.com/bella-shmurda/song/apala-fusion",
+    "cover": "https://i.audiomack.com/bella-shmurda/2656b92dbe.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Bella Shmurda",
@@ -127750,7 +127921,14 @@
    "rank": 5159,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bella-shmurda/fuji-fusion",
+    "url": "https://audiomack.com/bella-shmurda/song/fuji-fusion",
+    "cover": "https://i.audiomack.com/bella-shmurda/2656b92dbe.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Bella Shmurda",
@@ -127773,7 +127951,14 @@
    "rank": 5160,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bella-shmurda/sanity-1",
+    "url": "https://audiomack.com/bella-shmurda/song/sanity-1",
+    "cover": "https://i.audiomack.com/bella-shmurda/2656b92dbe.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Bella Shmurda",
@@ -127796,7 +127981,14 @@
    "rank": 5161,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bella-shmurda/holy-jah-2",
+    "url": "https://audiomack.com/bella-shmurda/song/holy-jah-2",
+    "cover": "https://i.audiomack.com/bella-shmurda/2656b92dbe.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Bella Shmurda",
@@ -127819,7 +128011,14 @@
    "rank": 5162,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bella-shmurda/dangbana-riddim-2",
+    "url": "https://audiomack.com/bella-shmurda/song/dangbana-riddim-2",
+    "cover": "https://i.audiomack.com/bella-shmurda/2656b92dbe.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Bella Shmurda",
@@ -127842,7 +128041,14 @@
    "rank": 5163,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bella-shmurda/oghene",
+    "url": "https://audiomack.com/bella-shmurda/song/oghene",
+    "cover": "https://i.audiomack.com/bella-shmurda/eb3d0fb192.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Bella Shmurda",
@@ -127865,7 +128071,14 @@
    "rank": 5164,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bella-shmurda/1999",
+    "url": "https://audiomack.com/bella-shmurda/song/1999",
+    "cover": "https://i.audiomack.com/bella-shmurda/0e2a4fbf19.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Bella Shmurda",
@@ -127888,7 +128101,14 @@
    "rank": 5165,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bella-shmurda/feelings",
+    "url": "https://audiomack.com/bella-shmurda/song/feelings",
+    "cover": "https://i.audiomack.com/bella-shmurda/eb3d0fb192.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Bella Shmurda",
@@ -127911,7 +128131,14 @@
    "rank": 5166,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bella-shmurda/rush-1",
+    "url": "https://audiomack.com/bella-shmurda/song/rush-1",
+    "cover": "https://i.audiomack.com/bella-shmurda/4694b820f7.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Bella Shmurda",
@@ -127934,7 +128161,14 @@
    "rank": 5167,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bella-shmurda/contraband-1",
+    "url": "https://audiomack.com/bella-shmurda/song/contraband-1",
+    "cover": "https://i.audiomack.com/bella-shmurda/3f7cdb5615.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Tml Vibez",
@@ -127957,7 +128191,8 @@
    "rank": 5168,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Tml Vibez",
@@ -127980,7 +128215,8 @@
    "rank": 5169,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Tml Vibez",
@@ -128003,7 +128239,8 @@
    "rank": 5170,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Tml Vibez",
@@ -128026,7 +128263,8 @@
    "rank": 5171,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Tml Vibez",
@@ -128049,7 +128287,8 @@
    "rank": 5172,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Tml Vibez",
@@ -128072,7 +128311,8 @@
    "rank": 5173,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Tml Vibez",
@@ -128095,7 +128335,8 @@
    "rank": 5174,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Tml Vibez",
@@ -128118,7 +128359,8 @@
    "rank": 5175,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Tml Vibez",
@@ -128141,7 +128383,8 @@
    "rank": 5176,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Tml Vibez",
@@ -128164,7 +128407,8 @@
    "rank": 5177,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Tml Vibez",
@@ -128187,7 +128431,8 @@
    "rank": 5178,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Tml Vibez",
@@ -128210,7 +128455,8 @@
    "rank": 5179,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Tml Vibez",
@@ -128233,7 +128479,8 @@
    "rank": 5180,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Tml Vibez",
@@ -128256,7 +128503,8 @@
    "rank": 5181,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Tml Vibez",
@@ -128279,7 +128527,8 @@
    "rank": 5182,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Shoday",
@@ -128302,7 +128551,14 @@
    "rank": 5183,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "officialshoday/white-lambo-7156569",
+    "url": "https://audiomack.com/officialshoday/song/white-lambo-7156569",
+    "cover": "https://i.audiomack.com/officialshoday/ce472b9e61.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shoday",
@@ -128325,7 +128581,8 @@
    "rank": 5184,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Shoday",
@@ -128348,7 +128605,14 @@
    "rank": 5185,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "officialshoday/a1-7648052",
+    "url": "https://audiomack.com/officialshoday/song/a1-7648052",
+    "cover": "https://i.audiomack.com/officialshoday/76834d418b.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Mavo",
@@ -128371,7 +128635,14 @@
    "rank": 5186,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "mavo1/m2b-1424002",
+    "url": "https://audiomack.com/mavo1/song/m2b-1424002",
+    "cover": "https://i.audiomack.com/mavo1/7229c34203.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Mavo",
@@ -128394,7 +128665,8 @@
    "rank": 5187,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Mavo",
@@ -128417,7 +128689,14 @@
    "rank": 5188,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "mavo1/jehovah-4436992",
+    "url": "https://audiomack.com/mavo1/song/jehovah-4436992",
+    "cover": "https://i.audiomack.com/mavo1/7229c34203.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Mavo",
@@ -128440,7 +128719,14 @@
    "rank": 5189,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "mavo1/ice-cream-5099612",
+    "url": "https://audiomack.com/mavo1/song/ice-cream-5099612",
+    "cover": "https://i.audiomack.com/mavo1/7229c34203.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Mavo",
@@ -128463,7 +128749,14 @@
    "rank": 5190,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "mavo1/gods-promise-3652789",
+    "url": "https://audiomack.com/mavo1/song/gods-promise-3652789",
+    "cover": "https://i.audiomack.com/mavo1/7229c34203.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Mavo",
@@ -128486,7 +128779,14 @@
    "rank": 5191,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "mavo1/business-8998251",
+    "url": "https://audiomack.com/mavo1/song/business-8998251",
+    "cover": "https://i.audiomack.com/mavo1/7229c34203.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Mavo",
@@ -128509,7 +128809,14 @@
    "rank": 5192,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "mavo1/bb-lifestyle-4955125",
+    "url": "https://audiomack.com/mavo1/song/bb-lifestyle-4955125",
+    "cover": "https://i.audiomack.com/mavo1/cda8d72da7.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Mavo",
@@ -128532,7 +128839,14 @@
    "rank": 5193,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "mavo1/shy-lover-6122328",
+    "url": "https://audiomack.com/mavo1/song/shy-lover-6122328",
+    "cover": "https://i.audiomack.com/mavo1/396108ab7f.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Mavo",
@@ -128555,7 +128869,14 @@
    "rank": 5194,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "mavo1/aura-salad-6690704",
+    "url": "https://audiomack.com/mavo1/song/aura-salad-6690704",
+    "cover": "https://i.audiomack.com/mavo1/6dc5fcfc33.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Mavo",
@@ -128578,7 +128899,14 @@
    "rank": 5195,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "mavo1/mofe-6464754",
+    "url": "https://audiomack.com/mavo1/song/mofe-6464754",
+    "cover": "https://i.audiomack.com/mavo1/1969408124.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Mavo",
@@ -128601,7 +128929,8 @@
    "rank": 5196,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Mavo",
@@ -128624,7 +128953,14 @@
    "rank": 5197,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "mavo1/escaladizzy-5771750",
+    "url": "https://audiomack.com/mavo1/song/escaladizzy-5771750",
+    "cover": "https://i.audiomack.com/mavo1/58c3284f4d.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Mavo",
@@ -128647,7 +128983,14 @@
    "rank": 5198,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "mavo1/shakabulizzy-8152463",
+    "url": "https://audiomack.com/mavo1/song/shakabulizzy-8152463",
+    "cover": "https://i.audiomack.com/mavo1/a5314fe828.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Mavo",
@@ -128670,7 +129013,8 @@
    "rank": 5199,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Mavo",
@@ -128693,7 +129037,14 @@
    "rank": 5200,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "mavo1/tumo-weto",
+    "url": "https://audiomack.com/mavo1/song/tumo-weto",
+    "cover": "https://i.audiomack.com/mavok1/be585e6d51.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Mavo",
@@ -128716,7 +129067,14 @@
    "rank": 5201,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "mavo1/kilogram-0177260",
+    "url": "https://audiomack.com/mavo1/song/kilogram-0177260",
+    "cover": "https://i.audiomack.com/mavo1/b40be93839.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Mavo",
@@ -128739,7 +129097,14 @@
    "rank": 5202,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "mavo1/shooting-star-4446133",
+    "url": "https://audiomack.com/mavo1/song/shooting-star-4446133",
+    "cover": "https://i.audiomack.com/mavo1/b40be93839.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Mavo",
@@ -128762,7 +129127,14 @@
    "rank": 5203,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "mavo1/too-busy-2518182",
+    "url": "https://audiomack.com/mavo1/song/too-busy-2518182",
+    "cover": "https://i.audiomack.com/mavo1/b40be93839.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Mavo",
@@ -128785,7 +129157,14 @@
    "rank": 5204,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "mavo1/use-me-0205024",
+    "url": "https://audiomack.com/mavo1/song/use-me-0205024",
+    "cover": "https://i.audiomack.com/mavo/3cf92b41ef.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Rybeena",
@@ -128808,7 +129187,8 @@
    "rank": 5205,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Rybeena",
@@ -128831,7 +129211,8 @@
    "rank": 5206,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Rybeena",
@@ -128854,7 +129235,8 @@
    "rank": 5207,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Rybeena",
@@ -128877,7 +129259,8 @@
    "rank": 5208,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Rybeena",
@@ -128900,7 +129283,8 @@
    "rank": 5209,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Rybeena",
@@ -128923,7 +129307,8 @@
    "rank": 5210,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Rybeena",
@@ -128946,7 +129331,8 @@
    "rank": 5211,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Rybeena",
@@ -128969,7 +129355,8 @@
    "rank": 5212,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Rybeena",
@@ -128992,7 +129379,8 @@
    "rank": 5213,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Rybeena",
@@ -129015,7 +129403,8 @@
    "rank": 5214,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Rybeena",
@@ -129038,7 +129427,8 @@
    "rank": 5215,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Rybeena",
@@ -129061,7 +129451,8 @@
    "rank": 5216,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Rybeena",
@@ -129084,7 +129475,8 @@
    "rank": 5217,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Rybeena",
@@ -129107,7 +129499,8 @@
    "rank": 5218,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Rybeena",
@@ -129130,7 +129523,8 @@
    "rank": 5219,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Rybeena",
@@ -129153,7 +129547,8 @@
    "rank": 5220,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Rybeena",
@@ -129176,7 +129571,8 @@
    "rank": 5221,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Rybeena",
@@ -129199,7 +129595,8 @@
    "rank": 5222,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Famous Pluto",
@@ -129222,7 +129619,8 @@
    "rank": 5223,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Famous Pluto",
@@ -129245,7 +129643,8 @@
    "rank": 5224,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Famous Pluto",
@@ -129268,7 +129667,8 @@
    "rank": 5225,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Famous Pluto",
@@ -129291,7 +129691,8 @@
    "rank": 5226,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Famous Pluto",
@@ -129314,7 +129715,8 @@
    "rank": 5227,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Famous Pluto",
@@ -129337,7 +129739,8 @@
    "rank": 5228,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Famous Pluto",
@@ -129360,7 +129763,8 @@
    "rank": 5229,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Famous Pluto",
@@ -129383,7 +129787,8 @@
    "rank": 5230,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Famous Pluto",
@@ -129406,7 +129811,8 @@
    "rank": 5231,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Famous Pluto",
@@ -129429,7 +129835,8 @@
    "rank": 5232,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Famous Pluto",
@@ -129452,7 +129859,8 @@
    "rank": 5233,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Famous Pluto",
@@ -129475,7 +129883,8 @@
    "rank": 5234,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Famous Pluto",
@@ -129498,7 +129907,8 @@
    "rank": 5235,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Olamide",
@@ -129521,7 +129931,14 @@
    "rank": 5236,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "olamide/paris-4079697",
+    "url": "https://audiomack.com/olamide/song/paris-4079697",
+    "cover": "https://i.audiomack.com/olamide/9678ac63b1.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Olamide",
@@ -129544,7 +129961,14 @@
    "rank": 5237,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "olamide/ruba-6222718",
+    "url": "https://audiomack.com/olamide/song/ruba-6222718",
+    "cover": "https://i.audiomack.com/olamide/9678ac63b1.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Olamide",
@@ -129567,7 +129991,14 @@
    "rank": 5238,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "olamide/luvaluvah-1272442",
+    "url": "https://audiomack.com/olamide/song/luvaluvah-1272442",
+    "cover": "https://i.audiomack.com/olamide/9678ac63b1.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Olamide",
@@ -129590,7 +130021,14 @@
    "rank": 5239,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "olamide/indika-5340922",
+    "url": "https://audiomack.com/olamide/song/indika-5340922",
+    "cover": "https://i.audiomack.com/olamide/9678ac63b1.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Olamide",
@@ -129613,7 +130051,14 @@
    "rank": 5240,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "olamide/free-6971523",
+    "url": "https://audiomack.com/olamide/song/free-6971523",
+    "cover": "https://i.audiomack.com/olamide/9678ac63b1.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Olamide",
@@ -129636,7 +130081,14 @@
    "rank": 5241,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "olamide/lalakipo-6320307",
+    "url": "https://audiomack.com/olamide/song/lalakipo-6320307",
+    "cover": "https://i.audiomack.com/olamide/9678ac63b1.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Zlatan",
@@ -129659,7 +130111,8 @@
    "rank": 5242,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zlatan",
@@ -129682,7 +130135,8 @@
    "rank": 5243,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zlatan",
@@ -129705,7 +130159,8 @@
    "rank": 5244,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zlatan",
@@ -129728,7 +130183,8 @@
    "rank": 5245,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zlatan",
@@ -129751,7 +130207,8 @@
    "rank": 5246,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zlatan",
@@ -129774,7 +130231,8 @@
    "rank": 5247,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zlatan",
@@ -129797,7 +130255,8 @@
    "rank": 5248,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zlatan",
@@ -129820,7 +130279,8 @@
    "rank": 5249,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zlatan",
@@ -129843,7 +130303,8 @@
    "rank": 5250,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zlatan",
@@ -129866,7 +130327,8 @@
    "rank": 5251,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zlatan",
@@ -129889,7 +130351,8 @@
    "rank": 5252,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zlatan",
@@ -129912,7 +130375,8 @@
    "rank": 5253,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zlatan",
@@ -129935,7 +130399,8 @@
    "rank": 5254,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zlatan",
@@ -129958,7 +130423,8 @@
    "rank": 5255,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zlatan",
@@ -129981,7 +130447,8 @@
    "rank": 5256,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zinoleesky",
@@ -130004,7 +130471,8 @@
    "rank": 5257,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Asake",
@@ -130027,7 +130495,14 @@
    "rank": 5258,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "asakemusic/skilful-8272858",
+    "url": "https://audiomack.com/asakemusic/song/skilful-8272858",
+    "cover": "https://i.audiomack.com/asakemusic/0ca3459fab.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Asake",
@@ -130050,7 +130525,14 @@
    "rank": 5259,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "asakemusic/oba-8089267",
+    "url": "https://audiomack.com/asakemusic/song/oba-8089267",
+    "cover": "https://i.audiomack.com/asakemusic/0ca3459fab.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Asake",
@@ -130073,7 +130555,14 @@
    "rank": 5260,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "asakemusic/mcbh-8207229",
+    "url": "https://audiomack.com/asakemusic/song/mcbh-8207229",
+    "cover": "https://i.audiomack.com/asakemusic/0ca3459fab.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Asake",
@@ -130096,7 +130585,14 @@
    "rank": 5261,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "asakemusic/gratitude-7231147",
+    "url": "https://audiomack.com/asakemusic/song/gratitude-7231147",
+    "cover": "https://i.audiomack.com/asakemusic/0ca3459fab.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Asake",
@@ -130119,7 +130615,14 @@
    "rank": 5262,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "asakemusic/intro-6898517",
+    "url": "https://audiomack.com/asakemusic/song/intro-6898517",
+    "cover": "https://i.audiomack.com/asakemusic/0ca3459fab.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Asake",
@@ -130142,7 +130645,14 @@
    "rank": 5263,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "asakemusic/sungba-remix",
+    "url": "https://audiomack.com/asakemusic/song/sungba-remix",
+    "cover": "https://i.audiomack.com/asakemusic/248e616dd7.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Asake",
@@ -130165,7 +130675,14 @@
    "rank": 5264,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "asakemusic/omo-ope",
+    "url": "https://audiomack.com/asakemusic/song/omo-ope",
+    "cover": "https://i.audiomack.com/asakemusic/687b1a3f1d.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Asake",
@@ -130188,7 +130705,14 @@
    "rank": 5265,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "asakemusic/joha",
+    "url": "https://audiomack.com/asakemusic/song/joha",
+    "cover": "https://i.audiomack.com/asakemusic/46bf77914e.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Asake",
@@ -130211,7 +130735,14 @@
    "rank": 5266,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "asakemusic/peace-be-unto-you-pbuy",
+    "url": "https://audiomack.com/asakemusic/song/peace-be-unto-you-pbuy",
+    "cover": "https://i.audiomack.com/asakemusic/909bbd856f.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Asake",
@@ -130234,7 +130765,14 @@
    "rank": 5267,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "asakemusic/amapiano",
+    "url": "https://audiomack.com/asakemusic/song/amapiano",
+    "cover": "https://i.audiomack.com/asakemusic/6cc0cffcba.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Asake",
@@ -130257,7 +130795,14 @@
    "rank": 5268,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "asakemusic/remember",
+    "url": "https://audiomack.com/asakemusic/song/remember",
+    "cover": "https://i.audiomack.com/asakemusic/a7306b4bb0.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Asake",
@@ -130280,7 +130825,14 @@
    "rank": 5269,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "asakemusic/wave",
+    "url": "https://audiomack.com/asakemusic/song/wave",
+    "cover": "https://i.audiomack.com/asakemusic/8c6307548f.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Asake",
@@ -130303,7 +130855,14 @@
    "rank": 5270,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "asakemusic/230",
+    "url": "https://audiomack.com/asakemusic/song/230",
+    "cover": "https://i.audiomack.com/asakemusic/69b0f06569.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Asake",
@@ -130326,7 +130885,14 @@
    "rank": 5271,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "asakemusic/why-love-2359375",
+    "url": "https://audiomack.com/asakemusic/song/why-love-2359375",
+    "cover": "https://i.audiomack.com/asakemusic/15610896-1.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Asake",
@@ -130349,7 +130915,14 @@
    "rank": 5272,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "asakemusic/worship-6136903",
+    "url": "https://audiomack.com/asakemusic/song/worship-6136903",
+    "cover": "https://i.audiomack.com/asakemusic/1e9a48bc3d.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "FOLA",
@@ -130372,7 +130945,8 @@
    "rank": 5273,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "FOLA",
@@ -130395,7 +130969,8 @@
    "rank": 5274,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "FOLA",
@@ -130418,7 +130993,8 @@
    "rank": 5275,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "FOLA",
@@ -130441,7 +131017,8 @@
    "rank": 5276,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "FOLA",
@@ -130464,7 +131041,8 @@
    "rank": 5277,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "FOLA",
@@ -130487,7 +131065,8 @@
    "rank": 5278,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "FOLA",
@@ -130510,7 +131089,8 @@
    "rank": 5279,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "FOLA",
@@ -130533,7 +131113,8 @@
    "rank": 5280,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "FOLA",
@@ -130556,7 +131137,8 @@
    "rank": 5281,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "FOLA",
@@ -130579,7 +131161,8 @@
    "rank": 5282,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "FOLA",
@@ -130602,7 +131185,8 @@
    "rank": 5283,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "FOLA",
@@ -130625,7 +131209,8 @@
    "rank": 5284,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "FOLA",
@@ -130648,7 +131233,8 @@
    "rank": 5285,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "FOLA",
@@ -130671,7 +131257,8 @@
    "rank": 5286,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "FOLA",
@@ -130694,7 +131281,8 @@
    "rank": 5287,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "FOLA",
@@ -130717,7 +131305,8 @@
    "rank": 5288,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "FOLA",
@@ -130740,7 +131329,8 @@
    "rank": 5289,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "FOLA",
@@ -130763,7 +131353,8 @@
    "rank": 5290,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "FOLA",
@@ -130786,7 +131377,8 @@
    "rank": 5291,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "FOLA",
@@ -130809,7 +131401,8 @@
    "rank": 5292,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "FOLA",
@@ -130832,7 +131425,8 @@
    "rank": 5293,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "FOLA",
@@ -130855,7 +131449,8 @@
    "rank": 5294,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "FOLA",
@@ -130878,7 +131473,8 @@
    "rank": 5295,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Ayo Maff",
@@ -130901,7 +131497,14 @@
    "rank": 5296,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "ayomaff/take-away-5247021",
+    "url": "https://audiomack.com/ayomaff/song/take-away-5247021",
+    "cover": "https://i.audiomack.com/ayomaff/014771b094.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Ayo Maff",
@@ -130924,7 +131527,14 @@
    "rank": 5297,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "ayomaff/malaria-5172771",
+    "url": "https://audiomack.com/ayomaff/song/malaria-5172771",
+    "cover": "https://i.audiomack.com/ayomaff/dd5e2cb6d8.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Ayo Maff",
@@ -130947,7 +131557,14 @@
    "rank": 5298,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "ayomaff/lifestyle-ya-man-7020568",
+    "url": "https://audiomack.com/ayomaff/song/lifestyle-ya-man-7020568",
+    "cover": "https://i.audiomack.com/ayomaff/e9d8a09ccb.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Ayo Maff",
@@ -130970,7 +131587,8 @@
    "rank": 5299,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Ayo Maff",
@@ -130993,7 +131611,8 @@
    "rank": 5300,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Ayo Maff",
@@ -131016,7 +131635,14 @@
    "rank": 5301,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "ayomaff/tension-0538885",
+    "url": "https://audiomack.com/ayomaff/song/tension-0538885",
+    "cover": "https://i.audiomack.com/ayomaff/b5caa8fa06.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Ayo Maff",
@@ -131039,7 +131665,14 @@
    "rank": 5302,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "ayomaff/felony-5348548",
+    "url": "https://audiomack.com/ayomaff/song/felony-5348548",
+    "cover": "https://i.audiomack.com/ayomaff/a6ec5eca66.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Ayo Maff",
@@ -131062,7 +131695,14 @@
    "rank": 5303,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "ayomaff/remind-me-9978136",
+    "url": "https://audiomack.com/ayomaff/song/remind-me-9978136",
+    "cover": "https://i.audiomack.com/ayomaff/a6ec5eca66.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Ayo Maff",
@@ -131085,7 +131725,14 @@
    "rank": 5304,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "ayomaff/realness-1514323",
+    "url": "https://audiomack.com/ayomaff/song/realness-1514323",
+    "cover": "https://i.audiomack.com/ayomaff/a6ec5eca66.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Ayo Maff",
@@ -131108,7 +131755,14 @@
    "rank": 5305,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "ayomaff/lazy-baby-3201809",
+    "url": "https://audiomack.com/ayomaff/song/lazy-baby-3201809",
+    "cover": "https://i.audiomack.com/ayomaff/3b59e8807c.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Ayo Maff",
@@ -131131,7 +131785,14 @@
    "rank": 5306,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "ayomaff/panic-7979183",
+    "url": "https://audiomack.com/ayomaff/song/panic-7979183",
+    "cover": "https://i.audiomack.com/ayomaff/67a5e75b12.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Ayo Maff",
@@ -131154,7 +131815,14 @@
    "rank": 5307,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "ayomaff/a-beautiful-song-1267355",
+    "url": "https://audiomack.com/ayomaff/song/a-beautiful-song-1267355",
+    "cover": "https://i.audiomack.com/ayomaff/8d0c1f9c5a.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Ayo Maff",
@@ -131177,7 +131845,14 @@
    "rank": 5308,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "ayomaff/dealer",
+    "url": "https://audiomack.com/ayomaff/song/dealer",
+    "cover": "https://i.audiomack.com/ayomaff/2a2d7dae10.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Ayo Maff",
@@ -131200,7 +131875,14 @@
    "rank": 5309,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "ayomaff/are-you-there-9664034",
+    "url": "https://audiomack.com/ayomaff/song/are-you-there-9664034",
+    "cover": "https://i.audiomack.com/ayomaff/8d0c1f9c5a.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Ayo Maff",
@@ -131223,7 +131905,8 @@
    "rank": 5310,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Ayo Maff",
@@ -131246,7 +131929,14 @@
    "rank": 5311,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "ayomaff/8-days-5565809",
+    "url": "https://audiomack.com/ayomaff/song/8-days-5565809",
+    "cover": "https://i.audiomack.com/ayomaff/8d0c1f9c5a.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Ayo Maff",
@@ -131269,7 +131959,14 @@
    "rank": 5312,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "ayomaff/last-week-4534024",
+    "url": "https://audiomack.com/ayomaff/song/last-week-4534024",
+    "cover": "https://i.audiomack.com/ayomaff/97403d5740.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shoday",
@@ -131292,7 +131989,14 @@
    "rank": 5313,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "officialshoday/bad-and-boujee-3195071",
+    "url": "https://audiomack.com/officialshoday/song/bad-and-boujee-3195071",
+    "cover": "https://i.audiomack.com/officialshoday/0f4327c326.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shoday",
@@ -131315,7 +132019,14 @@
    "rank": 5314,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "officialshoday/halle-4893326",
+    "url": "https://audiomack.com/officialshoday/song/halle-4893326",
+    "cover": "https://i.audiomack.com/officialshoday/0f4327c326.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shoday",
@@ -131338,7 +132049,14 @@
    "rank": 5315,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "officialshoday/somebody-5424342",
+    "url": "https://audiomack.com/officialshoday/song/somebody-5424342",
+    "cover": "https://i.audiomack.com/officialshoday/0f4327c326.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shoday",
@@ -131361,7 +132079,14 @@
    "rank": 5316,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "officialshoday/figure-8-6605255",
+    "url": "https://audiomack.com/officialshoday/song/figure-8-6605255",
+    "cover": "https://i.audiomack.com/officialshoday/0f4327c326.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shoday",
@@ -131384,7 +132109,14 @@
    "rank": 5317,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "officialshoday/sober-1887460",
+    "url": "https://audiomack.com/officialshoday/song/sober-1887460",
+    "cover": "https://i.audiomack.com/officialshoday/0f4327c326.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shoday",
@@ -131407,7 +132139,14 @@
    "rank": 5318,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "officialshoday/glam-and-fame-3440912",
+    "url": "https://audiomack.com/officialshoday/song/glam-and-fame-3440912",
+    "cover": "https://i.audiomack.com/officialshoday/0f4327c326.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shoday",
@@ -131430,7 +132169,14 @@
    "rank": 5319,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "officialshoday/obt",
+    "url": "https://audiomack.com/officialshoday/song/obt",
+    "cover": "https://i.audiomack.com/officialshoday/89041f3bf5.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shoday",
@@ -131453,7 +132199,14 @@
    "rank": 5320,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "officialshoday/postcode-8121980",
+    "url": "https://audiomack.com/officialshoday/song/postcode-8121980",
+    "cover": "https://i.audiomack.com/officialshoday/0f4327c326.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shoday",
@@ -131476,7 +132229,14 @@
    "rank": 5321,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "officialshoday/joy-5757353",
+    "url": "https://audiomack.com/officialshoday/song/joy-5757353",
+    "cover": "https://i.audiomack.com/officialshoday/0f4327c326.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shoday",
@@ -131499,7 +132259,14 @@
    "rank": 5322,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "officialshoday/shoday-kilode-8713550",
+    "url": "https://audiomack.com/officialshoday/song/shoday-kilode-8713550",
+    "cover": "https://i.audiomack.com/officialshoday/e8b46990a0.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shoday",
@@ -131522,7 +132289,8 @@
    "rank": 5323,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Shoday",
@@ -131545,7 +132313,8 @@
    "rank": 5324,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Shoday",
@@ -131568,7 +132337,8 @@
    "rank": 5325,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Olamide",
@@ -131591,7 +132361,14 @@
    "rank": 5326,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "olamide/jaiye-7656213",
+    "url": "https://audiomack.com/olamide/song/jaiye-7656213",
+    "cover": "https://i.audiomack.com/olamide/1f25f4ef33.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Olamide",
@@ -131614,7 +132391,14 @@
    "rank": 5327,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "olamide/oshey-7484814",
+    "url": "https://audiomack.com/olamide/song/oshey-7484814",
+    "cover": "https://i.audiomack.com/olamide/1f25f4ef33.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Olamide",
@@ -131637,7 +132421,14 @@
    "rank": 5328,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "olamide/elohim-9765136",
+    "url": "https://audiomack.com/olamide/song/elohim-9765136",
+    "cover": "https://i.audiomack.com/olamide/1f25f4ef33.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Olamide",
@@ -131660,7 +132451,14 @@
    "rank": 5329,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "olamide/mbiri-6813070",
+    "url": "https://audiomack.com/olamide/song/mbiri-6813070",
+    "cover": "https://i.audiomack.com/olamide/1f25f4ef33.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Olamide",
@@ -131683,7 +132481,14 @@
    "rank": 5330,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "olamide/say-less-5449717",
+    "url": "https://audiomack.com/olamide/song/say-less-5449717",
+    "cover": "https://i.audiomack.com/olamide/1f25f4ef33.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Olamide",
@@ -131706,7 +132511,14 @@
    "rank": 5331,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "olamide/alujon-0737339",
+    "url": "https://audiomack.com/olamide/song/alujon-0737339",
+    "cover": "https://i.audiomack.com/olamide/1f25f4ef33.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Olamide",
@@ -131729,7 +132541,14 @@
    "rank": 5332,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "olamide/jogor-1673658",
+    "url": "https://audiomack.com/olamide/song/jogor-1673658",
+    "cover": "https://i.audiomack.com/olamide/1f25f4ef33.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Olamide",
@@ -131752,7 +132571,14 @@
    "rank": 5333,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "olamide/skoskola-1040128",
+    "url": "https://audiomack.com/olamide/song/skoskola-1040128",
+    "cover": "https://i.audiomack.com/olamide/1f25f4ef33.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Olamide",
@@ -131775,7 +132601,14 @@
    "rank": 5334,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "olamide/ring-3529742",
+    "url": "https://audiomack.com/olamide/song/ring-3529742",
+    "cover": "https://i.audiomack.com/olamide/1f25f4ef33.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Olamide",
@@ -131798,7 +132631,14 @@
    "rank": 5335,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "olamide/burukutu-3302156",
+    "url": "https://audiomack.com/olamide/song/burukutu-3302156",
+    "cover": "https://i.audiomack.com/olamide/e4567b6570.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Olamide",
@@ -131821,7 +132661,8 @@
    "rank": 5336,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Olamide",
@@ -131844,7 +132685,14 @@
    "rank": 5337,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "olamide/billionaires-club-9993268",
+    "url": "https://audiomack.com/olamide/song/billionaires-club-9993268",
+    "cover": "https://i.audiomack.com/olamide/9678ac63b1.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Olamide",
@@ -131867,7 +132715,14 @@
    "rank": 5338,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "olamide/duro-9195542",
+    "url": "https://audiomack.com/olamide/song/duro-9195542",
+    "cover": "https://i.audiomack.com/olamide/9678ac63b1.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Olamide",
@@ -131890,7 +132745,14 @@
    "rank": 5339,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "olamide/special-1155141",
+    "url": "https://audiomack.com/olamide/song/special-1155141",
+    "cover": "https://i.audiomack.com/olamide/9678ac63b1.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Olamide",
@@ -131913,7 +132775,14 @@
    "rank": 5340,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "olamide/rain-3176320",
+    "url": "https://audiomack.com/olamide/song/rain-3176320",
+    "cover": "https://i.audiomack.com/olamide/9678ac63b1.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Zlatan",
@@ -131936,7 +132805,8 @@
    "rank": 5341,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zlatan",
@@ -131959,7 +132829,8 @@
    "rank": 5342,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zlatan",
@@ -131982,7 +132853,8 @@
    "rank": 5343,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "BNXN",
@@ -132005,7 +132877,14 @@
    "rank": 5344,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bnxn/if-you-like-4969012",
+    "url": "https://audiomack.com/bnxn/song/if-you-like-4969012",
+    "cover": "https://i.audiomack.com/bnxn/a4ceba09be.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "BNXN",
@@ -132028,7 +132907,14 @@
    "rank": 5345,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bnxn/shamaya-2957964",
+    "url": "https://audiomack.com/bnxn/song/shamaya-2957964",
+    "cover": "https://i.audiomack.com/bnxn/a4ceba09be.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "BNXN",
@@ -132051,7 +132937,14 @@
    "rank": 5346,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bnxn/deliberate-work-0353335",
+    "url": "https://audiomack.com/bnxn/song/deliberate-work-0353335",
+    "cover": "https://i.audiomack.com/bnxn/a4ceba09be.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "BNXN",
@@ -132074,7 +132967,14 @@
    "rank": 5347,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bnxn/16-9810913",
+    "url": "https://audiomack.com/bnxn/song/16-9810913",
+    "cover": "https://i.audiomack.com/bnxn/a4ceba09be.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "BNXN",
@@ -132097,7 +132997,14 @@
    "rank": 5348,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bnxn/online-8534203",
+    "url": "https://audiomack.com/bnxn/song/online-8534203",
+    "cover": "https://i.audiomack.com/bnxn/de07e92b9c.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "BNXN",
@@ -132120,7 +133027,14 @@
    "rank": 5349,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bnxn/emotional-high-4129801",
+    "url": "https://audiomack.com/bnxn/song/emotional-high-4129801",
+    "cover": "https://i.audiomack.com/bnxn/4a6a0987a6.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "BNXN",
@@ -132143,7 +133057,14 @@
    "rank": 5350,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bnxn/already-4458326",
+    "url": "https://audiomack.com/bnxn/song/already-4458326",
+    "cover": "https://i.audiomack.com/bnxn/4a6a0987a6.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "BNXN",
@@ -132166,7 +133087,14 @@
    "rank": 5351,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bnxn/frank-sinatra-9701896",
+    "url": "https://audiomack.com/bnxn/song/frank-sinatra-9701896",
+    "cover": "https://i.audiomack.com/bnxn/4a6a0987a6.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "BNXN",
@@ -132189,7 +133117,8 @@
    "rank": 5352,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "BNXN",
@@ -132212,7 +133141,14 @@
    "rank": 5353,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bnxn/back-outside-4076755",
+    "url": "https://audiomack.com/bnxn/song/back-outside-4076755",
+    "cover": "https://i.audiomack.com/bnxn/1ff349c8b0.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "BNXN",
@@ -132235,7 +133171,14 @@
    "rank": 5354,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bnxn/captain-8090511",
+    "url": "https://audiomack.com/bnxn/song/captain-8090511",
+    "cover": "https://i.audiomack.com/bnxn/52a1e5e83e.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "BNXN",
@@ -132258,7 +133201,14 @@
    "rank": 5355,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bnxn/set-up-7932382",
+    "url": "https://audiomack.com/bnxn/song/set-up-7932382",
+    "cover": "https://i.audiomack.com/bnxn/52a1e5e83e.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "BNXN",
@@ -132281,7 +133231,14 @@
    "rank": 5356,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bnxn/in-jesus-name-0909945",
+    "url": "https://audiomack.com/bnxn/song/in-jesus-name-0909945",
+    "cover": "https://i.audiomack.com/bnxn/52a1e5e83e.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "BNXN",
@@ -132304,7 +133261,14 @@
    "rank": 5357,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bnxn/yes-sir-5838974",
+    "url": "https://audiomack.com/bnxn/song/yes-sir-5838974",
+    "cover": "https://i.audiomack.com/bnxn/52a1e5e83e.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "BNXN",
@@ -132327,7 +133291,14 @@
    "rank": 5358,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bnxn/totori-3656061",
+    "url": "https://audiomack.com/bnxn/song/totori-3656061",
+    "cover": "https://i.audiomack.com/bnxn/52a1e5e83e.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "BNXN",
@@ -132350,7 +133321,14 @@
    "rank": 5359,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bnxn/i-alone-1821432",
+    "url": "https://audiomack.com/bnxn/song/i-alone-1821432",
+    "cover": "https://i.audiomack.com/bnxn/52a1e5e83e.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "BNXN",
@@ -132373,7 +133351,14 @@
    "rank": 5360,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bnxn/cough-syrup-9854580",
+    "url": "https://audiomack.com/bnxn/song/cough-syrup-9854580",
+    "cover": "https://i.audiomack.com/bnxn/52a1e5e83e.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "BNXN",
@@ -132396,7 +133381,14 @@
    "rank": 5361,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bnxn/5hrs-till-nairobi-9507739",
+    "url": "https://audiomack.com/bnxn/song/5hrs-till-nairobi-9507739",
+    "cover": "https://i.audiomack.com/bnxn/52a1e5e83e.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "BNXN",
@@ -132419,7 +133411,14 @@
    "rank": 5362,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bnxn/eleyi-9225265",
+    "url": "https://audiomack.com/bnxn/song/eleyi-9225265",
+    "cover": "https://i.audiomack.com/bnxn/52a1e5e83e.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "BNXN",
@@ -132442,7 +133441,14 @@
    "rank": 5363,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bnxn/ashimolowo-2380152",
+    "url": "https://audiomack.com/bnxn/song/ashimolowo-2380152",
+    "cover": "https://i.audiomack.com/bnxn/52a1e5e83e.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "BNXN",
@@ -132465,7 +133471,14 @@
    "rank": 5364,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bnxn/jies-9983598",
+    "url": "https://audiomack.com/bnxn/song/jies-9983598",
+    "cover": "https://i.audiomack.com/bnxn/52a1e5e83e.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "BNXN",
@@ -132488,7 +133501,14 @@
    "rank": 5365,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bnxn/laye-mi-2139363",
+    "url": "https://audiomack.com/bnxn/song/laye-mi-2139363",
+    "cover": "https://i.audiomack.com/bnxn/18157840-1.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "BNXN",
@@ -132511,7 +133531,14 @@
    "rank": 5366,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "bnxn/very-soon-7993661",
+    "url": "https://audiomack.com/bnxn/song/very-soon-7993661",
+    "cover": "https://i.audiomack.com/bnxn/17773999-1.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Young Jonn",
@@ -132534,7 +133561,14 @@
    "rank": 5367,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "youngjonn/glass-in-the-air-9882144",
+    "url": "https://audiomack.com/youngjonn/song/glass-in-the-air-9882144",
+    "cover": "https://i.audiomack.com/youngjonn/404dbcef9a.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Young Jonn",
@@ -132557,7 +133591,14 @@
    "rank": 5368,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "youngjonn/let-it-go-3878661",
+    "url": "https://audiomack.com/youngjonn/song/let-it-go-3878661",
+    "cover": "https://i.audiomack.com/youngjonn/75ae4a7157.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Young Jonn",
@@ -132580,7 +133621,14 @@
    "rank": 5369,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "youngjonn/hold-somebody-5799748",
+    "url": "https://audiomack.com/youngjonn/song/hold-somebody-5799748",
+    "cover": "https://i.audiomack.com/youngjonn/49ee2ab67c.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Young Jonn",
@@ -132603,7 +133651,14 @@
    "rank": 5370,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "youngjonn/2factor-3335787",
+    "url": "https://audiomack.com/youngjonn/song/2factor-3335787",
+    "cover": "https://i.audiomack.com/youngjonn/b65cf66873.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Young Jonn",
@@ -132626,7 +133681,14 @@
    "rank": 5371,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "youngjonn/go-shawty-its-your-birthday-6204945",
+    "url": "https://audiomack.com/youngjonn/song/go-shawty-its-your-birthday-6204945",
+    "cover": "https://i.audiomack.com/youngjonn/c8442ffb62.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Young Jonn",
@@ -132649,7 +133711,14 @@
    "rank": 5372,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "youngjonn/lalala-5536744",
+    "url": "https://audiomack.com/youngjonn/song/lalala-5536744",
+    "cover": "https://i.audiomack.com/youngjonn/b65cf66873.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Young Jonn",
@@ -132672,7 +133741,14 @@
    "rank": 5373,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "youngjonn/cash-flow-feat-wizkid-6983275",
+    "url": "https://audiomack.com/youngjonn/song/cash-flow-feat-wizkid-6983275",
+    "cover": "https://i.audiomack.com/youngjonn/244dbcb232.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Young Jonn",
@@ -132695,7 +133771,14 @@
    "rank": 5374,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "youngjonn/che-che-feat-asake-1076775",
+    "url": "https://audiomack.com/youngjonn/song/che-che-feat-asake-1076775",
+    "cover": "https://i.audiomack.com/youngjonn/c009767a91.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Young Jonn",
@@ -132718,7 +133801,8 @@
    "rank": 5375,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Young Jonn",
@@ -132741,7 +133825,8 @@
    "rank": 5376,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Young Jonn",
@@ -132764,7 +133849,8 @@
    "rank": 5377,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Young Jonn",
@@ -132787,7 +133873,8 @@
    "rank": 5378,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Young Jonn",
@@ -132810,7 +133897,14 @@
    "rank": 5379,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "youngjonn/pot-of-gold",
+    "url": "https://audiomack.com/youngjonn/song/pot-of-gold",
+    "cover": "https://i.audiomack.com/youngjonn/ca78b8696e.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Young Jonn",
@@ -132833,7 +133927,14 @@
    "rank": 5380,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "youngjonn/stronger",
+    "url": "https://audiomack.com/youngjonn/song/stronger",
+    "cover": "https://i.audiomack.com/youngjonn/ca78b8696e.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Young Jonn",
@@ -132856,7 +133957,14 @@
    "rank": 5381,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "youngjonn/bahamas",
+    "url": "https://audiomack.com/youngjonn/song/bahamas",
+    "cover": "https://i.audiomack.com/youngjonn/ca78b8696e.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Young Jonn",
@@ -132879,7 +133987,8 @@
    "rank": 5382,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Young Jonn",
@@ -132902,7 +134011,14 @@
    "rank": 5383,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "youngjonn/go-hard",
+    "url": "https://audiomack.com/youngjonn/song/go-hard",
+    "cover": "https://i.audiomack.com/youngjonn/6f66689516.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Young Jonn",
@@ -132925,7 +134041,14 @@
    "rank": 5384,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "youngjonn/sharpally",
+    "url": "https://audiomack.com/youngjonn/song/sharpally",
+    "cover": "https://i.audiomack.com/youngjonn/b0a4046993.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Young Jonn",
@@ -132948,7 +134071,14 @@
    "rank": 5385,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "youngjonn/aquafina",
+    "url": "https://audiomack.com/youngjonn/song/aquafina",
+    "cover": "https://i.audiomack.com/youngjonn/20e57107b5.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Young Jonn",
@@ -132971,7 +134101,8 @@
    "rank": 5386,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Young Jonn",
@@ -132994,7 +134125,8 @@
    "rank": 5387,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Shallipopi",
@@ -133017,7 +134149,14 @@
    "rank": 5388,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "shallipopi/com-8657085",
+    "url": "https://audiomack.com/shallipopi/song/com-8657085",
+    "cover": "https://i.audiomack.com/shallipopi/5dd99b98a4.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shallipopi",
@@ -133040,7 +134179,14 @@
    "rank": 5389,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "shallipopi/up-transovania-7592644",
+    "url": "https://audiomack.com/shallipopi/song/up-transovania-7592644",
+    "cover": "https://i.audiomack.com/shallipopi/5dd99b98a4.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shallipopi",
@@ -133063,7 +134209,8 @@
    "rank": 5390,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Shallipopi",
@@ -133086,7 +134233,14 @@
    "rank": 5391,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "shallipopi/gbefun-fine-shit-6273348",
+    "url": "https://audiomack.com/shallipopi/song/gbefun-fine-shit-6273348",
+    "cover": "https://i.audiomack.com/shallipopi/ac9bdd9ee1.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shallipopi",
@@ -133109,7 +134263,14 @@
    "rank": 5392,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "shallipopi/afa-relax-oo-7567812",
+    "url": "https://audiomack.com/shallipopi/song/afa-relax-oo-7567812",
+    "cover": "https://i.audiomack.com/shallipopi/ac9bdd9ee1.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shallipopi",
@@ -133132,7 +134293,14 @@
    "rank": 5393,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "shallipopi/pull-up-6550878",
+    "url": "https://audiomack.com/shallipopi/song/pull-up-6550878",
+    "cover": "https://i.audiomack.com/shallipopi/ac9bdd9ee1.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shallipopi",
@@ -133155,7 +134323,14 @@
    "rank": 5394,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "shallipopi/him-5570952",
+    "url": "https://audiomack.com/shallipopi/song/him-5570952",
+    "cover": "https://i.audiomack.com/shallipopi/aced9fbc07.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shallipopi",
@@ -133178,7 +134353,14 @@
    "rank": 5395,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "shallipopi/na-so-1106855",
+    "url": "https://audiomack.com/shallipopi/song/na-so-1106855",
+    "cover": "https://i.audiomack.com/shallipopi/b0b186184c.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shallipopi",
@@ -133201,7 +134383,8 @@
    "rank": 5396,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Shallipopi",
@@ -133224,7 +134407,8 @@
    "rank": 5397,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Shallipopi",
@@ -133247,7 +134431,8 @@
    "rank": 5398,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Shallipopi",
@@ -133270,7 +134455,14 @@
    "rank": 5399,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "shallipopi/high-tension",
+    "url": "https://audiomack.com/shallipopi/song/high-tension",
+    "cover": "https://i.audiomack.com/shallipopi/0d9c827983.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shallipopi",
@@ -133293,7 +134485,14 @@
    "rank": 5400,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "shallipopi/trees",
+    "url": "https://audiomack.com/shallipopi/song/trees",
+    "cover": "https://i.audiomack.com/shallipopi/0d9c827983.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shallipopi",
@@ -133316,7 +134515,14 @@
    "rank": 5401,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "shallipopi/find-me",
+    "url": "https://audiomack.com/shallipopi/song/find-me",
+    "cover": "https://i.audiomack.com/shallipopi/0d9c827983.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shallipopi",
@@ -133339,7 +134545,14 @@
    "rank": 5402,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "shallipopi/new-cat",
+    "url": "https://audiomack.com/shallipopi/song/new-cat",
+    "cover": "https://i.audiomack.com/shallipopi/0d9c827983.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shallipopi",
@@ -133362,7 +134575,8 @@
    "rank": 5403,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Shallipopi",
@@ -133385,7 +134599,14 @@
    "rank": 5404,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "shallipopi/asap",
+    "url": "https://audiomack.com/shallipopi/song/asap",
+    "cover": "https://i.audiomack.com/shallipopi/0d9c827983.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shallipopi",
@@ -133408,7 +134629,14 @@
    "rank": 5405,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "shallipopi/wet-on-me",
+    "url": "https://audiomack.com/shallipopi/song/wet-on-me",
+    "cover": "https://i.audiomack.com/shallipopi/23606d99d6.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shallipopi",
@@ -133431,7 +134659,14 @@
    "rank": 5406,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "shallipopi/cast",
+    "url": "https://audiomack.com/shallipopi/song/cast",
+    "cover": "https://i.audiomack.com/shallipopi/23606d99d6.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shallipopi",
@@ -133454,7 +134689,14 @@
    "rank": 5407,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "shallipopi/oscroh-pepperline",
+    "url": "https://audiomack.com/shallipopi/song/oscroh-pepperline",
+    "cover": "https://i.audiomack.com/shallipopi/edbc17515a.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Shallipopi",
@@ -133477,7 +134719,14 @@
    "rank": 5408,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "shallipopi/evil-receive",
+    "url": "https://audiomack.com/shallipopi/song/evil-receive",
+    "cover": "https://i.audiomack.com/shallipopi/0bc44aa559.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Odumodublvck",
@@ -133500,7 +134749,14 @@
    "rank": 5409,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "odumodublvck/abiku-3479554",
+    "url": "https://audiomack.com/odumodublvck/song/abiku-3479554",
+    "cover": "https://i.audiomack.com/odumodublvck/6bb87b320e.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Odumodublvck",
@@ -133523,7 +134779,8 @@
    "rank": 5410,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Odumodublvck",
@@ -133546,7 +134803,14 @@
    "rank": 5411,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "odumodublvck/motion-sickness-5504455",
+    "url": "https://audiomack.com/odumodublvck/song/motion-sickness-5504455",
+    "cover": "https://i.audiomack.com/odumodublvck/4df5142a2e.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Odumodublvck",
@@ -133569,7 +134833,8 @@
    "rank": 5412,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Odumodublvck",
@@ -133592,7 +134857,14 @@
    "rank": 5413,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "odumodublvck/2-people-9477423",
+    "url": "https://audiomack.com/odumodublvck/song/2-people-9477423",
+    "cover": "https://i.audiomack.com/odumodublvck/2e0971c10a.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Odumodublvck",
@@ -133615,7 +134887,14 @@
    "rank": 5414,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "odumodublvck/big-time-2179496",
+    "url": "https://audiomack.com/odumodublvck/song/big-time-2179496",
+    "cover": "https://i.audiomack.com/odumodublvck/2e0971c10a.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Odumodublvck",
@@ -133638,7 +134917,14 @@
    "rank": 5415,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "odumodublvck/industry-machine-2451242",
+    "url": "https://audiomack.com/odumodublvck/song/industry-machine-2451242",
+    "cover": "https://i.audiomack.com/odumodublvck/2e0971c10a.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Odumodublvck",
@@ -133661,7 +134947,14 @@
    "rank": 5416,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "odumodublvck/juju-9005807",
+    "url": "https://audiomack.com/odumodublvck/song/juju-9005807",
+    "cover": "https://i.audiomack.com/odumodublvck/e637e5df13.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Odumodublvck",
@@ -133684,7 +134977,14 @@
    "rank": 5417,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "odumodublvck/picanto-3",
+    "url": "https://audiomack.com/odumodublvck/song/picanto-3",
+    "cover": "https://i.audiomack.com/odumodublvck/a44887d646.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Odumodublvck",
@@ -133707,7 +135007,14 @@
    "rank": 5418,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "odumodublvck/firegun-2",
+    "url": "https://audiomack.com/odumodublvck/song/firegun-2",
+    "cover": "https://i.audiomack.com/odumodublvck/a44887d646.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Odumodublvck",
@@ -133730,7 +135037,14 @@
    "rank": 5419,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "odumodublvck/dog-eat-dog",
+    "url": "https://audiomack.com/odumodublvck/song/dog-eat-dog",
+    "cover": "https://i.audiomack.com/odumodublvck/29eff54e7b.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Odumodublvck",
@@ -133753,7 +135067,14 @@
    "rank": 5420,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "odumodublvck/legolas-0320160",
+    "url": "https://audiomack.com/odumodublvck/song/legolas-0320160",
+    "cover": "https://i.audiomack.com/odumodublvck/e637e5df13.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Ayo Maff",
@@ -133776,7 +135097,14 @@
    "rank": 5421,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio": {
+    "kind": "audiomack",
+    "src": "ayomaff/7-lives-2701624",
+    "url": "https://audiomack.com/ayomaff/song/7-lives-2701624",
+    "cover": "https://i.audiomack.com/ayomaff/8d0c1f9c5a.webp",
+    "via": "Audiomack (official artist page)"
+   }
   },
   {
    "artist": "Zlatan",
@@ -133799,7 +135127,8 @@
    "rank": 5422,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zlatan",
@@ -133822,7 +135151,8 @@
    "rank": 5423,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zlatan",
@@ -133845,7 +135175,8 @@
    "rank": 5424,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zlatan",
@@ -133868,7 +135199,8 @@
    "rank": 5425,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Zlatan",
@@ -133891,7 +135223,8 @@
    "rank": 5426,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Young Jonn",
@@ -133914,7 +135247,8 @@
    "rank": 5427,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
   },
   {
    "artist": "Young Jonn",
@@ -133937,7 +135271,308 @@
    "rank": 5428,
    "auto": true,
    "found": "2027-01-01",
-   "seed": "street-pop"
+   "seed": "street-pop",
+   "audio_checked": "2027-01-02"
+  },
+  {
+   "artist": "Mr_B_Hype",
+   "title": "YORU | Primal Afro-House Dance & Amapiano 2026",
+   "genre": "Afro-House",
+   "region": "South Africa",
+   "year": 2026,
+   "kind": "youtube",
+   "src": "QINLXPdESb4",
+   "channel": "Mr_B_Hype",
+   "channel_url": "https://www.youtube.com/@Mr_B_Hype",
+   "cover": "https://i.ytimg.com/vi/QINLXPdESb4/hqdefault.jpg",
+   "desc": "",
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=QINLXPdESb4"
+   },
+   "origin": "curated",
+   "promote": false,
+   "featured": false,
+   "download": "",
+   "rank": 5429,
+   "auto": true,
+   "found": "2027-01-02",
+   "audio_checked": "2027-01-02"
+  },
+  {
+   "artist": "Mr_B_Hype",
+   "title": "Afro House Mix vol. 6 | Afro House | Amapiano",
+   "genre": "Afro-House",
+   "region": "South Africa",
+   "year": 2026,
+   "kind": "youtube",
+   "src": "s7xXiK9autQ",
+   "channel": "Mr_B_Hype",
+   "channel_url": "https://www.youtube.com/@Mr_B_Hype",
+   "cover": "https://i.ytimg.com/vi/s7xXiK9autQ/hqdefault.jpg",
+   "desc": "",
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=s7xXiK9autQ"
+   },
+   "origin": "curated",
+   "promote": false,
+   "featured": false,
+   "download": "",
+   "rank": 5430,
+   "auto": true,
+   "found": "2027-01-02",
+   "audio_checked": "2027-01-02"
+  },
+  {
+   "artist": "Mr_B_Hype",
+   "title": "SULUMA",
+   "genre": "Afro-House",
+   "region": "South Africa",
+   "year": 2026,
+   "kind": "youtube",
+   "src": "uYGYqlSDKWs",
+   "channel": "Mr_B_Hype",
+   "channel_url": "https://www.youtube.com/@Mr_B_Hype",
+   "cover": "https://i.ytimg.com/vi/uYGYqlSDKWs/hqdefault.jpg",
+   "desc": "",
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=uYGYqlSDKWs"
+   },
+   "origin": "curated",
+   "promote": false,
+   "featured": false,
+   "download": "",
+   "rank": 5431,
+   "auto": true,
+   "found": "2027-01-02",
+   "audio_checked": "2027-01-02"
+  },
+  {
+   "artist": "Toxic Lyrikali",
+   "title": "Bare Badness",
+   "genre": "Afropop",
+   "region": "East Africa",
+   "year": 2026,
+   "kind": "youtube",
+   "src": "kYWnWZMHIFs",
+   "channel": "Toxic Lyrikali",
+   "channel_url": "https://www.youtube.com/@mbokadoba",
+   "cover": "https://i.ytimg.com/vi/kYWnWZMHIFs/hqdefault.jpg",
+   "desc": "",
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=kYWnWZMHIFs"
+   },
+   "origin": "curated",
+   "promote": false,
+   "featured": false,
+   "download": "",
+   "rank": 5432,
+   "auto": true,
+   "found": "2027-01-02",
+   "audio": {
+    "kind": "audiomack",
+    "src": "toxic-lyrikali/bare-badness-0209857",
+    "url": "https://audiomack.com/toxic-lyrikali/song/bare-badness-0209857",
+    "cover": "https://i.audiomack.com/toxic-lyrikali/c93881691d.webp",
+    "via": "Audiomack (official artist page)"
+   }
+  },
+  {
+   "artist": "Mr_B_Hype",
+   "title": "In my head 2",
+   "genre": "Afro-House",
+   "region": "South Africa",
+   "year": 2026,
+   "kind": "youtube",
+   "src": "DpyJjK0HX_0",
+   "channel": "Mr_B_Hype",
+   "channel_url": "https://www.youtube.com/@Mr_B_Hype",
+   "cover": "https://i.ytimg.com/vi/DpyJjK0HX_0/hqdefault.jpg",
+   "desc": "",
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=DpyJjK0HX_0"
+   },
+   "origin": "curated",
+   "promote": false,
+   "featured": false,
+   "download": "",
+   "rank": 5433,
+   "auto": true,
+   "found": "2027-01-02",
+   "audio_checked": "2027-01-02"
+  },
+  {
+   "artist": "Mr_B_Hype",
+   "title": "CONDA 2 | Primal Afro-House Dance & Amapiano 2026",
+   "genre": "Afro-House",
+   "region": "South Africa",
+   "year": 2026,
+   "kind": "youtube",
+   "src": "LJrTvIwTLR0",
+   "channel": "Mr_B_Hype",
+   "channel_url": "https://www.youtube.com/@Mr_B_Hype",
+   "cover": "https://i.ytimg.com/vi/LJrTvIwTLR0/hqdefault.jpg",
+   "desc": "",
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=LJrTvIwTLR0"
+   },
+   "origin": "curated",
+   "promote": false,
+   "featured": false,
+   "download": "",
+   "rank": 5434,
+   "auto": true,
+   "found": "2027-01-02",
+   "audio_checked": "2027-01-02"
+  },
+  {
+   "artist": "Mr_B_Hype",
+   "title": "YORU | Afro-House",
+   "genre": "Afro-House",
+   "region": "South Africa",
+   "year": 2026,
+   "kind": "youtube",
+   "src": "GEtqwVncfw0",
+   "channel": "Mr_B_Hype",
+   "channel_url": "https://www.youtube.com/@Mr_B_Hype",
+   "cover": "https://i.ytimg.com/vi/GEtqwVncfw0/hqdefault.jpg",
+   "desc": "",
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=GEtqwVncfw0"
+   },
+   "origin": "curated",
+   "promote": false,
+   "featured": false,
+   "download": "",
+   "rank": 5435,
+   "auto": true,
+   "found": "2027-01-02",
+   "audio_checked": "2027-01-02"
+  },
+  {
+   "artist": "KeBlack",
+   "title": "Fin Décembre",
+   "genre": "Hip-Hop",
+   "region": "Francophone Africa",
+   "year": 2026,
+   "kind": "youtube",
+   "src": "h94k7jsllGc",
+   "channel": "Keblack",
+   "channel_url": "https://www.youtube.com/@Keblackofficiel",
+   "cover": "https://i.ytimg.com/vi/h94k7jsllGc/hqdefault.jpg",
+   "desc": "",
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=h94k7jsllGc"
+   },
+   "origin": "curated",
+   "promote": false,
+   "featured": false,
+   "download": "",
+   "rank": 5436,
+   "auto": true,
+   "found": "2027-01-02",
+   "audio": {
+    "kind": "audiomack",
+    "src": "keblack/fin-decembre",
+    "url": "https://audiomack.com/keblack/song/fin-decembre",
+    "cover": "https://i.audiomack.com/keblack/3375aaf500.webp",
+    "via": "Audiomack (official artist page)"
+   }
+  },
+  {
+   "artist": "Dogo Elisha",
+   "title": "Elisha Mr Designer - OOOH MASELA",
+   "genre": "Bongo Flava",
+   "region": "East Africa",
+   "year": 2026,
+   "kind": "youtube",
+   "src": "I2S0E8f_12E",
+   "channel": "Dogo Elisha",
+   "channel_url": "https://www.youtube.com/@DogoElisha",
+   "cover": "https://i.ytimg.com/vi/I2S0E8f_12E/hqdefault.jpg",
+   "desc": "",
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=I2S0E8f_12E"
+   },
+   "origin": "curated",
+   "promote": false,
+   "featured": false,
+   "download": "",
+   "rank": 5437,
+   "auto": true,
+   "found": "2027-01-02",
+   "audio_checked": "2027-01-02"
+  },
+  {
+   "artist": "Mr_B_Hype",
+   "title": "SULUMA | Primal Afro-House Dance & Amapiano 2026",
+   "genre": "Afro-House",
+   "region": "South Africa",
+   "year": 2026,
+   "kind": "youtube",
+   "src": "ElMuWuPrUmI",
+   "channel": "Mr_B_Hype",
+   "channel_url": "https://www.youtube.com/@Mr_B_Hype",
+   "cover": "https://i.ytimg.com/vi/ElMuWuPrUmI/hqdefault.jpg",
+   "desc": "",
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=ElMuWuPrUmI"
+   },
+   "origin": "curated",
+   "promote": false,
+   "featured": false,
+   "download": "",
+   "rank": 5438,
+   "auto": true,
+   "found": "2027-01-02",
+   "audio_checked": "2027-01-02"
+  },
+  {
+   "artist": "Ibraah",
+   "title": "Usela",
+   "genre": "Bongo Flava",
+   "region": "East Africa",
+   "year": 2026,
+   "kind": "youtube",
+   "src": "LokPBmPmPi0",
+   "channel": "Ibraah",
+   "channel_url": "https://www.youtube.com/@Ibraah",
+   "cover": "https://i.ytimg.com/vi/LokPBmPmPi0/hqdefault.jpg",
+   "desc": "",
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=LokPBmPmPi0"
+   },
+   "origin": "curated",
+   "promote": false,
+   "featured": false,
+   "download": "",
+   "rank": 5439,
+   "auto": true,
+   "found": "2027-01-02",
+   "audio_checked": "2027-01-02"
+  },
+  {
+   "artist": "Mr_B_Hype",
+   "title": "NEVER",
+   "genre": "Afro-House",
+   "region": "South Africa",
+   "year": 2026,
+   "kind": "youtube",
+   "src": "nP87BelkEJ4",
+   "channel": "Mr_B_Hype",
+   "channel_url": "https://www.youtube.com/@Mr_B_Hype",
+   "cover": "https://i.ytimg.com/vi/nP87BelkEJ4/hqdefault.jpg",
+   "desc": "",
+   "links": {
+    "YouTube": "https://www.youtube.com/watch?v=nP87BelkEJ4"
+   },
+   "origin": "curated",
+   "promote": false,
+   "featured": false,
+   "download": "",
+   "rank": 5440,
+   "auto": true,
+   "found": "2027-01-02",
+   "audio_checked": "2027-01-02"
   }
  ]
 }

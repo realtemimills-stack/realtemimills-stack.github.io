@@ -21460,6 +21460,19 @@
    "cap": 10
   },
   {
+   "name": "Famous Pluto",
+   "yt": [
+    "UCCYMxzTUTpJ0Tpx5_iKfvuA"
+   ],
+   "genre": "Street-hop",
+   "region": "Naija",
+   "source": "youtube-verified",
+   "emerging": true,
+   "cap": 25,
+   "street_pop": true,
+   "audiomack_slug": ""
+  },
+  {
    "name": "Fathermoh",
    "qid": "",
    "sitelinks": 0,
@@ -24214,6 +24227,19 @@
    "found_by": "YouTube verified artist channel",
    "cap": 10,
    "audiomack_slug": ""
+  },
+  {
+   "name": "Mavo",
+   "yt": [
+    "UCiR-EDBpE0T6HfU2OM5zuEQ"
+   ],
+   "genre": "Street-hop",
+   "region": "Naija",
+   "source": "youtube-verified",
+   "emerging": true,
+   "cap": 25,
+   "street_pop": true,
+   "audiomack_slug": "mavo1"
   },
   {
    "name": "Mawhoo",
@@ -28791,30 +28817,6 @@
    "added": "2026-12-31",
    "found_by": "YouTube verified artist channel",
    "cap": 10
-  },
-  {
-   "name": "Mavo",
-   "yt": [
-    "UCiR-EDBpE0T6HfU2OM5zuEQ"
-   ],
-   "genre": "Street-hop",
-   "region": "Naija",
-   "source": "youtube-verified",
-   "emerging": true,
-   "cap": 25,
-   "street_pop": true
-  },
-  {
-   "name": "Famous Pluto",
-   "yt": [
-    "UCCYMxzTUTpJ0Tpx5_iKfvuA"
-   ],
-   "genre": "Street-hop",
-   "region": "Naija",
-   "source": "youtube-verified",
-   "emerging": true,
-   "cap": 25,
-   "street_pop": true
   }
  ],
  "_note": "Seed artists for the catalogue auto-pilot. Sources: Wikidata (CC0; official YouTube channel ids P2397, Audiomack P13527, SoundCloud P3040, Spotify, Instagram, website, MusicBrainz) and emerging acts with an official artist channel on YouTube. Songs are only taken from these official channels.",
